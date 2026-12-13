@@ -2,7 +2,8 @@
   "app": {
     "title": "Zelda Recipes",
     "subtitle": "Calculadora de cocina BotW y TotK",
-    "disclaimer": "Proyecto fan no oficial. No afiliado, respaldado ni patrocinado por Nintendo. Todos los nombres, imágenes y datos del juego pertenecen a Nintendo."
+    "disclaimer": "Proyecto fan no oficial. No afiliado, respaldado ni patrocinado por Nintendo. Todos los nombres, imágenes y datos del juego pertenecen a Nintendo.",
+    "loading": "Cargando recetario…"
   },
   "game": {
     "botw": "Breath of the Wild",
