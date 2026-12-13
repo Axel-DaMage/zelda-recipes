@@ -59,7 +59,7 @@ export interface Ingredient {
   cookable: boolean;
   /** is it a critter for elixirs */
   critter?: boolean;
-  /** path under /icons/, e.g. 'botw/apple.png' */
+  /** path under /icons/, e.g. 'botw/apple.webp' */
   icon?: string;
 }
 

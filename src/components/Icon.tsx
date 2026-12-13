@@ -18,6 +18,7 @@ export function ItemIcon({
       src={`${import.meta.env.BASE_URL}icons/${game}/${icon}`}
       alt={alt}
       loading="lazy"
+      decoding="async"
       onError={() => setFailed(true)}
     />
   );

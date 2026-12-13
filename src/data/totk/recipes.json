@@ -15,7 +15,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "mushroom-skewer.png",
+    "icon": "mushroom-skewer.webp",
     "description": {
       "en": "This simple mushroom-packed skewer has its colorful presentation to thank for its appeal.",
       "es": "Brocheta asada en la que se aprecia mejor el suave sabor de las setas. La colorida presentación la hace aún más apetecible."
@@ -41,7 +41,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meat-and-mushroom-skewer.png",
+    "icon": "meat-and-mushroom-skewer.webp",
     "description": {
       "en": "A filling dish made by grilling various mountain ingredients with meat.",
       "es": "Plato muy sustancioso de carne asada con diversos ingredientes de montaña."
@@ -67,7 +67,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fish-and-mushroom-skewer.png",
+    "icon": "fish-and-mushroom-skewer.webp",
     "description": {
       "en": "A simple dish made by cooking skewered fresh fish alongside fragrant mushrooms.",
       "es": "Un plato sencillo pero de sabor complejo que combina la fragancia del pescado fresco con el sabor intenso de las setas."
@@ -89,7 +89,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meat-skewer.png",
+    "icon": "meat-skewer.webp",
     "description": {
       "en": "A juicy, filling snack made by grilling small chunks of meat on a skewer.",
       "es": "Un jugoso plato a base de carne cocinada a fuego intenso."
@@ -111,7 +111,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fish-skewer.png",
+    "icon": "fish-skewer.webp",
     "description": {
       "en": "A simple dish made by cooking chunks of fresh fish on a skewer.",
       "es": "En este plato sencillo el pescado se cocina entero para mantener todo su sabor natural."
@@ -133,7 +133,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "seafood-skewer.png",
+    "icon": "seafood-skewer.webp",
     "description": {
       "en": "A skewer of delicious roasted fish and shellfish.",
       "es": "Una brocheta de pescado y marisco a la parrilla que te permite disfrutar de todos los sabores del mar."
@@ -156,7 +156,7 @@
     ],
     "effect": null,
     "hearts": 13,
-    "icon": "copious-meat-skewers.png",
+    "icon": "copious-meat-skewers.webp",
     "description": {
       "en": "Just shove a bunch of meat onto a skewer, and you're good to go.",
       "es": "Un plato exquisito con distintas carnes a la parrilla. Sacia bastante y conviene tomarlo con el estómago vacío."
@@ -179,7 +179,7 @@
     ],
     "effect": null,
     "hearts": 8,
-    "icon": "copious-seafood-skewers.png",
+    "icon": "copious-seafood-skewers.webp",
     "description": {
       "en": "It's just a whole heap of stuff shoved onto a skewer, but it's still a pretty tasty dish.",
       "es": "Un plato sencillo de pescado variado cuyo sabor no tiene nada que envidiar a otros platos más elaborados."
@@ -205,7 +205,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "steamed-fruit.png",
+    "icon": "steamed-fruit.webp",
     "description": {
       "en": "A regional dish made by steaming near-ripened fruits in the leaves of fragrant plants.",
       "es": "Plato cocinado a base de fruta muy madura envuelta en hojas de plantas salvajes."
@@ -231,7 +231,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "steamed-tomatoes.png",
+    "icon": "steamed-tomatoes.webp",
     "description": {
       "en": "Tomato cooked while wrapped in a leaf. The heat brings out its medicinal effect.",
       "es": "Plato a base de tomates que se han cocinado envueltos en hojas. El calor incrementa sus efectos medicinales."
@@ -257,7 +257,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "steamed-mushrooms.png",
+    "icon": "steamed-mushrooms.webp",
     "description": {
       "en": "A healthy vegetable dish achieved by steaming mushrooms in plant leaves.",
       "es": "Un sano plato vegetal a base de setas envueltas en hojas de plantas salvajes y cocinadas al vapor."
@@ -283,7 +283,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "steamed-meat.png",
+    "icon": "steamed-meat.webp",
     "description": {
       "en": "This meat dish has been wrapped in fragrant leaves and steamed to preserve its moisture.",
       "es": "Un plato que intensifica el sabor de la carne cocinándola envuelta en hojas de plantas salvajes."
@@ -309,7 +309,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "steamed-fish.png",
+    "icon": "steamed-fish.webp",
     "description": {
       "en": "A refined dish made by wrapping a fresh fish in fragrant wild greens and cooking it.",
       "es": "Un elaborado plato de pescado que se cocina envuelto en hojas de plantas salvajes."
@@ -331,7 +331,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "sauteed-peppers.png"
+    "icon": "sauteed-peppers.webp"
   },
   {
     "id": "saut-ed-nuts",
@@ -343,16 +343,13 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "acorn",
-          "chickaloo-tree-nut"
-        ],
+        "anyOf": ["acorn", "chickaloo-tree-nut"],
         "qty": 1
       }
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "sauteed-nuts.png"
+    "icon": "sauteed-nuts.webp"
   },
   {
     "id": "fried-wild-greens",
@@ -370,7 +367,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fried-wild-greens.png",
+    "icon": "fried-wild-greens.webp",
     "description": {
       "en": "A basic vegetable dish made by sautéing fresh wild plants.",
       "es": "Sencillo y ligero plato elaborado a base de plantas salteadas."
@@ -393,7 +390,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "copious-fried-wild-greens.png",
+    "icon": "copious-fried-wild-greens.webp",
     "description": {
       "en": "A healthy dish made by cooking mixed greens over a strong flame.",
       "es": "Un plato muy sano a base de plantas de las montañas cocinadas a fuego fuerte."
@@ -415,7 +412,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cooked-stambulb.png",
+    "icon": "cooked-stambulb.webp",
     "description": {
       "en": "A wild dish of a whole stambulb roasted with its skin on. Sweet and tasty.",
       "es": "Planta de vigor asada entera. Su sabor es dulce y delicioso."
@@ -441,7 +438,7 @@
     ],
     "effect": null,
     "hearts": 1,
-    "icon": "buttered-stambulb.png",
+    "icon": "buttered-stambulb.webp",
     "description": {
       "en": "A simple dish of stambulb sautéed with goat butter. Sweet with a hint of spice.",
       "es": "Sencillo plato en el que se ha salteado planta de vigor con manteca de cabra. Dulce, salado y un tanto picante a la vez."
@@ -464,7 +461,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "copious-mushroom-skewers.png",
+    "icon": "copious-mushroom-skewers.webp",
     "description": {
       "en": "Fans of fungal cuisine can't resist this simple mushroom-skewer dish. Very filling.",
       "es": "Un plato sencillo a la par que saciante con el que se le hará la boca agua a todo aficionado a las setas."
@@ -490,7 +487,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "spiced-meat-skewer.png",
+    "icon": "spiced-meat-skewer.webp",
     "description": {
       "en": "A special Goron spice covers up the scent of the meat, allowing its flavor to shine.",
       "es": "Un plato que utiliza las especias goron para aromatizar la carne y potenciar su sabor."
@@ -516,7 +513,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "prime-spiced-meat-skewer.png",
+    "icon": "prime-spiced-meat-skewer.webp",
     "description": {
       "en": "The simple preparation of this steak dish belies its complex taste profile.",
       "es": "Receta a base de carne de calidad mezclada con especias. Aunque la elaboración es muy sencilla, el resultado es delicioso."
@@ -542,7 +539,7 @@
     ],
     "effect": null,
     "hearts": 6,
-    "icon": "gourmet-spiced-meat-skewer.png",
+    "icon": "gourmet-spiced-meat-skewer.webp",
     "description": {
       "en": "The rich aroma and juicy texture of this high-quality meat puts it in a league of its own.",
       "es": "Un plato jugoso y aromático a base de carne de primera calidad mezclada con especias."
@@ -558,11 +555,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "bright-eyed-crab",
-          "ironshell-crab",
-          "razorclaw-crab"
-        ],
+        "anyOf": ["bright-eyed-crab", "ironshell-crab", "razorclaw-crab"],
         "qty": 1
       },
       {
@@ -572,7 +565,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "crab-stir-fry.png",
+    "icon": "crab-stir-fry.webp",
     "description": {
       "en": "The Goron spice used in preparing this crab pairs perfectly with the flavor of its meat.",
       "es": "El toque picante que tiene este salteado de cangrejo se consigue con una pizca de especias goron."
@@ -598,7 +591,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meat-and-seafood-fry.png",
+    "icon": "meat-and-seafood-fry.webp",
     "description": {
       "en": "A filling dish made by cooking fresh seafood and meat together.",
       "es": "Un plato de lo más contundente que combina los sabores de dos ingredientes muy distintos."
@@ -614,10 +607,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-prime-meat",
-          "raw-bird-thigh"
-        ],
+        "anyOf": ["raw-prime-meat", "raw-bird-thigh"],
         "qty": 1
       },
       {
@@ -627,7 +617,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "prime-meat-and-seafood-fry.png",
+    "icon": "prime-meat-and-seafood-fry.webp",
     "description": {
       "en": "This comfort dish is made with choice cuts of meat and seafood.",
       "es": "Un plato que reúne lo mejor de ambos ingredientes. Posee un sabor complejo y distinguido."
@@ -643,10 +633,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-gourmet-meat",
-          "raw-whole-bird"
-        ],
+        "anyOf": ["raw-gourmet-meat", "raw-whole-bird"],
         "qty": 1
       },
       {
@@ -656,7 +643,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "gourmet-meat-and-seafood-fry.png",
+    "icon": "gourmet-meat-and-seafood-fry.webp",
     "description": {
       "en": "A marriage of the choicest cuts of meat and seafood. As delicious as it is filling!",
       "es": "Esta receta combina carne y pescado de la mejor calidad. El resultado es exquisito y no deja con hambre a nadie."
@@ -682,7 +669,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salt-grilled-greens.png",
+    "icon": "salt-grilled-greens.webp",
     "description": {
       "en": "A health-boosting dish made with leafy greens and a touch of salt.",
       "es": "Un plato de lo más sano, a base de verduras y plantas diversas."
@@ -708,7 +695,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salt-grilled-mushrooms.png",
+    "icon": "salt-grilled-mushrooms.webp",
     "description": {
       "en": "A basic mushroom dish made by lightly salting mushrooms and grilling them.",
       "es": "Un plato de lo más sencillo, a base de setas ligeramente saladas y asadas a la parrilla."
@@ -724,10 +711,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-meat",
-          "raw-bird-drumstick"
-        ],
+        "anyOf": ["raw-meat", "raw-bird-drumstick"],
         "qty": 1
       },
       {
@@ -737,7 +721,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salt-grilled-meat.png",
+    "icon": "salt-grilled-meat.webp",
     "description": {
       "en": "Short on ingredients? Just rub some meat in salt and cook it for a simple, tasty dish.",
       "es": "Un plato sencillo que potencia al máximo el sabor de la carne con ayuda de la sal."
@@ -753,10 +737,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-prime-meat",
-          "raw-bird-thigh"
-        ],
+        "anyOf": ["raw-prime-meat", "raw-bird-thigh"],
         "qty": 1
       },
       {
@@ -766,7 +747,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salt-grilled-prime-meat.png",
+    "icon": "salt-grilled-prime-meat.webp",
     "description": {
       "en": "A simple yet exquisite dish made by grilling high-quality meat on top of rock salt.",
       "es": "Un delicioso plato a base de carne de calidad al punto de sal."
@@ -782,10 +763,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-gourmet-meat",
-          "raw-whole-bird"
-        ],
+        "anyOf": ["raw-gourmet-meat", "raw-whole-bird"],
         "qty": 1
       },
       {
@@ -795,7 +773,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salt-grilled-gourmet-meat.png",
+    "icon": "salt-grilled-gourmet-meat.webp",
     "description": {
       "en": "This lavish grilled dish makes liberal use of high-quality cuts of meat.",
       "es": "Un plato más que delicioso a base de carne a la parrilla de primera calidad y con el punto justo de sal."
@@ -821,7 +799,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salt-grilled-fish.png",
+    "icon": "salt-grilled-fish.webp",
     "description": {
       "en": "A simple dish made by rolling a whole fish in natural rock salt before grilling it.",
       "es": "Sencillo plato a base de pescado al punto de sal asado sobre el fuego."
@@ -837,11 +815,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "bright-eyed-crab",
-          "ironshell-crab",
-          "razorclaw-crab"
-        ],
+        "anyOf": ["bright-eyed-crab", "ironshell-crab", "razorclaw-crab"],
         "qty": 1
       },
       {
@@ -851,7 +825,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salt-grilled-crab.png",
+    "icon": "salt-grilled-crab.webp",
     "description": {
       "en": "Nine out of ten fishermen agree crab is best enjoyed grilled and with just a bit of salt.",
       "es": "Los pescadores expertos coinciden en que la mejor manera de disfrutar de la carne de cangrejo es cocinarla al punto de sal."
@@ -877,7 +851,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "herb-saute.png"
+    "icon": "herb-saute.webp"
   },
   {
     "id": "fragrant-mushroom-saut",
@@ -899,7 +873,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fragrant-mushroom-saute.png"
+    "icon": "fragrant-mushroom-saute.webp"
   },
   {
     "id": "pepper-steak",
@@ -921,7 +895,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "pepper-steak.png",
+    "icon": "pepper-steak.webp",
     "description": {
       "en": "The meat has been cooked in crushed peppers to accent its natural taste.",
       "es": "Carne cocinada con semillas de baya ígnea, que neutralizan el olor de la carne al mismo tiempo que le aportan un toque especial."
@@ -947,7 +921,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "pepper-seafood.png",
+    "icon": "pepper-seafood.webp",
     "description": {
       "en": "The pepper seeds grilled with this seafood draw out its taste and pleasant aroma.",
       "es": "Este plato picante a base de pescado se cocina con semillas de baya ígnea, lo que le confiere un agradable aroma."
@@ -977,7 +951,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fragrant-seafood-stew.png",
+    "icon": "fragrant-seafood-stew.webp",
     "description": {
       "en": "A tasty dish of seafood and stambulb cooked in oil. Its aroma will whet your appetite.",
       "es": "Plato a base de pescado cocinado en aceite aromatizado con planta de vigor. Su potente olor despierta el apetito."
@@ -1003,7 +977,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "deep-fried-drumstick.png",
+    "icon": "deep-fried-drumstick.webp",
     "description": {
       "en": "A drumstick fried in high-quality oil. It's full of out-of-this-world flavor.",
       "es": "Carne de ave que se ha freído en aceite de gran calidad, liberando así todo su sabor."
@@ -1029,7 +1003,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "deep-fried-thigh.png",
+    "icon": "deep-fried-thigh.webp",
     "description": {
       "en": "A deep-fried bird thigh so good, it's hard to take bites that aren't too big!",
       "es": "Carne de ave XL que se ha freído a conciencia. Un solo bocado sacia el hambre rápidamente."
@@ -1055,7 +1029,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "deep-fried-bird-roast.png",
+    "icon": "deep-fried-bird-roast.webp",
     "description": {
       "en": "A deep-fried whole bird of the highest grade. It's a standard item in any celebratory feast.",
       "es": "Carne de ave XXL que se ha freído a conciencia. Plato de cabecera en todo festín que se precie."
@@ -1085,7 +1059,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "seafood-meuniere.png"
+    "icon": "seafood-meuniere.webp"
   },
   {
     "id": "porgy-meuni-re",
@@ -1097,10 +1071,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "armored-porgy",
-          "mighty-porgy"
-        ],
+        "anyOf": ["armored-porgy", "mighty-porgy"],
         "qty": 1
       },
       {
@@ -1114,7 +1085,7 @@
     ],
     "effect": null,
     "hearts": 4,
-    "icon": "porgy-meuniere.png"
+    "icon": "porgy-meuniere.webp"
   },
   {
     "id": "salmon-meuni-re",
@@ -1140,7 +1111,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salmon-meuniere.png"
+    "icon": "salmon-meuniere.webp"
   },
   {
     "id": "fruit-and-mushroom-mix",
@@ -1162,7 +1133,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fruit-and-mushroom-mix.png",
+    "icon": "fruit-and-mushroom-mix.webp",
     "description": {
       "en": "This dish contrasts the sweetness of fruit with the savoriness of mushrooms.",
       "es": "Un plato poco convencional que combina el sabor dulce de la fruta con la textura distintiva de las setas."
@@ -1184,7 +1155,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "simmered-fruits.png"
+    "icon": "simmered-fruits.webp"
   },
   {
     "id": "copious-simmered-fruit",
@@ -1203,7 +1174,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "copious-simmered-fruits.png"
+    "icon": "copious-simmered-fruits.webp"
   },
   {
     "id": "simmered-tomato",
@@ -1221,7 +1192,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "simmered-tomato.png",
+    "icon": "simmered-tomato.webp",
     "description": {
       "en": "When simmered until tender, nutritious tomatoes can give this dish a sour kick.",
       "es": "Nutritivos tomates que se han cocinado hasta ablandarse, lo cual le confiere un toque ligeramente amargo al plato."
@@ -1251,7 +1222,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "fruity-tomato-stew.png",
+    "icon": "fruity-tomato-stew.webp",
     "description": {
       "en": "A colorful dish, a bounty of fruit simmered with fresh tomatoes.",
       "es": "Tomates frescos hervidos a fuego lento en una generosa porción de leche. Tiene un sabor algo ácido pero a la vez exquisito."
@@ -1277,7 +1248,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "tomato-mushroom-stew.png",
+    "icon": "tomato-mushroom-stew.webp",
     "description": {
       "en": "A dish of fragrant mushrooms simmered with tomato. Healthy and rich in fiber.",
       "es": "Plato en el que se han cocinado a fuego lento setas con tomate. No solo es sano, sino que también tiene mucha fibra."
@@ -1303,7 +1274,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "tomato-seafood-soup.png",
+    "icon": "tomato-seafood-soup.webp",
     "description": {
       "en": "Seafood simmered with tomato. Full of intense flavor.",
       "es": "Pescado o marisco pochado con tomate, de sabor sumamente intenso."
@@ -1333,7 +1304,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cream-of-vegetable-soup.png",
+    "icon": "cream-of-vegetable-soup.webp",
     "description": {
       "en": "Made by simmering vegetables in milk, this healthy dish is as simple as its ingredients.",
       "es": "Un plato saludable y sobrio elaborado con verduras frescas pochadas en leche."
@@ -1368,7 +1339,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "veggie-cream-soup.png",
+    "icon": "veggie-cream-soup.webp",
     "description": {
       "en": "This creamy soup showcases the sweetness of vegetables in a veritable taste explosion.",
       "es": "Para que esta sopa cremosa adquiera su característico sabor dulce, hay que cocer las verduras a fuego lento y así realzar el dulzor."
@@ -1402,7 +1373,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cream-of-mushroom-soup.png",
+    "icon": "cream-of-mushroom-soup.webp",
     "description": {
       "en": "This creamy mushroom-and-vegetable soup is thick and flavorful.",
       "es": "Esta sencilla pero sustanciosa sopa de setas y verduras puede llegar a saciar como el más elaborado de los platos."
@@ -1436,7 +1407,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "creamy-meat-soup.png",
+    "icon": "creamy-meat-soup.webp",
     "description": {
       "en": "This nutritious soup contains serious portions of lightly braised meat and many vegetables.",
       "es": "Por sus generosas porciones de carne ligeramente cocida y abundantes verduras, esta sopa es un alimento muy completo."
@@ -1470,7 +1441,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "creamy-seafood-soup.png",
+    "icon": "creamy-seafood-soup.webp",
     "description": {
       "en": "Thick-cut chunks of seafood and stock provide a satisfying savoriness.",
       "es": "Esta sopa cremosa se prepara con grandes trozos de pescado, lo que le aporta un intenso sabor particularmente característico."
@@ -1504,7 +1475,7 @@
     ],
     "effect": null,
     "hearts": 5,
-    "icon": "snail-chowder.png",
+    "icon": "snail-chowder.webp",
     "description": {
       "en": "The pleasant texture and flavor of snails combine with butter and milk in a rich soup.",
       "es": "La interesante textura y sabor del caracol se combina con mantequilla y leche en esta sopa poco habitual pero sumamente nutritiva."
@@ -1520,10 +1491,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "big-hearty-radish",
-          "hearty-radish"
-        ],
+        "anyOf": ["big-hearty-radish", "hearty-radish"],
         "qty": 1
       },
       {
@@ -1541,7 +1509,7 @@
     ],
     "effect": null,
     "hearts": 8,
-    "icon": "creamy-heart-soup.png",
+    "icon": "creamy-heart-soup.webp",
     "description": {
       "en": "Enjoying this sweet soup with another person will bring you both closer together.",
       "es": "Esta sopa dulce tiene un característico sabor a frutas. Dicen que aquel que la tome se verá inundado de fuerza y energía."
@@ -1567,7 +1535,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "glazed-veggies.png",
+    "icon": "glazed-veggies.webp",
     "description": {
       "en": "Don't like the taste of vegetables? Simply sauté them in honey for a salty-sweet flavor!",
       "es": "Verduras salteadas con miel, de sabor entre dulce y salado que las hace más apetitosas."
@@ -1593,7 +1561,7 @@
     ],
     "effect": null,
     "hearts": 5,
-    "icon": "glazed-mushrooms.png",
+    "icon": "glazed-mushrooms.webp",
     "description": {
       "en": "The honey in this mushroom dish gives it a sweet, complex taste and a savory finish.",
       "es": "Plato a base de setas con un toque de miel. Tiene un sabor intenso y complejo."
@@ -1619,7 +1587,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "glazed-meat.png",
+    "icon": "glazed-meat.webp",
     "description": {
       "en": "The sweetness of the honey permeates the meat, giving it a complex taste profile.",
       "es": "La dulzura de la miel le otorga un sabor más intenso a la carne."
@@ -1645,7 +1613,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "glazed-seafood.png",
+    "icon": "glazed-seafood.webp",
     "description": {
       "en": "A seafood dish that you can actually wolf down whole!",
       "es": "Pescado con un toque de miel. La cocción reblandece las espinas, ¡come sin miedo!"
@@ -1671,7 +1639,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "curry-rice.png",
+    "icon": "curry-rice.webp",
     "description": {
       "en": "A favorite all over Hyrule, this simple dish has a flavor you just won't get tired of.",
       "es": "Un plato sencillo muy apreciado por niños y adultos, quizá por su sabor carente de sofisticaciones innecesarias."
@@ -1706,7 +1674,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "vegetable-curry.png",
+    "icon": "vegetable-curry.webp",
     "description": {
       "en": "This healthy curry is popular for its mild flavor and moderate spiciness.",
       "es": "Este saludable plato a base de verduras es muy apreciado por su sabor moderadamente picante."
@@ -1736,7 +1704,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meat-curry.png",
+    "icon": "meat-curry.webp",
     "description": {
       "en": "The heat from the spice allows you to enjoy the large portion of the meat's savoriness.",
       "es": "La intensidad de las especias extrae el mejor sabor de la gran porción de carne que se requiere para este plato."
@@ -1766,7 +1734,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "prime-meat-curry.png",
+    "icon": "prime-meat-curry.webp",
     "description": {
       "en": "The high-quality meat in this curry has given it a deeper taste than most other curries.",
       "es": "Este plato tiene un sabor más profundo e intenso que otros similares, gracias a la carne de primera calidad con que se elabora."
@@ -1796,7 +1764,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "gourmet-meat-curry.png",
+    "icon": "gourmet-meat-curry.webp",
     "description": {
       "en": "The high-quality meat used in this prized dish satisfies meat and curry lovers alike.",
       "es": "Este plato, que requiere una gran porción de carne de primerísima calidad, es ideal para los amantes de los filetes y las especias."
@@ -1826,7 +1794,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "poultry-curry.png",
+    "icon": "poultry-curry.webp",
     "description": {
       "en": "The savory meat pairs well with the aroma of spice in this common curry.",
       "es": "El principal ingrediente de este sencillo plato es la carne de ave, cuyo sabor se combina deliciosamente con el aroma de las especias."
@@ -1856,7 +1824,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "prime-poultry-curry.png",
+    "icon": "prime-poultry-curry.webp",
     "description": {
       "en": "The secret to this curry's flavor is taking it off the heat while you add the spices.",
       "es": "Este plato elaborado con carne de ave de gran calidad adquiere su mejor sabor si se le añaden las especias con el fuego apagado."
@@ -1886,7 +1854,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "gourmet-poultry-curry.png",
+    "icon": "gourmet-poultry-curry.webp",
     "description": {
       "en": "Once served in Hyrule Castle, the poultry used in this dish is of immensely high quality.",
       "es": "Esta receta no repara en gastos a la hora de emplear carne de ave y dicen que incluso llegó a prepararse en el castillo de Hyrule."
@@ -1902,10 +1870,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "armored-porgy",
-          "mighty-porgy"
-        ],
+        "anyOf": ["armored-porgy", "mighty-porgy"],
         "qty": 1
       },
       {
@@ -1919,7 +1884,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "seafood-curry.png",
+    "icon": "seafood-curry.webp",
     "description": {
       "en": "This dish brims with treasures from the sea. Its spice packs a kick, so it's not for kids.",
       "es": "Un plato exótico, lleno de sabores del mar y con un ligero sabor picante que no lo hace muy indicado para paladares infantiles."
@@ -1949,7 +1914,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cheesy-curry.png",
+    "icon": "cheesy-curry.webp",
     "description": {
       "en": "Curry with plenty of Hateno cheese, which balances the spiciness and urges seconds.",
       "es": "Arroz aderezado con queso de Hatelia, que equilibra perfectamente las notas picantes."
@@ -1965,10 +1930,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "endura-carrot",
-          "swift-carrot"
-        ],
+        "anyOf": ["endura-carrot", "swift-carrot"],
         "qty": 1
       },
       {
@@ -1986,7 +1948,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "carrot-stew.png",
+    "icon": "carrot-stew.webp",
     "description": {
       "en": "This simple stew sat simmering for a long time to bring out the sweetness of the carrots.",
       "es": "Requiere muchas zanahorias que, cocidas a fuego lento, le dan su distintivo sabor dulce."
@@ -2002,10 +1964,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "fortified-pumpkin",
-          "sun-pumpkin"
-        ],
+        "anyOf": ["fortified-pumpkin", "sun-pumpkin"],
         "qty": 1
       },
       {
@@ -2023,7 +1982,7 @@
     ],
     "effect": null,
     "hearts": 4,
-    "icon": "pumpkin-stew.png",
+    "icon": "pumpkin-stew.webp",
     "description": {
       "en": "Simply simmer a pumpkin to make this dish. A favorite in Kakariko Village.",
       "es": "La calabaza cocida a fuego lento es la base de este guiso habitual en las cenas de la aldea Kakariko."
@@ -2039,10 +1998,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-meat",
-          "raw-bird-drumstick"
-        ],
+        "anyOf": ["raw-meat", "raw-bird-drumstick"],
         "qty": 1
       },
       {
@@ -2060,7 +2016,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meat-stew.png",
+    "icon": "meat-stew.webp",
     "description": {
       "en": "The hearty meat in this mainstay dish leaves bellies satisfied all throughout Hyrule.",
       "es": "Este guiso básico en la cocina de Hyrule puede llenar los estómagos más insaciables."
@@ -2076,10 +2032,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-prime-meat",
-          "raw-bird-thigh"
-        ],
+        "anyOf": ["raw-prime-meat", "raw-bird-thigh"],
         "qty": 1
       },
       {
@@ -2097,7 +2050,7 @@
     ],
     "effect": null,
     "hearts": 6,
-    "icon": "prime-meat-stew.png",
+    "icon": "prime-meat-stew.webp",
     "description": {
       "en": "Letting the large portions of choice cuts of meat simmer brought out their savoriness.",
       "es": "Su abundante carne de primera calidad le da un sabor fuerte e inconfundible."
@@ -2113,10 +2066,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "raw-gourmet-meat",
-          "raw-whole-bird"
-        ],
+        "anyOf": ["raw-gourmet-meat", "raw-whole-bird"],
         "qty": 1
       },
       {
@@ -2134,7 +2084,7 @@
     ],
     "effect": null,
     "hearts": 9,
-    "icon": "gourmet-meat-stew.png",
+    "icon": "gourmet-meat-stew.webp",
     "description": {
       "en": "The meat has simmered for so long it melts in your mouth. A true bucket-list meal!",
       "es": "Todo el mundo debería probar este plato, en el que la mejor carne se cuece hasta que casi puede deshacerse en la boca."
@@ -2150,10 +2100,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "fortified-pumpkin",
-          "sun-pumpkin"
-        ],
+        "anyOf": ["fortified-pumpkin", "sun-pumpkin"],
         "qty": 1
       },
       {
@@ -2163,7 +2110,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meat-stuffed-pumpkin.png",
+    "icon": "meat-stuffed-pumpkin.webp",
     "description": {
       "en": "This hollow, meat-filled pumpkin is a local specialty of Kakariko Village.",
       "es": "Esta especialidad de la aldea Kakariko se prepara vaciando una calabaza y rellenándola generosamente con carne."
@@ -2202,7 +2149,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "vegetable-risotto.png",
+    "icon": "vegetable-risotto.webp",
     "description": {
       "en": "The sweetness of the ingredients gives this risotto a mild flavor.",
       "es": "El sabor dulce de las verduras aporta su toque distintivo al arroz para crear un plato ligero que incluso los niños disfrutan."
@@ -2236,7 +2183,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "mushroom-risotto.png",
+    "icon": "mushroom-risotto.webp",
     "description": {
       "en": "The tantalizing aroma of mushrooms and butter beckons you to the table.",
       "es": "Este plato a base de arroz de Hyrule meloso posee un aroma a setas con mantequilla especialmente apetitoso."
@@ -2270,7 +2217,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "salmon-risotto.png",
+    "icon": "salmon-risotto.webp",
     "description": {
       "en": "The rice used in this rich risotto permeates the light flavor of the salmon.",
       "es": "Las notas inconfundibles del salmón vivaz aportan un gran sabor al arroz de Hyrule."
@@ -2286,11 +2233,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "bright-eyed-crab",
-          "ironshell-crab",
-          "razorclaw-crab"
-        ],
+        "anyOf": ["bright-eyed-crab", "ironshell-crab", "razorclaw-crab"],
         "qty": 1
       },
       {
@@ -2308,7 +2251,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "crab-risotto.png",
+    "icon": "crab-risotto.webp",
     "description": {
       "en": "An everyday staple of seaside villages, the secret to its delicious flavor lies in crab fat.",
       "es": "Este plato típico de las regiones costeras tiene un delicioso sabor, cuyo secreto está en la carne de cangrejo."
@@ -2394,7 +2337,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cheesy-risotto.png",
+    "icon": "cheesy-risotto.webp",
     "description": {
       "en": "Rich risotto made with fish or mushroom mixed with Hylian rice and Hateno cheese.",
       "es": "Plato cremoso elaborado con arroz de Hyrule y delicioso queso de Hatelia, cuyo sabor se potencia con un toque de setas o pescado."
@@ -2428,7 +2371,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "poultry-pilaf.png",
+    "icon": "poultry-pilaf.webp",
     "description": {
       "en": "Sautéed Hylian rice steamed in poultry broth. Cook on low heat until the rice is fluffy.",
       "es": "Arroz de Hyrule cocinado primero con caldo de carne de ave y posteriormente salteado."
@@ -2462,7 +2405,7 @@
     ],
     "effect": null,
     "hearts": 7,
-    "icon": "prime-poultry-pilaf.png",
+    "icon": "prime-poultry-pilaf.webp",
     "description": {
       "en": "The rice permeates the savory taste of the poultry in this Gerudo-region favorite.",
       "es": "En este plato típico de la región de Gerudo, el arroz se impregna del sabor de una carne de ave de primera calidad."
@@ -2496,7 +2439,7 @@
     ],
     "effect": null,
     "hearts": 10,
-    "icon": "gourmet-poultry-pilaf.png",
+    "icon": "gourmet-poultry-pilaf.webp",
     "description": {
       "en": "Made with the highest-quality poultry, every bite of this pilaf floods your mouth with flavor.",
       "es": "Aunque esta receta requiere carne de ave de la mejor calidad, el resultado lo justifica. Cada bocado es un placer para el paladar."
@@ -2512,18 +2455,11 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "armored-porgy",
-          "mighty-porgy"
-        ],
+        "anyOf": ["armored-porgy", "mighty-porgy"],
         "qty": 1
       },
       {
-        "anyOf": [
-          "bright-eyed-crab",
-          "ironshell-crab",
-          "razorclaw-crab"
-        ],
+        "anyOf": ["bright-eyed-crab", "ironshell-crab", "razorclaw-crab"],
         "qty": 1
       },
       {
@@ -2541,7 +2477,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "seafood-paella.png",
+    "icon": "seafood-paella.webp",
     "description": {
       "en": "No fisherman's birthday bash would be complete without this top-shelf seafood dish.",
       "es": "Cualquier pescador que se precie celebra las grandes ocasiones con este exótico arroz con un toque marinero."
@@ -2571,7 +2507,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "curry-pilaf.png",
+    "icon": "curry-pilaf.webp",
     "description": {
       "en": "The Goron spice used in this pilaf has given it a rich, spicy aroma.",
       "es": "El uso de especias goron le proporciona a este plato su aroma característico y un sabor ligeramente picante."
@@ -2597,7 +2533,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fried-egg-and-rice.png",
+    "icon": "fried-egg-and-rice.webp",
     "description": {
       "en": "The soft egg yolk pairs well with the fresh rice in this simple dish.",
       "es": "Un plato humilde a la par que delicioso en el que la yema del huevo combina a las mil maravillas con el arroz recién hecho."
@@ -2631,7 +2567,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "crunchy-fried-rice.png",
+    "icon": "crunchy-fried-rice.webp",
     "description": {
       "en": "Hylian rice fried up with meat in high-quality oil. Each bite is packed with toasty flavor.",
       "es": "Arroz de Hyrule frito con aceite de gran calidad y aderezado con carne. Tiene una textura crujiente y un sabor fragante."
@@ -2647,10 +2583,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "armored-porgy",
-          "mighty-porgy"
-        ],
+        "anyOf": ["armored-porgy", "mighty-porgy"],
         "qty": 1
       },
       {
@@ -2664,7 +2597,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "seafood-fried-rice.png",
+    "icon": "seafood-fried-rice.webp",
     "description": {
       "en": "Various seafood has been sautéed with rice. The stronger the flame, the tastier the dish!",
       "es": "Un plato de arroz salteado con marisco cocinado a fuego intenso."
@@ -2680,11 +2613,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "bright-eyed-crab",
-          "ironshell-crab",
-          "razorclaw-crab"
-        ],
+        "anyOf": ["bright-eyed-crab", "ironshell-crab", "razorclaw-crab"],
         "qty": 1
       },
       {
@@ -2702,7 +2631,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "crab-omelet-with-rice.png",
+    "icon": "crab-omelet-with-rice.webp",
     "description": {
       "en": "The fluffy crab legs pair perfectly with the rice for a truly scrumptious dish.",
       "es": "Un plato que posee una gran variedad de sabores a base de arroz, cangrejo fresco y huevo."
@@ -2732,7 +2661,7 @@
     ],
     "effect": null,
     "hearts": 4,
-    "icon": "meat-and-rice-bowl.png",
+    "icon": "meat-and-rice-bowl.webp",
     "description": {
       "en": "This dish of rice and lightly seared meat is a mainstay all throughout Hyrule.",
       "es": "Este plato rústico, que se sirve en cuenco, se prepara a base de carne ligeramente salteada con arroz."
@@ -2762,7 +2691,7 @@
     ],
     "effect": null,
     "hearts": 5,
-    "icon": "prime-meat-and-rice-bowl.png",
+    "icon": "prime-meat-and-rice-bowl.webp",
     "description": {
       "en": "This bowl is loaded with high-quality meat. Your hunt for a serious meal ends here.",
       "es": "Arroz en un cuenco bien cargado de carne de calidad, ideal para apetitos voraces."
@@ -2792,7 +2721,7 @@
     ],
     "effect": null,
     "hearts": 8,
-    "icon": "gourmet-meat-and-rice-bowl.png",
+    "icon": "gourmet-meat-and-rice-bowl.webp",
     "description": {
       "en": "Only the most carefully selected cuts of high-quality meats go into this dish.",
       "es": "Un cuenco de arroz aderezado con cortes de carne de una calidad excelente."
@@ -2826,7 +2755,7 @@
     ],
     "effect": null,
     "hearts": 6,
-    "icon": "cheesy-meat-bowl.png",
+    "icon": "cheesy-meat-bowl.webp",
     "description": {
       "en": "A high-calorie dish with meat and plenty of cheese. A great dish for very hungry diners.",
       "es": "Plato de alto contenido calórico a base de carne de caza y un montón de queso. ¡Ideal para calmar el apetito voraz!"
@@ -2860,7 +2789,7 @@
     ],
     "effect": null,
     "hearts": 7,
-    "icon": "prime-cheesy-meat-bowl.png",
+    "icon": "prime-cheesy-meat-bowl.webp",
     "description": {
       "en": "This bowl is loaded with high-quality meat and cheese. A satisfying meal for any big eater.",
       "es": "Plato a base de queso y carne de gran calidad. ¡Sacia el apetito como pocos!"
@@ -2894,7 +2823,7 @@
     ],
     "effect": null,
     "hearts": 10,
-    "icon": "gourmet-cheesy-meat-bowl.png",
+    "icon": "gourmet-cheesy-meat-bowl.webp",
     "description": {
       "en": "Top-quality meat and cheese piled high. But can it satisfy the ultimate gourmand?",
       "es": "Plato a base de queso y carne de la mejor calidad. Satisface a los paladares más exigentes."
@@ -2920,7 +2849,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "veggie-rice-balls.png",
+    "icon": "veggie-rice-balls.webp",
     "description": {
       "en": "This home-style dish of Kakariko Village is stuffed with the bounty of the mountains.",
       "es": "Estas bolas de arroz se rellenan con las verduras que ofrece la montaña y es uno de los platos típicos de la aldea Kakariko."
@@ -2946,7 +2875,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "mushroom-rice-balls.png",
+    "icon": "mushroom-rice-balls.webp",
     "description": {
       "en": "The aroma of the mushrooms tickles your nose as you peel back the leafy wrapping.",
       "es": "Al cocerse con setas, estas bolas de arroz desprenden un aroma envolvente que impregna el paladar y hace la boca agua."
@@ -2972,7 +2901,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meaty-rice-balls.png",
+    "icon": "meaty-rice-balls.webp",
     "description": {
       "en": "The sweet and spicy meat stuffed into these rice balls will keep you full for some time.",
       "es": "Estas bolas de arroz llenas de carne dulce a la vez que picante satisfacen hasta los estómagos más exigentes."
@@ -2998,7 +2927,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "seafood-rice-balls.png",
+    "icon": "seafood-rice-balls.webp",
     "description": {
       "en": "Stuffed with aromatic seafood, the flavor can vary by ingredients but never disappoints.",
       "es": "Estas bolas de arroz se rellenan con un aromático pescado a la parrilla y, según el tipo de pescado, ofrecen sabores diferentes."
@@ -3028,7 +2957,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "veggie-porridge.png",
+    "icon": "veggie-porridge.webp",
     "description": {
       "en": "Porridge made of easy-to-digest vegetables, fresh milk, and Hylian rice. An uplifting dish.",
       "es": "Elaborado con leche, verduras fáciles de digerir y arroz de Hyrule. Su sabor suave levanta el ánimo."
@@ -3054,7 +2983,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "wheat-bread.png",
+    "icon": "wheat-bread.webp",
     "description": {
       "en": "Made with wheat from the Tabantha region, this soft, springy bread smells just heavenly.",
       "es": "Este pan, hecho con harina de la región de Tabanta, es tierno y tiene un aroma intenso."
@@ -3080,7 +3009,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "melty-cheesy-bread.png",
+    "icon": "melty-cheesy-bread.webp",
     "description": {
       "en": "Is there anything better than a simple slice of bread baked with Hateno cheese on top?",
       "es": "Pan sencillo gratinado con queso de Hatelia. El aroma irresistible despierta el apetito."
@@ -3110,7 +3039,7 @@
     ],
     "effect": null,
     "hearts": 6,
-    "icon": "hylian-tomato-pizza.png",
+    "icon": "hylian-tomato-pizza.webp",
     "description": {
       "en": "A pizza made with fresh Hylian tomato. Slices of melty Hateno cheese make it irresistible.",
       "es": "Adornada con tomates hylianos frescos. El queso de Hatelia la hace irresistible."
@@ -3144,7 +3073,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "meat-pie.png",
+    "icon": "meat-pie.webp",
     "description": {
       "en": "You'll need an extra napkin to deal with this juicy pie of perfectly baked minced meat.",
       "es": "La carne picada se enrolla en hojaldre y se hornea en su punto justo para conservarla jugosa."
@@ -3178,7 +3107,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fish-pie.png",
+    "icon": "fish-pie.webp",
     "description": {
       "en": "A mainstay in any fisherman's home, the crisp crust pairs well with the fishy flavor.",
       "es": "Esta masa crujiente de hojaldre rellena con pescado o marisco es una de las recetas favoritas en las familias de pescadores."
@@ -3204,7 +3133,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cheesy-tomato.png",
+    "icon": "cheesy-tomato.webp",
     "description": {
       "en": "A simple dish of Hylian tomato topped with delicious Hateno cheese. A perfect snack.",
       "es": "Sencillísimo plato de tomates hylianos cubiertos de queso de Hatelia. Resulta muy práctico como tentempié."
@@ -3230,7 +3159,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cheesy-baked-fish.png",
+    "icon": "cheesy-baked-fish.webp",
     "description": {
       "en": "Fresh seafood delightfully accented with a generous serving of Hateno cheese.",
       "es": "Pescado fresco asado con queso de Hatelia. El toque lácteo potencia estupendamente el aroma marino del plato."
@@ -3252,7 +3181,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "omelet.png",
+    "icon": "omelet.webp",
     "description": {
       "en": "This simple dish is common all over Hyrule. Simply fry egg until it's nice and plump.",
       "es": "Un plato de huevo muy sencillo que se prepara en todas partes."
@@ -3286,7 +3215,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "vegetable-omelet.png",
+    "icon": "vegetable-omelet.webp",
     "description": {
       "en": "This home-style dish mixes fluffy eggs with chopped vegetables for nutritional balance.",
       "es": "Este plato casero con gran valor nutricional combina huevo fresco y verduras picadas."
@@ -3320,7 +3249,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "mushroom-omelet.png",
+    "icon": "mushroom-omelet.webp",
     "description": {
       "en": "The fluffy texture of this omelet is one of the great joys of this dish, as well as life.",
       "es": "Su textura esponjosa es el gran atractivo de esta tortilla elaborada con setas aromáticas."
@@ -3387,7 +3316,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "cheesy-omelet.png",
+    "icon": "cheesy-omelet.webp",
     "description": {
       "en": "A satisfying dish with Hateno cheese poured over a tasty omelet.",
       "es": "Deliciosa tortilla que destaca por su relleno a base de cremoso queso de Hatelia."
@@ -3403,10 +3332,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "apple",
-          "golden-apple"
-        ],
+        "anyOf": ["apple", "golden-apple"],
         "qty": 1
       },
       {
@@ -3416,7 +3342,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "hot-buttered-apple.png",
+    "icon": "hot-buttered-apple.webp",
     "description": {
       "en": "The apple's sweetness has been enhanced by smothering it with butter and baking it.",
       "es": "La manzana horneada le da a este postre su toque dulce y la manteca de cabra caliente, la textura suave."
@@ -3442,7 +3368,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "honeyed-fruits.png",
+    "icon": "honeyed-fruits.webp",
     "description": {
       "en": "A dish that combines the thick sweetness of honey with the acidity of sour fruits.",
       "es": "Un plato que combina la dulzura de la miel con el sabor ácido de la fruta."
@@ -3458,10 +3384,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "apple",
-          "golden-apple"
-        ],
+        "anyOf": ["apple", "golden-apple"],
         "qty": 1
       },
       {
@@ -3471,7 +3394,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "honeyed-apple.png",
+    "icon": "honeyed-apple.webp",
     "description": {
       "en": "A juicy sweet-and-sour dish combining newly ripened apples with honey.",
       "es": "Un refrescante plato que combina sabores dulces y ácidos con un perfecto equilibrio."
@@ -3493,7 +3416,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "honey-candy.png",
+    "icon": "honey-candy.webp",
     "description": {
       "en": "A natural sweet, brimming with nutrition and made by stewing fresh honey.",
       "es": "Una golosina natural que aporta muchos nutrientes y no resulta demasiado dulce. Se obtiene al cocinar miel fresca."
@@ -3523,7 +3446,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "fried-bananas.png",
+    "icon": "fried-bananas.webp",
     "description": {
       "en": "Children love fried mighty bananas. The trick is frying them over very high heat.",
       "es": "Tal vez el postre favorito de los niños. El secreto para prepararlos a la perfección es freírlos con el fuego bastante alto."
@@ -3553,7 +3476,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "egg-pudding.png",
+    "icon": "egg-pudding.webp",
     "description": {
       "en": "Made by cooking eggs and milk in a special mold, its soft texture melts in your mouth.",
       "es": "Los huevos y la leche horneados en un molde adquieren una forma particular y una textura suave que se deshace en la boca."
@@ -3587,7 +3510,7 @@
     ],
     "effect": null,
     "hearts": 5,
-    "icon": "plain-crepe.png",
+    "icon": "plain-crepe.webp",
     "description": {
       "en": "The simplicity of this dish lets the flavor of its ingredients shine.",
       "es": "Hecho con una fina masa azucarada, este postre sencillo realza el sabor de sus ingredientes."
@@ -3625,7 +3548,7 @@
     ],
     "effect": null,
     "hearts": 10,
-    "icon": "wildberry-crepe.png",
+    "icon": "wildberry-crepe.webp",
     "description": {
       "en": "Sweet, tart wildberries are folded into thin, springy dough to make this dessert.",
       "es": "Para prepararla, la masa se hornea hasta alcanzar el volumen necesario para rellenarla con dulces frambuesas."
@@ -3663,7 +3586,7 @@
     ],
     "effect": null,
     "hearts": 10,
-    "icon": "honey-crepe.png",
+    "icon": "honey-crepe.webp",
     "description": {
       "en": "Honey has been drizzled over thin crepes to bring out their natural sweetness and flavor.",
       "es": "Esta torta ligeramente horneada y rociada con miel tiene un sabor dulce y muy natural."
@@ -3691,16 +3614,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "acorn",
-          "chickaloo-tree-nut"
-        ],
+        "anyOf": ["acorn", "chickaloo-tree-nut"],
         "qty": 1
       }
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "nutcake.png",
+    "icon": "nutcake.webp",
     "description": {
       "en": "Forest nuts give this cake a pleasant texture and a simple, understated sweetness.",
       "es": "Este bizcocho se hace con semillas de los bosques, que le dan una textura suave y un sabor sencillo y dulce."
@@ -3730,10 +3650,7 @@
         "distinctKey": "fruitcake-fruit"
       },
       {
-        "anyOf": [
-          "apple",
-          "wildberry"
-        ],
+        "anyOf": ["apple", "wildberry"],
         "qty": 1,
         "distinct": true,
         "distinctKey": "fruitcake-fruit"
@@ -3749,7 +3666,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fruitcake.png",
+    "icon": "fruitcake.webp",
     "description": {
       "en": "Making ample use of fruits found all over Hyrule, this cake is a must for celebrations.",
       "es": "Exquisito postre elaborado con abundante fruta fresca de todo Hyrule. Es un manjar imprescindible en toda celebración."
@@ -3765,10 +3682,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "endura-carrot",
-          "swift-carrot"
-        ],
+        "anyOf": ["endura-carrot", "swift-carrot"],
         "qty": 1
       },
       {
@@ -3786,7 +3700,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "carrot-cake.png",
+    "icon": "carrot-cake.webp",
     "description": {
       "en": "Even those who don't like carrots tend to enjoy the mild sweetness of this cake.",
       "es": "Tiene un característico sabor dulce, agradable incluso para quienes no son especialmente afectos a las zanahorias."
@@ -3802,10 +3716,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "fortified-pumpkin",
-          "sun-pumpkin"
-        ],
+        "anyOf": ["fortified-pumpkin", "sun-pumpkin"],
         "qty": 1
       },
       {
@@ -3823,7 +3734,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "pumpkin-pie.png",
+    "icon": "pumpkin-pie.webp",
     "description": {
       "en": "The intense sweetness of pumpkins makes this dessert popular among children.",
       "es": "La abundante calabaza empleada en este pastel le da su tono dorado y un sabor dulce muy del agrado de los niños."
@@ -3853,7 +3764,7 @@
     ],
     "effect": null,
     "hearts": 4,
-    "icon": "cheesecake.png",
+    "icon": "cheesecake.webp",
     "description": {
       "en": "A rich, moist, flavorful dessert with a Hateno cheese base.",
       "es": "Tarta a base de queso de Hatelia. Destaca por su textura jugosa y sabor intenso."
@@ -3887,7 +3798,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "fruit-pie.png",
+    "icon": "fruit-pie.webp",
     "description": {
       "en": "A celebration isn't a celebration until this fruit-filled crust hits the table!",
       "es": "Este postre cubierto de frutas se suele elaborar en Hyrule como guinda para conmemorar las más grandes ocasiones."
@@ -3903,10 +3814,7 @@
     "method": "pot",
     "requirements": [
       {
-        "anyOf": [
-          "apple",
-          "golden-apple"
-        ],
+        "anyOf": ["apple", "golden-apple"],
         "qty": 1
       },
       {
@@ -3924,7 +3832,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "apple-pie.png",
+    "icon": "apple-pie.webp",
     "description": {
       "en": "The crispy, flaky pie crust and sweet apples are a match made in heaven.",
       "es": "Se prepara con abundantes manzanas frescas que, junto con la crujiente cubierta, lo convierten en un postre muy apreciado."
@@ -3958,7 +3866,7 @@
     ],
     "effect": null,
     "hearts": 4,
-    "icon": "egg-tart.png",
+    "icon": "egg-tart.webp",
     "description": {
       "en": "You'll know this simple dessert is done baking when it smells just delightful.",
       "es": "El secreto de esta receta es hornear la crema de huevo en hojaldre hasta que su aroma sea irresistible."
@@ -3980,7 +3888,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "milk.png",
+    "icon": "milk.webp",
     "description": {
       "en": "Make this by heating up some milk. Drink it before bed to ensure a good night's sleep.",
       "es": "No tiene más misterio que calentar leche fresca. Recomendada antes de irse a la cama para tener dulces sueños."
@@ -4014,7 +3922,7 @@
     ],
     "effect": null,
     "hearts": 4,
-    "icon": "noble-pursuit.png",
+    "icon": "noble-pursuit.webp",
     "description": {
       "en": "A popular fruit juice in Gerudo Town. Its tropical flavor will cheer you right up.",
       "es": "Zumo de fruta muy popular en la Ciudadela Gerudo. Su sabor tropical alegra el corazón."
@@ -4044,7 +3952,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "monster-stew.png",
+    "icon": "monster-stew.webp",
     "description": {
       "en": "Meat and seafood simmered in monster extract. A savory dish despite its ingredients.",
       "es": "El sabor inconfundible de este plato se debe a la carne y el pescado cocidos a fuego lento en una base de esencia de monstruo."
@@ -4078,7 +3986,7 @@
     ],
     "effect": null,
     "hearts": 0.25,
-    "icon": "monster-soup.png",
+    "icon": "monster-soup.webp",
     "description": {
       "en": "Using monster extract as a base, this soup's distinct gaminess is either loved or hated.",
       "es": "Una sopa a base de esencia de monstruo que, por su fuerte sabor, cuenta tanto con partidarios como con detractores acérrimos."
@@ -4108,7 +4016,7 @@
     ],
     "effect": null,
     "hearts": 0.25,
-    "icon": "monster-curry.png",
+    "icon": "monster-curry.webp",
     "description": {
       "en": "This unusual take on curry uses monster extract and doesn't rely only on spices.",
       "es": "Esta inusual receta contiene una gran cantidad de esencia de monstruo, a la que le debe su estimulante sabor."
@@ -4138,7 +4046,7 @@
     ],
     "effect": null,
     "hearts": 0.25,
-    "icon": "monster-rice-balls.png",
+    "icon": "monster-rice-balls.webp",
     "description": {
       "en": "Rice balls flavored with monster extract. Their unique aroma is not for everyone.",
       "es": "Estas bolas de arroz obtienen su aroma y sabor de la esencia de monstruo, por lo que no son del agrado de todo el mundo."
@@ -4172,7 +4080,7 @@
     ],
     "effect": null,
     "hearts": 0.25,
-    "icon": "monster-cake.png",
+    "icon": "monster-cake.webp",
     "description": {
       "en": "It's said that once you have a taste of this cake, you'll never forget its sweetness.",
       "es": "Hecho a base de esencia de monstruo, dicen que su sabor dulce se apodera para siempre de quien lo prueba."
@@ -4202,7 +4110,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "dark-stew.png",
+    "icon": "dark-stew.webp",
     "description": {
       "en": "A daring dish of dark clump stewed with meat and fish. What a surprise!",
       "es": "Atrevido plato de carne y pescado que se ha aderezado con materia tenebrosa. A saber qué otros ingredientes contiene..."
@@ -4236,7 +4144,7 @@
     ],
     "effect": null,
     "hearts": 0,
-    "icon": "dark-soup.png",
+    "icon": "dark-soup.webp",
     "description": {
       "en": "A gooey soup built on stewed dark clump. One could get lost in its swirls and flavors.",
       "es": "Espesa y viscosa sopa elaborada al hervir materia tenebrosa. Tiene un sabor y un aspecto característicos pero inquietantes."
@@ -4266,7 +4174,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "dark-curry.png",
+    "icon": "dark-curry.webp",
     "description": {
       "en": "A hard-hitting curry with a dark-clump base, whose flavor is hard to hide.",
       "es": "Arroz especiado con materia tenebrosa, cuyo sabor ha sido imposible camuflar."
@@ -4296,7 +4204,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "dark-rice-ball.png",
+    "icon": "dark-rice-ball.webp",
     "description": {
       "en": "A bold rice ball made with dark clump and Hylian rice. Its flavor is unforgettable!",
       "es": "Atrevido plato elaborado con arroz de Hyrule y materia tenebrosa. Tiene un sabor tan característico que no se olvida jamás."
@@ -4330,7 +4238,7 @@
     ],
     "effect": null,
     "hearts": 2,
-    "icon": "dark-cake.png",
+    "icon": "dark-cake.webp",
     "description": {
       "en": "An unusual dark-clump cake with a unique flavor that may be impossible to fully describe.",
       "es": "Peculiar postre que se ha elaborado con materia tenebrosa. Posee un sabor único y difícil de describir."
@@ -4352,7 +4260,7 @@
     ],
     "effect": null,
     "hearts": 1,
-    "icon": "dubious-food.png",
+    "icon": "dubious-food.webp",
     "description": {
       "en": "It's too gross to even look at. A bizarre smell issues forth from this heap. Eating it won't hurt you though...probably.",
       "es": "Este plato no entra por los ojos y desprende un tufillo bastante peculiar, pero se puede comer sin miedo... o eso parece."
@@ -4374,7 +4282,7 @@
     ],
     "effect": null,
     "hearts": 0.25,
-    "icon": "rock-hard-food.png",
+    "icon": "rock-hard-food.webp",
     "description": {
       "en": "A dish gone awry after adding the wrong ingredient. Chewing your way through this won't be fun, but it will fill you up when you're between a rock and a hard place.",
       "es": "Un plato que se ha estropeado por usar algún ingrediente que no correspondía. Si no te queda más remedio, puedes intentar comértelo."
@@ -4396,7 +4304,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "baked-apple.png",
+    "icon": "baked-apple.webp",
     "description": {
       "en": "Direct heat has softened and sweetened this apple. Eat it to restore three-quarters of a heart.",
       "es": "Una manzana cocinada directamente sobre el fuego para obtener un dulce tentempié. Cómetela para recuperar energía vital."
@@ -4418,7 +4326,7 @@
     ],
     "effect": null,
     "hearts": 2.25,
-    "icon": "baked-golden-apple.png",
+    "icon": "baked-golden-apple.webp",
     "description": {
       "en": "A luxurious snack of golden apple roasted directly over a fire. The impeccable balance between acidity and sweetness gives it an otherworldly, delicious flavor.",
       "es": "Una manzana dorada asada directamente sobre el fuego. El increíble equilibro de acidez y dulzor la convierte en un tentempié de lo más sabroso."
@@ -4440,7 +4348,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "charred-pepper.png",
+    "icon": "charred-pepper.webp",
     "description": {
       "en": "A pepper that's been gently caressed by an open flame. It's much less spicy now.",
       "es": "Una baya ígnea cocinada para eliminar su sabor picante. ¡Un aperitivo sencillo pero rico!"
@@ -4462,7 +4370,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-hylian-tomato.png",
+    "icon": "roasted-hylian-tomato.webp",
     "description": {
       "en": "A Hylian tomato toasted whole. It's juicy inside and will restore more health when consumed.",
       "es": "Tomates hylianos asados, cuyo interior aún está jugoso, lo que permite recuperar más energía vital."
@@ -4484,7 +4392,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "roasted-wildberry.png",
+    "icon": "roasted-wildberry.webp",
     "description": {
       "en": "This wildberry was prepared over an open flame to alter its sweet taste. It recovers more health than if eaten raw.",
       "es": "Preparada a fuego lento, esta frambuesa pierde parte de su sabor dulce, pero alimenta más que comerla cruda, lo que permite recuperar más energía vital."
@@ -4506,7 +4414,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "roasted-voltfruit.png",
+    "icon": "roasted-voltfruit.webp",
     "description": {
       "en": "This voltfruit from the Gerudo Desert has been charred to really bring out its sweet and sour flavors.",
       "es": "Asada, esta fruta electro procedente del desierto de Gerudo intensifica aún más su contradictorio sabor agridulce."
@@ -4528,7 +4436,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "roasted-hydromelon.png",
+    "icon": "roasted-hydromelon.webp",
     "description": {
       "en": "This hydromelon was roasted whole for a very soft and flaky inner flesh with a rather intriguing flavor. Now this is your money melon!",
       "es": "Expuesta a las brasas, la pulpa de la sandía gélida adquiere una consistencia suave y un sabor un tanto misterioso."
@@ -4550,7 +4458,7 @@
     ],
     "effect": null,
     "hearts": 1.75,
-    "icon": "baked-palm-fruit.png",
+    "icon": "baked-palm-fruit.webp",
     "description": {
       "en": "This palm fruit was broiled with direct heat, resulting in steamed flesh inside the rind. Best served at the moment the juices emerge while roasting.",
       "es": "Preparado a la brasa, la dureza de la cáscara conserva caliente su interior fibroso y le da a la leche de coco una consistencia muy agradable al paladar."
@@ -4572,7 +4480,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "roasted-mighty-bananas.png",
+    "icon": "roasted-mighty-bananas.webp",
     "description": {
       "en": "These mighty bananas have been roasted whole. Cooking them through has turned the fruit inside into a sticky, rich, aromatic syrup.",
       "es": "Al calor de las llamas, el interior de los plátanos recios se convierte en un delicioso sirope, tan espeso como aromático."
@@ -4594,7 +4502,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "roasted-lotus-seeds.png",
+    "icon": "roasted-lotus-seeds.webp",
     "description": {
       "en": "Flame-roasted fleet-lotus seeds. Peel the skin back to get to the soft and flaky center.",
       "es": "Una semilla de loto rauda asada sobre las llamas directamente. Se recomienda despojarla de la cáscara para poder disfrutar de las suaves pepitas del interior."
@@ -4616,7 +4524,7 @@
     ],
     "effect": null,
     "hearts": 0.5,
-    "icon": "roasted-mighty-thistle.png",
+    "icon": "roasted-mighty-thistle.webp",
     "description": {
       "en": "Lightly toasted mighty thistle. It has no special effects, but now that it's been grilled, the pointy ends go down smooth.",
       "es": "Un bulbo recio ligeramente tostado que no posee ningún efecto especial. Las capas se separan con facilidad y se puede comer cómodamente."
@@ -4638,7 +4546,7 @@
     ],
     "effect": null,
     "hearts": 0.5,
-    "icon": "roasted-armoranth.png",
+    "icon": "roasted-armoranth.webp",
     "description": {
       "en": "Simple, roasted armoranth. The heat has frayed the hard, chewy fiber just enough to make it easy to eat.",
       "es": "Bulbo robusto ligeramente expuesto a las llamas, de manera que el calor ha ablandado sus fibras lo justo para que resulten digeribles."
@@ -4660,7 +4568,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "roasted-swift-carrot.png",
+    "icon": "roasted-swift-carrot.webp",
     "description": {
       "en": "A fragrant swift carrot that's been lightly roasted. It doesn't have any special effects, but it will restore some health.",
       "es": "Una zanahoria rauda bien asada que desprende un aroma delicioso. No otorga ningún efecto especial, pero te regenera parte de la energía vital."
@@ -4682,7 +4590,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "roasted-endura-carrot.png",
+    "icon": "roasted-endura-carrot.webp",
     "description": {
       "en": "This flame-kissed endura carrot makes for a truly extravagant single-item dish. The fire really brought out its sweetness.",
       "es": "Su preparación a la brasa no deja de ser un tanto exótica y el calor de las llamas contribuye a destacar su sabor dulce."
@@ -4704,7 +4612,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "baked-fortified-pumpkin.png",
+    "icon": "baked-fortified-pumpkin.webp",
     "description": {
       "en": "This fortified pumpkin has been roasted whole. The hard rind serves as a container for the steamed pumpkin flesh inside.",
       "es": "La dura cáscara de esta calabaza robusta resiste el calor, pero puede servir como recipiente para saborear la pulpa interior asada."
@@ -4726,7 +4634,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "baked-sun-pumpkin.png",
+    "icon": "baked-sun-pumpkin.webp",
     "description": {
       "en": "A large, whole, roasted sun pumpkin. It lost its original effect in the baking process, but it's soft and tasty.",
       "es": "Una gran calabaza luminosa asada entera. Ha perdido sus propiedades originales, pero a cambio el interior está blando y posee un sabor delicioso."
@@ -4748,7 +4656,7 @@
     ],
     "effect": null,
     "hearts": 3.75,
-    "icon": "roasted-radish.png",
+    "icon": "roasted-radish.webp",
     "description": {
       "en": "A roasted hearty radish. Fragrant and warm, it has no special effect but will restore hearts.",
       "es": "Aún está caliente y desprende un aroma agradable. Este rábano vivaz no otorga ningún efecto especial, pero te regenera parte de la energía vital."
@@ -4770,7 +4678,7 @@
     ],
     "effect": null,
     "hearts": 6,
-    "icon": "roasted-big-radish.png",
+    "icon": "roasted-big-radish.webp",
     "description": {
       "en": "A roasted big hearty radish. To take such a precious vegetable and put it to the fire is decadent in a way.",
       "es": "Un rábano vivaz grande cocinado. Es una pena que al asarlo haya perdido parte de sus propiedades."
@@ -4792,7 +4700,7 @@
     ],
     "effect": null,
     "hearts": 0.5,
-    "icon": "toasty-skyshroom.png",
+    "icon": "toasty-skyshroom.webp",
     "description": {
       "en": "A simply grilled skyshroom. The heat brings out its flavor and increases the amount of health it can restore.",
       "es": "Una seta celeste asada entera. El calor ha potenciado su sabor y también ha hecho que regenere más energía vital."
@@ -4814,7 +4722,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-hylian-shroom.png",
+    "icon": "toasty-hylian-shroom.webp",
     "description": {
       "en": "A Hylian shroom toasted to perfection. The taste and fragrance are amplified, restoring more health to its consumer.",
       "es": "Seta de Hyrule cocinada sin aderezos para potenciar así su inconfundible sabor y aroma. Una receta sencilla con la que se recupera más energía vital."
@@ -4836,7 +4744,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-stamella-shroom.png",
+    "icon": "toasty-stamella-shroom.webp",
     "description": {
       "en": "This toasted stamella shroom doesn't grant any special effects, but it will restore a bit of health.",
       "es": "Una seta vigorosa cocinada. Aunque solo te regenera un poco de energía vital, vale la pena comerla para disfrutar de su gran sabor."
@@ -4858,7 +4766,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-rushroom.png",
+    "icon": "toasty-rushroom.webp",
     "description": {
       "en": "A rushroom that's been put to the torch. It may have lost its speedy properties, but at least it tastes good now.",
       "es": "Una seta rauda cocinada. Parece que ha perdido sus efectos, pero su sabor es indescriptible."
@@ -4880,7 +4788,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-sunshroom.png",
+    "icon": "toasty-sunshroom.webp",
     "description": {
       "en": "It's always a good idea to keep a fully roasted sunshroom or two on hand just in case. Eat it to recover a bit of health.",
       "es": "Una seta ígnea cocinada. Es un buen aperitivo para tener a mano ya que te regenera un poco de energía vital."
@@ -4902,7 +4810,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-chillshroom.png",
+    "icon": "toasty-chillshroom.webp",
     "description": {
       "en": "A fully roasted chillshroom. It's evenly toasted and tastes a lot better than when eaten raw. Eating it will restore a bit of health.",
       "es": "Una seta gélida cocinada en su punto. Posee un sabor más agradable que cuando está cruda y te regenera un poco de la energía vital."
@@ -4924,7 +4832,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-zapshroom.png",
+    "icon": "toasty-zapshroom.webp",
     "description": {
       "en": "It's not very shocking that this fully roasted zapshroom is delicious. Eat it to recover a bit of health.",
       "es": "Una seta electro cocinada para potenciar su sabor dulce. Te ayudará a recuperar un poco de energía vital."
@@ -4946,7 +4854,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-razorshroom.png",
+    "icon": "toasty-razorshroom.webp",
     "description": {
       "en": "A razorshroom that's been exposed to direct heat. Its sharp exterior has softened considerably. Restores a bit of health.",
       "es": "Una seta recia cocinada para obtener una textura más agradable al gusto. Cómela para recuperar energía vital."
@@ -4968,7 +4876,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-ironshroom.png",
+    "icon": "toasty-ironshroom.webp",
     "description": {
       "en": "An ironshroom exposed to an open flame. Its once-tough exterior is now crunchy and tasty. Restores a bit of health.",
       "es": "Una seta robusta cocinada sobre el fuego para obtener una textura crujiente y muy sabrosa. Te hará recuperar un poco de energía vital."
@@ -4990,7 +4898,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-silent-shroom.png",
+    "icon": "toasty-silent-shroom.webp",
     "description": {
       "en": "A whole, toasted silent shroom. High heat may have destroyed its soft glow, but it's now fragrant and tasty.",
       "es": "Una seta sigilosa cocinada. A pesar de que ha perdido su brillo, es muy sabrosa y huele que alimenta."
@@ -5012,7 +4920,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-brightcap.png",
+    "icon": "toasty-brightcap.webp",
     "description": {
       "en": "A whole, roasted brightcap. Sure, it loses its bioluminescent enzymes, but it's softer and easier to chew.",
       "es": "Una seta luminosa asada de una pieza. A pesar de haber perdido la enzima bioluminiscente, ahora está más blanda y se puede masticar mejor."
@@ -5034,7 +4942,7 @@
     ],
     "effect": null,
     "hearts": 0.75,
-    "icon": "toasty-endura-shroom.png",
+    "icon": "toasty-endura-shroom.webp",
     "description": {
       "en": "A toasted endura shroom. It doesn't grant any special effects, but boy is it tasty!",
       "es": "Una seta briosa cocinada. No otorga ningún efecto especial, pero está riquísima."
@@ -5056,7 +4964,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "toasted-hearty-truffle.png",
+    "icon": "toasted-hearty-truffle.webp",
     "description": {
       "en": "A hearty truffle toasted until its outside is crispy. It tastes great, but hearty truffles are far more effective when cooked in a recipe.",
       "es": "Una trufa vivaz asada en su punto justo. Su sabor es excelente, pero el ingrediente crudo te proporcionará efectos más potentes al usarlo en tus platos."
@@ -5078,7 +4986,7 @@
     ],
     "effect": null,
     "hearts": 4.5,
-    "icon": "toasted-big-hearty-truffle.png",
+    "icon": "toasted-big-hearty-truffle.webp",
     "description": {
       "en": "This big hearty truffle has been roasted whole. It gets full points for aroma and nutrition. Eat it to recover a lot of hearts.",
       "es": "Bien tostado, el trufón vivaz destaca tanto por su sabor como por su valor nutricional. Si lo comes, recuperarás mucha energía vital."
@@ -5100,7 +5008,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "seared-steak.png",
+    "icon": "seared-steak.webp",
     "description": {
       "en": "Meat cooked over an open flame. Cooking it has increased its flavor and the number of hearts it provides.",
       "es": "Carne de caza cocinada directamente sobre el fuego. Su aroma es más intenso y regenera más energía vital."
@@ -5122,7 +5030,7 @@
     ],
     "effect": null,
     "hearts": 2.25,
-    "icon": "seared-prime-steak.png",
+    "icon": "seared-prime-steak.webp",
     "description": {
       "en": "Prime meat cooked over an open flame. The outside is perfectly browned, while the inside is mouthwateringly juicy.",
       "es": "Porción contundente de carne de caza XL cocinada. Dorada por fuera, pero jugosa por dentro, desprende un aroma irresistible."
@@ -5144,7 +5052,7 @@
     ],
     "effect": null,
     "hearts": 4.5,
-    "icon": "seared-gourmet-steak.png",
+    "icon": "seared-gourmet-steak.webp",
     "description": {
       "en": "The highest quality gourmet meat, just kissed by an open flame. No additional seasonings have been added, which lets the natural flavor of the meat really shine.",
       "es": "Toda la calidad de la carne de caza XXL en contacto con el calor de la llama, sin aderezos de ningún tipo, para que destaquen su fibra jugosa y sabor natural."
@@ -5166,7 +5074,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-bird-drumstick.png",
+    "icon": "roasted-bird-drumstick.webp",
     "description": {
       "en": "Bird drumstick that's been cooked to a crisp, skin and all. It's devoid of seasoning, but it has a simple, accessible taste. Restores more hearts than the raw variety.",
       "es": "Carne de ave cocinada hasta alcanzar un punto crujiente. Posee un sabor sencillo a la vez que atrayente y te regenerará más energía vital."
@@ -5188,7 +5096,7 @@
     ],
     "effect": null,
     "hearts": 2.5,
-    "icon": "roasted-bird-thigh.png",
+    "icon": "roasted-bird-thigh.webp",
     "description": {
       "en": "Prime meat that's been flame-seared to perfection. The outside is crispy, but the inside is juicy. Eat it to recover hearts.",
       "es": "Porción contundente de carne de ave cocinada. Crujiente por fuera, pero jugosa por dentro. Te regenera energía vital."
@@ -5210,7 +5118,7 @@
     ],
     "effect": null,
     "hearts": 4.5,
-    "icon": "roasted-whole-bird.png",
+    "icon": "roasted-whole-bird.webp",
     "description": {
       "en": "This whole bird has been tickled by an open flame to bring out its flavor. Less is more, as the lack of additional seasoning allows its natural taste to shine.",
       "es": "El sabor natural de esta carne de ave XXL ligeramente asada es tan delicioso que cualquier condimento solo podrá disminuir su disfrute."
@@ -5232,7 +5140,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-arowana.png",
+    "icon": "roasted-arowana.webp",
     "description": {
       "en": "A whole, grilled ancient arowana. The meat is cooked through and has reached a perfect tenderness.",
       "es": "Un arowana arcaico asado de una sola pieza. Su carne se ha ablandado hasta estar perfectamente tierna."
@@ -5248,17 +5156,13 @@
     "method": "fire",
     "requirements": [
       {
-        "anyOf": [
-          "hearty-bass",
-          "hyrule-bass",
-          "staminoka-bass"
-        ],
+        "anyOf": ["hearty-bass", "hyrule-bass", "staminoka-bass"],
         "qty": 1
       }
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-bass.png",
+    "icon": "roasted-bass.webp",
     "description": {
       "en": "A bass that's been cooked whole over an open flame. It's flaky and savory smelling. Offers more hearts than the raw version.",
       "es": "Una lubina cocinada de una pieza, dando como resultado un plato crujiente y lleno de sabor. ¡También regenera más energía vital!"
@@ -5285,7 +5189,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-trout.png",
+    "icon": "roasted-trout.webp",
     "description": {
       "en": "This trout can be found all over Hyrule. Served river-to-table, it's simply cooked for a soft and flaky flesh with a mild flavor.",
       "es": "El pez más común de Hyrule no requiere más que unos minutos al fuego para brindar al paladar lo mejor de su sabor y textura."
@@ -5301,17 +5205,13 @@
     "method": "fire",
     "requirements": [
       {
-        "anyOf": [
-          "mighty-carp",
-          "armored-carp",
-          "sanke-carp"
-        ],
+        "anyOf": ["mighty-carp", "armored-carp", "sanke-carp"],
         "qty": 1
       }
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-carp.png",
+    "icon": "roasted-carp.webp",
     "description": {
       "en": "Roasting this freshwater carp helped to suppress some of its stench, making it easier to stomach. You can really sink your teeth into the thick, meaty flesh.",
       "es": "Es imprescindible asarla para eliminar su mal olor natural, tras lo cual solo resta hincarle el diente a su carne consistente y jugosa."
@@ -5327,16 +5227,13 @@
     "method": "fire",
     "requirements": [
       {
-        "anyOf": [
-          "armored-porgy",
-          "mighty-porgy"
-        ],
+        "anyOf": ["armored-porgy", "mighty-porgy"],
         "qty": 1
       }
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-porgy.png",
+    "icon": "roasted-porgy.webp",
     "description": {
       "en": "The soft and fluffy texture of this seafaring fish has been enhanced by roasting it over an open fire. The crisp, aromatic skin is particularly delicious.",
       "es": "La carne blanda y suave de este pez resulta aún más apetitosa tras dejarla un rato al fuego. La piel, aromática y crujiente, completa el delicioso resultado final."
@@ -5358,7 +5255,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "roasted-cave-fish.png",
+    "icon": "roasted-cave-fish.webp",
     "description": {
       "en": "A dish of grilled glowing cave fish. The fish's loose meat is nicely cooked to give it both excellent flavor and texture.",
       "es": "La carne de este pez cavernario luminoso se ha asado hasta alcanzar el punto perfecto, lo que potencia su sabor y textura."
@@ -5380,7 +5277,7 @@
     ],
     "effect": null,
     "hearts": 3,
-    "icon": "roasted-hearty-bass.png",
+    "icon": "roasted-hearty-bass.webp",
     "description": {
       "en": "An open flame has crisped the skin of this hearty bass to perfection. It's a sizable portion and contains just the right amount of fat to create an exceptionally tasty dish.",
       "es": "La llama ha tostado la piel hasta lograr una textura crujiente y perfecta. El tamaño de esta lubina vivaz es el ideal para disfrutar de su sabor sin excederse con las grasas."
@@ -5402,7 +5299,7 @@
     ],
     "effect": null,
     "hearts": 4.5,
-    "icon": "roasted-hearty-salmon.png",
+    "icon": "roasted-hearty-salmon.webp",
     "description": {
       "en": "A fresh hearty salmon roasted simply over an open flame without any additional flavoring. Not only is the skin edible but it gives off a rather nice aroma as well.",
       "es": "Este salmón vivaz preparado a la brasa no necesita más presentación. Incluso la piel se puede comer, y le da además un aroma muy agradable."
@@ -5418,17 +5315,13 @@
     "method": "fire",
     "requirements": [
       {
-        "anyOf": [
-          "bright-eyed-crab",
-          "ironshell-crab",
-          "razorclaw-crab"
-        ],
+        "anyOf": ["bright-eyed-crab", "ironshell-crab", "razorclaw-crab"],
         "qty": 1
       }
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "blackened-crab.png",
+    "icon": "blackened-crab.webp",
     "description": {
       "en": "A whole crab slow-roasted in its shell. The soft, flaky flesh pairs nicely with the scent of the charred shell for a meal that assaults all five of your senses in all the best ways.",
       "es": "Asado de una sola pieza para obtener lo mejor de su sabor y aroma. Es un verdadero placer para los sentidos, además de un gran alimento."
@@ -5450,7 +5343,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "sneaky-river-escargot.png",
+    "icon": "sneaky-river-escargot.webp",
     "description": {
       "en": "Sneaky river snail roasted whole in its shell. The meat is soft and a little chewy. Pulling all the meat from the shell in one go fills you with a sense of accomplishment.",
       "es": "Asado en su concha, extraer de una vez la carne suave y algo esponjosa de este caracol sigiloso supone una satisfacción adicional."
@@ -5472,7 +5365,7 @@
     ],
     "effect": null,
     "hearts": 0.5,
-    "icon": "roasted-tree-nut.png",
+    "icon": "roasted-tree-nut.webp",
     "description": {
       "en": "A tree seed roasted to amplify its fragrance. Gives more hearts than the raw variety.",
       "es": "Fruto de árbol cocinado para potenciar al máximo su aroma. Regenera un poco más de energía vital."
@@ -5494,7 +5387,7 @@
     ],
     "effect": null,
     "hearts": 0.5,
-    "icon": "roasted-acorn.png",
+    "icon": "roasted-acorn.webp",
     "description": {
       "en": "An acorn cooked with direct heat. Its nutty aroma has been amplified.",
       "es": "Bellota asada directamente sobre el fuego, dando como resultado un aperitivo incluso más dulce y aromático."
@@ -5516,7 +5409,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "campfire-egg.png",
+    "icon": "campfire-egg.webp",
     "description": {
       "en": "Roasting a bird egg whole in its shell like this helps retain water, making the egg a bit chewier than usual.",
       "es": "Freír un huevo de ave dentro de la cáscara conserva mejor su contenido líquido, pero le aporta una textura más crujiente de lo habitual."
@@ -5538,7 +5431,7 @@
     ],
     "effect": null,
     "hearts": 1.5,
-    "icon": "hard-boiled-egg.png",
+    "icon": "hard-boiled-egg.webp",
     "description": {
       "en": "A bird egg boiled using water from naturally occurring hot springs. It's popular among children and is easy to make.",
       "es": "Un huevo de ave cocinado con agua hirviendo procedente de fuentes termales. Es muy sencillo de preparar, a la par que todo un éxito entre los niños."
@@ -5560,7 +5453,7 @@
     ],
     "effect": "chilly",
     "hearts": 1,
-    "icon": "icy-meat.png",
+    "icon": "icy-meat.webp",
     "description": {
       "en": "A frozen slab of animal meat. If you can manage to chew it up and swallow it, you'll restore some hearts and lower your body temperature.",
       "es": "Aunque es difícil de masticar, es posible hincarle el diente. Te regenera parte de la energía vital y mejora brevemente tu resistencia al calor."
@@ -5582,7 +5475,7 @@
     ],
     "effect": "chilly",
     "hearts": 1.5,
-    "icon": "icy-prime-meat.png",
+    "icon": "icy-prime-meat.webp",
     "description": {
       "en": "High-quality, frozen animal meat. Doesn't restore many hearts, but it can lower your body temperature.",
       "es": "Esta carne de calidad te regenera algo de energía vital y mejora brevemente tu resistencia al calor."
@@ -5604,7 +5497,7 @@
     ],
     "effect": "chilly",
     "hearts": 3,
-    "icon": "icy-gourmet-meat.png",
+    "icon": "icy-gourmet-meat.webp",
     "description": {
       "en": "This raw gourmet meat has been frozen for easy traveling. It's kept its flavor through the freezing process. Eating it as is will provide a temporary boost to your heat resistance.",
       "es": "La carne de caza XXL conserva mejor sus nutrientes en los viajes si se congela, sin perder tampoco sabor. Además, mejora brevemente la resistencia al calor."
@@ -5626,7 +5519,7 @@
     ],
     "effect": "chilly",
     "hearts": 1,
-    "icon": "frozen-bird-drumstick.png",
+    "icon": "frozen-bird-drumstick.webp",
     "description": {
       "en": "It's as hard as a rock but is supposedly edible. It restores a small number of hearts and has a cooling effect.",
       "es": "Parece una especie de porra, pero no deja de ser comestible. Te regenera parte de la energía vital y mejora brevemente tu resistencia al calor."
@@ -5648,7 +5541,7 @@
     ],
     "effect": "chilly",
     "hearts": 1.5,
-    "icon": "frozen-bird-thigh.png",
+    "icon": "frozen-bird-thigh.webp",
     "description": {
       "en": "High-quality, frozen bird meat. It's so solid it looks like it could be used as a weapon. Eating it will restore some hearts and cool you down, but don't break your teeth on it.",
       "es": "Esta carne de calidad es tan sólida que parece un arma. Te regenera parte de la energía vital y mejora brevemente tu resistencia al calor."
@@ -5670,7 +5563,7 @@
     ],
     "effect": "chilly",
     "hearts": 3,
-    "icon": "frozen-whole-bird.png",
+    "icon": "frozen-whole-bird.webp",
     "description": {
       "en": "This raw whole bird may have been frozen solid, but its flavor remains intact. Eating it will provide a temporary boost to your heat resistance.",
       "es": "Congelada, esta carne de ave XXL es dura como una piedra, pero su sabor se conserva intacto y mejora brevemente la resistencia al calor."
@@ -5692,7 +5585,7 @@
     ],
     "effect": "chilly",
     "hearts": 2,
-    "icon": "frozen-arowana.png",
+    "icon": "frozen-arowana.webp",
     "description": {
       "en": "Being frozen has condensed the taste of fish inside this arowana's body. Eating it will provide a temporary boost to your heat resistance.",
       "es": "Al estar congelado, su sabor es más potente. Cómetelo para adquirir resistencia al calor de forma temporal."
@@ -5708,17 +5601,13 @@
     "method": "freeze",
     "requirements": [
       {
-        "anyOf": [
-          "hearty-bass",
-          "hyrule-bass",
-          "staminoka-bass"
-        ],
+        "anyOf": ["hearty-bass", "hyrule-bass", "staminoka-bass"],
         "qty": 1
       }
     ],
     "effect": "chilly",
     "hearts": 2,
-    "icon": "frozen-bass.png",
+    "icon": "frozen-bass.webp",
     "description": {
       "en": "That's one cold fish. Eating it won't restore many hearts, but it will lower your body temperature a bit.",
       "es": "Si te comes este pez helado, no regenerarás mucha energía vital, pero mejorará brevemente tu resistencia al calor."
@@ -5745,7 +5634,7 @@
     ],
     "effect": "chilly",
     "hearts": 1,
-    "icon": "frozen-trout.png",
+    "icon": "frozen-trout.webp",
     "description": {
       "en": "Being frozen has condensed the taste of fish inside this trout's body. Eating it will provide a temporary boost to your heat resistance.",
       "es": "La exposición al aire helado ha conservado su sabor. Si la comes, mejorará brevemente tu resistencia al calor."
@@ -5761,17 +5650,13 @@
     "method": "freeze",
     "requirements": [
       {
-        "anyOf": [
-          "mighty-carp",
-          "armored-carp",
-          "sanke-carp"
-        ],
+        "anyOf": ["mighty-carp", "armored-carp", "sanke-carp"],
         "qty": 1
       }
     ],
     "effect": "chilly",
     "hearts": 1,
-    "icon": "frozen-carp.png",
+    "icon": "frozen-carp.webp",
     "description": {
       "en": "The crunchy, icy texture of this chilled carp is quite the delicacy. Eating it will temporarily increase your heat resistance.",
       "es": "La textura crujiente de esta carpa congelada con aire helado la hace una auténtica delicia. Si la comes, mejorará brevemente tu resistencia al calor."
@@ -5787,16 +5672,13 @@
     "method": "freeze",
     "requirements": [
       {
-        "anyOf": [
-          "armored-porgy",
-          "mighty-porgy"
-        ],
+        "anyOf": ["armored-porgy", "mighty-porgy"],
         "qty": 1
       }
     ],
     "effect": "chilly",
     "hearts": 1,
-    "icon": "frozen-porgy.png",
+    "icon": "frozen-porgy.webp",
     "description": {
       "en": "This frozen porgy is the ideal snack for hiking through hot climates like the Gerudo Desert. Eating it provides a temporary boost to your heat resistance.",
       "es": "Refrigerio idóneo en travesías por regiones cálidas como el desierto de Gerudo. Mejora brevemente la resistencia al calor."
@@ -5818,7 +5700,7 @@
     ],
     "effect": "chilly",
     "hearts": 2,
-    "icon": "frozen-cave-fish.png",
+    "icon": "frozen-cave-fish.webp",
     "description": {
       "en": "A frozen glowing cave fish is just easier to eat than an unfrozen one. And, once eaten, it makes heat more bearable for a short time.",
       "es": "Al estar helado, este pez cavernario luminoso puede comerse más fácilmente. Permite soportar el calor durante un tiempo."
@@ -5840,7 +5722,7 @@
     ],
     "effect": "chilly",
     "hearts": 2,
-    "icon": "frozen-hearty-bass.png",
+    "icon": "frozen-hearty-bass.webp",
     "description": {
       "en": "This hearty bass has been frozen by cold air. Eating it will be a challenge because it's frozen solid, but if you persevere, it will temporarily increase your heat resistance.",
       "es": "Congelada con aire helado, esta lubina vivaz está tan dura que comerla supone un reto, pero si lo consigues, mejorará brevemente tu resistencia al calor."
@@ -5862,7 +5744,7 @@
     ],
     "effect": "chilly",
     "hearts": 1,
-    "icon": "frozen-hearty-salmon.png",
+    "icon": "frozen-hearty-salmon.webp",
     "description": {
       "en": "This salmon doesn't taste quite as fishy because the excess fat has been removed. It's exceptionally cold, so eating it provides a temporary boost to heat resistance.",
       "es": "Como le han quitado la grasa, este salmón vivaz no sabe mucho a pescado. Está muy frío, y comerlo mejora brevemente la resistencia al calor."
@@ -5884,7 +5766,7 @@
     ],
     "effect": "chilly",
     "hearts": 2,
-    "icon": "frozen-crab.png",
+    "icon": "frozen-crab.webp",
     "description": {
       "en": "Doesn't provide as much companionship as an unfrozen crab, but it won't spoil during your travels. Eat it to gain a temporary boost to your heat resistance.",
       "es": "No acompaña tanto como un cangrejo sin congelar, pero tampoco se echa a perder durante el viaje. Si lo comes, mejorará brevemente tu resistencia al calor."
@@ -5906,7 +5788,7 @@
     ],
     "effect": "chilly",
     "hearts": 1,
-    "icon": "frozen-river-snail.png",
+    "icon": "frozen-river-snail.webp",
     "description": {
       "en": "The distinct glow of this sneaky river snail has diminished after it's been frozen, but eating it like this will provide a temporary increase to your heat resistance.",
       "es": "Congelado, este caracol sigiloso pierde su brillo característico, pero comerlo mejora brevemente la resistencia al calor."
@@ -5925,16 +5807,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "energetic-rhino-beetle",
-          "restless-cricket"
-        ],
+        "anyOf": ["energetic-rhino-beetle", "restless-cricket"],
         "qty": 1
       }
     ],
     "effect": "energizing",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "hasty-elixir",
@@ -5949,16 +5828,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "hot-footed-frog",
-          "hightail-lizard"
-        ],
+        "anyOf": ["hot-footed-frog", "hightail-lizard"],
         "qty": 1
       }
     ],
     "effect": "hasty",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "spicy-elixir",
@@ -5973,16 +5849,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "summerwing-butterfly",
-          "warm-darner"
-        ],
+        "anyOf": ["summerwing-butterfly", "warm-darner"],
         "qty": 1
       }
     ],
     "effect": "spicy",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "chilly-elixir",
@@ -5997,16 +5870,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "winterwing-butterfly",
-          "cold-darner"
-        ],
+        "anyOf": ["winterwing-butterfly", "cold-darner"],
         "qty": 1
       }
     ],
     "effect": "chilly",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "electro-elixir",
@@ -6021,16 +5891,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "thunderwing-butterfly",
-          "electric-darner"
-        ],
+        "anyOf": ["thunderwing-butterfly", "electric-darner"],
         "qty": 1
       }
     ],
     "effect": "electro",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "fireproof-elixir",
@@ -6045,16 +5912,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "smotherwing-butterfly",
-          "fireproof-lizard"
-        ],
+        "anyOf": ["smotherwing-butterfly", "fireproof-lizard"],
         "qty": 1
       }
     ],
     "effect": "fireproof",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "mighty-elixir",
@@ -6075,7 +5939,7 @@
     ],
     "effect": "mighty",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "tough-elixir",
@@ -6096,7 +5960,7 @@
     ],
     "effect": "tough",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "sneaky-elixir",
@@ -6117,7 +5981,7 @@
     ],
     "effect": "sneaky",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "sticky-elixir",
@@ -6132,16 +5996,13 @@
         "qty": 1
       },
       {
-        "anyOf": [
-          "sticky-frog",
-          "sticky-lizard"
-        ],
+        "anyOf": ["sticky-frog", "sticky-lizard"],
         "qty": 1
       }
     ],
     "effect": "sticky",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "bright-elixir",
@@ -6162,7 +6023,7 @@
     ],
     "effect": "bright",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "enduring-elixir",
@@ -6183,7 +6044,7 @@
     ],
     "effect": "enduring",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "hearty-elixir",
@@ -6204,7 +6065,7 @@
     ],
     "effect": "hearty",
     "hearts": 0,
-    "icon": "elixir.png"
+    "icon": "elixir.webp"
   },
   {
     "id": "fairy-tonic",
@@ -6222,7 +6083,7 @@
     ],
     "effect": null,
     "hearts": 7,
-    "icon": "fairy-tonic.png",
+    "icon": "fairy-tonic.webp",
     "description": {
       "en": "This powerful recovery elixir harnesses the power of fairies. It has a sweet fragrance.",
       "es": "Sumamente regenerador y de fragancia suave, debe su misterioso poder a las hadas."
