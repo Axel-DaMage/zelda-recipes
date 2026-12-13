@@ -1,1 +1,6361 @@
-[]
+[
+ {
+  "id": "bright-mushroom-skewer",
+  "num": 1,
+  "name": {
+   "en": "Bright Mushroom Skewer"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "brightcap",
+    "qty": 1
+   }
+  ],
+  "effect": "bright",
+  "hearts": 1
+ },
+ {
+  "id": "mushroom-skewer",
+  "num": 1,
+  "name": {
+   "en": "Mushroom Skewer",
+   "es": "Brocheta de setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "mushroom-skewer.png"
+ },
+ {
+  "id": "meat-and-mushroom-skewer",
+  "num": 2,
+  "name": {
+   "en": "Meat and Mushroom Skewer",
+   "es": "Brocheta de carne y setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meat-and-mushroom-skewer.png"
+ },
+ {
+  "id": "fish-and-mushroom-skewer",
+  "num": 3,
+  "name": {
+   "en": "Fish and Mushroom Skewer",
+   "es": "Brocheta de pescado y setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fish-and-mushroom-skewer.png"
+ },
+ {
+  "id": "meat-skewer",
+  "num": 4,
+  "name": {
+   "en": "Meat Skewer",
+   "es": "Brocheta de carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meat-skewer.png"
+ },
+ {
+  "id": "fish-skewer",
+  "num": 5,
+  "name": {
+   "en": "Fish Skewer",
+   "es": "Brocheta de pescado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fish-skewer.png"
+ },
+ {
+  "id": "seafood-skewer",
+  "num": 6,
+  "name": {
+   "en": "Seafood Skewer",
+   "es": "Brocheta de frutos del mar"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "seafood-skewer.png"
+ },
+ {
+  "id": "copious-meat-skewers",
+  "num": 7,
+  "name": {
+   "en": "Copious Meat Skewers",
+   "es": "Brochetas de carne variada"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 4
+   }
+  ],
+  "effect": null,
+  "hearts": 13,
+  "icon": "copious-meat-skewers.png"
+ },
+ {
+  "id": "copious-seafood-skewers",
+  "num": 8,
+  "name": {
+   "en": "Copious Seafood Skewers",
+   "es": "Brochetas de pescado variado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish"
+    ],
+    "qty": 4
+   }
+  ],
+  "effect": null,
+  "hearts": 8,
+  "icon": "copious-seafood-skewers.png"
+ },
+ {
+  "id": "steamed-fruit",
+  "num": 9,
+  "name": {
+   "en": "Steamed Fruit",
+   "es": "Frutas al vapor"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "steamed-fruit.png"
+ },
+ {
+  "id": "steamed-tomatoes",
+  "num": 10,
+  "name": {
+   "en": "Steamed Tomatoes",
+   "es": "Salteado de tomates al vapor"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "steamed-tomatoes.png"
+ },
+ {
+  "id": "steamed-mushrooms",
+  "num": 11,
+  "name": {
+   "en": "Steamed Mushrooms",
+   "es": "Setas al vapor"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "steamed-mushrooms.png"
+ },
+ {
+  "id": "steamed-meat",
+  "num": 12,
+  "name": {
+   "en": "Steamed Meat",
+   "es": "Carne al vapor"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "steamed-meat.png"
+ },
+ {
+  "id": "energizing-steamed-fish",
+  "num": 13,
+  "name": {
+   "en": "Energizing Steamed Fish"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "staminoka-bass",
+    "qty": 1
+   },
+   {
+    "ingredient": "hyrule-herb",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 0
+ },
+ {
+  "id": "steamed-fish",
+  "num": 13,
+  "name": {
+   "en": "Steamed Fish",
+   "es": "Pescado al vapor"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "steamed-fish.png"
+ },
+ {
+  "id": "saut-ed-peppers",
+  "num": 14,
+  "name": {
+   "en": "Sautéed Peppers",
+   "es": "Bayas salteadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "spicy-pepper",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "saut-ed-nuts",
+  "num": 15,
+  "name": {
+   "en": "Sautéed Nuts",
+   "es": "Semillas salteadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "acorn",
+     "chickaloo-tree-nut"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "fried-wild-greens",
+  "num": 16,
+  "name": {
+   "en": "Fried Wild Greens",
+   "es": "Salteado de montaña"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fried-wild-greens.png"
+ },
+ {
+  "id": "copious-fried-wild-greens",
+  "num": 17,
+  "name": {
+   "en": "Copious Fried Wild Greens",
+   "es": "Salteado de montaña variado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 4
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "copious-fried-wild-greens.png"
+ },
+ {
+  "id": "cooked-stambulb",
+  "num": 18,
+  "name": {
+   "en": "Cooked Stambulb",
+   "es": "Asado vegetal"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "stambulb",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 0,
+  "icon": "cooked-stambulb.png"
+ },
+ {
+  "id": "buttered-stambulb",
+  "num": 19,
+  "name": {
+   "en": "Buttered Stambulb",
+   "es": "Salteado a la mantequilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "stambulb",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 1,
+  "icon": "buttered-stambulb.png"
+ },
+ {
+  "id": "copious-mushroom-skewers",
+  "num": 20,
+  "name": {
+   "en": "Copious Mushroom Skewers",
+   "es": "Brochetas de setas variadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 4
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "copious-mushroom-skewers.png"
+ },
+ {
+  "id": "spiced-meat-skewer",
+  "num": 21,
+  "name": {
+   "en": "Spiced Meat Skewer",
+   "es": "Pincho de carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2,
+  "icon": "spiced-meat-skewer.png"
+ },
+ {
+  "id": "prime-spiced-meat-skewer",
+  "num": 22,
+  "name": {
+   "en": "Prime Spiced Meat Skewer",
+   "es": "Pincho de carne XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "prime-spiced-meat-skewer.png"
+ },
+ {
+  "id": "gourmet-spiced-meat-skewer",
+  "num": 23,
+  "name": {
+   "en": "Gourmet Spiced Meat Skewer",
+   "es": "Pincho de carne XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 6,
+  "icon": "gourmet-spiced-meat-skewer.png"
+ },
+ {
+  "id": "crab-stir-fry",
+  "num": 24,
+  "name": {
+   "en": "Crab Stir-Fry",
+   "es": "Cangrejo salteado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "crab-stir-fry.png"
+ },
+ {
+  "id": "meat-and-seafood-fry",
+  "num": 25,
+  "name": {
+   "en": "Meat and Seafood Fry",
+   "es": "Carne con pescado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-bird-drumstick",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meat-and-seafood-fry.png"
+ },
+ {
+  "id": "prime-meat-and-seafood-fry",
+  "num": 26,
+  "name": {
+   "en": "Prime Meat and Seafood Fry",
+   "es": "Carne con pescado XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-prime-meat",
+     "raw-bird-thigh"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "prime-meat-and-seafood-fry.png"
+ },
+ {
+  "id": "gourmet-meat-and-seafood-fry",
+  "num": 27,
+  "name": {
+   "en": "Gourmet Meat and Seafood Fry",
+   "es": "Carne con pescado XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-whole-bird",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "gourmet-meat-and-seafood-fry.png"
+ },
+ {
+  "id": "salt-grilled-greens",
+  "num": 28,
+  "name": {
+   "en": "Salt-Grilled Greens",
+   "es": "Verduras a la parrilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salt-grilled-greens.png"
+ },
+ {
+  "id": "salt-grilled-mushrooms",
+  "num": 29,
+  "name": {
+   "en": "Salt-Grilled Mushrooms",
+   "es": "Setas a la parrilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salt-grilled-mushrooms.png"
+ },
+ {
+  "id": "salt-grilled-meat",
+  "num": 30,
+  "name": {
+   "en": "Salt-Grilled Meat",
+   "es": "Carne a la parrilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-bird-drumstick",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salt-grilled-meat.png"
+ },
+ {
+  "id": "salt-grilled-prime-meat",
+  "num": 31,
+  "name": {
+   "en": "Salt-Grilled Prime Meat",
+   "es": "Carne a la parrilla XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-bird-thigh",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salt-grilled-prime-meat.png"
+ },
+ {
+  "id": "salt-grilled-gourmet-meat",
+  "num": 32,
+  "name": {
+   "en": "Salt-Grilled Gourmet Meat",
+   "es": "Carne a la parrilla XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-whole-bird",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salt-grilled-gourmet-meat.png"
+ },
+ {
+  "id": "salt-grilled-fish",
+  "num": 33,
+  "name": {
+   "en": "Salt-Grilled Fish",
+   "es": "Pescado a la parrilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salt-grilled-fish.png"
+ },
+ {
+  "id": "salt-grilled-crab",
+  "num": 34,
+  "name": {
+   "en": "Salt-Grilled Crab",
+   "es": "Cangrejo a la parrilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salt-grilled-crab.png"
+ },
+ {
+  "id": "herb-saut",
+  "num": 35,
+  "name": {
+   "en": "Herb Sauté",
+   "es": "Salteado aromático de hierbas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "fragrant-mushroom-saut",
+  "num": 36,
+  "name": {
+   "en": "Fragrant Mushroom Sauté",
+   "es": "Salteado aromático de setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "pepper-steak",
+  "num": 37,
+  "name": {
+   "en": "Pepper Steak",
+   "es": "Carne asada"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "spicy-pepper",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "pepper-steak.png"
+ },
+ {
+  "id": "pepper-seafood",
+  "num": 38,
+  "name": {
+   "en": "Pepper Seafood",
+   "es": "Pescado asado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "spicy-pepper",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "pepper-seafood.png"
+ },
+ {
+  "id": "fragrant-seafood-stew",
+  "num": 39,
+  "name": {
+   "en": "Fragrant Seafood Stew",
+   "es": "Guiso de pescado al aceite"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "stambulb",
+    "qty": 1
+   },
+   {
+    "ingredient": "oil-jar",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fragrant-seafood-stew.png"
+ },
+ {
+  "id": "deep-fried-drumstick",
+  "num": 40,
+  "name": {
+   "en": "Deep-Fried Drumstick",
+   "es": "Carne de ave frita"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "oil-jar",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-bird-drumstick",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2,
+  "icon": "deep-fried-drumstick.png"
+ },
+ {
+  "id": "deep-fried-thigh",
+  "num": 41,
+  "name": {
+   "en": "Deep-Fried Thigh",
+   "es": "Carne de ave XL frita"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "oil-jar",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-bird-thigh",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "deep-fried-thigh.png"
+ },
+ {
+  "id": "deep-fried-bird-roast",
+  "num": 42,
+  "name": {
+   "en": "Deep-Fried Bird Roast",
+   "es": "Carne de ave XXL frita"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "oil-jar",
+    "qty": 1
+   },
+   {
+    "ingredient": "raw-whole-bird",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "deep-fried-bird-roast.png"
+ },
+ {
+  "id": "seafood-meuni-re",
+  "num": 43,
+  "name": {
+   "en": "Seafood Meunière",
+   "es": "Pescado con salsa"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hearty-salmon",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "mighty-porgy",
+     "armored-porgy"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "porgy-meuni-re",
+  "num": 44,
+  "name": {
+   "en": "Porgy Meunière",
+   "es": "Dorada con salsa"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "armored-porgy",
+    "qty": 1
+   },
+   {
+    "ingredient": "mighty-porgy",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": "mighty",
+  "hearts": 4
+ },
+ {
+  "id": "salmon-meuni-re",
+  "num": 45,
+  "name": {
+   "en": "Salmon Meunière",
+   "es": "Salmón con salsa"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hearty-salmon",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "fruit-and-mushroom-mix",
+  "num": 46,
+  "name": {
+   "en": "Fruit and Mushroom Mix",
+   "es": "Salteado de frutas y setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "apple",
+     "golden-apple",
+     "palm-fruit",
+     "wildberry",
+     "hydromelon",
+     "voltfruit",
+     "mighty-bananas",
+     "spicy-pepper",
+     "hylian-tomato",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fruit-and-mushroom-mix.png"
+ },
+ {
+  "id": "simmered-fruit",
+  "num": 47,
+  "name": {
+   "en": "Simmered Fruit",
+   "es": "Frutas pochadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "apple",
+     "golden-apple",
+     "palm-fruit",
+     "wildberry",
+     "hydromelon",
+     "voltfruit",
+     "mighty-bananas",
+     "spicy-pepper",
+     "hylian-tomato",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "copious-simmered-fruit",
+  "num": 48,
+  "name": {
+   "en": "Copious Simmered Fruit",
+   "es": "Frutas variadas pochadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "apple",
+     "golden-apple",
+     "palm-fruit",
+     "wildberry",
+     "hydromelon",
+     "voltfruit",
+     "mighty-bananas",
+     "spicy-pepper",
+     "hylian-tomato",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 4
+   }
+  ],
+  "effect": null,
+  "hearts": 0
+ },
+ {
+  "id": "simmered-tomato",
+  "num": 49,
+  "name": {
+   "en": "Simmered Tomato",
+   "es": "Tomates pochados"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2,
+  "icon": "simmered-tomato.png"
+ },
+ {
+  "id": "fruity-tomato-stew",
+  "num": 50,
+  "name": {
+   "en": "Fruity Tomato Stew",
+   "es": "Sopa de tomate"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "fruity-tomato-stew.png"
+ },
+ {
+  "id": "tomato-mushroom-stew",
+  "num": 51,
+  "name": {
+   "en": "Tomato Mushroom Stew",
+   "es": "Guiso de tomate y setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "tomato-mushroom-stew.png"
+ },
+ {
+  "id": "tomato-seafood-soup",
+  "num": 52,
+  "name": {
+   "en": "Tomato Seafood Soup",
+   "es": "Sopa de pescado y tomate"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "tomato-seafood-soup.png"
+ },
+ {
+  "id": "cream-of-vegetable-soup",
+  "num": 53,
+  "name": {
+   "en": "Cream of Vegetable Soup",
+   "es": "Crema de verduras"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "cream-of-vegetable-soup.png"
+ },
+ {
+  "id": "veggie-cream-soup",
+  "num": 54,
+  "name": {
+   "en": "Veggie Cream Soup",
+   "es": "Sopa de verduras"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "veggie-cream-soup.png"
+ },
+ {
+  "id": "cream-of-mushroom-soup",
+  "num": 55,
+  "name": {
+   "en": "Cream of Mushroom Soup",
+   "es": "Sopa de setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "cream-of-mushroom-soup.png"
+ },
+ {
+  "id": "creamy-meat-soup",
+  "num": 56,
+  "name": {
+   "en": "Creamy Meat Soup",
+   "es": "Sopa de carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "creamy-meat-soup.png"
+ },
+ {
+  "id": "creamy-seafood-soup",
+  "num": 57,
+  "name": {
+   "en": "Creamy Seafood Soup",
+   "es": "Sopa de pescado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "creamy-seafood-soup.png"
+ },
+ {
+  "id": "snail-chowder",
+  "num": 58,
+  "name": {
+   "en": "Snail Chowder",
+   "es": "Sopa de caracol"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "sneaky-river-snail",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": "sneaky",
+  "hearts": 5,
+  "icon": "snail-chowder.png"
+ },
+ {
+  "id": "creamy-heart-soup",
+  "num": 59,
+  "name": {
+   "en": "Creamy Heart Soup",
+   "es": "Crema de la pasión"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hearty-radish",
+    "qty": 1
+   },
+   {
+    "ingredient": "hydromelon",
+    "qty": 1
+   },
+   {
+    "ingredient": "voltfruit",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 8,
+  "icon": "creamy-heart-soup.png"
+ },
+ {
+  "id": "glazed-veggies",
+  "num": 60,
+  "name": {
+   "en": "Glazed Veggies",
+   "es": "Verduras glaseadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "glazed-veggies.png"
+ },
+ {
+  "id": "glazed-mushrooms",
+  "num": 61,
+  "name": {
+   "en": "Glazed Mushrooms",
+   "es": "Setas glaseadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 5,
+  "icon": "glazed-mushrooms.png"
+ },
+ {
+  "id": "glazed-meat",
+  "num": 62,
+  "name": {
+   "en": "Glazed Meat",
+   "es": "Carne glaseada"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "glazed-meat.png"
+ },
+ {
+  "id": "glazed-seafood",
+  "num": 63,
+  "name": {
+   "en": "Glazed Seafood",
+   "es": "Pescado glaseado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "glazed-seafood.png"
+ },
+ {
+  "id": "curry-rice",
+  "num": 64,
+  "name": {
+   "en": "Curry Rice",
+   "es": "Arroz especiado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2,
+  "icon": "curry-rice.png"
+ },
+ {
+  "id": "vegetable-curry",
+  "num": 65,
+  "name": {
+   "en": "Vegetable Curry",
+   "es": "Arroz especiado con verduras"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "vegetable-curry.png"
+ },
+ {
+  "id": "meat-curry",
+  "num": 66,
+  "name": {
+   "en": "Meat Curry",
+   "es": "Arroz especiado con carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meat-curry.png"
+ },
+ {
+  "id": "prime-meat-curry",
+  "num": 67,
+  "name": {
+   "en": "Prime Meat Curry",
+   "es": "Arroz especiado con carne XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "prime-meat-curry.png"
+ },
+ {
+  "id": "gourmet-meat-curry",
+  "num": 68,
+  "name": {
+   "en": "Gourmet Meat Curry",
+   "es": "Arroz especiado con carne XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "gourmet-meat-curry.png"
+ },
+ {
+  "id": "poultry-curry",
+  "num": 69,
+  "name": {
+   "en": "Poultry Curry",
+   "es": "Arroz especiado con ave"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-drumstick",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "poultry-curry.png"
+ },
+ {
+  "id": "prime-poultry-curry",
+  "num": 70,
+  "name": {
+   "en": "Prime Poultry Curry",
+   "es": "Arroz especiado con ave XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-thigh",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "prime-poultry-curry.png"
+ },
+ {
+  "id": "gourmet-poultry-curry",
+  "num": 71,
+  "name": {
+   "en": "Gourmet Poultry Curry",
+   "es": "Arroz especiado con ave XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-whole-bird",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "gourmet-poultry-curry.png"
+ },
+ {
+  "id": "seafood-curry",
+  "num": 72,
+  "name": {
+   "en": "Seafood Curry",
+   "es": "Arroz especiado con marisco"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "mighty-porgy",
+     "armored-porgy"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "seafood-curry.png"
+ },
+ {
+  "id": "cheesy-curry",
+  "num": 73,
+  "name": {
+   "en": "Cheesy Curry",
+   "es": "Arroz especiado con queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "cheesy-curry.png"
+ },
+ {
+  "id": "carrot-stew",
+  "num": 74,
+  "name": {
+   "en": "Carrot Stew",
+   "es": "Guiso de zanahoria"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "swift-carrot",
+     "endura-carrot"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "carrot-stew.png"
+ },
+ {
+  "id": "pumpkin-stew",
+  "num": 75,
+  "name": {
+   "en": "Pumpkin Stew",
+   "es": "Guiso de calabaza"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "fortified-pumpkin",
+    "qty": 1
+   },
+   {
+    "ingredient": "sun-pumpkin",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": "tough",
+  "hearts": 4,
+  "icon": "pumpkin-stew.png"
+ },
+ {
+  "id": "meat-stew",
+  "num": 76,
+  "name": {
+   "en": "Meat Stew",
+   "es": "Guiso de carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meat-stew.png"
+ },
+ {
+  "id": "prime-meat-stew",
+  "num": 77,
+  "name": {
+   "en": "Prime Meat Stew",
+   "es": "Guiso de carne XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 6,
+  "icon": "prime-meat-stew.png"
+ },
+ {
+  "id": "gourmet-meat-stew",
+  "num": 78,
+  "name": {
+   "en": "Gourmet Meat Stew",
+   "es": "Guiso de carne XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 9,
+  "icon": "gourmet-meat-stew.png"
+ },
+ {
+  "id": "meat-stuffed-pumpkin",
+  "num": 79,
+  "name": {
+   "en": "Meat-Stuffed Pumpkin",
+   "es": "Calabaza rellena"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "fortified-pumpkin",
+    "qty": 1
+   },
+   {
+    "ingredient": "sun-pumpkin",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meat-stuffed-pumpkin.png"
+ },
+ {
+  "id": "vegetable-risotto",
+  "num": 80,
+  "name": {
+   "en": "Vegetable Risotto",
+   "es": "Arroz con verduras"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "vegetable-risotto.png"
+ },
+ {
+  "id": "mushroom-risotto",
+  "num": 81,
+  "name": {
+   "en": "Mushroom Risotto",
+   "es": "Arroz con setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "mushroom-risotto.png"
+ },
+ {
+  "id": "salmon-risotto",
+  "num": 82,
+  "name": {
+   "en": "Salmon Risotto",
+   "es": "Arroz con salmón"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hearty-salmon",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "salmon-risotto.png"
+ },
+ {
+  "id": "crab-risotto",
+  "num": 83,
+  "name": {
+   "en": "Crab Risotto",
+   "es": "Arroz con cangrejo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "crab-risotto.png"
+ },
+ {
+  "id": "cheesy-risotto",
+  "num": 84,
+  "name": {
+   "en": "Cheesy Risotto",
+   "es": "Arroz al queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hearty-salmon",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "cheesy-risotto.png"
+ },
+ {
+  "id": "poultry-pilaf",
+  "num": 85,
+  "name": {
+   "en": "Poultry Pilaf",
+   "es": "Arroz frito con ave"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-drumstick",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "poultry-pilaf.png"
+ },
+ {
+  "id": "prime-poultry-pilaf",
+  "num": 86,
+  "name": {
+   "en": "Prime Poultry Pilaf",
+   "es": "Arroz frito con ave XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-thigh",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 7,
+  "icon": "prime-poultry-pilaf.png"
+ },
+ {
+  "id": "gourmet-poultry-pilaf",
+  "num": 87,
+  "name": {
+   "en": "Gourmet Poultry Pilaf",
+   "es": "Arroz frito con ave XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-whole-bird",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 10,
+  "icon": "gourmet-poultry-pilaf.png"
+ },
+ {
+  "id": "seafood-paella",
+  "num": 88,
+  "name": {
+   "en": "Seafood Paella",
+   "es": "Arroz con marisco"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "armored-porgy",
+    "qty": 1
+   },
+   {
+    "ingredient": "mighty-porgy",
+    "qty": 1
+   },
+   {
+    "ingredient": "razorclaw-crab",
+    "qty": 1
+   },
+   {
+    "ingredient": "ironshell-crab",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "seafood-paella.png"
+ },
+ {
+  "id": "curry-pilaf",
+  "num": 89,
+  "name": {
+   "en": "Curry Pilaf",
+   "es": "Arroz frito especiado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2,
+  "icon": "curry-pilaf.png"
+ },
+ {
+  "id": "fried-egg-and-rice",
+  "num": 90,
+  "name": {
+   "en": "Fried Egg and Rice",
+   "es": "Arroz con huevo frito"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fried-egg-and-rice.png"
+ },
+ {
+  "id": "crunchy-fried-rice",
+  "num": 91,
+  "name": {
+   "en": "Crunchy Fried Rice",
+   "es": "Arroz frito"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "oil-jar",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "crunchy-fried-rice.png"
+ },
+ {
+  "id": "seafood-fried-rice",
+  "num": 92,
+  "name": {
+   "en": "Seafood Fried Rice",
+   "es": "Arroz frito con marisco"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "mighty-porgy",
+     "armored-porgy"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "seafood-fried-rice.png"
+ },
+ {
+  "id": "crab-omelet-with-rice",
+  "num": 93,
+  "name": {
+   "en": "Crab Omelet with Rice",
+   "es": "Arroz frito con cangrejo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "crab-omelet-with-rice.png"
+ },
+ {
+  "id": "meat-and-rice-bowl",
+  "num": 94,
+  "name": {
+   "en": "Meat and Rice Bowl",
+   "es": "Arroz con carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4,
+  "icon": "meat-and-rice-bowl.png"
+ },
+ {
+  "id": "prime-meat-and-rice-bowl",
+  "num": 95,
+  "name": {
+   "en": "Prime Meat and Rice Bowl",
+   "es": "Arroz con carne XL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 5,
+  "icon": "prime-meat-and-rice-bowl.png"
+ },
+ {
+  "id": "gourmet-meat-and-rice-bowl",
+  "num": 96,
+  "name": {
+   "en": "Gourmet Meat and Rice Bowl",
+   "es": "Arroz con carne XXL"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 8,
+  "icon": "gourmet-meat-and-rice-bowl.png"
+ },
+ {
+  "id": "cheesy-meat-bowl",
+  "num": 97,
+  "name": {
+   "en": "Cheesy Meat Bowl",
+   "es": "Carne con queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 6,
+  "icon": "cheesy-meat-bowl.png"
+ },
+ {
+  "id": "prime-cheesy-meat-bowl",
+  "num": 98,
+  "name": {
+   "en": "Prime Cheesy Meat Bowl",
+   "es": "Carne XL con queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 7,
+  "icon": "prime-cheesy-meat-bowl.png"
+ },
+ {
+  "id": "gourmet-cheesy-meat-bowl",
+  "num": 99,
+  "name": {
+   "en": "Gourmet Cheesy Meat Bowl",
+   "es": "Carne XXL con queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 10,
+  "icon": "gourmet-cheesy-meat-bowl.png"
+ },
+ {
+  "id": "veggie-rice-balls",
+  "num": 100,
+  "name": {
+   "en": "Veggie Rice Balls",
+   "es": "Bolas de arroz con verdura"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "veggie-rice-balls.png"
+ },
+ {
+  "id": "mushroom-rice-balls",
+  "num": 101,
+  "name": {
+   "en": "Mushroom Rice Balls",
+   "es": "Bolas de arroz con setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "mushroom-rice-balls.png"
+ },
+ {
+  "id": "meaty-rice-balls",
+  "num": 102,
+  "name": {
+   "en": "Meaty Rice Balls",
+   "es": "Bolas de arroz con carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meaty-rice-balls.png"
+ },
+ {
+  "id": "seafood-rice-balls",
+  "num": 103,
+  "name": {
+   "en": "Seafood Rice Balls",
+   "es": "Bolas de arroz con pescado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "seafood-rice-balls.png"
+ },
+ {
+  "id": "veggie-porridge",
+  "num": 104,
+  "name": {
+   "en": "Veggie Porridge",
+   "es": "Arroz cremoso con verduras"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "veggie-porridge.png"
+ },
+ {
+  "id": "wheat-bread",
+  "num": 105,
+  "name": {
+   "en": "Wheat Bread",
+   "es": "Pan de trigo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "wheat-bread.png"
+ },
+ {
+  "id": "melty-cheesy-bread",
+  "num": 106,
+  "name": {
+   "en": "Melty Cheesy Bread",
+   "es": "Pan gratinado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "melty-cheesy-bread.png"
+ },
+ {
+  "id": "hylian-tomato-pizza",
+  "num": 107,
+  "name": {
+   "en": "Hylian Tomato Pizza",
+   "es": "Pizza de tomate"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 6,
+  "icon": "hylian-tomato-pizza.png"
+ },
+ {
+  "id": "meat-pie",
+  "num": 108,
+  "name": {
+   "en": "Meat Pie",
+   "es": "Hojaldre de carne"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "meat-pie.png"
+ },
+ {
+  "id": "fish-pie",
+  "num": 109,
+  "name": {
+   "en": "Fish Pie",
+   "es": "Pescado de hojaldre"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fish-pie.png"
+ },
+ {
+  "id": "cheesy-tomato",
+  "num": 110,
+  "name": {
+   "en": "Cheesy Tomato",
+   "es": "Tomates con queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   },
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "cheesy-tomato.png"
+ },
+ {
+  "id": "cheesy-baked-fish",
+  "num": 111,
+  "name": {
+   "en": "Cheesy Baked Fish",
+   "es": "Pescado gratinado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "cheesy-baked-fish.png"
+ },
+ {
+  "id": "omelet",
+  "num": 112,
+  "name": {
+   "en": "Omelet",
+   "es": "Tortilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "omelet.png"
+ },
+ {
+  "id": "vegetable-omelet",
+  "num": 113,
+  "name": {
+   "en": "Vegetable Omelet",
+   "es": "Tortilla vegetal"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "vegetable-omelet.png"
+ },
+ {
+  "id": "mushroom-omelet",
+  "num": 114,
+  "name": {
+   "en": "Mushroom Omelet",
+   "es": "Tortilla de setas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "mushroom-omelet.png"
+ },
+ {
+  "id": "cheesy-omelet",
+  "num": 115,
+  "name": {
+   "en": "Cheesy Omelet",
+   "es": "Tortilla con queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hylian-shroom",
+     "skyshroom",
+     "stamella-shroom",
+     "rushroom",
+     "sunshroom",
+     "chillshroom",
+     "zapshroom",
+     "razorshroom",
+     "ironshroom",
+     "silent-shroom",
+     "brightcap",
+     "endura-shroom",
+     "hearty-truffle",
+     "big-hearty-truffle",
+     "hyrule-herb",
+     "mighty-thistle",
+     "armoranth",
+     "blue-nightshade",
+     "cool-safflina",
+     "warm-safflina",
+     "electric-safflina",
+     "swift-violet",
+     "swift-carrot",
+     "endura-carrot",
+     "fortified-pumpkin",
+     "sun-pumpkin",
+     "hearty-radish",
+     "big-hearty-radish",
+     "stambulb",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "cheesy-omelet.png"
+ },
+ {
+  "id": "hot-buttered-apple",
+  "num": 116,
+  "name": {
+   "en": "Hot Buttered Apple",
+   "es": "Manzanas a la manteca"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "apple",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2,
+  "icon": "hot-buttered-apple.png"
+ },
+ {
+  "id": "honeyed-fruits",
+  "num": 117,
+  "name": {
+   "en": "Honeyed Fruits",
+   "es": "Frutas a la miel"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "apple",
+    "qty": 1
+   },
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "honeyed-fruits.png"
+ },
+ {
+  "id": "honeyed-apple",
+  "num": 118,
+  "name": {
+   "en": "Honeyed Apple",
+   "es": "Manzanas a la miel"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "apple",
+    "qty": 1
+   },
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 0,
+  "icon": "honeyed-apple.png"
+ },
+ {
+  "id": "honey-candy",
+  "num": 119,
+  "name": {
+   "en": "Honey Candy",
+   "es": "Dulce de miel"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2,
+  "icon": "honey-candy.png"
+ },
+ {
+  "id": "fried-bananas",
+  "num": 120,
+  "name": {
+   "en": "Fried Bananas",
+   "es": "Plátanos fritos"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "mighty-bananas",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   }
+  ],
+  "effect": "mighty",
+  "hearts": 3,
+  "icon": "fried-bananas.png"
+ },
+ {
+  "id": "egg-pudding",
+  "num": 121,
+  "name": {
+   "en": "Egg Pudding",
+   "es": "Flan de huevo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "egg-pudding.png"
+ },
+ {
+  "id": "plain-crepe",
+  "num": 122,
+  "name": {
+   "en": "Plain Crepe",
+   "es": "Torta con mantequilla"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 5,
+  "icon": "plain-crepe.png"
+ },
+ {
+  "id": "wildberry-crepe",
+  "num": 123,
+  "name": {
+   "en": "Wildberry Crepe",
+   "es": "Torta con frambuesas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "wildberry",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 10,
+  "icon": "wildberry-crepe.png"
+ },
+ {
+  "id": "honey-crepe",
+  "num": 124,
+  "name": {
+   "en": "Honey Crepe",
+   "es": "Torta con miel"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "courser-bee-honey",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 10,
+  "icon": "honey-crepe.png"
+ },
+ {
+  "id": "nutcake",
+  "num": 125,
+  "name": {
+   "en": "Nutcake",
+   "es": "Bizcocho de semillas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "acorn",
+    "qty": 1
+   },
+   {
+    "ingredient": "chickaloo-tree-nut",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "nutcake.png"
+ },
+ {
+  "id": "fruitcake",
+  "num": 126,
+  "name": {
+   "en": "Fruitcake",
+   "es": "Pastel de frutas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "wildberry",
+    "qty": 1
+   },
+   {
+    "ingredient": "apple",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "apple",
+     "golden-apple",
+     "palm-fruit",
+     "wildberry",
+     "hydromelon",
+     "voltfruit",
+     "mighty-bananas",
+     "spicy-pepper",
+     "hylian-tomato",
+     "fleet-lotus-seeds"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fruitcake.png"
+ },
+ {
+  "id": "carrot-cake",
+  "num": 127,
+  "name": {
+   "en": "Carrot Cake",
+   "es": "Pastel de zanahoria"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "swift-carrot",
+     "endura-carrot"
+    ],
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "carrot-cake.png"
+ },
+ {
+  "id": "pumpkin-pie",
+  "num": 128,
+  "name": {
+   "en": "Pumpkin Pie",
+   "es": "Pastel de calabaza"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "fortified-pumpkin",
+    "qty": 1
+   },
+   {
+    "ingredient": "sun-pumpkin",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "pumpkin-pie.png"
+ },
+ {
+  "id": "cheesecake",
+  "num": 129,
+  "name": {
+   "en": "Cheesecake",
+   "es": "Tarta de queso"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hateno-cheese",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4,
+  "icon": "cheesecake.png"
+ },
+ {
+  "id": "fruit-pie",
+  "num": 130,
+  "name": {
+   "en": "Fruit Pie",
+   "es": "Pastelito de frutas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "apple",
+    "qty": 1
+   },
+   {
+    "ingredient": "fortified-pumpkin",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "fruit-pie.png"
+ },
+ {
+  "id": "apple-pie",
+  "num": 131,
+  "name": {
+   "en": "Apple Pie",
+   "es": "Tarta de manzana"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "apple",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "apple-pie.png"
+ },
+ {
+  "id": "egg-tart",
+  "num": 132,
+  "name": {
+   "en": "Egg Tart",
+   "es": "Tartaleta de huevo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4,
+  "icon": "egg-tart.png"
+ },
+ {
+  "id": "milk",
+  "num": 133,
+  "name": {
+   "en": "Milk",
+   "es": "Leche caliente"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "milk.png"
+ },
+ {
+  "id": "noble-pursuit",
+  "num": 134,
+  "name": {
+   "en": "Noble Pursuit",
+   "es": "Shiok y shiak"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "palm-fruit",
+    "qty": 1
+   },
+   {
+    "ingredient": "hydromelon",
+    "qty": 1
+   },
+   {
+    "ingredient": "voltfruit",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4,
+  "icon": "noble-pursuit.png"
+ },
+ {
+  "id": "monster-stew",
+  "num": 135,
+  "name": {
+   "en": "Monster Stew",
+   "es": "Estofado de monstruo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "monster-extract",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "monster-stew.png"
+ },
+ {
+  "id": "monster-soup",
+  "num": 136,
+  "name": {
+   "en": "Monster Soup",
+   "es": "Sopa de monstruo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "monster-extract",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.25,
+  "icon": "monster-soup.png"
+ },
+ {
+  "id": "monster-curry",
+  "num": 137,
+  "name": {
+   "en": "Monster Curry",
+   "es": "Arroz especiado de monstruo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "monster-extract",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.25,
+  "icon": "monster-curry.png"
+ },
+ {
+  "id": "monster-rice-balls",
+  "num": 138,
+  "name": {
+   "en": "Monster Rice Balls",
+   "es": "Bolas de arroz de monstruo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "monster-extract",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.25,
+  "icon": "monster-rice-balls.png"
+ },
+ {
+  "id": "monster-cake",
+  "num": 139,
+  "name": {
+   "en": "Monster Cake",
+   "es": "Pastelito de monstruo"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "monster-extract",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.25,
+  "icon": "monster-cake.png"
+ },
+ {
+  "id": "dark-stew",
+  "num": 140,
+  "name": {
+   "en": "Dark Stew",
+   "es": "Guiso embrujado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "dark-clump",
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "raw-meat",
+     "raw-prime-meat",
+     "raw-gourmet-meat",
+     "raw-bird-drumstick",
+     "raw-bird-thigh",
+     "raw-whole-bird"
+    ],
+    "qty": 1
+   },
+   {
+    "anyOf": [
+     "hyrule-bass",
+     "hearty-bass",
+     "staminoka-bass",
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp",
+     "ancient-arowana",
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout",
+     "mighty-porgy",
+     "armored-porgy",
+     "hearty-salmon",
+     "glowing-cave-fish",
+     "sneaky-river-snail",
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "dark-stew.png"
+ },
+ {
+  "id": "dark-soup",
+  "num": 141,
+  "name": {
+   "en": "Dark Soup",
+   "es": "Sopa embrujada"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "dark-clump",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   },
+   {
+    "ingredient": "fresh-milk",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0,
+  "icon": "dark-soup.png"
+ },
+ {
+  "id": "dark-curry",
+  "num": 142,
+  "name": {
+   "en": "Dark Curry",
+   "es": "Arroz especiado embrujado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "dark-clump",
+    "qty": 1
+   },
+   {
+    "ingredient": "goron-spice",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   }
+  ],
+  "effect": "warding",
+  "hearts": 2,
+  "icon": "dark-curry.png"
+ },
+ {
+  "id": "dark-rice-ball",
+  "num": 143,
+  "name": {
+   "en": "Dark Rice Ball",
+   "es": "Bolas de arroz embrujadas"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "dark-clump",
+    "qty": 1
+   },
+   {
+    "ingredient": "hylian-rice",
+    "qty": 1
+   },
+   {
+    "ingredient": "rock-salt",
+    "qty": 1
+   }
+  ],
+  "effect": "warding",
+  "hearts": 2,
+  "icon": "dark-rice-ball.png"
+ },
+ {
+  "id": "dark-cake",
+  "num": 144,
+  "name": {
+   "en": "Dark Cake",
+   "es": "Pastelito embrujado"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "dark-clump",
+    "qty": 1
+   },
+   {
+    "ingredient": "cane-sugar",
+    "qty": 1
+   },
+   {
+    "ingredient": "goat-butter",
+    "qty": 1
+   },
+   {
+    "ingredient": "tabantha-wheat",
+    "qty": 1
+   }
+  ],
+  "effect": "warding",
+  "hearts": 2,
+  "icon": "dark-cake.png"
+ },
+ {
+  "id": "dubious-food",
+  "num": 145,
+  "name": {
+   "en": "Dubious Food",
+   "es": "Comida sospechosa"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1,
+  "icon": "dubious-food.png"
+ },
+ {
+  "id": "rock-hard-food",
+  "num": 146,
+  "name": {
+   "en": "Rock-Hard Food",
+   "es": "Comida pesada"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "category": "ore",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.25,
+  "icon": "rock-hard-food.png"
+ },
+ {
+  "id": "baked-apple",
+  "num": 147,
+  "name": {
+   "en": "Baked Apple",
+   "es": "Manzana asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "apple",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "baked-apple.png"
+ },
+ {
+  "id": "baked-golden-apple",
+  "num": 148,
+  "name": {
+   "en": "Baked Golden Apple",
+   "es": "Manzana dorada asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "golden-apple",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2.25,
+  "icon": "baked-golden-apple.png"
+ },
+ {
+  "id": "charred-pepper",
+  "num": 149,
+  "name": {
+   "en": "Charred Pepper",
+   "es": "Baya ígnea asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "spicy-pepper",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "charred-pepper.png"
+ },
+ {
+  "id": "roasted-hylian-tomato",
+  "num": 150,
+  "name": {
+   "en": "Roasted Hylian Tomato",
+   "es": "Tomates hylianos asados"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hylian-tomato",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-hylian-tomato.png"
+ },
+ {
+  "id": "roasted-wildberry",
+  "num": 151,
+  "name": {
+   "en": "Roasted Wildberry",
+   "es": "Frambuesa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "wildberry",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "roasted-wildberry.png"
+ },
+ {
+  "id": "roasted-voltfruit",
+  "num": 152,
+  "name": {
+   "en": "Roasted Voltfruit",
+   "es": "Fruta electro asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "voltfruit",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "roasted-voltfruit.png"
+ },
+ {
+  "id": "roasted-hydromelon",
+  "num": 153,
+  "name": {
+   "en": "Roasted Hydromelon",
+   "es": "Sandía gélida asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hydromelon",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "roasted-hydromelon.png"
+ },
+ {
+  "id": "baked-palm-fruit",
+  "num": 154,
+  "name": {
+   "en": "Baked Palm Fruit",
+   "es": "Coco asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "palm-fruit",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.75,
+  "icon": "baked-palm-fruit.png"
+ },
+ {
+  "id": "roasted-mighty-bananas",
+  "num": 155,
+  "name": {
+   "en": "Roasted Mighty Bananas",
+   "es": "Plátanos recios asados"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "mighty-bananas",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "roasted-mighty-bananas.png"
+ },
+ {
+  "id": "roasted-lotus-seeds",
+  "num": 156,
+  "name": {
+   "en": "Roasted Lotus Seeds",
+   "es": "Semilla de loto asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "fleet-lotus-seeds",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "roasted-lotus-seeds.png"
+ },
+ {
+  "id": "roasted-mighty-thistle",
+  "num": 157,
+  "name": {
+   "en": "Roasted Mighty Thistle",
+   "es": "Bulbo recio asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "mighty-thistle",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.5,
+  "icon": "roasted-mighty-thistle.png"
+ },
+ {
+  "id": "roasted-armoranth",
+  "num": 158,
+  "name": {
+   "en": "Roasted Armoranth",
+   "es": "Bulbo robusto asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "armoranth",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.5,
+  "icon": "roasted-armoranth.png"
+ },
+ {
+  "id": "roasted-swift-carrot",
+  "num": 159,
+  "name": {
+   "en": "Roasted Swift Carrot",
+   "es": "Zanahoria rauda asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "swift-carrot",
+    "qty": 1
+   }
+  ],
+  "effect": "hasty",
+  "hearts": 0.75,
+  "icon": "roasted-swift-carrot.png"
+ },
+ {
+  "id": "roasted-endura-carrot",
+  "num": 160,
+  "name": {
+   "en": "Roasted Endura Carrot",
+   "es": "Zanahoria briosa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "endura-carrot",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 3,
+  "icon": "roasted-endura-carrot.png"
+ },
+ {
+  "id": "baked-fortified-pumpkin",
+  "num": 161,
+  "name": {
+   "en": "Baked Fortified Pumpkin",
+   "es": "Calabaza robusta asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "fortified-pumpkin",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "baked-fortified-pumpkin.png"
+ },
+ {
+  "id": "baked-sun-pumpkin",
+  "num": 162,
+  "name": {
+   "en": "Baked Sun Pumpkin",
+   "es": "Calabaza luminosa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "sun-pumpkin",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "baked-sun-pumpkin.png"
+ },
+ {
+  "id": "roasted-radish",
+  "num": 163,
+  "name": {
+   "en": "Roasted Radish",
+   "es": "Rábano asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hearty-radish",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3.75,
+  "icon": "roasted-radish.png"
+ },
+ {
+  "id": "roasted-big-radish",
+  "num": 164,
+  "name": {
+   "en": "Roasted Big Radish",
+   "es": "Rábano grande asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "big-hearty-radish",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 6,
+  "icon": "roasted-big-radish.png"
+ },
+ {
+  "id": "toasty-skyshroom",
+  "num": 165,
+  "name": {
+   "en": "Toasty Skyshroom",
+   "es": "Seta celeste asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "skyshroom",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.5,
+  "icon": "toasty-skyshroom.png"
+ },
+ {
+  "id": "toasty-hylian-shroom",
+  "num": 166,
+  "name": {
+   "en": "Toasty Hylian Shroom",
+   "es": "Seta de Hyrule asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hylian-shroom",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "toasty-hylian-shroom.png"
+ },
+ {
+  "id": "toasty-stamella-shroom",
+  "num": 167,
+  "name": {
+   "en": "Toasty Stamella Shroom",
+   "es": "Seta vigorosa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "stamella-shroom",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 0.75,
+  "icon": "toasty-stamella-shroom.png"
+ },
+ {
+  "id": "toasty-rushroom",
+  "num": 168,
+  "name": {
+   "en": "Toasty Rushroom",
+   "es": "Seta rauda asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "rushroom",
+    "qty": 1
+   }
+  ],
+  "effect": "hasty",
+  "hearts": 0.75,
+  "icon": "toasty-rushroom.png"
+ },
+ {
+  "id": "toasty-sunshroom",
+  "num": 169,
+  "name": {
+   "en": "Toasty Sunshroom",
+   "es": "Seta ígnea asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "sunshroom",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "toasty-sunshroom.png"
+ },
+ {
+  "id": "toasty-chillshroom",
+  "num": 170,
+  "name": {
+   "en": "Toasty Chillshroom",
+   "es": "Seta gélida asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "chillshroom",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 0.75,
+  "icon": "toasty-chillshroom.png"
+ },
+ {
+  "id": "toasty-zapshroom",
+  "num": 171,
+  "name": {
+   "en": "Toasty Zapshroom",
+   "es": "Seta electro asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "zapshroom",
+    "qty": 1
+   }
+  ],
+  "effect": "electro",
+  "hearts": 0.75,
+  "icon": "toasty-zapshroom.png"
+ },
+ {
+  "id": "toasty-razorshroom",
+  "num": 172,
+  "name": {
+   "en": "Toasty Razorshroom",
+   "es": "Seta recia asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "razorshroom",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.75,
+  "icon": "toasty-razorshroom.png"
+ },
+ {
+  "id": "toasty-ironshroom",
+  "num": 173,
+  "name": {
+   "en": "Toasty Ironshroom",
+   "es": "Seta robusta asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "ironshroom",
+    "qty": 1
+   }
+  ],
+  "effect": "tough",
+  "hearts": 0.75,
+  "icon": "toasty-ironshroom.png"
+ },
+ {
+  "id": "toasty-silent-shroom",
+  "num": 174,
+  "name": {
+   "en": "Toasty Silent Shroom",
+   "es": "Seta sigilosa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "silent-shroom",
+    "qty": 1
+   }
+  ],
+  "effect": "sneaky",
+  "hearts": 0.75,
+  "icon": "toasty-silent-shroom.png"
+ },
+ {
+  "id": "toasty-brightcap",
+  "num": 175,
+  "name": {
+   "en": "Toasty Brightcap",
+   "es": "Seta luminosa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "brightcap",
+    "qty": 1
+   }
+  ],
+  "effect": "bright",
+  "hearts": 0.75,
+  "icon": "toasty-brightcap.png"
+ },
+ {
+  "id": "toasty-endura-shroom",
+  "num": 176,
+  "name": {
+   "en": "Toasty Endura Shroom",
+   "es": "Seta briosa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "endura-shroom",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 0.75,
+  "icon": "toasty-endura-shroom.png"
+ },
+ {
+  "id": "toasted-hearty-truffle",
+  "num": 177,
+  "name": {
+   "en": "Toasted Hearty Truffle",
+   "es": "Trufa vivaz asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hearty-truffle",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "toasted-hearty-truffle.png"
+ },
+ {
+  "id": "toasted-big-hearty-truffle",
+  "num": 178,
+  "name": {
+   "en": "Toasted Big Hearty Truffle",
+   "es": "Trufón vivaz asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "big-hearty-truffle",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4.5,
+  "icon": "toasted-big-hearty-truffle.png"
+ },
+ {
+  "id": "seared-steak",
+  "num": 179,
+  "name": {
+   "en": "Seared Steak",
+   "es": "Carne de caza asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "seared-steak.png"
+ },
+ {
+  "id": "seared-prime-steak",
+  "num": 180,
+  "name": {
+   "en": "Seared Prime Steak",
+   "es": "Carne de caza XL asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2.25,
+  "icon": "seared-prime-steak.png"
+ },
+ {
+  "id": "seared-gourmet-steak",
+  "num": 181,
+  "name": {
+   "en": "Seared Gourmet Steak",
+   "es": "Carne de caza XXL asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4.5,
+  "icon": "seared-gourmet-steak.png"
+ },
+ {
+  "id": "roasted-bird-drumstick",
+  "num": 182,
+  "name": {
+   "en": "Roasted Bird Drumstick",
+   "es": "Carne de ave asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-drumstick",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-bird-drumstick.png"
+ },
+ {
+  "id": "roasted-bird-thigh",
+  "num": 183,
+  "name": {
+   "en": "Roasted Bird Thigh",
+   "es": "Carne de ave XL asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-thigh",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 2.5,
+  "icon": "roasted-bird-thigh.png"
+ },
+ {
+  "id": "roasted-whole-bird",
+  "num": 184,
+  "name": {
+   "en": "Roasted Whole Bird",
+   "es": "Carne de ave XXL asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "raw-whole-bird",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4.5,
+  "icon": "roasted-whole-bird.png"
+ },
+ {
+  "id": "roasted-arowana",
+  "num": 185,
+  "name": {
+   "en": "Roasted Arowana",
+   "es": "Arowana asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "ancient-arowana",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-arowana.png"
+ },
+ {
+  "id": "roasted-bass",
+  "num": 186,
+  "name": {
+   "en": "Roasted Bass",
+   "es": "Lubina de Hyrule asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hyrule-bass",
+    "qty": 1
+   },
+   {
+    "ingredient": "hearty-bass",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-bass.png"
+ },
+ {
+  "id": "roasted-trout",
+  "num": 187,
+  "name": {
+   "en": "Roasted Trout",
+   "es": "Trucha asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "anyOf": [
+     "chillfin-trout",
+     "sizzlefin-trout",
+     "voltfin-trout",
+     "stealthfin-trout"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-trout.png"
+ },
+ {
+  "id": "roasted-carp",
+  "num": 188,
+  "name": {
+   "en": "Roasted Carp",
+   "es": "Carpa asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "anyOf": [
+     "mighty-carp",
+     "armored-carp",
+     "sanke-carp"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-carp.png"
+ },
+ {
+  "id": "roasted-porgy",
+  "num": 189,
+  "name": {
+   "en": "Roasted Porgy",
+   "es": "Dorada asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "anyOf": [
+     "mighty-porgy",
+     "armored-porgy"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-porgy.png"
+ },
+ {
+  "id": "roasted-cave-fish",
+  "num": 190,
+  "name": {
+   "en": "Roasted Cave Fish",
+   "es": "Pez cavernario asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "glowing-cave-fish",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "roasted-cave-fish.png"
+ },
+ {
+  "id": "roasted-hearty-bass",
+  "num": 191,
+  "name": {
+   "en": "Roasted Hearty Bass",
+   "es": "Lubina vivaz asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hearty-bass",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 3,
+  "icon": "roasted-hearty-bass.png"
+ },
+ {
+  "id": "roasted-hearty-salmon",
+  "num": 192,
+  "name": {
+   "en": "Roasted Hearty Salmon",
+   "es": "Salmón vivaz asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "hearty-salmon",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 4.5,
+  "icon": "roasted-hearty-salmon.png"
+ },
+ {
+  "id": "blackened-crab",
+  "num": 193,
+  "name": {
+   "en": "Blackened Crab",
+   "es": "Cangrejo asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "anyOf": [
+     "razorclaw-crab",
+     "ironshell-crab",
+     "bright-eyed-crab"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "blackened-crab.png"
+ },
+ {
+  "id": "sneaky-river-escargot",
+  "num": 194,
+  "name": {
+   "en": "Sneaky River Escargot",
+   "es": "Caracol sigiloso asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "sneaky-river-snail",
+    "qty": 1
+   }
+  ],
+  "effect": "sneaky",
+  "hearts": 1.5,
+  "icon": "sneaky-river-escargot.png"
+ },
+ {
+  "id": "roasted-tree-nut",
+  "num": 195,
+  "name": {
+   "en": "Roasted Tree Nut",
+   "es": "Fruto de árbol asado"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "chickaloo-tree-nut",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.5,
+  "icon": "roasted-tree-nut.png"
+ },
+ {
+  "id": "roasted-acorn",
+  "num": 196,
+  "name": {
+   "en": "Roasted Acorn",
+   "es": "Bellota asada"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "acorn",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 0.5,
+  "icon": "roasted-acorn.png"
+ },
+ {
+  "id": "campfire-egg",
+  "num": 197,
+  "name": {
+   "en": "Campfire Egg",
+   "es": "Huevo frito"
+  },
+  "method": "fire",
+  "requirements": [
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "campfire-egg.png"
+ },
+ {
+  "id": "hard-boiled-egg",
+  "num": 198,
+  "name": {
+   "en": "Hard-Boiled Egg",
+   "es": "Huevo cocido"
+  },
+  "method": "hot-spring",
+  "requirements": [
+   {
+    "ingredient": "bird-egg",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 1.5,
+  "icon": "hard-boiled-egg.png"
+ },
+ {
+  "id": "icy-meat",
+  "num": 199,
+  "name": {
+   "en": "Icy Meat",
+   "es": "Carne de caza helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "raw-meat",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1,
+  "icon": "icy-meat.png"
+ },
+ {
+  "id": "icy-prime-meat",
+  "num": 200,
+  "name": {
+   "en": "Icy Prime Meat",
+   "es": "Carne de caza XL helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "raw-prime-meat",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1.5,
+  "icon": "icy-prime-meat.png"
+ },
+ {
+  "id": "icy-gourmet-meat",
+  "num": 201,
+  "name": {
+   "en": "Icy Gourmet Meat",
+   "es": "Carne de caza XXL helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "raw-gourmet-meat",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 3,
+  "icon": "icy-gourmet-meat.png"
+ },
+ {
+  "id": "frozen-bird-drumstick",
+  "num": 202,
+  "name": {
+   "en": "Frozen Bird Drumstick",
+   "es": "Carne de ave helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-drumstick",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1,
+  "icon": "frozen-bird-drumstick.png"
+ },
+ {
+  "id": "frozen-bird-thigh",
+  "num": 203,
+  "name": {
+   "en": "Frozen Bird Thigh",
+   "es": "Carne de ave XL helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "raw-bird-thigh",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1.5,
+  "icon": "frozen-bird-thigh.png"
+ },
+ {
+  "id": "frozen-whole-bird",
+  "num": 204,
+  "name": {
+   "en": "Frozen Whole Bird",
+   "es": "Carne de ave XXL helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "raw-whole-bird",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 3,
+  "icon": "frozen-whole-bird.png"
+ },
+ {
+  "id": "frozen-arowana",
+  "num": 205,
+  "name": {
+   "en": "Frozen Arowana",
+   "es": "Arowana helado"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "ancient-arowana",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 2,
+  "icon": "frozen-arowana.png"
+ },
+ {
+  "id": "frozen-bass",
+  "num": 206,
+  "name": {
+   "en": "Frozen Bass",
+   "es": "Lubina helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "hyrule-bass",
+    "qty": 1
+   },
+   {
+    "ingredient": "staminoka-bass",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 2,
+  "icon": "frozen-bass.png"
+ },
+ {
+  "id": "frozen-trout",
+  "num": 207,
+  "name": {
+   "en": "Frozen Trout",
+   "es": "Trucha helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "voltfin-trout",
+    "qty": 1
+   },
+   {
+    "ingredient": "chillfin-trout",
+    "qty": 1
+   },
+   {
+    "ingredient": "sizzlefin-trout",
+    "qty": 1
+   },
+   {
+    "ingredient": "stealthfin-trout",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1,
+  "icon": "frozen-trout.png"
+ },
+ {
+  "id": "frozen-carp",
+  "num": 208,
+  "name": {
+   "en": "Frozen Carp",
+   "es": "Carpa helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "armored-carp",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1,
+  "icon": "frozen-carp.png"
+ },
+ {
+  "id": "frozen-porgy",
+  "num": 209,
+  "name": {
+   "en": "Frozen Porgy",
+   "es": "Dorada helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "anyOf": [
+     "mighty-porgy",
+     "armored-porgy"
+    ],
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1,
+  "icon": "frozen-porgy.png"
+ },
+ {
+  "id": "frozen-cave-fish",
+  "num": 210,
+  "name": {
+   "en": "Frozen Cave Fish",
+   "es": "Pez cavernario helado"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "glowing-cave-fish",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 2,
+  "icon": "frozen-cave-fish.png"
+ },
+ {
+  "id": "frozen-hearty-bass",
+  "num": 211,
+  "name": {
+   "en": "Frozen Hearty Bass",
+   "es": "Lubina vivaz helada"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "hearty-bass",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 2,
+  "icon": "frozen-hearty-bass.png"
+ },
+ {
+  "id": "frozen-hearty-salmon",
+  "num": 212,
+  "name": {
+   "en": "Frozen Hearty Salmon",
+   "es": "Salmón vivaz helado"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "hearty-salmon",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1,
+  "icon": "frozen-hearty-salmon.png"
+ },
+ {
+  "id": "frozen-crab",
+  "num": 213,
+  "name": {
+   "en": "Frozen Crab",
+   "es": "Cangrejo helado"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "ironshell-crab",
+    "qty": 1
+   },
+   {
+    "ingredient": "bright-eyed-crab",
+    "qty": 1
+   },
+   {
+    "ingredient": "razorclaw-crab",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 2,
+  "icon": "frozen-crab.png"
+ },
+ {
+  "id": "frozen-river-snail",
+  "num": 214,
+  "name": {
+   "en": "Frozen River Snail",
+   "es": "Caracol sigiloso helado"
+  },
+  "method": "freeze",
+  "requirements": [
+   {
+    "ingredient": "sneaky-river-snail",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 1,
+  "icon": "frozen-river-snail.png"
+ },
+ {
+  "id": "energizing-elixir",
+  "num": 215,
+  "name": {
+   "en": "Energizing Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "energetic-rhino-beetle",
+     "restless-cricket"
+    ],
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "energizing",
+  "hearts": 0
+ },
+ {
+  "id": "hasty-elixir",
+  "num": 216,
+  "name": {
+   "en": "Hasty Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "hightail-lizard",
+     "hot-footed-frog"
+    ],
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "hasty",
+  "hearts": 0
+ },
+ {
+  "id": "spicy-elixir",
+  "num": 217,
+  "name": {
+   "en": "Spicy Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "summerwing-butterfly",
+     "warm-darner"
+    ],
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "spicy",
+  "hearts": 0
+ },
+ {
+  "id": "chilly-elixir",
+  "num": 218,
+  "name": {
+   "en": "Chilly Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "cold-darner",
+     "winterwing-butterfly"
+    ],
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "chilly",
+  "hearts": 0
+ },
+ {
+  "id": "electro-elixir",
+  "num": 219,
+  "name": {
+   "en": "Electro Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "electric-darner",
+     "thunderwing-butterfly"
+    ],
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "electro",
+  "hearts": 0
+ },
+ {
+  "id": "fireproof-elixir",
+  "num": 220,
+  "name": {
+   "en": "Fireproof Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "fireproof-lizard",
+     "smotherwing-butterfly"
+    ],
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "fireproof",
+  "hearts": 0
+ },
+ {
+  "id": "mighty-elixir",
+  "num": 221,
+  "name": {
+   "en": "Mighty Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "bladed-rhino-beetle",
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "mighty",
+  "hearts": 0
+ },
+ {
+  "id": "tough-elixir",
+  "num": 222,
+  "name": {
+   "en": "Tough Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "rugged-rhino-beetle",
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "tough",
+  "hearts": 0
+ },
+ {
+  "id": "sneaky-elixir",
+  "num": 223,
+  "name": {
+   "en": "Sneaky Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "sunset-firefly",
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "sneaky",
+  "hearts": 0
+ },
+ {
+  "id": "sticky-elixir",
+  "num": 224,
+  "name": {
+   "en": "Sticky Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "anyOf": [
+     "sticky-lizard",
+     "sticky-frog"
+    ],
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "sticky",
+  "hearts": 0
+ },
+ {
+  "id": "bright-elixir",
+  "num": 225,
+  "name": {
+   "en": "Bright Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "deep-firefly",
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "bright",
+  "hearts": 0
+ },
+ {
+  "id": "enduring-elixir",
+  "num": 226,
+  "name": {
+   "en": "Enduring Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "tireless-frog",
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "enduring",
+  "hearts": 0
+ },
+ {
+  "id": "hearty-elixir",
+  "num": 227,
+  "name": {
+   "en": "Hearty Elixir"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "hearty-lizard",
+    "qty": 1
+   },
+   {
+    "category": "monster",
+    "qty": 1
+   }
+  ],
+  "effect": "hearty",
+  "hearts": 0
+ },
+ {
+  "id": "fairy-tonic",
+  "num": 228,
+  "name": {
+   "en": "Fairy Tonic",
+   "es": "Tónico feérico"
+  },
+  "method": "pot",
+  "requirements": [
+   {
+    "ingredient": "fairy",
+    "qty": 1
+   }
+  ],
+  "effect": null,
+  "hearts": 7,
+  "icon": "fairy-tonic.png"
+ }
+]

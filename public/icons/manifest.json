@@ -1,0 +1,3990 @@
+{
+  "generated": "2026-12-13T18:34:03.323Z",
+  "source": "https://github.com/marcrobledo/savegame-editors (MIT) — BOTW spritesheets sliced at 64px; TOTK item_icons copied",
+  "games": {
+    "botw": {
+      "apple": {
+        "name": "Apple",
+        "itemId": "Item_Fruit_A",
+        "icon": "icons/botw/apple.png"
+      },
+      "wildberry": {
+        "name": "Wildberry",
+        "itemId": "Item_Fruit_B",
+        "icon": "icons/botw/wildberry.png"
+      },
+      "voltfruit": {
+        "name": "Voltfruit",
+        "itemId": "Item_Fruit_C",
+        "icon": "icons/botw/voltfruit.png"
+      },
+      "hearty-durian": {
+        "name": "Hearty Durian",
+        "itemId": "Item_Fruit_D",
+        "icon": "icons/botw/hearty-durian.png"
+      },
+      "fleet-lotus-seeds": {
+        "name": "Fleet-Lotus Seeds",
+        "itemId": "Item_Fruit_E",
+        "icon": "icons/botw/fleet-lotus-seeds.png"
+      },
+      "hydromelon": {
+        "name": "Hydromelon",
+        "itemId": "Item_Fruit_F",
+        "icon": "icons/botw/hydromelon.png"
+      },
+      "palm-fruit": {
+        "name": "Palm Fruit",
+        "itemId": "Item_Fruit_G",
+        "icon": "icons/botw/palm-fruit.png"
+      },
+      "mighty-bananas": {
+        "name": "Mighty Bananas",
+        "itemId": "Item_Fruit_H",
+        "icon": "icons/botw/mighty-bananas.png"
+      },
+      "spicy-pepper": {
+        "name": "Spicy Pepper",
+        "itemId": "Item_Fruit_I",
+        "icon": "icons/botw/spicy-pepper.png"
+      },
+      "fortified-pumpkin": {
+        "name": "Fortified Pumpkin",
+        "itemId": "Item_Fruit_J",
+        "icon": "icons/botw/fortified-pumpkin.png"
+      },
+      "acorn": {
+        "name": "Acorn",
+        "itemId": "Item_Fruit_K",
+        "icon": "icons/botw/acorn.png"
+      },
+      "chickaloo-tree-nut": {
+        "name": "Chickaloo Tree Nut",
+        "itemId": "Item_Fruit_L",
+        "icon": "icons/botw/chickaloo-tree-nut.png"
+      },
+      "stamella-shroom": {
+        "name": "Stamella Shroom",
+        "itemId": "Item_Mushroom_A",
+        "icon": "icons/botw/stamella-shroom.png"
+      },
+      "chillshroom": {
+        "name": "Chillshroom",
+        "itemId": "Item_Mushroom_B",
+        "icon": "icons/botw/chillshroom.png"
+      },
+      "sunshroom": {
+        "name": "Sunshroom",
+        "itemId": "Item_Mushroom_C",
+        "icon": "icons/botw/sunshroom.png"
+      },
+      "rushroom": {
+        "name": "Rushroom",
+        "itemId": "Item_Mushroom_D",
+        "icon": "icons/botw/rushroom.png"
+      },
+      "hylian-shroom": {
+        "name": "Hylian Shroom",
+        "itemId": "Item_Mushroom_E",
+        "icon": "icons/botw/hylian-shroom.png"
+      },
+      "hearty-truffle": {
+        "name": "Hearty Truffle",
+        "itemId": "Item_Mushroom_F",
+        "icon": "icons/botw/hearty-truffle.png"
+      },
+      "zapshroom": {
+        "name": "Zapshroom",
+        "itemId": "Item_Mushroom_H",
+        "icon": "icons/botw/zapshroom.png"
+      },
+      "silent-shroom": {
+        "name": "Silent Shroom",
+        "itemId": "Item_Mushroom_J",
+        "icon": "icons/botw/silent-shroom.png"
+      },
+      "razorshroom": {
+        "name": "Razorshroom",
+        "itemId": "Item_Mushroom_L",
+        "icon": "icons/botw/razorshroom.png"
+      },
+      "ironshroom": {
+        "name": "Ironshroom",
+        "itemId": "Item_Mushroom_M",
+        "icon": "icons/botw/ironshroom.png"
+      },
+      "big-hearty-truffle": {
+        "name": "Big Hearty Truffle",
+        "itemId": "Item_Mushroom_N",
+        "icon": "icons/botw/big-hearty-truffle.png"
+      },
+      "endura-shroom": {
+        "name": "Endura Shroom",
+        "itemId": "Item_Mushroom_O",
+        "icon": "icons/botw/endura-shroom.png"
+      },
+      "hyrule-herb": {
+        "name": "Hyrule Herb",
+        "itemId": "Item_Plant_A",
+        "icon": "icons/botw/hyrule-herb.png"
+      },
+      "hearty-radish": {
+        "name": "Hearty Radish",
+        "itemId": "Item_Plant_B",
+        "icon": "icons/botw/hearty-radish.png"
+      },
+      "big-hearty-radish": {
+        "name": "Big Hearty Radish",
+        "itemId": "Item_Plant_C",
+        "icon": "icons/botw/big-hearty-radish.png"
+      },
+      "cool-safflina": {
+        "name": "Cool Safflina",
+        "itemId": "Item_Plant_E",
+        "icon": "icons/botw/cool-safflina.png"
+      },
+      "warm-safflina": {
+        "name": "Warm Safflina",
+        "itemId": "Item_Plant_F",
+        "icon": "icons/botw/warm-safflina.png"
+      },
+      "mighty-thistle": {
+        "name": "Mighty Thistle",
+        "itemId": "Item_Plant_G",
+        "icon": "icons/botw/mighty-thistle.png"
+      },
+      "armoranth": {
+        "name": "Armoranth",
+        "itemId": "Item_Plant_H",
+        "icon": "icons/botw/armoranth.png"
+      },
+      "blue-nightshade": {
+        "name": "Blue Nightshade",
+        "itemId": "Item_Plant_I",
+        "icon": "icons/botw/blue-nightshade.png"
+      },
+      "silent-princess": {
+        "name": "Silent Princess",
+        "itemId": "Item_Plant_J",
+        "icon": "icons/botw/silent-princess.png"
+      },
+      "electric-safflina": {
+        "name": "Electric Safflina",
+        "itemId": "Item_Plant_L",
+        "icon": "icons/botw/electric-safflina.png"
+      },
+      "swift-carrot": {
+        "name": "Swift Carrot",
+        "itemId": "Item_Plant_M",
+        "icon": "icons/botw/swift-carrot.png"
+      },
+      "swift-violet": {
+        "name": "Swift Violet",
+        "itemId": "Item_Plant_O",
+        "icon": "icons/botw/swift-violet.png"
+      },
+      "endura-carrot": {
+        "name": "Endura Carrot",
+        "itemId": "Item_Plant_Q",
+        "icon": "icons/botw/endura-carrot.png"
+      },
+      "raw-meat": {
+        "name": "Raw Meat",
+        "itemId": "Item_Meat_01",
+        "icon": "icons/botw/raw-meat.png"
+      },
+      "raw-prime-meat": {
+        "name": "Raw Prime Meat",
+        "itemId": "Item_Meat_02",
+        "icon": "icons/botw/raw-prime-meat.png"
+      },
+      "raw-bird-drumstick": {
+        "name": "Raw Bird Drumstick",
+        "itemId": "Item_Meat_06",
+        "icon": "icons/botw/raw-bird-drumstick.png"
+      },
+      "raw-bird-thigh": {
+        "name": "Raw Bird Thigh",
+        "itemId": "Item_Meat_07",
+        "icon": "icons/botw/raw-bird-thigh.png"
+      },
+      "raw-gourmet-meat": {
+        "name": "Raw Gourmet Meat",
+        "itemId": "Item_Meat_11",
+        "icon": "icons/botw/raw-gourmet-meat.png"
+      },
+      "raw-whole-meat": {
+        "name": "Raw Whole Meat",
+        "itemId": "Item_Meat_12",
+        "icon": "icons/botw/raw-whole-meat.png"
+      },
+      "hyrule-bass": {
+        "name": "Hyrule Bass",
+        "itemId": "Item_FishGet_A",
+        "icon": "icons/botw/hyrule-bass.png"
+      },
+      "hearty-bass": {
+        "name": "Hearty Bass",
+        "itemId": "Item_FishGet_B",
+        "icon": "icons/botw/hearty-bass.png"
+      },
+      "chillfin-trout": {
+        "name": "Chillfin Trout",
+        "itemId": "Item_FishGet_C",
+        "icon": "icons/botw/chillfin-trout.png"
+      },
+      "voltfin-trout": {
+        "name": "Voltfin Trout",
+        "itemId": "Item_FishGet_D",
+        "icon": "icons/botw/voltfin-trout.png"
+      },
+      "mighty-carp": {
+        "name": "Mighty Carp",
+        "itemId": "Item_FishGet_E",
+        "icon": "icons/botw/mighty-carp.png"
+      },
+      "mighty-porgy": {
+        "name": "Mighty Porgy",
+        "itemId": "Item_FishGet_F",
+        "icon": "icons/botw/mighty-porgy.png"
+      },
+      "armored-porgy": {
+        "name": "Armored Porgy",
+        "itemId": "Item_FishGet_G",
+        "icon": "icons/botw/armored-porgy.png"
+      },
+      "armored-carp": {
+        "name": "Armored Carp",
+        "itemId": "Item_FishGet_H",
+        "icon": "icons/botw/armored-carp.png"
+      },
+      "hearty-salmon": {
+        "name": "Hearty Salmon",
+        "itemId": "Item_FishGet_I",
+        "icon": "icons/botw/hearty-salmon.png"
+      },
+      "sizzlefin-trout": {
+        "name": "Sizzlefin Trout",
+        "itemId": "Item_FishGet_J",
+        "icon": "icons/botw/sizzlefin-trout.png"
+      },
+      "hearty-blueshell-snail": {
+        "name": "Hearty Blueshell Snail",
+        "itemId": "Item_FishGet_K",
+        "icon": "icons/botw/hearty-blueshell-snail.png"
+      },
+      "staminoka-bass": {
+        "name": "Staminoka Bass",
+        "itemId": "Item_FishGet_L",
+        "icon": "icons/botw/staminoka-bass.png"
+      },
+      "sneaky-river-snail": {
+        "name": "Sneaky River Snail",
+        "itemId": "Item_FishGet_M",
+        "icon": "icons/botw/sneaky-river-snail.png"
+      },
+      "stealthfin-trout": {
+        "name": "Stealthfin Trout",
+        "itemId": "Item_FishGet_X",
+        "icon": "icons/botw/stealthfin-trout.png"
+      },
+      "sanke-carp": {
+        "name": "Sanke Carp",
+        "itemId": "Item_FishGet_Z",
+        "icon": "icons/botw/sanke-carp.png"
+      },
+      "hot-footed-frog": {
+        "name": "Hot-Footed Frog",
+        "itemId": "Animal_Insect_A",
+        "icon": "icons/botw/hot-footed-frog.png"
+      },
+      "tireless-frog": {
+        "name": "Tireless Frog",
+        "itemId": "Animal_Insect_B",
+        "icon": "icons/botw/tireless-frog.png"
+      },
+      "cold-darner": {
+        "name": "Cold Darner",
+        "itemId": "Animal_Insect_C",
+        "icon": "icons/botw/cold-darner.png"
+      },
+      "sunset-firefly": {
+        "name": "Sunset Firefly",
+        "itemId": "Animal_Insect_E",
+        "icon": "icons/botw/sunset-firefly.png"
+      },
+      "fairy": {
+        "name": "Fairy",
+        "itemId": "Animal_Insect_F",
+        "icon": "icons/botw/fairy.png"
+      },
+      "bladed-rhino-beetle": {
+        "name": "Bladed Rhino Beetle",
+        "itemId": "Animal_Insect_G",
+        "icon": "icons/botw/bladed-rhino-beetle.png"
+      },
+      "restless-cricket": {
+        "name": "Restless Cricket",
+        "itemId": "Animal_Insect_H",
+        "icon": "icons/botw/restless-cricket.png"
+      },
+      "electric-darner": {
+        "name": "Electric Darner",
+        "itemId": "Animal_Insect_I",
+        "icon": "icons/botw/electric-darner.png"
+      },
+      "razorclaw-crab": {
+        "name": "Razorclaw Crab",
+        "itemId": "Animal_Insect_K",
+        "icon": "icons/botw/razorclaw-crab.png"
+      },
+      "hearty-lizard": {
+        "name": "Hearty Lizard",
+        "itemId": "Animal_Insect_M",
+        "icon": "icons/botw/hearty-lizard.png"
+      },
+      "winterwing-butterfly": {
+        "name": "Winterwing Butterfly",
+        "itemId": "Animal_Insect_N",
+        "icon": "icons/botw/winterwing-butterfly.png"
+      },
+      "ironshell-crab": {
+        "name": "Ironshell Crab",
+        "itemId": "Animal_Insect_O",
+        "icon": "icons/botw/ironshell-crab.png"
+      },
+      "rugged-rhino-beetle": {
+        "name": "Rugged Rhino Beetle",
+        "itemId": "Animal_Insect_P",
+        "icon": "icons/botw/rugged-rhino-beetle.png"
+      },
+      "summerwing-butterfly": {
+        "name": "Summerwing Butterfly",
+        "itemId": "Animal_Insect_Q",
+        "icon": "icons/botw/summerwing-butterfly.png"
+      },
+      "thunderwing-butterfly": {
+        "name": "Thunderwing Butterfly",
+        "itemId": "Animal_Insect_R",
+        "icon": "icons/botw/thunderwing-butterfly.png"
+      },
+      "hightail-lizard": {
+        "name": "Hightail Lizard",
+        "itemId": "Animal_Insect_S",
+        "icon": "icons/botw/hightail-lizard.png"
+      },
+      "warm-darner": {
+        "name": "Warm Darner",
+        "itemId": "Animal_Insect_T",
+        "icon": "icons/botw/warm-darner.png"
+      },
+      "fireproof-lizard": {
+        "name": "Fireproof Lizard",
+        "itemId": "Animal_Insect_X",
+        "icon": "icons/botw/fireproof-lizard.png"
+      },
+      "bright-eyed-crab": {
+        "name": "Bright-Eyed Crab",
+        "itemId": "Animal_Insect_Z",
+        "icon": "icons/botw/bright-eyed-crab.png"
+      },
+      "energetic-rhino-beetle": {
+        "name": "Energetic Rhino Beetle",
+        "itemId": "Animal_Insect_AA",
+        "icon": "icons/botw/energetic-rhino-beetle.png"
+      },
+      "smotherwing-butterfly": {
+        "name": "Smotherwing Butterfly",
+        "itemId": "Animal_Insect_AB",
+        "icon": "icons/botw/smotherwing-butterfly.png"
+      },
+      "courser-bee-honey": {
+        "name": "Courser Bee Honey",
+        "itemId": "BeeHome",
+        "icon": "icons/botw/courser-bee-honey.png"
+      },
+      "wood": {
+        "name": "Wood",
+        "itemId": "Obj_FireWoodBundle",
+        "icon": "icons/botw/wood.png"
+      },
+      "bokoblin-horn": {
+        "name": "Bokoblin Horn",
+        "itemId": "Item_Enemy_00",
+        "icon": "icons/botw/bokoblin-horn.png"
+      },
+      "bokoblin-fang": {
+        "name": "Bokoblin Fang",
+        "itemId": "Item_Enemy_01",
+        "icon": "icons/botw/bokoblin-fang.png"
+      },
+      "bokoblin-guts": {
+        "name": "Bokoblin Guts",
+        "itemId": "Item_Enemy_02",
+        "icon": "icons/botw/bokoblin-guts.png"
+      },
+      "lizalfos-horn": {
+        "name": "Lizalfos Horn",
+        "itemId": "Item_Enemy_03",
+        "icon": "icons/botw/lizalfos-horn.png"
+      },
+      "lizalfos-talon": {
+        "name": "Lizalfos Talon",
+        "itemId": "Item_Enemy_04",
+        "icon": "icons/botw/lizalfos-talon.png"
+      },
+      "lizalfos-tail": {
+        "name": "Lizalfos Tail",
+        "itemId": "Item_Enemy_05",
+        "icon": "icons/botw/lizalfos-tail.png"
+      },
+      "moblin-horn": {
+        "name": "Moblin Horn",
+        "itemId": "Item_Enemy_06",
+        "icon": "icons/botw/moblin-horn.png"
+      },
+      "moblin-fang": {
+        "name": "Moblin Fang",
+        "itemId": "Item_Enemy_07",
+        "icon": "icons/botw/moblin-fang.png"
+      },
+      "moblin-guts": {
+        "name": "Moblin Guts",
+        "itemId": "Item_Enemy_08",
+        "icon": "icons/botw/moblin-guts.png"
+      },
+      "lynel-horn": {
+        "name": "Lynel Horn",
+        "itemId": "Item_Enemy_12",
+        "icon": "icons/botw/lynel-horn.png"
+      },
+      "lynel-hoof": {
+        "name": "Lynel Hoof",
+        "itemId": "Item_Enemy_13",
+        "icon": "icons/botw/lynel-hoof.png"
+      },
+      "lynel-guts": {
+        "name": "Lynel Guts",
+        "itemId": "Item_Enemy_14",
+        "icon": "icons/botw/lynel-guts.png"
+      },
+      "red-chuchu-jelly": {
+        "name": "Red Chuchu Jelly",
+        "itemId": "Item_Enemy_15",
+        "icon": "icons/botw/red-chuchu-jelly.png"
+      },
+      "yellow-chuchu-jelly": {
+        "name": "Yellow Chuchu Jelly",
+        "itemId": "Item_Enemy_16",
+        "icon": "icons/botw/yellow-chuchu-jelly.png"
+      },
+      "white-chuchu-jelly": {
+        "name": "White Chuchu Jelly",
+        "itemId": "Item_Enemy_17",
+        "icon": "icons/botw/white-chuchu-jelly.png"
+      },
+      "keese-wing": {
+        "name": "Keese Wing",
+        "itemId": "Item_Enemy_18",
+        "icon": "icons/botw/keese-wing.png"
+      },
+      "keese-eyeball": {
+        "name": "Keese Eyeball",
+        "itemId": "Item_Enemy_19",
+        "icon": "icons/botw/keese-eyeball.png"
+      },
+      "octorok-tentacle": {
+        "name": "Octorok Tentacle",
+        "itemId": "Item_Enemy_20",
+        "icon": "icons/botw/octorok-tentacle.png"
+      },
+      "octorok-eyeball": {
+        "name": "Octorok Eyeball",
+        "itemId": "Item_Enemy_21",
+        "icon": "icons/botw/octorok-eyeball.png"
+      },
+      "molduga-fin": {
+        "name": "Molduga Fin",
+        "itemId": "Item_Enemy_24",
+        "icon": "icons/botw/molduga-fin.png"
+      },
+      "molduga-guts": {
+        "name": "Molduga Guts",
+        "itemId": "Item_Enemy_25",
+        "icon": "icons/botw/molduga-guts.png"
+      },
+      "ancient-gear": {
+        "name": "Ancient Gear",
+        "itemId": "Item_Enemy_26",
+        "icon": "icons/botw/ancient-gear.png"
+      },
+      "ancient-screw": {
+        "name": "Ancient Screw",
+        "itemId": "Item_Enemy_27",
+        "icon": "icons/botw/ancient-screw.png"
+      },
+      "ancient-spring": {
+        "name": "Ancient Spring",
+        "itemId": "Item_Enemy_28",
+        "icon": "icons/botw/ancient-spring.png"
+      },
+      "ancient-shaft": {
+        "name": "Ancient Shaft",
+        "itemId": "Item_Enemy_29",
+        "icon": "icons/botw/ancient-shaft.png"
+      },
+      "ancient-core": {
+        "name": "Ancient Core",
+        "itemId": "Item_Enemy_30",
+        "icon": "icons/botw/ancient-core.png"
+      },
+      "giant-ancient-core": {
+        "name": "Giant Ancient Core",
+        "itemId": "Item_Enemy_31",
+        "icon": "icons/botw/giant-ancient-core.png"
+      },
+      "hinox-toenail": {
+        "name": "Hinox Toenail",
+        "itemId": "Item_Enemy_32",
+        "icon": "icons/botw/hinox-toenail.png"
+      },
+      "hinox-tooth": {
+        "name": "Hinox Tooth",
+        "itemId": "Item_Enemy_33",
+        "icon": "icons/botw/hinox-tooth.png"
+      },
+      "hinox-guts": {
+        "name": "Hinox Guts",
+        "itemId": "Item_Enemy_34",
+        "icon": "icons/botw/hinox-guts.png"
+      },
+      "dinraals-scale": {
+        "name": "Dinraal's Scale",
+        "itemId": "Item_Enemy_38",
+        "icon": "icons/botw/dinraals-scale.png"
+      },
+      "dinraals-claw": {
+        "name": "Dinraal's Claw",
+        "itemId": "Item_Enemy_39",
+        "icon": "icons/botw/dinraals-claw.png"
+      },
+      "chuchu-jelly": {
+        "name": "Chuchu Jelly",
+        "itemId": "Item_Enemy_40",
+        "icon": "icons/botw/chuchu-jelly.png"
+      },
+      "red-lizalfos-tail": {
+        "name": "Red Lizalfos Tail",
+        "itemId": "Item_Enemy_41",
+        "icon": "icons/botw/red-lizalfos-tail.png"
+      },
+      "icy-lizalfos-tail": {
+        "name": "Icy Lizalfos Tail",
+        "itemId": "Item_Enemy_42",
+        "icon": "icons/botw/icy-lizalfos-tail.png"
+      },
+      "yellow-lizalfos-tail": {
+        "name": "Yellow Lizalfos Tail",
+        "itemId": "Item_Enemy_43",
+        "icon": "icons/botw/yellow-lizalfos-tail.png"
+      },
+      "fire-keese-wing": {
+        "name": "Fire Keese Wing",
+        "itemId": "Item_Enemy_44",
+        "icon": "icons/botw/fire-keese-wing.png"
+      },
+      "electric-keese-wing": {
+        "name": "Electric Keese Wing",
+        "itemId": "Item_Enemy_45",
+        "icon": "icons/botw/electric-keese-wing.png"
+      },
+      "ice-keese-wing": {
+        "name": "Ice Keese Wing",
+        "itemId": "Item_Enemy_46",
+        "icon": "icons/botw/ice-keese-wing.png"
+      },
+      "shard-of-dinraals-fang": {
+        "name": "Shard of Dinraal's Fang",
+        "itemId": "Item_Enemy_47",
+        "icon": "icons/botw/shard-of-dinraals-fang.png"
+      },
+      "shard-of-dinraals-horn": {
+        "name": "Shard of Dinraal's Horn",
+        "itemId": "Item_Enemy_48",
+        "icon": "icons/botw/shard-of-dinraals-horn.png"
+      },
+      "naydras-scale": {
+        "name": "Naydra's Scale",
+        "itemId": "Item_Enemy_49",
+        "icon": "icons/botw/naydras-scale.png"
+      },
+      "naydras-claw": {
+        "name": "Naydra's Claw",
+        "itemId": "Item_Enemy_50",
+        "icon": "icons/botw/naydras-claw.png"
+      },
+      "shard-of-naydras-fang": {
+        "name": "Shard of Naydra's Fang",
+        "itemId": "Item_Enemy_51",
+        "icon": "icons/botw/shard-of-naydras-fang.png"
+      },
+      "shard-of-naydras-horn": {
+        "name": "Shard of Naydra's Horn",
+        "itemId": "Item_Enemy_52",
+        "icon": "icons/botw/shard-of-naydras-horn.png"
+      },
+      "faroshs-scale": {
+        "name": "Farosh's Scale",
+        "itemId": "Item_Enemy_53",
+        "icon": "icons/botw/faroshs-scale.png"
+      },
+      "faroshs-claw": {
+        "name": "Farosh's Claw",
+        "itemId": "Item_Enemy_54",
+        "icon": "icons/botw/faroshs-claw.png"
+      },
+      "shard-of-faroshs-fang": {
+        "name": "Shard of Farosh's Fang",
+        "itemId": "Item_Enemy_55",
+        "icon": "icons/botw/shard-of-faroshs-fang.png"
+      },
+      "shard-of-faroshs-horn": {
+        "name": "Shard of Farosh's Horn",
+        "itemId": "Item_Enemy_56",
+        "icon": "icons/botw/shard-of-faroshs-horn.png"
+      },
+      "octo-balloon": {
+        "name": "Octo Balloon",
+        "itemId": "Item_Enemy_57",
+        "icon": "icons/botw/octo-balloon.png"
+      },
+      "cane-sugar": {
+        "name": "Cane Sugar",
+        "itemId": "Item_Material_01",
+        "icon": "icons/botw/cane-sugar.png"
+      },
+      "goron-spice": {
+        "name": "Goron Spice",
+        "itemId": "Item_Material_02",
+        "icon": "icons/botw/goron-spice.png"
+      },
+      "hylian-rice": {
+        "name": "Hylian Rice",
+        "itemId": "Item_Material_03",
+        "icon": "icons/botw/hylian-rice.png"
+      },
+      "bird-egg": {
+        "name": "Bird Egg",
+        "itemId": "Item_Material_04",
+        "icon": "icons/botw/bird-egg.png"
+      },
+      "fresh-milk": {
+        "name": "Fresh Milk",
+        "itemId": "Item_Material_05",
+        "icon": "icons/botw/fresh-milk.png"
+      },
+      "goat-butter": {
+        "name": "Goat Butter",
+        "itemId": "Item_Material_06",
+        "icon": "icons/botw/goat-butter.png"
+      },
+      "tabantha-wheat": {
+        "name": "Tabantha Wheat",
+        "itemId": "Item_Material_07",
+        "icon": "icons/botw/tabantha-wheat.png"
+      },
+      "monster-extract": {
+        "name": "Monster Extract",
+        "itemId": "Item_Material_08",
+        "icon": "icons/botw/monster-extract.png"
+      },
+      "diamond": {
+        "name": "Diamond",
+        "itemId": "Item_Ore_A",
+        "icon": "icons/botw/diamond.png"
+      },
+      "ruby": {
+        "name": "Ruby",
+        "itemId": "Item_Ore_B",
+        "icon": "icons/botw/ruby.png"
+      },
+      "sapphire": {
+        "name": "Sapphire",
+        "itemId": "Item_Ore_C",
+        "icon": "icons/botw/sapphire.png"
+      },
+      "topaz": {
+        "name": "Topaz",
+        "itemId": "Item_Ore_D",
+        "icon": "icons/botw/topaz.png"
+      },
+      "opal": {
+        "name": "Opal",
+        "itemId": "Item_Ore_E",
+        "icon": "icons/botw/opal.png"
+      },
+      "amber": {
+        "name": "Amber",
+        "itemId": "Item_Ore_F",
+        "icon": "icons/botw/amber.png"
+      },
+      "luminous-stone": {
+        "name": "Luminous Stone",
+        "itemId": "Item_Ore_G",
+        "icon": "icons/botw/luminous-stone.png"
+      },
+      "rock-salt": {
+        "name": "Rock Salt",
+        "itemId": "Item_Ore_H",
+        "icon": "icons/botw/rock-salt.png"
+      },
+      "flint": {
+        "name": "Flint",
+        "itemId": "Item_Ore_I",
+        "icon": "icons/botw/flint.png"
+      },
+      "star-fragment": {
+        "name": "Star Fragment",
+        "itemId": "Item_Ore_J",
+        "icon": "icons/botw/star-fragment.png"
+      },
+      "hard-boiled-egg": {
+        "name": "Hard-Boiled Egg",
+        "itemId": "Item_Boiled_01",
+        "icon": "icons/botw/hard-boiled-egg.png"
+      },
+      "frozen-bass": {
+        "name": "Frozen Bass",
+        "itemId": "Item_ChilledFish_01",
+        "icon": "icons/botw/frozen-bass.png"
+      },
+      "frozen-hearty-salmon": {
+        "name": "Frozen Hearty Salmon",
+        "itemId": "Item_ChilledFish_02",
+        "icon": "icons/botw/frozen-hearty-salmon.png"
+      },
+      "frozen-trout": {
+        "name": "Frozen Trout",
+        "itemId": "Item_ChilledFish_03",
+        "icon": "icons/botw/frozen-trout.png"
+      },
+      "frozen-carp": {
+        "name": "Frozen Carp",
+        "itemId": "Item_ChilledFish_04",
+        "icon": "icons/botw/frozen-carp.png"
+      },
+      "frozen-porgy": {
+        "name": "Frozen Porgy",
+        "itemId": "Item_ChilledFish_05",
+        "icon": "icons/botw/frozen-porgy.png"
+      },
+      "frozen-hearty-bass": {
+        "name": "Frozen Hearty Bass",
+        "itemId": "Item_ChilledFish_06",
+        "icon": "icons/botw/frozen-hearty-bass.png"
+      },
+      "frozen-crab": {
+        "name": "Frozen Crab",
+        "itemId": "Item_ChilledFish_07",
+        "icon": "icons/botw/frozen-crab.png"
+      },
+      "frozen-river-snail": {
+        "name": "Frozen River Snail",
+        "itemId": "Item_ChilledFish_08",
+        "icon": "icons/botw/frozen-river-snail.png"
+      },
+      "icy-hearty-blueshell-snail": {
+        "name": "Icy Hearty Blueshell Snail",
+        "itemId": "Item_ChilledFish_09",
+        "icon": "icons/botw/icy-hearty-blueshell-snail.png"
+      },
+      "roasted-bass": {
+        "name": "Roasted Bass",
+        "itemId": "Item_RoastFish_01",
+        "icon": "icons/botw/roasted-bass.png"
+      },
+      "roasted-hearty-bass": {
+        "name": "Roasted Hearty Bass",
+        "itemId": "Item_RoastFish_02",
+        "icon": "icons/botw/roasted-hearty-bass.png"
+      },
+      "roasted-trout": {
+        "name": "Roasted Trout",
+        "itemId": "Item_RoastFish_03",
+        "icon": "icons/botw/roasted-trout.png"
+      },
+      "roasted-hearty-salmon": {
+        "name": "Roasted Hearty Salmon",
+        "itemId": "Item_RoastFish_04",
+        "icon": "icons/botw/roasted-hearty-salmon.png"
+      },
+      "roasted-carp": {
+        "name": "Roasted Carp",
+        "itemId": "Item_RoastFish_07",
+        "icon": "icons/botw/roasted-carp.png"
+      },
+      "roasted-porgy": {
+        "name": "Roasted Porgy",
+        "itemId": "Item_RoastFish_09",
+        "icon": "icons/botw/roasted-porgy.png"
+      },
+      "blueshell-escargot": {
+        "name": "Blueshell Escargot",
+        "itemId": "Item_RoastFish_11",
+        "icon": "icons/botw/blueshell-escargot.png"
+      },
+      "sneaky-river-escargot": {
+        "name": "Sneaky River Escargot",
+        "itemId": "Item_RoastFish_13",
+        "icon": "icons/botw/sneaky-river-escargot.png"
+      },
+      "blackened-crab": {
+        "name": "Blackened Crab",
+        "itemId": "Item_RoastFish_15",
+        "icon": "icons/botw/blackened-crab.png"
+      },
+      "seared-steak": {
+        "name": "Seared Steak",
+        "itemId": "Item_Roast_01",
+        "icon": "icons/botw/seared-steak.png"
+      },
+      "roasted-bird-drumstick": {
+        "name": "Roasted Bird Drumstick",
+        "itemId": "Item_Roast_02",
+        "icon": "icons/botw/roasted-bird-drumstick.png"
+      },
+      "baked-apple": {
+        "name": "Baked Apple",
+        "itemId": "Item_Roast_03",
+        "icon": "icons/botw/baked-apple.png"
+      },
+      "toasty-stamella-shroom": {
+        "name": "Toasty Stamella Shroom",
+        "itemId": "Item_Roast_04",
+        "icon": "icons/botw/toasty-stamella-shroom.png"
+      },
+      "toasted-hearty-truffle": {
+        "name": "Toasted Hearty Truffle",
+        "itemId": "Item_Roast_05",
+        "icon": "icons/botw/toasted-hearty-truffle.png"
+      },
+      "toasty-hylian-shroom": {
+        "name": "Toasty Hylian Shroom",
+        "itemId": "Item_Roast_06",
+        "icon": "icons/botw/toasty-hylian-shroom.png"
+      },
+      "roasted-wildberry": {
+        "name": "Roasted Wildberry",
+        "itemId": "Item_Roast_07",
+        "icon": "icons/botw/roasted-wildberry.png"
+      },
+      "roasted-voltfruit": {
+        "name": "Roasted Voltfruit",
+        "itemId": "Item_Roast_08",
+        "icon": "icons/botw/roasted-voltfruit.png"
+      },
+      "roasted-hearty-durian": {
+        "name": "Roasted Hearty Durian",
+        "itemId": "Item_Roast_09",
+        "icon": "icons/botw/roasted-hearty-durian.png"
+      },
+      "baked-palm-fruit": {
+        "name": "Baked Palm Fruit",
+        "itemId": "Item_Roast_10",
+        "icon": "icons/botw/baked-palm-fruit.png"
+      },
+      "roasted-mighty-bananas": {
+        "name": "Roasted Mighty Bananas",
+        "itemId": "Item_Roast_11",
+        "icon": "icons/botw/roasted-mighty-bananas.png"
+      },
+      "roasted-hydromelon": {
+        "name": "Roasted Hydromelon",
+        "itemId": "Item_Roast_12",
+        "icon": "icons/botw/roasted-hydromelon.png"
+      },
+      "charred-pepper": {
+        "name": "Charred Pepper",
+        "itemId": "Item_Roast_13",
+        "icon": "icons/botw/charred-pepper.png"
+      },
+      "baked-fortified-pumpkin": {
+        "name": "Baked Fortified Pumpkin",
+        "itemId": "Item_Roast_15",
+        "icon": "icons/botw/baked-fortified-pumpkin.png"
+      },
+      "roasted-lotus-seed": {
+        "name": "Roasted Lotus Seed",
+        "itemId": "Item_Roast_16",
+        "icon": "icons/botw/roasted-lotus-seed.png"
+      },
+      "roasted-radish": {
+        "name": "Roasted Radish",
+        "itemId": "Item_Roast_18",
+        "icon": "icons/botw/roasted-radish.png"
+      },
+      "roasted-big-radish": {
+        "name": "Roasted Big Radish",
+        "itemId": "Item_Roast_19",
+        "icon": "icons/botw/roasted-big-radish.png"
+      },
+      "roasted-swift-carrot": {
+        "name": "Roasted Swift Carrot",
+        "itemId": "Item_Roast_24",
+        "icon": "icons/botw/roasted-swift-carrot.png"
+      },
+      "roasted-mighty-thistle": {
+        "name": "Roasted Mighty Thistle",
+        "itemId": "Item_Roast_27",
+        "icon": "icons/botw/roasted-mighty-thistle.png"
+      },
+      "roasted-armoranth": {
+        "name": "Roasted Armoranth",
+        "itemId": "Item_Roast_28",
+        "icon": "icons/botw/roasted-armoranth.png"
+      },
+      "toasty-chillshroom": {
+        "name": "Toasty Chillshroom",
+        "itemId": "Item_Roast_31",
+        "icon": "icons/botw/toasty-chillshroom.png"
+      },
+      "toasty-sunshroom": {
+        "name": "Toasty Sunshroom",
+        "itemId": "Item_Roast_32",
+        "icon": "icons/botw/toasty-sunshroom.png"
+      },
+      "toasty-zapshroom": {
+        "name": "Toasty Zapshroom",
+        "itemId": "Item_Roast_33",
+        "icon": "icons/botw/toasty-zapshroom.png"
+      },
+      "toasty-rushroom": {
+        "name": "Toasty Rushroom",
+        "itemId": "Item_Roast_36",
+        "icon": "icons/botw/toasty-rushroom.png"
+      },
+      "toasty-razorshroom": {
+        "name": "Toasty Razorshroom",
+        "itemId": "Item_Roast_37",
+        "icon": "icons/botw/toasty-razorshroom.png"
+      },
+      "toasty-ironshroom": {
+        "name": "Toasty Ironshroom",
+        "itemId": "Item_Roast_38",
+        "icon": "icons/botw/toasty-ironshroom.png"
+      },
+      "toasty-silent-shroom": {
+        "name": "Toasty Silent Shroom",
+        "itemId": "Item_Roast_39",
+        "icon": "icons/botw/toasty-silent-shroom.png"
+      },
+      "seared-prime-steak": {
+        "name": "Seared Prime Steak",
+        "itemId": "Item_Roast_40",
+        "icon": "icons/botw/seared-prime-steak.png"
+      },
+      "roasted-bird-thigh": {
+        "name": "Roasted Bird Thigh",
+        "itemId": "Item_Roast_41",
+        "icon": "icons/botw/roasted-bird-thigh.png"
+      },
+      "seared-gourmet-steak": {
+        "name": "Seared Gourmet Steak",
+        "itemId": "Item_Roast_45",
+        "icon": "icons/botw/seared-gourmet-steak.png"
+      },
+      "roasted-whole-bird": {
+        "name": "Roasted Whole Bird",
+        "itemId": "Item_Roast_46",
+        "icon": "icons/botw/roasted-whole-bird.png"
+      },
+      "roasted-acorn": {
+        "name": "Roasted Acorn",
+        "itemId": "Item_Roast_48",
+        "icon": "icons/botw/roasted-acorn.png"
+      },
+      "toasted-big-heart-truffle": {
+        "name": "Toasted Big Heart Truffle",
+        "itemId": "Item_Roast_49",
+        "icon": "icons/botw/toasted-big-heart-truffle.png"
+      },
+      "roasted-endura-carrot": {
+        "name": "Roasted Endura Carrot",
+        "itemId": "Item_Roast_50",
+        "icon": "icons/botw/roasted-endura-carrot.png"
+      },
+      "campfire-egg": {
+        "name": "Campfire Egg",
+        "itemId": "Item_Roast_51",
+        "icon": "icons/botw/campfire-egg.png"
+      },
+      "roasted-tree-nut": {
+        "name": "Roasted Tree Nut",
+        "itemId": "Item_Roast_52",
+        "icon": "icons/botw/roasted-tree-nut.png"
+      },
+      "toasty-endura-shroom": {
+        "name": "Toasty Endura Shroom",
+        "itemId": "Item_Roast_53",
+        "icon": "icons/botw/toasty-endura-shroom.png"
+      },
+      "icy-meat": {
+        "name": "Icy Meat",
+        "itemId": "Item_Chilled_01",
+        "icon": "icons/botw/icy-meat.png"
+      },
+      "icy-prime-meat": {
+        "name": "Icy Prime Meat",
+        "itemId": "Item_Chilled_02",
+        "icon": "icons/botw/icy-prime-meat.png"
+      },
+      "icy-gourmet-meat": {
+        "name": "Icy Gourmet Meat",
+        "itemId": "Item_Chilled_03",
+        "icon": "icons/botw/icy-gourmet-meat.png"
+      },
+      "frozen-bird-drumstick": {
+        "name": "Frozen Bird Drumstick",
+        "itemId": "Item_Chilled_04",
+        "icon": "icons/botw/frozen-bird-drumstick.png"
+      },
+      "frozen-bird-thigh": {
+        "name": "Frozen Bird Thigh",
+        "itemId": "Item_Chilled_05",
+        "icon": "icons/botw/frozen-bird-thigh.png"
+      },
+      "frozen-whole-bird": {
+        "name": "Frozen Whole Bird",
+        "itemId": "Item_Chilled_06",
+        "icon": "icons/botw/frozen-whole-bird.png"
+      },
+      "mushroom-skewer": {
+        "name": "Mushroom Skewer",
+        "itemId": "Item_Cook_A_01",
+        "icon": "icons/botw/mushroom-skewer.png"
+      },
+      "steamed-mushrooms": {
+        "name": "Steamed Mushrooms",
+        "itemId": "Item_Cook_A_02",
+        "icon": "icons/botw/steamed-mushrooms.png"
+      },
+      "steamed-fruit": {
+        "name": "Steamed Fruit",
+        "itemId": "Item_Cook_A_03",
+        "icon": "icons/botw/steamed-fruit.png"
+      },
+      "steamed-fish": {
+        "name": "Steamed Fish",
+        "itemId": "Item_Cook_A_04",
+        "icon": "icons/botw/steamed-fish.png"
+      },
+      "steamed-meat": {
+        "name": "Steamed Meat",
+        "itemId": "Item_Cook_A_05",
+        "icon": "icons/botw/steamed-meat.png"
+      },
+      "fruit-and-mushroom-mix": {
+        "name": "Fruit and Mushroom Mix",
+        "itemId": "Item_Cook_A_07",
+        "icon": "icons/botw/fruit-and-mushroom-mix.png"
+      },
+      "fish-and-mushroom-skewer": {
+        "name": "Fish and Mushroom Skewer",
+        "itemId": "Item_Cook_A_08",
+        "icon": "icons/botw/fish-and-mushroom-skewer.png"
+      },
+      "meat-and-mushroom-skewer": {
+        "name": "Meat and Mushroom Skewer",
+        "itemId": "Item_Cook_A_09",
+        "icon": "icons/botw/meat-and-mushroom-skewer.png"
+      },
+      "omelet": {
+        "name": "Omelet",
+        "itemId": "Item_Cook_A_10",
+        "icon": "icons/botw/omelet.png"
+      },
+      "glazed-mushroom": {
+        "name": "Glazed Mushroom",
+        "itemId": "Item_Cook_A_11",
+        "icon": "icons/botw/glazed-mushroom.png"
+      },
+      "glazed-meat": {
+        "name": "Glazed Meat",
+        "itemId": "Item_Cook_A_12",
+        "icon": "icons/botw/glazed-meat.png"
+      },
+      "glazed-seafood": {
+        "name": "Glazed Seafood",
+        "itemId": "Item_Cook_A_13",
+        "icon": "icons/botw/glazed-seafood.png"
+      },
+      "glazed-veggies": {
+        "name": "Glazed Veggies",
+        "itemId": "Item_Cook_A_14",
+        "icon": "icons/botw/glazed-veggies.png"
+      },
+      "fried-wild-greens": {
+        "name": "Fried Wild Greens",
+        "itemId": "Item_Cook_B_01",
+        "icon": "icons/botw/fried-wild-greens.png"
+      },
+      "simmered-fruits": {
+        "name": "Simmered Fruits",
+        "itemId": "Item_Cook_B_02",
+        "icon": "icons/botw/simmered-fruits.png"
+      },
+      "fish-skewer": {
+        "name": "Fish Skewer",
+        "itemId": "Item_Cook_B_05",
+        "icon": "icons/botw/fish-skewer.png"
+      },
+      "meat-skewer": {
+        "name": "Meat Skewer",
+        "itemId": "Item_Cook_B_06",
+        "icon": "icons/botw/meat-skewer.png"
+      },
+      "copious-fried-wild-greens": {
+        "name": "Copious Fried Wild Greens",
+        "itemId": "Item_Cook_B_11",
+        "icon": "icons/botw/copious-fried-wild-greens.png"
+      },
+      "copious-simmered-fruits": {
+        "name": "Copious Simmered Fruits",
+        "itemId": "Item_Cook_B_12",
+        "icon": "icons/botw/copious-simmered-fruits.png"
+      },
+      "copious-mushroom-skewers": {
+        "name": "Copious Mushroom Skewers",
+        "itemId": "Item_Cook_B_13",
+        "icon": "icons/botw/copious-mushroom-skewers.png"
+      },
+      "copious-seafood-skewers": {
+        "name": "Copious Seafood Skewers",
+        "itemId": "Item_Cook_B_15",
+        "icon": "icons/botw/copious-seafood-skewers.png"
+      },
+      "copious-meat-skewers": {
+        "name": "Copious Meat Skewers",
+        "itemId": "Item_Cook_B_16",
+        "icon": "icons/botw/copious-meat-skewers.png"
+      },
+      "meat-and-seafood-fry": {
+        "name": "Meat and Seafood Fry",
+        "itemId": "Item_Cook_B_17",
+        "icon": "icons/botw/meat-and-seafood-fry.png"
+      },
+      "prime-meat-and-seafood-fry": {
+        "name": "Prime Meat and Seafood Fry",
+        "itemId": "Item_Cook_B_18",
+        "icon": "icons/botw/prime-meat-and-seafood-fry.png"
+      },
+      "gourmet-meat-and-seafood-fry": {
+        "name": "Gourmet Meat and Seafood Fry",
+        "itemId": "Item_Cook_B_19",
+        "icon": "icons/botw/gourmet-meat-and-seafood-fry.png"
+      },
+      "meat-stuffed-pumpkin": {
+        "name": "Meat-Stuffed Pumpkin",
+        "itemId": "Item_Cook_B_20",
+        "icon": "icons/botw/meat-stuffed-pumpkin.png"
+      },
+      "sauteed-peppers": {
+        "name": "Sautéed Peppers",
+        "itemId": "Item_Cook_B_21",
+        "icon": "icons/botw/sauteed-peppers.png"
+      },
+      "sauteed-nuts": {
+        "name": "Sautéed Nuts",
+        "itemId": "Item_Cook_B_22",
+        "icon": "icons/botw/sauteed-nuts.png"
+      },
+      "seafood-skewers": {
+        "name": "Seafood Skewers",
+        "itemId": "Item_Cook_B_23",
+        "icon": "icons/botw/seafood-skewers.png"
+      },
+      "fairy-tonic": {
+        "name": "Fairy Tonic",
+        "itemId": "Item_Cook_C_16",
+        "icon": "icons/botw/fairy-tonic.png"
+      },
+      "elixir": {
+        "name": "Elixir",
+        "itemId": "Item_Cook_C_17",
+        "icon": "icons/botw/elixir.png"
+      },
+      "salt-grilled-mushrooms": {
+        "name": "Salt-Grilled Mushrooms",
+        "itemId": "Item_Cook_D_01",
+        "icon": "icons/botw/salt-grilled-mushrooms.png"
+      },
+      "salt-grilled-greens": {
+        "name": "Salt-Grilled Greens",
+        "itemId": "Item_Cook_D_02",
+        "icon": "icons/botw/salt-grilled-greens.png"
+      },
+      "salt-grilled-fish": {
+        "name": "Salt-Grilled Fish",
+        "itemId": "Item_Cook_D_03",
+        "icon": "icons/botw/salt-grilled-fish.png"
+      },
+      "salt-grilled-meat": {
+        "name": "Salt-Grilled Meat",
+        "itemId": "Item_Cook_D_04",
+        "icon": "icons/botw/salt-grilled-meat.png"
+      },
+      "salt-grilled-prime-meat": {
+        "name": "Salt-Grilled Prime Meat",
+        "itemId": "Item_Cook_D_05",
+        "icon": "icons/botw/salt-grilled-prime-meat.png"
+      },
+      "salt-grilled-gourmet-meat": {
+        "name": "Salt-Grilled Gourmet Meat",
+        "itemId": "Item_Cook_D_06",
+        "icon": "icons/botw/salt-grilled-gourmet-meat.png"
+      },
+      "pepper-steak": {
+        "name": "Pepper Steak",
+        "itemId": "Item_Cook_D_07",
+        "icon": "icons/botw/pepper-steak.png"
+      },
+      "pepper-seafood": {
+        "name": "Pepper Seafood",
+        "itemId": "Item_Cook_D_08",
+        "icon": "icons/botw/pepper-seafood.png"
+      },
+      "salt-grilled-crab": {
+        "name": "Salt-Grilled Crab",
+        "itemId": "Item_Cook_D_09",
+        "icon": "icons/botw/salt-grilled-crab.png"
+      },
+      "crab-stir-fry": {
+        "name": "Crab Stir-Fry",
+        "itemId": "Item_Cook_D_10",
+        "icon": "icons/botw/crab-stir-fry.png"
+      },
+      "poultry-pilaf": {
+        "name": "Poultry Pilaf",
+        "itemId": "Item_Cook_E_01",
+        "icon": "icons/botw/poultry-pilaf.png"
+      },
+      "prime-poultry-pilaf": {
+        "name": "Prime Poultry Pilaf",
+        "itemId": "Item_Cook_E_02",
+        "icon": "icons/botw/prime-poultry-pilaf.png"
+      },
+      "gourmet-poultry-pilaf": {
+        "name": "Gourmet Poultry Pilaf",
+        "itemId": "Item_Cook_E_03",
+        "icon": "icons/botw/gourmet-poultry-pilaf.png"
+      },
+      "fried-egg-and-rice": {
+        "name": "Fried Egg and Rice",
+        "itemId": "Item_Cook_E_04",
+        "icon": "icons/botw/fried-egg-and-rice.png"
+      },
+      "creamy-meat-soup": {
+        "name": "Creamy Meat Soup",
+        "itemId": "Item_Cook_F_01",
+        "icon": "icons/botw/creamy-meat-soup.png"
+      },
+      "creamy-seafood-soup": {
+        "name": "Creamy Seafood Soup",
+        "itemId": "Item_Cook_F_02",
+        "icon": "icons/botw/creamy-seafood-soup.png"
+      },
+      "veggie-cream-soup": {
+        "name": "Veggie Cream Soup",
+        "itemId": "Item_Cook_F_03",
+        "icon": "icons/botw/veggie-cream-soup.png"
+      },
+      "creamy-heart-soup": {
+        "name": "Creamy Heart Soup",
+        "itemId": "Item_Cook_F_04",
+        "icon": "icons/botw/creamy-heart-soup.png"
+      },
+      "seafood-rice-balls": {
+        "name": "Seafood Rice Balls",
+        "itemId": "Item_Cook_G_02",
+        "icon": "icons/botw/seafood-rice-balls.png"
+      },
+      "veggie-rice-balls": {
+        "name": "Veggie Rice Balls",
+        "itemId": "Item_Cook_G_03",
+        "icon": "icons/botw/veggie-rice-balls.png"
+      },
+      "mushroom-rice-balls": {
+        "name": "Mushroom Rice Balls",
+        "itemId": "Item_Cook_G_04",
+        "icon": "icons/botw/mushroom-rice-balls.png"
+      },
+      "meat-and-rice-bowl": {
+        "name": "Meat and Rice Bowl",
+        "itemId": "Item_Cook_G_05",
+        "icon": "icons/botw/meat-and-rice-bowl.png"
+      },
+      "prime-meat-and-rice-bowl": {
+        "name": "Prime Meat and Rice Bowl",
+        "itemId": "Item_Cook_G_06",
+        "icon": "icons/botw/prime-meat-and-rice-bowl.png"
+      },
+      "gourmet-meat-and-rice-bowl": {
+        "name": "Gourmet Meat and Rice Bowl",
+        "itemId": "Item_Cook_G_09",
+        "icon": "icons/botw/gourmet-meat-and-rice-bowl.png"
+      },
+      "seafood-fried-rice": {
+        "name": "Seafood Fried Rice",
+        "itemId": "Item_Cook_G_10",
+        "icon": "icons/botw/seafood-fried-rice.png"
+      },
+      "curry-pilaf": {
+        "name": "Curry Pilaf",
+        "itemId": "Item_Cook_G_11",
+        "icon": "icons/botw/curry-pilaf.png"
+      },
+      "mushroom-risotto": {
+        "name": "Mushroom Risotto",
+        "itemId": "Item_Cook_G_12",
+        "icon": "icons/botw/mushroom-risotto.png"
+      },
+      "vegetable-risotto": {
+        "name": "Vegetable Risotto",
+        "itemId": "Item_Cook_G_13",
+        "icon": "icons/botw/vegetable-risotto.png"
+      },
+      "salmon-risotto": {
+        "name": "Salmon Risotto",
+        "itemId": "Item_Cook_G_14",
+        "icon": "icons/botw/salmon-risotto.png"
+      },
+      "meaty-rice-balls": {
+        "name": "Meaty Rice Balls",
+        "itemId": "Item_Cook_G_15",
+        "icon": "icons/botw/meaty-rice-balls.png"
+      },
+      "crab-omelet-with-rice": {
+        "name": "Crab Omelet with Rice",
+        "itemId": "Item_Cook_G_16",
+        "icon": "icons/botw/crab-omelet-with-rice.png"
+      },
+      "crab-risotto": {
+        "name": "Crab Risotto",
+        "itemId": "Item_Cook_G_17",
+        "icon": "icons/botw/crab-risotto.png"
+      },
+      "seafood-meuniere": {
+        "name": "Seafood Meunière",
+        "itemId": "Item_Cook_H_01",
+        "icon": "icons/botw/seafood-meuniere.png"
+      },
+      "porgy-meuniere": {
+        "name": "Porgy Meunière",
+        "itemId": "Item_Cook_H_02",
+        "icon": "icons/botw/porgy-meuniere.png"
+      },
+      "salmon-meuniere": {
+        "name": "Salmon Meunière",
+        "itemId": "Item_Cook_H_03",
+        "icon": "icons/botw/salmon-meuniere.png"
+      },
+      "fruit-pie": {
+        "name": "Fruit Pie",
+        "itemId": "Item_Cook_I_01",
+        "icon": "icons/botw/fruit-pie.png"
+      },
+      "apple-pie": {
+        "name": "Apple Pie",
+        "itemId": "Item_Cook_I_02",
+        "icon": "icons/botw/apple-pie.png"
+      },
+      "egg-tart": {
+        "name": "Egg Tart",
+        "itemId": "Item_Cook_I_03",
+        "icon": "icons/botw/egg-tart.png"
+      },
+      "meat-pie": {
+        "name": "Meat Pie",
+        "itemId": "Item_Cook_I_04",
+        "icon": "icons/botw/meat-pie.png"
+      },
+      "carrot-cake": {
+        "name": "Carrot Cake",
+        "itemId": "Item_Cook_I_05",
+        "icon": "icons/botw/carrot-cake.png"
+      },
+      "pumpkin-pie": {
+        "name": "Pumpkin Pie",
+        "itemId": "Item_Cook_I_06",
+        "icon": "icons/botw/pumpkin-pie.png"
+      },
+      "hot-buttered-apple": {
+        "name": "Hot Buttered Apple",
+        "itemId": "Item_Cook_I_07",
+        "icon": "icons/botw/hot-buttered-apple.png"
+      },
+      "honeyed-apple": {
+        "name": "Honeyed Apple",
+        "itemId": "Item_Cook_I_08",
+        "icon": "icons/botw/honeyed-apple.png"
+      },
+      "honeyed-fruits": {
+        "name": "Honeyed Fruits",
+        "itemId": "Item_Cook_I_09",
+        "icon": "icons/botw/honeyed-fruits.png"
+      },
+      "plain-crepe": {
+        "name": "Plain Crepe",
+        "itemId": "Item_Cook_I_10",
+        "icon": "icons/botw/plain-crepe.png"
+      },
+      "wildberry-crepe": {
+        "name": "Wildberry Crepe",
+        "itemId": "Item_Cook_I_11",
+        "icon": "icons/botw/wildberry-crepe.png"
+      },
+      "nutcake": {
+        "name": "Nutcake",
+        "itemId": "Item_Cook_I_12",
+        "icon": "icons/botw/nutcake.png"
+      },
+      "fried-bananas": {
+        "name": "Fried Bananas",
+        "itemId": "Item_Cook_I_13",
+        "icon": "icons/botw/fried-bananas.png"
+      },
+      "egg-pudding": {
+        "name": "Egg Pudding",
+        "itemId": "Item_Cook_I_14",
+        "icon": "icons/botw/egg-pudding.png"
+      },
+      "fish-pie": {
+        "name": "Fish Pie",
+        "itemId": "Item_Cook_I_15",
+        "icon": "icons/botw/fish-pie.png"
+      },
+      "honey-candy": {
+        "name": "Honey Candy",
+        "itemId": "Item_Cook_I_16",
+        "icon": "icons/botw/honey-candy.png"
+      },
+      "honey-crepe": {
+        "name": "Honey Crepe",
+        "itemId": "Item_Cook_I_17",
+        "icon": "icons/botw/honey-crepe.png"
+      },
+      "curry-rice": {
+        "name": "Curry Rice",
+        "itemId": "Item_Cook_J_01",
+        "icon": "icons/botw/curry-rice.png"
+      },
+      "vegetable-curry": {
+        "name": "Vegetable Curry",
+        "itemId": "Item_Cook_J_02",
+        "icon": "icons/botw/vegetable-curry.png"
+      },
+      "seafood-curry": {
+        "name": "Seafood Curry",
+        "itemId": "Item_Cook_J_03",
+        "icon": "icons/botw/seafood-curry.png"
+      },
+      "poultry-curry": {
+        "name": "Poultry Curry",
+        "itemId": "Item_Cook_J_04",
+        "icon": "icons/botw/poultry-curry.png"
+      },
+      "prime-poultry-curry": {
+        "name": "Prime Poultry Curry",
+        "itemId": "Item_Cook_J_05",
+        "icon": "icons/botw/prime-poultry-curry.png"
+      },
+      "meat-curry": {
+        "name": "Meat Curry",
+        "itemId": "Item_Cook_J_06",
+        "icon": "icons/botw/meat-curry.png"
+      },
+      "prime-meat-curry": {
+        "name": "Prime Meat Curry",
+        "itemId": "Item_Cook_J_07",
+        "icon": "icons/botw/prime-meat-curry.png"
+      },
+      "gourmet-poultry-curry": {
+        "name": "Gourmet Poultry Curry",
+        "itemId": "Item_Cook_J_08",
+        "icon": "icons/botw/gourmet-poultry-curry.png"
+      },
+      "gourmet-meat-curry": {
+        "name": "Gourmet Meat Curry",
+        "itemId": "Item_Cook_J_09",
+        "icon": "icons/botw/gourmet-meat-curry.png"
+      },
+      "meat-stew": {
+        "name": "Meat Stew",
+        "itemId": "Item_Cook_K_01",
+        "icon": "icons/botw/meat-stew.png"
+      },
+      "prime-meat-stew": {
+        "name": "Prime Meat Stew",
+        "itemId": "Item_Cook_K_02",
+        "icon": "icons/botw/prime-meat-stew.png"
+      },
+      "pumpkin-stew": {
+        "name": "Pumpkin Stew",
+        "itemId": "Item_Cook_K_03",
+        "icon": "icons/botw/pumpkin-stew.png"
+      },
+      "clam-chowder": {
+        "name": "Clam Chowder",
+        "itemId": "Item_Cook_K_04",
+        "icon": "icons/botw/clam-chowder.png"
+      },
+      "gourmet-meat-stew": {
+        "name": "Gourmet Meat Stew",
+        "itemId": "Item_Cook_K_05",
+        "icon": "icons/botw/gourmet-meat-stew.png"
+      },
+      "cream-of-mushroom-soup": {
+        "name": "Cream of Mushroom Soup",
+        "itemId": "Item_Cook_K_06",
+        "icon": "icons/botw/cream-of-mushroom-soup.png"
+      },
+      "cream-of-vegetable-soup": {
+        "name": "Cream of Vegetable Soup",
+        "itemId": "Item_Cook_K_07",
+        "icon": "icons/botw/cream-of-vegetable-soup.png"
+      },
+      "carrot-stew": {
+        "name": "Carrot Stew",
+        "itemId": "Item_Cook_K_08",
+        "icon": "icons/botw/carrot-stew.png"
+      },
+      "milk": {
+        "name": "Milk",
+        "itemId": "Item_Cook_K_09",
+        "icon": "icons/botw/milk.png"
+      },
+      "monster-stew": {
+        "name": "Monster Stew",
+        "itemId": "Item_Cook_L_01",
+        "icon": "icons/botw/monster-stew.png"
+      },
+      "monster-soup": {
+        "name": "Monster Soup",
+        "itemId": "Item_Cook_L_02",
+        "icon": "icons/botw/monster-soup.png"
+      },
+      "monster-cake": {
+        "name": "Monster Cake",
+        "itemId": "Item_Cook_L_03",
+        "icon": "icons/botw/monster-cake.png"
+      },
+      "monster-rice-balls": {
+        "name": "Monster Rice Balls",
+        "itemId": "Item_Cook_L_04",
+        "icon": "icons/botw/monster-rice-balls.png"
+      },
+      "monster-curry": {
+        "name": "Monster Curry",
+        "itemId": "Item_Cook_L_05",
+        "icon": "icons/botw/monster-curry.png"
+      },
+      "wheat-bread": {
+        "name": "Wheat Bread",
+        "itemId": "Item_Cook_M_01",
+        "icon": "icons/botw/wheat-bread.png"
+      },
+      "seafood-paella": {
+        "name": "Seafood Paella",
+        "itemId": "Item_Cook_N_01",
+        "icon": "icons/botw/seafood-paella.png"
+      },
+      "fruitcake": {
+        "name": "Fruitcake",
+        "itemId": "Item_Cook_N_02",
+        "icon": "icons/botw/fruitcake.png"
+      },
+      "vegetable-omelet": {
+        "name": "Vegetable Omelet",
+        "itemId": "Item_Cook_N_03",
+        "icon": "icons/botw/vegetable-omelet.png"
+      },
+      "mushroom-omelet": {
+        "name": "Mushroom Omelet",
+        "itemId": "Item_Cook_N_04",
+        "icon": "icons/botw/mushroom-omelet.png"
+      },
+      "dubious-food": {
+        "name": "Dubious Food",
+        "itemId": "Item_Cook_O_01",
+        "icon": "icons/botw/dubious-food.png"
+      },
+      "rock-hard-food": {
+        "name": "Rock-Hard Food",
+        "itemId": "Item_Cook_O_02",
+        "icon": "icons/botw/rock-hard-food.png"
+      },
+      "fragrant-mushroom-saute": {
+        "name": "Fragrant Mushroom Sauté",
+        "itemId": "Item_Cook_P_01",
+        "icon": "icons/botw/fragrant-mushroom-saute.png"
+      },
+      "herb-saute": {
+        "name": "Herb Sauté",
+        "itemId": "Item_Cook_P_02",
+        "icon": "icons/botw/herb-saute.png"
+      },
+      "spiced-meat-skewer": {
+        "name": "Spiced Meat Skewer",
+        "itemId": "Item_Cook_P_03",
+        "icon": "icons/botw/spiced-meat-skewer.png"
+      },
+      "prime-spiced-meat-skewer": {
+        "name": "Prime Spiced Meat Skewer",
+        "itemId": "Item_Cook_P_04",
+        "icon": "icons/botw/prime-spiced-meat-skewer.png"
+      },
+      "gourmet-spiced-meat-skewer": {
+        "name": "Gourmet Spiced Meat Skewer",
+        "itemId": "Item_Cook_P_05",
+        "icon": "icons/botw/gourmet-spiced-meat-skewer.png"
+      }
+    },
+    "totk": {
+      "apple": {
+        "name": "Apple",
+        "itemId": "Item_Fruit_A",
+        "icon": "icons/totk/apple.png"
+      },
+      "wildberry": {
+        "name": "Wildberry",
+        "itemId": "Item_Fruit_B",
+        "icon": "icons/totk/wildberry.png"
+      },
+      "voltfruit": {
+        "name": "Voltfruit",
+        "itemId": "Item_Fruit_C",
+        "icon": "icons/totk/voltfruit.png"
+      },
+      "fleet-lotus-seeds": {
+        "name": "Fleet-Lotus Seeds",
+        "itemId": "Item_Fruit_E",
+        "icon": "icons/totk/fleet-lotus-seeds.png"
+      },
+      "hydromelon": {
+        "name": "Hydromelon",
+        "itemId": "Item_Fruit_F",
+        "icon": "icons/totk/hydromelon.png"
+      },
+      "palm-fruit": {
+        "name": "Palm Fruit",
+        "itemId": "Item_Fruit_G",
+        "icon": "icons/totk/palm-fruit.png"
+      },
+      "mighty-bananas": {
+        "name": "Mighty Bananas",
+        "itemId": "Item_Fruit_H",
+        "icon": "icons/totk/mighty-bananas.png"
+      },
+      "spicy-pepper": {
+        "name": "Spicy Pepper",
+        "itemId": "Item_Fruit_I",
+        "icon": "icons/totk/spicy-pepper.png"
+      },
+      "fortified-pumpkin": {
+        "name": "Fortified Pumpkin",
+        "itemId": "Item_Fruit_J",
+        "icon": "icons/totk/fortified-pumpkin.png"
+      },
+      "acorn": {
+        "name": "Acorn",
+        "itemId": "Item_Fruit_K",
+        "icon": "icons/totk/acorn.png"
+      },
+      "chickaloo-tree-nut": {
+        "name": "Chickaloo Tree Nut",
+        "itemId": "Item_Fruit_L",
+        "icon": "icons/totk/chickaloo-tree-nut.png"
+      },
+      "hylian-tomato": {
+        "name": "Hylian Tomato",
+        "itemId": "Item_Fruit_M",
+        "icon": "icons/totk/hylian-tomato.png"
+      },
+      "sun-pumpkin": {
+        "name": "Sun Pumpkin",
+        "itemId": "Item_Fruit_N",
+        "icon": "icons/totk/sun-pumpkin.png"
+      },
+      "golden-apple": {
+        "name": "Golden Apple",
+        "itemId": "Item_Fruit_P",
+        "icon": "icons/totk/golden-apple.png"
+      },
+      "stamella-shroom": {
+        "name": "Stamella Shroom",
+        "itemId": "Item_Mushroom_A",
+        "icon": "icons/totk/stamella-shroom.png"
+      },
+      "chillshroom": {
+        "name": "Chillshroom",
+        "itemId": "Item_Mushroom_B",
+        "icon": "icons/totk/chillshroom.png"
+      },
+      "sunshroom": {
+        "name": "Sunshroom",
+        "itemId": "Item_Mushroom_C",
+        "icon": "icons/totk/sunshroom.png"
+      },
+      "hylian-shroom": {
+        "name": "Hylian Shroom",
+        "itemId": "Item_Mushroom_E",
+        "icon": "icons/totk/hylian-shroom.png"
+      },
+      "hearty-truffle": {
+        "name": "Hearty Truffle",
+        "itemId": "Item_Mushroom_F",
+        "icon": "icons/totk/hearty-truffle.png"
+      },
+      "zapshroom": {
+        "name": "Zapshroom",
+        "itemId": "Item_Mushroom_H",
+        "icon": "icons/totk/zapshroom.png"
+      },
+      "silent-shroom": {
+        "name": "Silent Shroom",
+        "itemId": "Item_Mushroom_J",
+        "icon": "icons/totk/silent-shroom.png"
+      },
+      "razorshroom": {
+        "name": "Razorshroom",
+        "itemId": "Item_Mushroom_L",
+        "icon": "icons/totk/razorshroom.png"
+      },
+      "ironshroom": {
+        "name": "Ironshroom",
+        "itemId": "Item_Mushroom_M",
+        "icon": "icons/totk/ironshroom.png"
+      },
+      "big-hearty-truffle": {
+        "name": "Big Hearty Truffle",
+        "itemId": "Item_Mushroom_N",
+        "icon": "icons/totk/big-hearty-truffle.png"
+      },
+      "endura-shroom": {
+        "name": "Endura Shroom",
+        "itemId": "Item_Mushroom_O",
+        "icon": "icons/totk/endura-shroom.png"
+      },
+      "skyshroom": {
+        "name": "Skyshroom",
+        "itemId": "Item_Mushroom_P",
+        "icon": "icons/totk/skyshroom.png"
+      },
+      "rushroom": {
+        "name": "Rushroom",
+        "itemId": "Item_MushroomGet_D",
+        "icon": "icons/totk/rushroom.png"
+      },
+      "brightcap": {
+        "name": "Brightcap",
+        "itemId": "Item_MushroomGet_K",
+        "icon": "icons/totk/brightcap.png"
+      },
+      "hot-footed-frog": {
+        "name": "Hot-Footed Frog",
+        "itemId": "Animal_Insect_A",
+        "icon": "icons/totk/hot-footed-frog.png"
+      },
+      "energetic-rhino-beetle": {
+        "name": "Energetic Rhino Beetle",
+        "itemId": "Animal_Insect_AA",
+        "icon": "icons/totk/energetic-rhino-beetle.png"
+      },
+      "smotherwing-butterfly": {
+        "name": "Smotherwing Butterfly",
+        "itemId": "Animal_Insect_AB",
+        "icon": "icons/totk/smotherwing-butterfly.png"
+      },
+      "sticky-frog": {
+        "name": "Sticky Frog",
+        "itemId": "Animal_Insect_AG",
+        "icon": "icons/totk/sticky-frog.png"
+      },
+      "sticky-lizard": {
+        "name": "Sticky Lizard",
+        "itemId": "Animal_Insect_AH",
+        "icon": "icons/totk/sticky-lizard.png"
+      },
+      "deep-firefly": {
+        "name": "Deep Firefly",
+        "itemId": "Animal_Insect_AI",
+        "icon": "icons/totk/deep-firefly.png"
+      },
+      "tireless-frog": {
+        "name": "Tireless Frog",
+        "itemId": "Animal_Insect_B",
+        "icon": "icons/totk/tireless-frog.png"
+      },
+      "cold-darner": {
+        "name": "Cold Darner",
+        "itemId": "Animal_Insect_C",
+        "icon": "icons/totk/cold-darner.png"
+      },
+      "sunset-firefly": {
+        "name": "Sunset Firefly",
+        "itemId": "Animal_Insect_E",
+        "icon": "icons/totk/sunset-firefly.png"
+      },
+      "fairy": {
+        "name": "Fairy",
+        "itemId": "Animal_Insect_F",
+        "icon": "icons/totk/fairy.png"
+      },
+      "bladed-rhino-beetle": {
+        "name": "Bladed Rhino Beetle",
+        "itemId": "Animal_Insect_G",
+        "icon": "icons/totk/bladed-rhino-beetle.png"
+      },
+      "restless-cricket": {
+        "name": "Restless Cricket",
+        "itemId": "Animal_Insect_H",
+        "icon": "icons/totk/restless-cricket.png"
+      },
+      "electric-darner": {
+        "name": "Electric Darner",
+        "itemId": "Animal_Insect_I",
+        "icon": "icons/totk/electric-darner.png"
+      },
+      "hearty-lizard": {
+        "name": "Hearty Lizard",
+        "itemId": "Animal_Insect_M",
+        "icon": "icons/totk/hearty-lizard.png"
+      },
+      "winterwing-butterfly": {
+        "name": "Winterwing Butterfly",
+        "itemId": "Animal_Insect_N",
+        "icon": "icons/totk/winterwing-butterfly.png"
+      },
+      "rugged-rhino-beetle": {
+        "name": "Rugged Rhino Beetle",
+        "itemId": "Animal_Insect_P",
+        "icon": "icons/totk/rugged-rhino-beetle.png"
+      },
+      "summerwing-butterfly": {
+        "name": "Summerwing Butterfly",
+        "itemId": "Animal_Insect_Q",
+        "icon": "icons/totk/summerwing-butterfly.png"
+      },
+      "thunderwing-butterfly": {
+        "name": "Thunderwing Butterfly",
+        "itemId": "Animal_Insect_R",
+        "icon": "icons/totk/thunderwing-butterfly.png"
+      },
+      "hightail-lizard": {
+        "name": "Hightail Lizard",
+        "itemId": "Animal_Insect_S",
+        "icon": "icons/totk/hightail-lizard.png"
+      },
+      "warm-darner": {
+        "name": "Warm Darner",
+        "itemId": "Animal_Insect_T",
+        "icon": "icons/totk/warm-darner.png"
+      },
+      "fireproof-lizard": {
+        "name": "Fireproof Lizard",
+        "itemId": "Animal_Insect_X",
+        "icon": "icons/totk/fireproof-lizard.png"
+      },
+      "razorclaw-crab": {
+        "name": "Razorclaw Crab",
+        "itemId": "Item_InsectGet_K",
+        "icon": "icons/totk/razorclaw-crab.png"
+      },
+      "ironshell-crab": {
+        "name": "Ironshell Crab",
+        "itemId": "Item_InsectGet_O",
+        "icon": "icons/totk/ironshell-crab.png"
+      },
+      "bright-eyed-crab": {
+        "name": "Bright-Eyed Crab",
+        "itemId": "Item_InsectGet_Z",
+        "icon": "icons/totk/bright-eyed-crab.png"
+      },
+      "bomb-flower": {
+        "name": "Bomb Flower",
+        "itemId": "BombFruit",
+        "icon": "icons/totk/bomb-flower.png"
+      },
+      "muddle-bud": {
+        "name": "Muddle Bud",
+        "itemId": "ConfusionFruit",
+        "icon": "icons/totk/muddle-bud.png"
+      },
+      "shock-fruit": {
+        "name": "Shock Fruit",
+        "itemId": "ElectricalFruit",
+        "icon": "icons/totk/shock-fruit.png"
+      },
+      "fire-fruit": {
+        "name": "Fire Fruit",
+        "itemId": "FireFruit",
+        "icon": "icons/totk/fire-fruit.png"
+      },
+      "ice-fruit": {
+        "name": "Ice Fruit",
+        "itemId": "IceFruit",
+        "icon": "icons/totk/ice-fruit.png"
+      },
+      "dazzlefruit": {
+        "name": "Dazzlefruit",
+        "itemId": "LightFruit",
+        "icon": "icons/totk/dazzlefruit.png"
+      },
+      "puffshroom": {
+        "name": "Puffshroom",
+        "itemId": "SmokeFruit",
+        "icon": "icons/totk/puffshroom.png"
+      },
+      "splash-fruit": {
+        "name": "Splash Fruit",
+        "itemId": "WaterFruit",
+        "icon": "icons/totk/splash-fruit.png"
+      },
+      "bokoblin-fang": {
+        "name": "Bokoblin Fang",
+        "itemId": "Item_Enemy_01",
+        "icon": "icons/totk/bokoblin-fang.png"
+      },
+      "bokoblin-guts": {
+        "name": "Bokoblin Guts",
+        "itemId": "Item_Enemy_02",
+        "icon": "icons/totk/bokoblin-guts.png"
+      },
+      "lizalfos-talon": {
+        "name": "Lizalfos Talon",
+        "itemId": "Item_Enemy_04",
+        "icon": "icons/totk/lizalfos-talon.png"
+      },
+      "lizalfos-tail": {
+        "name": "Lizalfos Tail",
+        "itemId": "Item_Enemy_05",
+        "icon": "icons/totk/lizalfos-tail.png"
+      },
+      "moblin-fang": {
+        "name": "Moblin Fang",
+        "itemId": "Item_Enemy_07",
+        "icon": "icons/totk/moblin-fang.png"
+      },
+      "moblin-guts": {
+        "name": "Moblin Guts",
+        "itemId": "Item_Enemy_08",
+        "icon": "icons/totk/moblin-guts.png"
+      },
+      "lynel-hoof": {
+        "name": "Lynel Hoof",
+        "itemId": "Item_Enemy_13",
+        "icon": "icons/totk/lynel-hoof.png"
+      },
+      "lynel-guts": {
+        "name": "Lynel Guts",
+        "itemId": "Item_Enemy_14",
+        "icon": "icons/totk/lynel-guts.png"
+      },
+      "red-chuchu-jelly": {
+        "name": "Red Chuchu Jelly",
+        "itemId": "Item_Enemy_15",
+        "icon": "icons/totk/red-chuchu-jelly.png"
+      },
+      "yellow-chuchu-jelly": {
+        "name": "Yellow Chuchu Jelly",
+        "itemId": "Item_Enemy_16",
+        "icon": "icons/totk/yellow-chuchu-jelly.png"
+      },
+      "white-chuchu-jelly": {
+        "name": "White Chuchu Jelly",
+        "itemId": "Item_Enemy_17",
+        "icon": "icons/totk/white-chuchu-jelly.png"
+      },
+      "keese-wing": {
+        "name": "Keese Wing",
+        "itemId": "Item_Enemy_18",
+        "icon": "icons/totk/keese-wing.png"
+      },
+      "keese-eyeball": {
+        "name": "Keese Eyeball",
+        "itemId": "Item_Enemy_19",
+        "icon": "icons/totk/keese-eyeball.png"
+      },
+      "octorok-tentacle": {
+        "name": "Octorok Tentacle",
+        "itemId": "Item_Enemy_20",
+        "icon": "icons/totk/octorok-tentacle.png"
+      },
+      "octorok-eyeball": {
+        "name": "Octorok Eyeball",
+        "itemId": "Item_Enemy_21",
+        "icon": "icons/totk/octorok-eyeball.png"
+      },
+      "molduga-fin": {
+        "name": "Molduga Fin",
+        "itemId": "Item_Enemy_24",
+        "icon": "icons/totk/molduga-fin.png"
+      },
+      "molduga-guts": {
+        "name": "Molduga Guts",
+        "itemId": "Item_Enemy_25",
+        "icon": "icons/totk/molduga-guts.png"
+      },
+      "hinox-toenail": {
+        "name": "Hinox Toenail",
+        "itemId": "Item_Enemy_32",
+        "icon": "icons/totk/hinox-toenail.png"
+      },
+      "hinox-tooth": {
+        "name": "Hinox Tooth",
+        "itemId": "Item_Enemy_33",
+        "icon": "icons/totk/hinox-tooth.png"
+      },
+      "hinox-guts": {
+        "name": "Hinox Guts",
+        "itemId": "Item_Enemy_34",
+        "icon": "icons/totk/hinox-guts.png"
+      },
+      "dinraals-scale": {
+        "name": "Dinraal's Scale",
+        "itemId": "Item_Enemy_38",
+        "icon": "icons/totk/dinraals-scale.png"
+      },
+      "dinraals-claw": {
+        "name": "Dinraal's Claw",
+        "itemId": "Item_Enemy_39",
+        "icon": "icons/totk/dinraals-claw.png"
+      },
+      "chuchu-jelly": {
+        "name": "Chuchu Jelly",
+        "itemId": "Item_Enemy_40",
+        "icon": "icons/totk/chuchu-jelly.png"
+      },
+      "fire-breath-lizalfos-tail": {
+        "name": "Fire-Breath Lizalfos Tail",
+        "itemId": "Item_Enemy_41",
+        "icon": "icons/totk/fire-breath-lizalfos-tail.png"
+      },
+      "ice-breath-lizalfos-tail": {
+        "name": "Ice-Breath Lizalfos Tail",
+        "itemId": "Item_Enemy_42",
+        "icon": "icons/totk/ice-breath-lizalfos-tail.png"
+      },
+      "electric-lizalfos-tail": {
+        "name": "Electric Lizalfos Tail",
+        "itemId": "Item_Enemy_43",
+        "icon": "icons/totk/electric-lizalfos-tail.png"
+      },
+      "fire-keese-wing": {
+        "name": "Fire Keese Wing",
+        "itemId": "Item_Enemy_44",
+        "icon": "icons/totk/fire-keese-wing.png"
+      },
+      "electric-keese-wing": {
+        "name": "Electric Keese Wing",
+        "itemId": "Item_Enemy_45",
+        "icon": "icons/totk/electric-keese-wing.png"
+      },
+      "ice-keese-wing": {
+        "name": "Ice Keese Wing",
+        "itemId": "Item_Enemy_46",
+        "icon": "icons/totk/ice-keese-wing.png"
+      },
+      "shard-of-dinraals-fang": {
+        "name": "Shard of Dinraal's Fang",
+        "itemId": "Item_Enemy_47",
+        "icon": "icons/totk/shard-of-dinraals-fang.png"
+      },
+      "naydras-scale": {
+        "name": "Naydra's Scale",
+        "itemId": "Item_Enemy_49",
+        "icon": "icons/totk/naydras-scale.png"
+      },
+      "naydras-claw": {
+        "name": "Naydra's Claw",
+        "itemId": "Item_Enemy_50",
+        "icon": "icons/totk/naydras-claw.png"
+      },
+      "shard-of-naydras-fang": {
+        "name": "Shard of Naydra's Fang",
+        "itemId": "Item_Enemy_51",
+        "icon": "icons/totk/shard-of-naydras-fang.png"
+      },
+      "faroshs-scale": {
+        "name": "Farosh's Scale",
+        "itemId": "Item_Enemy_53",
+        "icon": "icons/totk/faroshs-scale.png"
+      },
+      "faroshs-claw": {
+        "name": "Farosh's Claw",
+        "itemId": "Item_Enemy_54",
+        "icon": "icons/totk/faroshs-claw.png"
+      },
+      "shard-of-faroshs-fang": {
+        "name": "Shard of Farosh's Fang",
+        "itemId": "Item_Enemy_55",
+        "icon": "icons/totk/shard-of-faroshs-fang.png"
+      },
+      "octo-balloon": {
+        "name": "Octo Balloon",
+        "itemId": "Item_Enemy_57",
+        "icon": "icons/totk/octo-balloon.png"
+      },
+      "fire-breath-lizalfos-horn": {
+        "name": "Fire-Breath Lizalfos Horn",
+        "itemId": "Item_Enemy_58",
+        "icon": "icons/totk/fire-breath-lizalfos-horn.png"
+      },
+      "ice-breath-lizalfos-horn": {
+        "name": "Ice-Breath Lizalfos Horn",
+        "itemId": "Item_Enemy_59",
+        "icon": "icons/totk/ice-breath-lizalfos-horn.png"
+      },
+      "electric-lizalfos-horn": {
+        "name": "Electric Lizalfos Horn",
+        "itemId": "Item_Enemy_60",
+        "icon": "icons/totk/electric-lizalfos-horn.png"
+      },
+      "boss-bokoblin-horn": {
+        "name": "Boss Bokoblin Horn",
+        "itemId": "Item_Enemy_64",
+        "icon": "icons/totk/boss-bokoblin-horn.png"
+      },
+      "aerocuda-eyeball": {
+        "name": "Aerocuda Eyeball",
+        "itemId": "Item_Enemy_66",
+        "icon": "icons/totk/aerocuda-eyeball.png"
+      },
+      "captain-construct-i-horn": {
+        "name": "Captain Construct I Horn",
+        "itemId": "Item_Enemy_67",
+        "icon": "icons/totk/captain-construct-i-horn.png"
+      },
+      "gibdo-bone": {
+        "name": "Gibdo Bone",
+        "itemId": "Item_Enemy_69",
+        "icon": "icons/totk/gibdo-bone.png"
+      },
+      "bokoblin-horn": {
+        "name": "Bokoblin Horn",
+        "itemId": "Item_Enemy_77",
+        "icon": "icons/totk/bokoblin-horn.png"
+      },
+      "blue-bokoblin-horn": {
+        "name": "Blue Bokoblin Horn",
+        "itemId": "Item_Enemy_78",
+        "icon": "icons/totk/blue-bokoblin-horn.png"
+      },
+      "black-bokoblin-horn": {
+        "name": "Black Bokoblin Horn",
+        "itemId": "Item_Enemy_79",
+        "icon": "icons/totk/black-bokoblin-horn.png"
+      },
+      "silver-bokoblin-horn": {
+        "name": "Silver Bokoblin Horn",
+        "itemId": "Item_Enemy_80",
+        "icon": "icons/totk/silver-bokoblin-horn.png"
+      },
+      "moblin-horn": {
+        "name": "Moblin Horn",
+        "itemId": "Item_Enemy_89",
+        "icon": "icons/totk/moblin-horn.png"
+      },
+      "blue-moblin-horn": {
+        "name": "Blue Moblin Horn",
+        "itemId": "Item_Enemy_90",
+        "icon": "icons/totk/blue-moblin-horn.png"
+      },
+      "black-moblin-horn": {
+        "name": "Black Moblin Horn",
+        "itemId": "Item_Enemy_91",
+        "icon": "icons/totk/black-moblin-horn.png"
+      },
+      "silver-moblin-horn": {
+        "name": "Silver Moblin Horn",
+        "itemId": "Item_Enemy_92",
+        "icon": "icons/totk/silver-moblin-horn.png"
+      },
+      "horriblin-horn": {
+        "name": "Horriblin Horn",
+        "itemId": "Item_Enemy_100",
+        "icon": "icons/totk/horriblin-horn.png"
+      },
+      "blue-horriblin-horn": {
+        "name": "Blue Horriblin Horn",
+        "itemId": "Item_Enemy_101",
+        "icon": "icons/totk/blue-horriblin-horn.png"
+      },
+      "black-horriblin-horn": {
+        "name": "Black Horriblin Horn",
+        "itemId": "Item_Enemy_102",
+        "icon": "icons/totk/black-horriblin-horn.png"
+      },
+      "silver-horriblin-horn": {
+        "name": "Silver Horriblin Horn",
+        "itemId": "Item_Enemy_103",
+        "icon": "icons/totk/silver-horriblin-horn.png"
+      },
+      "horriblin-claw": {
+        "name": "Horriblin Claw",
+        "itemId": "Item_Enemy_104",
+        "icon": "icons/totk/horriblin-claw.png"
+      },
+      "horriblin-guts": {
+        "name": "Horriblin Guts",
+        "itemId": "Item_Enemy_105",
+        "icon": "icons/totk/horriblin-guts.png"
+      },
+      "lizalfos-horn": {
+        "name": "Lizalfos Horn",
+        "itemId": "Item_Enemy_106",
+        "icon": "icons/totk/lizalfos-horn.png"
+      },
+      "blue-lizalfos-horn": {
+        "name": "Blue Lizalfos Horn",
+        "itemId": "Item_Enemy_107",
+        "icon": "icons/totk/blue-lizalfos-horn.png"
+      },
+      "black-lizalfos-horn": {
+        "name": "Black Lizalfos Horn",
+        "itemId": "Item_Enemy_108",
+        "icon": "icons/totk/black-lizalfos-horn.png"
+      },
+      "silver-lizalfos-horn": {
+        "name": "Silver Lizalfos Horn",
+        "itemId": "Item_Enemy_109",
+        "icon": "icons/totk/silver-lizalfos-horn.png"
+      },
+      "blue-lizalfos-tail": {
+        "name": "Blue Lizalfos Tail",
+        "itemId": "Item_Enemy_114",
+        "icon": "icons/totk/blue-lizalfos-tail.png"
+      },
+      "black-lizalfos-tail": {
+        "name": "Black Lizalfos Tail",
+        "itemId": "Item_Enemy_115",
+        "icon": "icons/totk/black-lizalfos-tail.png"
+      },
+      "silver-lizalfos-tail": {
+        "name": "Silver Lizalfos Tail",
+        "itemId": "Item_Enemy_116",
+        "icon": "icons/totk/silver-lizalfos-tail.png"
+      },
+      "fire-keese-eyeball": {
+        "name": "Fire Keese Eyeball",
+        "itemId": "Item_Enemy_117",
+        "icon": "icons/totk/fire-keese-eyeball.png"
+      },
+      "electric-keese-eyeball": {
+        "name": "Electric Keese Eyeball",
+        "itemId": "Item_Enemy_118",
+        "icon": "icons/totk/electric-keese-eyeball.png"
+      },
+      "ice-keese-eyeball": {
+        "name": "Ice Keese Eyeball",
+        "itemId": "Item_Enemy_119",
+        "icon": "icons/totk/ice-keese-eyeball.png"
+      },
+      "gibdo-guts": {
+        "name": "Gibdo Guts",
+        "itemId": "Item_Enemy_121",
+        "icon": "icons/totk/gibdo-guts.png"
+      },
+      "gibdo-wing": {
+        "name": "Gibdo Wing",
+        "itemId": "Item_Enemy_123",
+        "icon": "icons/totk/gibdo-wing.png"
+      },
+      "aerocuda-wing": {
+        "name": "Aerocuda Wing",
+        "itemId": "Item_Enemy_124",
+        "icon": "icons/totk/aerocuda-wing.png"
+      },
+      "zonai-charge": {
+        "name": "Zonai Charge",
+        "itemId": "Item_Enemy_130",
+        "icon": "icons/totk/zonai-charge.png"
+      },
+      "large-zonai-charge": {
+        "name": "Large Zonai Charge",
+        "itemId": "Item_Enemy_131",
+        "icon": "icons/totk/large-zonai-charge.png"
+      },
+      "blue-boss-bokoblin-horn": {
+        "name": "Blue Boss Bokoblin Horn",
+        "itemId": "Item_Enemy_132",
+        "icon": "icons/totk/blue-boss-bokoblin-horn.png"
+      },
+      "black-boss-bokoblin-horn": {
+        "name": "Black Boss Bokoblin Horn",
+        "itemId": "Item_Enemy_133",
+        "icon": "icons/totk/black-boss-bokoblin-horn.png"
+      },
+      "silver-boss-bokoblin-horn": {
+        "name": "Silver Boss Bokoblin Horn",
+        "itemId": "Item_Enemy_134",
+        "icon": "icons/totk/silver-boss-bokoblin-horn.png"
+      },
+      "boss-bokoblin-fang": {
+        "name": "Boss Bokoblin Fang",
+        "itemId": "Item_Enemy_135",
+        "icon": "icons/totk/boss-bokoblin-fang.png"
+      },
+      "boss-bokoblin-guts": {
+        "name": "Boss Bokoblin Guts",
+        "itemId": "Item_Enemy_136",
+        "icon": "icons/totk/boss-bokoblin-guts.png"
+      },
+      "hinox-horn": {
+        "name": "Hinox Horn",
+        "itemId": "Item_Enemy_142",
+        "icon": "icons/totk/hinox-horn.png"
+      },
+      "blue-hinox-horn": {
+        "name": "Blue Hinox Horn",
+        "itemId": "Item_Enemy_143",
+        "icon": "icons/totk/blue-hinox-horn.png"
+      },
+      "black-hinox-horn": {
+        "name": "Black Hinox Horn",
+        "itemId": "Item_Enemy_144",
+        "icon": "icons/totk/black-hinox-horn.png"
+      },
+      "lynel-saber-horn": {
+        "name": "Lynel Saber Horn",
+        "itemId": "Item_Enemy_148",
+        "icon": "icons/totk/lynel-saber-horn.png"
+      },
+      "blue-maned-lynel-saber-horn": {
+        "name": "Blue-Maned Lynel Saber Horn",
+        "itemId": "Item_Enemy_149",
+        "icon": "icons/totk/blue-maned-lynel-saber-horn.png"
+      },
+      "white-maned-lynel-saber-horn": {
+        "name": "White-Maned Lynel Saber Horn",
+        "itemId": "Item_Enemy_150",
+        "icon": "icons/totk/white-maned-lynel-saber-horn.png"
+      },
+      "silver-lynel-saber-horn": {
+        "name": "Silver Lynel Saber Horn",
+        "itemId": "Item_Enemy_151",
+        "icon": "icons/totk/silver-lynel-saber-horn.png"
+      },
+      "gleeok-flame-horn": {
+        "name": "Gleeok Flame Horn",
+        "itemId": "Item_Enemy_153",
+        "icon": "icons/totk/gleeok-flame-horn.png"
+      },
+      "gleeok-frost-horn": {
+        "name": "Gleeok Frost Horn",
+        "itemId": "Item_Enemy_154",
+        "icon": "icons/totk/gleeok-frost-horn.png"
+      },
+      "gleeok-thunder-horn": {
+        "name": "Gleeok Thunder Horn",
+        "itemId": "Item_Enemy_155",
+        "icon": "icons/totk/gleeok-thunder-horn.png"
+      },
+      "gleeok-wing": {
+        "name": "Gleeok Wing",
+        "itemId": "Item_Enemy_156",
+        "icon": "icons/totk/gleeok-wing.png"
+      },
+      "gleeok-guts": {
+        "name": "Gleeok Guts",
+        "itemId": "Item_Enemy_157",
+        "icon": "icons/totk/gleeok-guts.png"
+      },
+      "light-dragons-scale": {
+        "name": "Light Dragon's Scale",
+        "itemId": "Item_Enemy_158",
+        "icon": "icons/totk/light-dragons-scale.png"
+      },
+      "light-dragons-talon": {
+        "name": "Light Dragon's Talon",
+        "itemId": "Item_Enemy_159",
+        "icon": "icons/totk/light-dragons-talon.png"
+      },
+      "shard-of-light-dragons-fang": {
+        "name": "Shard of Light Dragon's Fang",
+        "itemId": "Item_Enemy_160",
+        "icon": "icons/totk/shard-of-light-dragons-fang.png"
+      },
+      "soldier-construct-horn": {
+        "name": "Soldier Construct Horn",
+        "itemId": "Item_Enemy_166",
+        "icon": "icons/totk/soldier-construct-horn.png"
+      },
+      "soldier-construct-ii-horn": {
+        "name": "Soldier Construct II Horn",
+        "itemId": "Item_Enemy_167",
+        "icon": "icons/totk/soldier-construct-ii-horn.png"
+      },
+      "soldier-construct-iii-horn": {
+        "name": "Soldier Construct III Horn",
+        "itemId": "Item_Enemy_168",
+        "icon": "icons/totk/soldier-construct-iii-horn.png"
+      },
+      "soldier-construct-iv-horn": {
+        "name": "Soldier Construct IV Horn",
+        "itemId": "Item_Enemy_169",
+        "icon": "icons/totk/soldier-construct-iv-horn.png"
+      },
+      "like-like-stone": {
+        "name": "Like Like Stone",
+        "itemId": "Item_Enemy_181",
+        "icon": "icons/totk/like-like-stone.png"
+      },
+      "fire-like-stone": {
+        "name": "Fire Like Stone",
+        "itemId": "Item_Enemy_182",
+        "icon": "icons/totk/fire-like-stone.png"
+      },
+      "shock-like-stone": {
+        "name": "Shock Like Stone",
+        "itemId": "Item_Enemy_183",
+        "icon": "icons/totk/shock-like-stone.png"
+      },
+      "ice-like-stone": {
+        "name": "Ice Like Stone",
+        "itemId": "Item_Enemy_184",
+        "icon": "icons/totk/ice-like-stone.png"
+      },
+      "frox-fang": {
+        "name": "Frox Fang",
+        "itemId": "Item_Enemy_186",
+        "icon": "icons/totk/frox-fang.png"
+      },
+      "obsidian-frox-fang": {
+        "name": "Obsidian Frox Fang",
+        "itemId": "Item_Enemy_187",
+        "icon": "icons/totk/obsidian-frox-fang.png"
+      },
+      "blue-white-frox-fang": {
+        "name": "Blue-White Frox Fang",
+        "itemId": "Item_Enemy_188",
+        "icon": "icons/totk/blue-white-frox-fang.png"
+      },
+      "frox-fingernail": {
+        "name": "Frox Fingernail",
+        "itemId": "Item_Enemy_189",
+        "icon": "icons/totk/frox-fingernail.png"
+      },
+      "frox-guts": {
+        "name": "Frox Guts",
+        "itemId": "Item_Enemy_190",
+        "icon": "icons/totk/frox-guts.png"
+      },
+      "captain-construct-ii-horn": {
+        "name": "Captain Construct II Horn",
+        "itemId": "Item_Enemy_191",
+        "icon": "icons/totk/captain-construct-ii-horn.png"
+      },
+      "captain-construct-iii-horn": {
+        "name": "Captain Construct III Horn",
+        "itemId": "Item_Enemy_192",
+        "icon": "icons/totk/captain-construct-iii-horn.png"
+      },
+      "captain-construct-iv-horn": {
+        "name": "Captain Construct IV Horn",
+        "itemId": "Item_Enemy_193",
+        "icon": "icons/totk/captain-construct-iv-horn.png"
+      },
+      "stalnox-horn": {
+        "name": "Stalnox Horn",
+        "itemId": "Item_Enemy_208",
+        "icon": "icons/totk/stalnox-horn.png"
+      },
+      "molduga-jaw": {
+        "name": "Molduga Jaw",
+        "itemId": "Item_Enemy_210",
+        "icon": "icons/totk/molduga-jaw.png"
+      },
+      "dinraals-horn": {
+        "name": "Dinraal's Horn",
+        "itemId": "Item_Enemy_211",
+        "icon": "icons/totk/dinraals-horn.png"
+      },
+      "naydras-horn": {
+        "name": "Naydra's Horn",
+        "itemId": "Item_Enemy_212",
+        "icon": "icons/totk/naydras-horn.png"
+      },
+      "faroshs-horn": {
+        "name": "Farosh's Horn",
+        "itemId": "Item_Enemy_213",
+        "icon": "icons/totk/faroshs-horn.png"
+      },
+      "light-dragons-horn": {
+        "name": "Light Dragon's Horn",
+        "itemId": "Item_Enemy_214",
+        "icon": "icons/totk/light-dragons-horn.png"
+      },
+      "lynel-mace-horn": {
+        "name": "Lynel Mace Horn",
+        "itemId": "Item_Enemy_215",
+        "icon": "icons/totk/lynel-mace-horn.png"
+      },
+      "blue-maned-lynel-mace-horn": {
+        "name": "Blue-Maned Lynel Mace Horn",
+        "itemId": "Item_Enemy_216",
+        "icon": "icons/totk/blue-maned-lynel-mace-horn.png"
+      },
+      "white-maned-lynel-mace-horn": {
+        "name": "White-Maned Lynel Mace Horn",
+        "itemId": "Item_Enemy_217",
+        "icon": "icons/totk/white-maned-lynel-mace-horn.png"
+      },
+      "silver-lynel-mace-horn": {
+        "name": "Silver Lynel Mace Horn",
+        "itemId": "Item_Enemy_218",
+        "icon": "icons/totk/silver-lynel-mace-horn.png"
+      },
+      "shard-of-dinraals-spike": {
+        "name": "Shard of Dinraal's Spike",
+        "itemId": "Item_Enemy_228",
+        "icon": "icons/totk/shard-of-dinraals-spike.png"
+      },
+      "shard-of-naydras-spike": {
+        "name": "Shard of Naydra's Spike",
+        "itemId": "Item_Enemy_229",
+        "icon": "icons/totk/shard-of-naydras-spike.png"
+      },
+      "shard-of-faroshs-spike": {
+        "name": "Shard of Farosh's Spike",
+        "itemId": "Item_Enemy_230",
+        "icon": "icons/totk/shard-of-faroshs-spike.png"
+      },
+      "shard-of-light-dragons-spike": {
+        "name": "Shard of Light Dragon's Spike",
+        "itemId": "Item_Enemy_231",
+        "icon": "icons/totk/shard-of-light-dragons-spike.png"
+      },
+      "hyrule-bass": {
+        "name": "Hyrule Bass",
+        "itemId": "Item_FishGet_A",
+        "icon": "icons/totk/hyrule-bass.png"
+      },
+      "ancient-arowana": {
+        "name": "Ancient Arowana",
+        "itemId": "Item_FishGet_AA",
+        "icon": "icons/totk/ancient-arowana.png"
+      },
+      "glowing-cave-fish": {
+        "name": "Glowing Cave Fish",
+        "itemId": "Item_FishGet_AC",
+        "icon": "icons/totk/glowing-cave-fish.png"
+      },
+      "hearty-bass": {
+        "name": "Hearty Bass",
+        "itemId": "Item_FishGet_B",
+        "icon": "icons/totk/hearty-bass.png"
+      },
+      "chillfin-trout": {
+        "name": "Chillfin Trout",
+        "itemId": "Item_FishGet_C",
+        "icon": "icons/totk/chillfin-trout.png"
+      },
+      "voltfin-trout": {
+        "name": "Voltfin Trout",
+        "itemId": "Item_FishGet_D",
+        "icon": "icons/totk/voltfin-trout.png"
+      },
+      "mighty-carp": {
+        "name": "Mighty Carp",
+        "itemId": "Item_FishGet_E",
+        "icon": "icons/totk/mighty-carp.png"
+      },
+      "mighty-porgy": {
+        "name": "Mighty Porgy",
+        "itemId": "Item_FishGet_F",
+        "icon": "icons/totk/mighty-porgy.png"
+      },
+      "armored-porgy": {
+        "name": "Armored Porgy",
+        "itemId": "Item_FishGet_G",
+        "icon": "icons/totk/armored-porgy.png"
+      },
+      "armored-carp": {
+        "name": "Armored Carp",
+        "itemId": "Item_FishGet_H",
+        "icon": "icons/totk/armored-carp.png"
+      },
+      "hearty-salmon": {
+        "name": "Hearty Salmon",
+        "itemId": "Item_FishGet_I",
+        "icon": "icons/totk/hearty-salmon.png"
+      },
+      "sizzlefin-trout": {
+        "name": "Sizzlefin Trout",
+        "itemId": "Item_FishGet_J",
+        "icon": "icons/totk/sizzlefin-trout.png"
+      },
+      "staminoka-bass": {
+        "name": "Staminoka Bass",
+        "itemId": "Item_FishGet_L",
+        "icon": "icons/totk/staminoka-bass.png"
+      },
+      "sneaky-river-snail": {
+        "name": "Sneaky River Snail",
+        "itemId": "Item_FishGet_M",
+        "icon": "icons/totk/sneaky-river-snail.png"
+      },
+      "stealthfin-trout": {
+        "name": "Stealthfin Trout",
+        "itemId": "Item_FishGet_X",
+        "icon": "icons/totk/stealthfin-trout.png"
+      },
+      "sanke-carp": {
+        "name": "Sanke Carp",
+        "itemId": "Item_FishGet_Z",
+        "icon": "icons/totk/sanke-carp.png"
+      },
+      "cane-sugar": {
+        "name": "Cane Sugar",
+        "itemId": "Item_Material_01",
+        "icon": "icons/totk/cane-sugar.png"
+      },
+      "goron-spice": {
+        "name": "Goron Spice",
+        "itemId": "Item_Material_02",
+        "icon": "icons/totk/goron-spice.png"
+      },
+      "hylian-rice": {
+        "name": "Hylian Rice",
+        "itemId": "Item_Material_03",
+        "icon": "icons/totk/hylian-rice.png"
+      },
+      "bird-egg": {
+        "name": "Bird Egg",
+        "itemId": "Item_Material_04",
+        "icon": "icons/totk/bird-egg.png"
+      },
+      "fresh-milk": {
+        "name": "Fresh Milk",
+        "itemId": "Item_Material_05",
+        "icon": "icons/totk/fresh-milk.png"
+      },
+      "goat-butter": {
+        "name": "Goat Butter",
+        "itemId": "Item_Material_06",
+        "icon": "icons/totk/goat-butter.png"
+      },
+      "tabantha-wheat": {
+        "name": "Tabantha Wheat",
+        "itemId": "Item_Material_07",
+        "icon": "icons/totk/tabantha-wheat.png"
+      },
+      "monster-extract": {
+        "name": "Monster Extract",
+        "itemId": "Item_Material_08",
+        "icon": "icons/totk/monster-extract.png"
+      },
+      "oil-jar": {
+        "name": "Oil Jar",
+        "itemId": "Item_Material_09",
+        "icon": "icons/totk/oil-jar.png"
+      },
+      "hateno-cheese": {
+        "name": "Hateno Cheese",
+        "itemId": "Item_Material_10",
+        "icon": "icons/totk/hateno-cheese.png"
+      },
+      "dark-clump": {
+        "name": "Dark Clump",
+        "itemId": "Item_Material_11",
+        "icon": "icons/totk/dark-clump.png"
+      },
+      "diamond": {
+        "name": "Diamond",
+        "itemId": "Item_Ore_A",
+        "icon": "icons/totk/diamond.png"
+      },
+      "ruby": {
+        "name": "Ruby",
+        "itemId": "Item_Ore_B",
+        "icon": "icons/totk/ruby.png"
+      },
+      "sapphire": {
+        "name": "Sapphire",
+        "itemId": "Item_Ore_C",
+        "icon": "icons/totk/sapphire.png"
+      },
+      "topaz": {
+        "name": "Topaz",
+        "itemId": "Item_Ore_D",
+        "icon": "icons/totk/topaz.png"
+      },
+      "opal": {
+        "name": "Opal",
+        "itemId": "Item_Ore_E",
+        "icon": "icons/totk/opal.png"
+      },
+      "amber": {
+        "name": "Amber",
+        "itemId": "Item_Ore_F",
+        "icon": "icons/totk/amber.png"
+      },
+      "luminous-stone": {
+        "name": "Luminous Stone",
+        "itemId": "Item_Ore_G",
+        "icon": "icons/totk/luminous-stone.png"
+      },
+      "rock-salt": {
+        "name": "Rock Salt",
+        "itemId": "Item_Ore_H",
+        "icon": "icons/totk/rock-salt.png"
+      },
+      "flint": {
+        "name": "Flint",
+        "itemId": "Item_Ore_I",
+        "icon": "icons/totk/flint.png"
+      },
+      "star-fragment": {
+        "name": "Star Fragment",
+        "itemId": "Item_Ore_J",
+        "icon": "icons/totk/star-fragment.png"
+      },
+      "zonaite": {
+        "name": "Zonaite",
+        "itemId": "Item_Ore_L",
+        "icon": "icons/totk/zonaite.png"
+      },
+      "large-zonaite": {
+        "name": "Large Zonaite",
+        "itemId": "Item_Ore_M",
+        "icon": "icons/totk/large-zonaite.png"
+      },
+      "hyrule-herb": {
+        "name": "Hyrule Herb",
+        "itemId": "Item_PlantGet_A",
+        "icon": "icons/totk/hyrule-herb.png"
+      },
+      "hearty-radish": {
+        "name": "Hearty Radish",
+        "itemId": "Item_PlantGet_B",
+        "icon": "icons/totk/hearty-radish.png"
+      },
+      "big-hearty-radish": {
+        "name": "Big Hearty Radish",
+        "itemId": "Item_PlantGet_C",
+        "icon": "icons/totk/big-hearty-radish.png"
+      },
+      "cool-safflina": {
+        "name": "Cool Safflina",
+        "itemId": "Item_PlantGet_E",
+        "icon": "icons/totk/cool-safflina.png"
+      },
+      "warm-safflina": {
+        "name": "Warm Safflina",
+        "itemId": "Item_PlantGet_F",
+        "icon": "icons/totk/warm-safflina.png"
+      },
+      "mighty-thistle": {
+        "name": "Mighty Thistle",
+        "itemId": "Item_PlantGet_G",
+        "icon": "icons/totk/mighty-thistle.png"
+      },
+      "armoranth": {
+        "name": "Armoranth",
+        "itemId": "Item_PlantGet_H",
+        "icon": "icons/totk/armoranth.png"
+      },
+      "blue-nightshade": {
+        "name": "Blue Nightshade",
+        "itemId": "Item_PlantGet_I",
+        "icon": "icons/totk/blue-nightshade.png"
+      },
+      "silent-princess": {
+        "name": "Silent Princess",
+        "itemId": "Item_PlantGet_J",
+        "icon": "icons/totk/silent-princess.png"
+      },
+      "electric-safflina": {
+        "name": "Electric Safflina",
+        "itemId": "Item_PlantGet_L",
+        "icon": "icons/totk/electric-safflina.png"
+      },
+      "swift-carrot": {
+        "name": "Swift Carrot",
+        "itemId": "Item_PlantGet_M",
+        "icon": "icons/totk/swift-carrot.png"
+      },
+      "swift-violet": {
+        "name": "Swift Violet",
+        "itemId": "Item_PlantGet_O",
+        "icon": "icons/totk/swift-violet.png"
+      },
+      "endura-carrot": {
+        "name": "Endura Carrot",
+        "itemId": "Item_PlantGet_Q",
+        "icon": "icons/totk/endura-carrot.png"
+      },
+      "sundelion": {
+        "name": "Sundelion",
+        "itemId": "Item_PlantGet_R",
+        "icon": "icons/totk/sundelion.png"
+      },
+      "stambulb": {
+        "name": "Stambulb",
+        "itemId": "Item_PlantGet_S",
+        "icon": "icons/totk/stambulb.png"
+      },
+      "korok-frond": {
+        "name": "Korok Frond",
+        "itemId": "Item_PlantGet_U",
+        "icon": "icons/totk/korok-frond.png"
+      },
+      "raw-meat": {
+        "name": "Raw Meat",
+        "itemId": "Item_Meat_01",
+        "icon": "icons/totk/raw-meat.png"
+      },
+      "raw-prime-meat": {
+        "name": "Raw Prime Meat",
+        "itemId": "Item_Meat_02",
+        "icon": "icons/totk/raw-prime-meat.png"
+      },
+      "raw-bird-drumstick": {
+        "name": "Raw Bird Drumstick",
+        "itemId": "Item_Meat_06",
+        "icon": "icons/totk/raw-bird-drumstick.png"
+      },
+      "raw-bird-thigh": {
+        "name": "Raw Bird Thigh",
+        "itemId": "Item_Meat_07",
+        "icon": "icons/totk/raw-bird-thigh.png"
+      },
+      "raw-gourmet-meat": {
+        "name": "Raw Gourmet Meat",
+        "itemId": "Item_Meat_11",
+        "icon": "icons/totk/raw-gourmet-meat.png"
+      },
+      "raw-whole-bird": {
+        "name": "Raw Whole Bird",
+        "itemId": "Item_Meat_12",
+        "icon": "icons/totk/raw-whole-bird.png"
+      },
+      "brightbloom-seed": {
+        "name": "Brightbloom Seed",
+        "itemId": "LightBall_Small",
+        "icon": "icons/totk/brightbloom-seed.png"
+      },
+      "giant-brightbloom-seed": {
+        "name": "Giant Brightbloom Seed",
+        "itemId": "LightBall_Large",
+        "icon": "icons/totk/giant-brightbloom-seed.png"
+      },
+      "courser-bee-honey": {
+        "name": "Courser Bee Honey",
+        "itemId": "BeeHome",
+        "icon": "icons/totk/courser-bee-honey.png"
+      },
+      "hylian-pine-cone": {
+        "name": "Hylian Pine Cone",
+        "itemId": "FldObj_Pinecone_A_01",
+        "icon": "icons/totk/hylian-pine-cone.png"
+      },
+      "kings-scale": {
+        "name": "King's Scale",
+        "itemId": "Item_KingScale",
+        "icon": "icons/totk/kings-scale.png"
+      },
+      "ancient-blade": {
+        "name": "Ancient Blade",
+        "itemId": "Item_Weapon_01",
+        "icon": "icons/totk/ancient-blade.png"
+      },
+      "wood": {
+        "name": "Wood",
+        "itemId": "Obj_FireWoodBundle",
+        "icon": "icons/totk/wood.png"
+      },
+      "hard-boiled-egg": {
+        "name": "Hard-Boiled Egg",
+        "itemId": "Item_Boiled_01",
+        "icon": "icons/totk/hard-boiled-egg.png"
+      },
+      "frozen-bass": {
+        "name": "Frozen Bass",
+        "itemId": "Item_ChilledFish_01",
+        "icon": "icons/totk/frozen-bass.png"
+      },
+      "frozen-hearty-salmon": {
+        "name": "Frozen Hearty Salmon",
+        "itemId": "Item_ChilledFish_02",
+        "icon": "icons/totk/frozen-hearty-salmon.png"
+      },
+      "frozen-trout": {
+        "name": "Frozen Trout",
+        "itemId": "Item_ChilledFish_03",
+        "icon": "icons/totk/frozen-trout.png"
+      },
+      "frozen-carp": {
+        "name": "Frozen Carp",
+        "itemId": "Item_ChilledFish_04",
+        "icon": "icons/totk/frozen-carp.png"
+      },
+      "frozen-porgy": {
+        "name": "Frozen Porgy",
+        "itemId": "Item_ChilledFish_05",
+        "icon": "icons/totk/frozen-porgy.png"
+      },
+      "frozen-hearty-bass": {
+        "name": "Frozen Hearty Bass",
+        "itemId": "Item_ChilledFish_06",
+        "icon": "icons/totk/frozen-hearty-bass.png"
+      },
+      "frozen-crab": {
+        "name": "Frozen Crab",
+        "itemId": "Item_ChilledFish_07",
+        "icon": "icons/totk/frozen-crab.png"
+      },
+      "frozen-river-snail": {
+        "name": "Frozen River Snail",
+        "itemId": "Item_ChilledFish_08",
+        "icon": "icons/totk/frozen-river-snail.png"
+      },
+      "frozen-arowana": {
+        "name": "Frozen Arowana",
+        "itemId": "Item_ChilledFish_16",
+        "icon": "icons/totk/frozen-arowana.png"
+      },
+      "frozen-cave-fish": {
+        "name": "Frozen Cave Fish",
+        "itemId": "Item_ChilledFish_18",
+        "icon": "icons/totk/frozen-cave-fish.png"
+      },
+      "icy-meat": {
+        "name": "Icy Meat",
+        "itemId": "Item_Chilled_01",
+        "icon": "icons/totk/icy-meat.png"
+      },
+      "icy-prime-meat": {
+        "name": "Icy Prime Meat",
+        "itemId": "Item_Chilled_02",
+        "icon": "icons/totk/icy-prime-meat.png"
+      },
+      "icy-gourmet-meat": {
+        "name": "Icy Gourmet Meat",
+        "itemId": "Item_Chilled_03",
+        "icon": "icons/totk/icy-gourmet-meat.png"
+      },
+      "frozen-bird-drumstick": {
+        "name": "Frozen Bird Drumstick",
+        "itemId": "Item_Chilled_04",
+        "icon": "icons/totk/frozen-bird-drumstick.png"
+      },
+      "frozen-bird-thigh": {
+        "name": "Frozen Bird Thigh",
+        "itemId": "Item_Chilled_05",
+        "icon": "icons/totk/frozen-bird-thigh.png"
+      },
+      "frozen-whole-bird": {
+        "name": "Frozen Whole Bird",
+        "itemId": "Item_Chilled_06",
+        "icon": "icons/totk/frozen-whole-bird.png"
+      },
+      "roasted-bass": {
+        "name": "Roasted Bass",
+        "itemId": "Item_RoastFish_01",
+        "icon": "icons/totk/roasted-bass.png"
+      },
+      "roasted-hearty-bass": {
+        "name": "Roasted Hearty Bass",
+        "itemId": "Item_RoastFish_02",
+        "icon": "icons/totk/roasted-hearty-bass.png"
+      },
+      "roasted-trout": {
+        "name": "Roasted Trout",
+        "itemId": "Item_RoastFish_03",
+        "icon": "icons/totk/roasted-trout.png"
+      },
+      "roasted-hearty-salmon": {
+        "name": "Roasted Hearty Salmon",
+        "itemId": "Item_RoastFish_04",
+        "icon": "icons/totk/roasted-hearty-salmon.png"
+      },
+      "roasted-carp": {
+        "name": "Roasted Carp",
+        "itemId": "Item_RoastFish_07",
+        "icon": "icons/totk/roasted-carp.png"
+      },
+      "roasted-porgy": {
+        "name": "Roasted Porgy",
+        "itemId": "Item_RoastFish_09",
+        "icon": "icons/totk/roasted-porgy.png"
+      },
+      "sneaky-river-escargot": {
+        "name": "Sneaky River Escargot",
+        "itemId": "Item_RoastFish_13",
+        "icon": "icons/totk/sneaky-river-escargot.png"
+      },
+      "blackened-crab": {
+        "name": "Blackened Crab",
+        "itemId": "Item_RoastFish_15",
+        "icon": "icons/totk/blackened-crab.png"
+      },
+      "roasted-arowana": {
+        "name": "Roasted Arowana",
+        "itemId": "Item_RoastFish_16",
+        "icon": "icons/totk/roasted-arowana.png"
+      },
+      "roasted-cave-fish": {
+        "name": "Roasted Cave Fish",
+        "itemId": "Item_RoastFish_18",
+        "icon": "icons/totk/roasted-cave-fish.png"
+      },
+      "seared-steak": {
+        "name": "Seared Steak",
+        "itemId": "Item_Roast_01",
+        "icon": "icons/totk/seared-steak.png"
+      },
+      "roasted-bird-drumstick": {
+        "name": "Roasted Bird Drumstick",
+        "itemId": "Item_Roast_02",
+        "icon": "icons/totk/roasted-bird-drumstick.png"
+      },
+      "baked-apple": {
+        "name": "Baked Apple",
+        "itemId": "Item_Roast_03",
+        "icon": "icons/totk/baked-apple.png"
+      },
+      "toasty-stamella-shroom": {
+        "name": "Toasty Stamella Shroom",
+        "itemId": "Item_Roast_04",
+        "icon": "icons/totk/toasty-stamella-shroom.png"
+      },
+      "toasted-hearty-truffle": {
+        "name": "Toasted Hearty Truffle",
+        "itemId": "Item_Roast_05",
+        "icon": "icons/totk/toasted-hearty-truffle.png"
+      },
+      "toasty-hylian-shroom": {
+        "name": "Toasty Hylian Shroom",
+        "itemId": "Item_Roast_06",
+        "icon": "icons/totk/toasty-hylian-shroom.png"
+      },
+      "roasted-wildberry": {
+        "name": "Roasted Wildberry",
+        "itemId": "Item_Roast_07",
+        "icon": "icons/totk/roasted-wildberry.png"
+      },
+      "roasted-voltfruit": {
+        "name": "Roasted Voltfruit",
+        "itemId": "Item_Roast_08",
+        "icon": "icons/totk/roasted-voltfruit.png"
+      },
+      "baked-palm-fruit": {
+        "name": "Baked Palm Fruit",
+        "itemId": "Item_Roast_10",
+        "icon": "icons/totk/baked-palm-fruit.png"
+      },
+      "roasted-mighty-bananas": {
+        "name": "Roasted Mighty Bananas",
+        "itemId": "Item_Roast_11",
+        "icon": "icons/totk/roasted-mighty-bananas.png"
+      },
+      "roasted-hydromelon": {
+        "name": "Roasted Hydromelon",
+        "itemId": "Item_Roast_12",
+        "icon": "icons/totk/roasted-hydromelon.png"
+      },
+      "charred-pepper": {
+        "name": "Charred Pepper",
+        "itemId": "Item_Roast_13",
+        "icon": "icons/totk/charred-pepper.png"
+      },
+      "baked-fortified-pumpkin": {
+        "name": "Baked Fortified Pumpkin",
+        "itemId": "Item_Roast_15",
+        "icon": "icons/totk/baked-fortified-pumpkin.png"
+      },
+      "roasted-lotus-seeds": {
+        "name": "Roasted Lotus Seeds",
+        "itemId": "Item_Roast_16",
+        "icon": "icons/totk/roasted-lotus-seeds.png"
+      },
+      "roasted-radish": {
+        "name": "Roasted Radish",
+        "itemId": "Item_Roast_18",
+        "icon": "icons/totk/roasted-radish.png"
+      },
+      "roasted-big-radish": {
+        "name": "Roasted Big Radish",
+        "itemId": "Item_Roast_19",
+        "icon": "icons/totk/roasted-big-radish.png"
+      },
+      "roasted-swift-carrot": {
+        "name": "Roasted Swift Carrot",
+        "itemId": "Item_Roast_24",
+        "icon": "icons/totk/roasted-swift-carrot.png"
+      },
+      "roasted-mighty-thistle": {
+        "name": "Roasted Mighty Thistle",
+        "itemId": "Item_Roast_27",
+        "icon": "icons/totk/roasted-mighty-thistle.png"
+      },
+      "roasted-armoranth": {
+        "name": "Roasted Armoranth",
+        "itemId": "Item_Roast_28",
+        "icon": "icons/totk/roasted-armoranth.png"
+      },
+      "toasty-chillshroom": {
+        "name": "Toasty Chillshroom",
+        "itemId": "Item_Roast_31",
+        "icon": "icons/totk/toasty-chillshroom.png"
+      },
+      "toasty-sunshroom": {
+        "name": "Toasty Sunshroom",
+        "itemId": "Item_Roast_32",
+        "icon": "icons/totk/toasty-sunshroom.png"
+      },
+      "toasty-zapshroom": {
+        "name": "Toasty Zapshroom",
+        "itemId": "Item_Roast_33",
+        "icon": "icons/totk/toasty-zapshroom.png"
+      },
+      "toasty-rushroom": {
+        "name": "Toasty Rushroom",
+        "itemId": "Item_Roast_36",
+        "icon": "icons/totk/toasty-rushroom.png"
+      },
+      "toasty-razorshroom": {
+        "name": "Toasty Razorshroom",
+        "itemId": "Item_Roast_37",
+        "icon": "icons/totk/toasty-razorshroom.png"
+      },
+      "toasty-ironshroom": {
+        "name": "Toasty Ironshroom",
+        "itemId": "Item_Roast_38",
+        "icon": "icons/totk/toasty-ironshroom.png"
+      },
+      "toasty-silent-shroom": {
+        "name": "Toasty Silent Shroom",
+        "itemId": "Item_Roast_39",
+        "icon": "icons/totk/toasty-silent-shroom.png"
+      },
+      "seared-prime-steak": {
+        "name": "Seared Prime Steak",
+        "itemId": "Item_Roast_40",
+        "icon": "icons/totk/seared-prime-steak.png"
+      },
+      "roasted-bird-thigh": {
+        "name": "Roasted Bird Thigh",
+        "itemId": "Item_Roast_41",
+        "icon": "icons/totk/roasted-bird-thigh.png"
+      },
+      "seared-gourmet-steak": {
+        "name": "Seared Gourmet Steak",
+        "itemId": "Item_Roast_45",
+        "icon": "icons/totk/seared-gourmet-steak.png"
+      },
+      "roasted-whole-bird": {
+        "name": "Roasted Whole Bird",
+        "itemId": "Item_Roast_46",
+        "icon": "icons/totk/roasted-whole-bird.png"
+      },
+      "roasted-acorn": {
+        "name": "Roasted Acorn",
+        "itemId": "Item_Roast_48",
+        "icon": "icons/totk/roasted-acorn.png"
+      },
+      "toasted-big-hearty-truffle": {
+        "name": "Toasted Big Hearty Truffle",
+        "itemId": "Item_Roast_49",
+        "icon": "icons/totk/toasted-big-hearty-truffle.png"
+      },
+      "roasted-endura-carrot": {
+        "name": "Roasted Endura Carrot",
+        "itemId": "Item_Roast_50",
+        "icon": "icons/totk/roasted-endura-carrot.png"
+      },
+      "campfire-egg": {
+        "name": "Campfire Egg",
+        "itemId": "Item_Roast_51",
+        "icon": "icons/totk/campfire-egg.png"
+      },
+      "roasted-tree-nut": {
+        "name": "Roasted Tree Nut",
+        "itemId": "Item_Roast_52",
+        "icon": "icons/totk/roasted-tree-nut.png"
+      },
+      "toasty-endura-shroom": {
+        "name": "Toasty Endura Shroom",
+        "itemId": "Item_Roast_53",
+        "icon": "icons/totk/toasty-endura-shroom.png"
+      },
+      "roasted-hylian-tomato": {
+        "name": "Roasted Hylian Tomato",
+        "itemId": "Item_Roast_54",
+        "icon": "icons/totk/roasted-hylian-tomato.png"
+      },
+      "baked-sun-pumpkin": {
+        "name": "Baked Sun Pumpkin",
+        "itemId": "Item_Roast_55",
+        "icon": "icons/totk/baked-sun-pumpkin.png"
+      },
+      "toasty-skyshroom": {
+        "name": "Toasty Skyshroom",
+        "itemId": "Item_Roast_56",
+        "icon": "icons/totk/toasty-skyshroom.png"
+      },
+      "toasty-brightcap": {
+        "name": "Toasty Brightcap",
+        "itemId": "Item_Roast_58",
+        "icon": "icons/totk/toasty-brightcap.png"
+      },
+      "baked-golden-apple": {
+        "name": "Baked Golden Apple",
+        "itemId": "Item_Roast_59",
+        "icon": "icons/totk/baked-golden-apple.png"
+      },
+      "mushroom-skewer": {
+        "name": "Mushroom Skewer",
+        "itemId": "Item_Cook_A_01",
+        "icon": "icons/totk/mushroom-skewer.png"
+      },
+      "steamed-mushrooms": {
+        "name": "Steamed Mushrooms",
+        "itemId": "Item_Cook_A_02",
+        "icon": "icons/totk/steamed-mushrooms.png"
+      },
+      "steamed-fruit": {
+        "name": "Steamed Fruit",
+        "itemId": "Item_Cook_A_03",
+        "icon": "icons/totk/steamed-fruit.png"
+      },
+      "steamed-fish": {
+        "name": "Steamed Fish",
+        "itemId": "Item_Cook_A_04",
+        "icon": "icons/totk/steamed-fish.png"
+      },
+      "steamed-meat": {
+        "name": "Steamed Meat",
+        "itemId": "Item_Cook_A_05",
+        "icon": "icons/totk/steamed-meat.png"
+      },
+      "fruit-and-mushroom-mix": {
+        "name": "Fruit and Mushroom Mix",
+        "itemId": "Item_Cook_A_07",
+        "icon": "icons/totk/fruit-and-mushroom-mix.png"
+      },
+      "fish-and-mushroom-skewer": {
+        "name": "Fish and Mushroom Skewer",
+        "itemId": "Item_Cook_A_08",
+        "icon": "icons/totk/fish-and-mushroom-skewer.png"
+      },
+      "meat-and-mushroom-skewer": {
+        "name": "Meat and Mushroom Skewer",
+        "itemId": "Item_Cook_A_09",
+        "icon": "icons/totk/meat-and-mushroom-skewer.png"
+      },
+      "omelet": {
+        "name": "Omelet",
+        "itemId": "Item_Cook_A_10",
+        "icon": "icons/totk/omelet.png"
+      },
+      "glazed-mushrooms": {
+        "name": "Glazed Mushrooms",
+        "itemId": "Item_Cook_A_11",
+        "icon": "icons/totk/glazed-mushrooms.png"
+      },
+      "glazed-meat": {
+        "name": "Glazed Meat",
+        "itemId": "Item_Cook_A_12",
+        "icon": "icons/totk/glazed-meat.png"
+      },
+      "glazed-seafood": {
+        "name": "Glazed Seafood",
+        "itemId": "Item_Cook_A_13",
+        "icon": "icons/totk/glazed-seafood.png"
+      },
+      "glazed-veggies": {
+        "name": "Glazed Veggies",
+        "itemId": "Item_Cook_A_14",
+        "icon": "icons/totk/glazed-veggies.png"
+      },
+      "fried-wild-greens": {
+        "name": "Fried Wild Greens",
+        "itemId": "Item_Cook_B_01",
+        "icon": "icons/totk/fried-wild-greens.png"
+      },
+      "simmered-fruits": {
+        "name": "Simmered Fruits",
+        "itemId": "Item_Cook_B_02",
+        "icon": "icons/totk/simmered-fruits.png"
+      },
+      "fish-skewer": {
+        "name": "Fish Skewer",
+        "itemId": "Item_Cook_B_05",
+        "icon": "icons/totk/fish-skewer.png"
+      },
+      "meat-skewer": {
+        "name": "Meat Skewer",
+        "itemId": "Item_Cook_B_06",
+        "icon": "icons/totk/meat-skewer.png"
+      },
+      "copious-fried-wild-greens": {
+        "name": "Copious Fried Wild Greens",
+        "itemId": "Item_Cook_B_11",
+        "icon": "icons/totk/copious-fried-wild-greens.png"
+      },
+      "copious-simmered-fruits": {
+        "name": "Copious Simmered Fruits",
+        "itemId": "Item_Cook_B_12",
+        "icon": "icons/totk/copious-simmered-fruits.png"
+      },
+      "copious-mushroom-skewers": {
+        "name": "Copious Mushroom Skewers",
+        "itemId": "Item_Cook_B_13",
+        "icon": "icons/totk/copious-mushroom-skewers.png"
+      },
+      "copious-seafood-skewers": {
+        "name": "Copious Seafood Skewers",
+        "itemId": "Item_Cook_B_15",
+        "icon": "icons/totk/copious-seafood-skewers.png"
+      },
+      "copious-meat-skewers": {
+        "name": "Copious Meat Skewers",
+        "itemId": "Item_Cook_B_16",
+        "icon": "icons/totk/copious-meat-skewers.png"
+      },
+      "meat-and-seafood-fry": {
+        "name": "Meat and Seafood Fry",
+        "itemId": "Item_Cook_B_17",
+        "icon": "icons/totk/meat-and-seafood-fry.png"
+      },
+      "prime-meat-and-seafood-fry": {
+        "name": "Prime Meat and Seafood Fry",
+        "itemId": "Item_Cook_B_18",
+        "icon": "icons/totk/prime-meat-and-seafood-fry.png"
+      },
+      "gourmet-meat-and-seafood-fry": {
+        "name": "Gourmet Meat and Seafood Fry",
+        "itemId": "Item_Cook_B_19",
+        "icon": "icons/totk/gourmet-meat-and-seafood-fry.png"
+      },
+      "meat-stuffed-pumpkin": {
+        "name": "Meat-Stuffed Pumpkin",
+        "itemId": "Item_Cook_B_20",
+        "icon": "icons/totk/meat-stuffed-pumpkin.png"
+      },
+      "sauteed-peppers": {
+        "name": "Sautéed Peppers",
+        "itemId": "Item_Cook_B_21",
+        "icon": "icons/totk/sauteed-peppers.png"
+      },
+      "sauteed-nuts": {
+        "name": "Sautéed Nuts",
+        "itemId": "Item_Cook_B_22",
+        "icon": "icons/totk/sauteed-nuts.png"
+      },
+      "seafood-skewer": {
+        "name": "Seafood Skewer",
+        "itemId": "Item_Cook_B_23",
+        "icon": "icons/totk/seafood-skewer.png"
+      },
+      "fairy-tonic": {
+        "name": "Fairy Tonic",
+        "itemId": "Item_Cook_C_16",
+        "icon": "icons/totk/fairy-tonic.png"
+      },
+      "elixir": {
+        "name": "Elixir",
+        "itemId": "Item_Cook_C_17",
+        "icon": "icons/totk/elixir.png"
+      },
+      "salt-grilled-mushrooms": {
+        "name": "Salt-Grilled Mushrooms",
+        "itemId": "Item_Cook_D_01",
+        "icon": "icons/totk/salt-grilled-mushrooms.png"
+      },
+      "salt-grilled-greens": {
+        "name": "Salt-Grilled Greens",
+        "itemId": "Item_Cook_D_02",
+        "icon": "icons/totk/salt-grilled-greens.png"
+      },
+      "salt-grilled-fish": {
+        "name": "Salt-Grilled Fish",
+        "itemId": "Item_Cook_D_03",
+        "icon": "icons/totk/salt-grilled-fish.png"
+      },
+      "salt-grilled-meat": {
+        "name": "Salt-Grilled Meat",
+        "itemId": "Item_Cook_D_04",
+        "icon": "icons/totk/salt-grilled-meat.png"
+      },
+      "salt-grilled-prime-meat": {
+        "name": "Salt-Grilled Prime Meat",
+        "itemId": "Item_Cook_D_05",
+        "icon": "icons/totk/salt-grilled-prime-meat.png"
+      },
+      "salt-grilled-gourmet-meat": {
+        "name": "Salt-Grilled Gourmet Meat",
+        "itemId": "Item_Cook_D_06",
+        "icon": "icons/totk/salt-grilled-gourmet-meat.png"
+      },
+      "pepper-steak": {
+        "name": "Pepper Steak",
+        "itemId": "Item_Cook_D_07",
+        "icon": "icons/totk/pepper-steak.png"
+      },
+      "pepper-seafood": {
+        "name": "Pepper Seafood",
+        "itemId": "Item_Cook_D_08",
+        "icon": "icons/totk/pepper-seafood.png"
+      },
+      "salt-grilled-crab": {
+        "name": "Salt-Grilled Crab",
+        "itemId": "Item_Cook_D_09",
+        "icon": "icons/totk/salt-grilled-crab.png"
+      },
+      "crab-stir-fry": {
+        "name": "Crab Stir-Fry",
+        "itemId": "Item_Cook_D_10",
+        "icon": "icons/totk/crab-stir-fry.png"
+      },
+      "poultry-pilaf": {
+        "name": "Poultry Pilaf",
+        "itemId": "Item_Cook_E_01",
+        "icon": "icons/totk/poultry-pilaf.png"
+      },
+      "prime-poultry-pilaf": {
+        "name": "Prime Poultry Pilaf",
+        "itemId": "Item_Cook_E_02",
+        "icon": "icons/totk/prime-poultry-pilaf.png"
+      },
+      "gourmet-poultry-pilaf": {
+        "name": "Gourmet Poultry Pilaf",
+        "itemId": "Item_Cook_E_03",
+        "icon": "icons/totk/gourmet-poultry-pilaf.png"
+      },
+      "fried-egg-and-rice": {
+        "name": "Fried Egg and Rice",
+        "itemId": "Item_Cook_E_04",
+        "icon": "icons/totk/fried-egg-and-rice.png"
+      },
+      "creamy-meat-soup": {
+        "name": "Creamy Meat Soup",
+        "itemId": "Item_Cook_F_01",
+        "icon": "icons/totk/creamy-meat-soup.png"
+      },
+      "creamy-seafood-soup": {
+        "name": "Creamy Seafood Soup",
+        "itemId": "Item_Cook_F_02",
+        "icon": "icons/totk/creamy-seafood-soup.png"
+      },
+      "veggie-cream-soup": {
+        "name": "Veggie Cream Soup",
+        "itemId": "Item_Cook_F_03",
+        "icon": "icons/totk/veggie-cream-soup.png"
+      },
+      "creamy-heart-soup": {
+        "name": "Creamy Heart Soup",
+        "itemId": "Item_Cook_F_04",
+        "icon": "icons/totk/creamy-heart-soup.png"
+      },
+      "seafood-rice-balls": {
+        "name": "Seafood Rice Balls",
+        "itemId": "Item_Cook_G_02",
+        "icon": "icons/totk/seafood-rice-balls.png"
+      },
+      "veggie-rice-balls": {
+        "name": "Veggie Rice Balls",
+        "itemId": "Item_Cook_G_03",
+        "icon": "icons/totk/veggie-rice-balls.png"
+      },
+      "mushroom-rice-balls": {
+        "name": "Mushroom Rice Balls",
+        "itemId": "Item_Cook_G_04",
+        "icon": "icons/totk/mushroom-rice-balls.png"
+      },
+      "meat-and-rice-bowl": {
+        "name": "Meat and Rice Bowl",
+        "itemId": "Item_Cook_G_05",
+        "icon": "icons/totk/meat-and-rice-bowl.png"
+      },
+      "prime-meat-and-rice-bowl": {
+        "name": "Prime Meat and Rice Bowl",
+        "itemId": "Item_Cook_G_06",
+        "icon": "icons/totk/prime-meat-and-rice-bowl.png"
+      },
+      "gourmet-meat-and-rice-bowl": {
+        "name": "Gourmet Meat and Rice Bowl",
+        "itemId": "Item_Cook_G_09",
+        "icon": "icons/totk/gourmet-meat-and-rice-bowl.png"
+      },
+      "seafood-fried-rice": {
+        "name": "Seafood Fried Rice",
+        "itemId": "Item_Cook_G_10",
+        "icon": "icons/totk/seafood-fried-rice.png"
+      },
+      "curry-pilaf": {
+        "name": "Curry Pilaf",
+        "itemId": "Item_Cook_G_11",
+        "icon": "icons/totk/curry-pilaf.png"
+      },
+      "mushroom-risotto": {
+        "name": "Mushroom Risotto",
+        "itemId": "Item_Cook_G_12",
+        "icon": "icons/totk/mushroom-risotto.png"
+      },
+      "vegetable-risotto": {
+        "name": "Vegetable Risotto",
+        "itemId": "Item_Cook_G_13",
+        "icon": "icons/totk/vegetable-risotto.png"
+      },
+      "salmon-risotto": {
+        "name": "Salmon Risotto",
+        "itemId": "Item_Cook_G_14",
+        "icon": "icons/totk/salmon-risotto.png"
+      },
+      "meaty-rice-balls": {
+        "name": "Meaty Rice Balls",
+        "itemId": "Item_Cook_G_15",
+        "icon": "icons/totk/meaty-rice-balls.png"
+      },
+      "crab-omelet-with-rice": {
+        "name": "Crab Omelet with Rice",
+        "itemId": "Item_Cook_G_16",
+        "icon": "icons/totk/crab-omelet-with-rice.png"
+      },
+      "crab-risotto": {
+        "name": "Crab Risotto",
+        "itemId": "Item_Cook_G_17",
+        "icon": "icons/totk/crab-risotto.png"
+      },
+      "seafood-meuniere": {
+        "name": "Seafood Meunière",
+        "itemId": "Item_Cook_H_01",
+        "icon": "icons/totk/seafood-meuniere.png"
+      },
+      "porgy-meuniere": {
+        "name": "Porgy Meunière",
+        "itemId": "Item_Cook_H_02",
+        "icon": "icons/totk/porgy-meuniere.png"
+      },
+      "salmon-meuniere": {
+        "name": "Salmon Meunière",
+        "itemId": "Item_Cook_H_03",
+        "icon": "icons/totk/salmon-meuniere.png"
+      },
+      "fruit-pie": {
+        "name": "Fruit Pie",
+        "itemId": "Item_Cook_I_01",
+        "icon": "icons/totk/fruit-pie.png"
+      },
+      "apple-pie": {
+        "name": "Apple Pie",
+        "itemId": "Item_Cook_I_02",
+        "icon": "icons/totk/apple-pie.png"
+      },
+      "egg-tart": {
+        "name": "Egg Tart",
+        "itemId": "Item_Cook_I_03",
+        "icon": "icons/totk/egg-tart.png"
+      },
+      "meat-pie": {
+        "name": "Meat Pie",
+        "itemId": "Item_Cook_I_04",
+        "icon": "icons/totk/meat-pie.png"
+      },
+      "carrot-cake": {
+        "name": "Carrot Cake",
+        "itemId": "Item_Cook_I_05",
+        "icon": "icons/totk/carrot-cake.png"
+      },
+      "pumpkin-pie": {
+        "name": "Pumpkin Pie",
+        "itemId": "Item_Cook_I_06",
+        "icon": "icons/totk/pumpkin-pie.png"
+      },
+      "hot-buttered-apple": {
+        "name": "Hot Buttered Apple",
+        "itemId": "Item_Cook_I_07",
+        "icon": "icons/totk/hot-buttered-apple.png"
+      },
+      "honeyed-apple": {
+        "name": "Honeyed Apple",
+        "itemId": "Item_Cook_I_08",
+        "icon": "icons/totk/honeyed-apple.png"
+      },
+      "honeyed-fruits": {
+        "name": "Honeyed Fruits",
+        "itemId": "Item_Cook_I_09",
+        "icon": "icons/totk/honeyed-fruits.png"
+      },
+      "plain-crepe": {
+        "name": "Plain Crepe",
+        "itemId": "Item_Cook_I_10",
+        "icon": "icons/totk/plain-crepe.png"
+      },
+      "wildberry-crepe": {
+        "name": "Wildberry Crepe",
+        "itemId": "Item_Cook_I_11",
+        "icon": "icons/totk/wildberry-crepe.png"
+      },
+      "nutcake": {
+        "name": "Nutcake",
+        "itemId": "Item_Cook_I_12",
+        "icon": "icons/totk/nutcake.png"
+      },
+      "fried-bananas": {
+        "name": "Fried Bananas",
+        "itemId": "Item_Cook_I_13",
+        "icon": "icons/totk/fried-bananas.png"
+      },
+      "egg-pudding": {
+        "name": "Egg Pudding",
+        "itemId": "Item_Cook_I_14",
+        "icon": "icons/totk/egg-pudding.png"
+      },
+      "fish-pie": {
+        "name": "Fish Pie",
+        "itemId": "Item_Cook_I_15",
+        "icon": "icons/totk/fish-pie.png"
+      },
+      "honey-candy": {
+        "name": "Honey Candy",
+        "itemId": "Item_Cook_I_16",
+        "icon": "icons/totk/honey-candy.png"
+      },
+      "honey-crepe": {
+        "name": "Honey Crepe",
+        "itemId": "Item_Cook_I_17",
+        "icon": "icons/totk/honey-crepe.png"
+      },
+      "curry-rice": {
+        "name": "Curry Rice",
+        "itemId": "Item_Cook_J_01",
+        "icon": "icons/totk/curry-rice.png"
+      },
+      "vegetable-curry": {
+        "name": "Vegetable Curry",
+        "itemId": "Item_Cook_J_02",
+        "icon": "icons/totk/vegetable-curry.png"
+      },
+      "seafood-curry": {
+        "name": "Seafood Curry",
+        "itemId": "Item_Cook_J_03",
+        "icon": "icons/totk/seafood-curry.png"
+      },
+      "poultry-curry": {
+        "name": "Poultry Curry",
+        "itemId": "Item_Cook_J_04",
+        "icon": "icons/totk/poultry-curry.png"
+      },
+      "prime-poultry-curry": {
+        "name": "Prime Poultry Curry",
+        "itemId": "Item_Cook_J_05",
+        "icon": "icons/totk/prime-poultry-curry.png"
+      },
+      "meat-curry": {
+        "name": "Meat Curry",
+        "itemId": "Item_Cook_J_06",
+        "icon": "icons/totk/meat-curry.png"
+      },
+      "prime-meat-curry": {
+        "name": "Prime Meat Curry",
+        "itemId": "Item_Cook_J_07",
+        "icon": "icons/totk/prime-meat-curry.png"
+      },
+      "gourmet-poultry-curry": {
+        "name": "Gourmet Poultry Curry",
+        "itemId": "Item_Cook_J_08",
+        "icon": "icons/totk/gourmet-poultry-curry.png"
+      },
+      "gourmet-meat-curry": {
+        "name": "Gourmet Meat Curry",
+        "itemId": "Item_Cook_J_09",
+        "icon": "icons/totk/gourmet-meat-curry.png"
+      },
+      "meat-stew": {
+        "name": "Meat Stew",
+        "itemId": "Item_Cook_K_01",
+        "icon": "icons/totk/meat-stew.png"
+      },
+      "prime-meat-stew": {
+        "name": "Prime Meat Stew",
+        "itemId": "Item_Cook_K_02",
+        "icon": "icons/totk/prime-meat-stew.png"
+      },
+      "pumpkin-stew": {
+        "name": "Pumpkin Stew",
+        "itemId": "Item_Cook_K_03",
+        "icon": "icons/totk/pumpkin-stew.png"
+      },
+      "snail-chowder": {
+        "name": "Snail Chowder",
+        "itemId": "Item_Cook_K_04",
+        "icon": "icons/totk/snail-chowder.png"
+      },
+      "gourmet-meat-stew": {
+        "name": "Gourmet Meat Stew",
+        "itemId": "Item_Cook_K_05",
+        "icon": "icons/totk/gourmet-meat-stew.png"
+      },
+      "cream-of-mushroom-soup": {
+        "name": "Cream of Mushroom Soup",
+        "itemId": "Item_Cook_K_06",
+        "icon": "icons/totk/cream-of-mushroom-soup.png"
+      },
+      "cream-of-vegetable-soup": {
+        "name": "Cream of Vegetable Soup",
+        "itemId": "Item_Cook_K_07",
+        "icon": "icons/totk/cream-of-vegetable-soup.png"
+      },
+      "carrot-stew": {
+        "name": "Carrot Stew",
+        "itemId": "Item_Cook_K_08",
+        "icon": "icons/totk/carrot-stew.png"
+      },
+      "milk": {
+        "name": "Milk",
+        "itemId": "Item_Cook_K_09",
+        "icon": "icons/totk/milk.png"
+      },
+      "monster-stew": {
+        "name": "Monster Stew",
+        "itemId": "Item_Cook_L_01",
+        "icon": "icons/totk/monster-stew.png"
+      },
+      "monster-soup": {
+        "name": "Monster Soup",
+        "itemId": "Item_Cook_L_02",
+        "icon": "icons/totk/monster-soup.png"
+      },
+      "monster-cake": {
+        "name": "Monster Cake",
+        "itemId": "Item_Cook_L_03",
+        "icon": "icons/totk/monster-cake.png"
+      },
+      "monster-rice-balls": {
+        "name": "Monster Rice Balls",
+        "itemId": "Item_Cook_L_04",
+        "icon": "icons/totk/monster-rice-balls.png"
+      },
+      "monster-curry": {
+        "name": "Monster Curry",
+        "itemId": "Item_Cook_L_05",
+        "icon": "icons/totk/monster-curry.png"
+      },
+      "wheat-bread": {
+        "name": "Wheat Bread",
+        "itemId": "Item_Cook_M_01",
+        "icon": "icons/totk/wheat-bread.png"
+      },
+      "seafood-paella": {
+        "name": "Seafood Paella",
+        "itemId": "Item_Cook_N_01",
+        "icon": "icons/totk/seafood-paella.png"
+      },
+      "fruitcake": {
+        "name": "Fruitcake",
+        "itemId": "Item_Cook_N_02",
+        "icon": "icons/totk/fruitcake.png"
+      },
+      "vegetable-omelet": {
+        "name": "Vegetable Omelet",
+        "itemId": "Item_Cook_N_03",
+        "icon": "icons/totk/vegetable-omelet.png"
+      },
+      "mushroom-omelet": {
+        "name": "Mushroom Omelet",
+        "itemId": "Item_Cook_N_04",
+        "icon": "icons/totk/mushroom-omelet.png"
+      },
+      "dubious-food": {
+        "name": "Dubious Food",
+        "itemId": "Item_Cook_O_01",
+        "icon": "icons/totk/dubious-food.png"
+      },
+      "rock-hard-food": {
+        "name": "Rock-Hard Food",
+        "itemId": "Item_Cook_O_02",
+        "icon": "icons/totk/rock-hard-food.png"
+      },
+      "fragrant-mushroom-saute": {
+        "name": "Fragrant Mushroom Sauté",
+        "itemId": "Item_Cook_P_01",
+        "icon": "icons/totk/fragrant-mushroom-saute.png"
+      },
+      "herb-saute": {
+        "name": "Herb Sauté",
+        "itemId": "Item_Cook_P_02",
+        "icon": "icons/totk/herb-saute.png"
+      },
+      "spiced-meat-skewer": {
+        "name": "Spiced Meat Skewer",
+        "itemId": "Item_Cook_P_03",
+        "icon": "icons/totk/spiced-meat-skewer.png"
+      },
+      "prime-spiced-meat-skewer": {
+        "name": "Prime Spiced Meat Skewer",
+        "itemId": "Item_Cook_P_04",
+        "icon": "icons/totk/prime-spiced-meat-skewer.png"
+      },
+      "gourmet-spiced-meat-skewer": {
+        "name": "Gourmet Spiced Meat Skewer",
+        "itemId": "Item_Cook_P_05",
+        "icon": "icons/totk/gourmet-spiced-meat-skewer.png"
+      },
+      "simmered-tomato": {
+        "name": "Simmered Tomato",
+        "itemId": "Item_Cook_Q_01",
+        "icon": "icons/totk/simmered-tomato.png"
+      },
+      "fruity-tomato-stew": {
+        "name": "Fruity Tomato Stew",
+        "itemId": "Item_Cook_Q_02",
+        "icon": "icons/totk/fruity-tomato-stew.png"
+      },
+      "steamed-tomatoes": {
+        "name": "Steamed Tomatoes",
+        "itemId": "Item_Cook_Q_03",
+        "icon": "icons/totk/steamed-tomatoes.png"
+      },
+      "tomato-mushroom-stew": {
+        "name": "Tomato Mushroom Stew",
+        "itemId": "Item_Cook_Q_04",
+        "icon": "icons/totk/tomato-mushroom-stew.png"
+      },
+      "tomato-seafood-soup": {
+        "name": "Tomato Seafood Soup",
+        "itemId": "Item_Cook_Q_05",
+        "icon": "icons/totk/tomato-seafood-soup.png"
+      },
+      "cooked-stambulb": {
+        "name": "Cooked Stambulb",
+        "itemId": "Item_Cook_Q_06",
+        "icon": "icons/totk/cooked-stambulb.png"
+      },
+      "buttered-stambulb": {
+        "name": "Buttered Stambulb",
+        "itemId": "Item_Cook_Q_07",
+        "icon": "icons/totk/buttered-stambulb.png"
+      },
+      "crunchy-fried-rice": {
+        "name": "Crunchy Fried Rice",
+        "itemId": "Item_Cook_Q_08",
+        "icon": "icons/totk/crunchy-fried-rice.png"
+      },
+      "cheesecake": {
+        "name": "Cheesecake",
+        "itemId": "Item_Cook_Q_09",
+        "icon": "icons/totk/cheesecake.png"
+      },
+      "cheesy-risotto": {
+        "name": "Cheesy Risotto",
+        "itemId": "Item_Cook_Q_10",
+        "icon": "icons/totk/cheesy-risotto.png"
+      },
+      "cheesy-omelet": {
+        "name": "Cheesy Omelet",
+        "itemId": "Item_Cook_R_01",
+        "icon": "icons/totk/cheesy-omelet.png"
+      },
+      "veggie-porridge": {
+        "name": "Veggie Porridge",
+        "itemId": "Item_Cook_R_02",
+        "icon": "icons/totk/veggie-porridge.png"
+      },
+      "noble-pursuit": {
+        "name": "Noble Pursuit",
+        "itemId": "Item_Cook_R_03",
+        "icon": "icons/totk/noble-pursuit.png"
+      },
+      "hylian-tomato-pizza": {
+        "name": "Hylian Tomato Pizza",
+        "itemId": "Item_Cook_R_04",
+        "icon": "icons/totk/hylian-tomato-pizza.png"
+      },
+      "fragrant-seafood-stew": {
+        "name": "Fragrant Seafood Stew",
+        "itemId": "Item_Cook_R_05",
+        "icon": "icons/totk/fragrant-seafood-stew.png"
+      },
+      "deep-fried-drumstick": {
+        "name": "Deep-Fried Drumstick",
+        "itemId": "Item_Cook_R_06",
+        "icon": "icons/totk/deep-fried-drumstick.png"
+      },
+      "deep-fried-thigh": {
+        "name": "Deep-Fried Thigh",
+        "itemId": "Item_Cook_R_07",
+        "icon": "icons/totk/deep-fried-thigh.png"
+      },
+      "deep-fried-bird-roast": {
+        "name": "Deep-Fried Bird Roast",
+        "itemId": "Item_Cook_R_08",
+        "icon": "icons/totk/deep-fried-bird-roast.png"
+      },
+      "melty-cheesy-bread": {
+        "name": "Melty Cheesy Bread",
+        "itemId": "Item_Cook_R_09",
+        "icon": "icons/totk/melty-cheesy-bread.png"
+      },
+      "cheesy-baked-fish": {
+        "name": "Cheesy Baked Fish",
+        "itemId": "Item_Cook_R_10",
+        "icon": "icons/totk/cheesy-baked-fish.png"
+      },
+      "cheesy-curry": {
+        "name": "Cheesy Curry",
+        "itemId": "Item_Cook_S_01",
+        "icon": "icons/totk/cheesy-curry.png"
+      },
+      "cheesy-meat-bowl": {
+        "name": "Cheesy Meat Bowl",
+        "itemId": "Item_Cook_S_02",
+        "icon": "icons/totk/cheesy-meat-bowl.png"
+      },
+      "prime-cheesy-meat-bowl": {
+        "name": "Prime Cheesy Meat Bowl",
+        "itemId": "Item_Cook_S_03",
+        "icon": "icons/totk/prime-cheesy-meat-bowl.png"
+      },
+      "gourmet-cheesy-meat-bowl": {
+        "name": "Gourmet Cheesy Meat Bowl",
+        "itemId": "Item_Cook_S_04",
+        "icon": "icons/totk/gourmet-cheesy-meat-bowl.png"
+      },
+      "dark-stew": {
+        "name": "Dark Stew",
+        "itemId": "Item_Cook_S_05",
+        "icon": "icons/totk/dark-stew.png"
+      },
+      "dark-rice-ball": {
+        "name": "Dark Rice Ball",
+        "itemId": "Item_Cook_S_06",
+        "icon": "icons/totk/dark-rice-ball.png"
+      },
+      "dark-soup": {
+        "name": "Dark Soup",
+        "itemId": "Item_Cook_S_07",
+        "icon": "icons/totk/dark-soup.png"
+      },
+      "dark-curry": {
+        "name": "Dark Curry",
+        "itemId": "Item_Cook_S_08",
+        "icon": "icons/totk/dark-curry.png"
+      },
+      "dark-cake": {
+        "name": "Dark Cake",
+        "itemId": "Item_Cook_S_09",
+        "icon": "icons/totk/dark-cake.png"
+      },
+      "cheesy-tomato": {
+        "name": "Cheesy Tomato",
+        "itemId": "Item_Cook_S_10",
+        "icon": "icons/totk/cheesy-tomato.png"
+      }
+    }
+  }
+}
