@@ -80,6 +80,8 @@ body {
 
 /* ---- header ---- */
 header.top {
+  position: relative;
+  z-index: 30;
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -342,7 +344,6 @@ main.layout {
 /* ---- carousel (recipe-book style) ---- */
 .carousel-wrap {
   position: relative;
-  padding: 0 2.5rem;
 }
 .carousel {
   display: flex;
@@ -350,21 +351,7 @@ main.layout {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: thin;
-  padding: 0.4rem 0.2rem 0.6rem;
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent,
-    black 0.9rem,
-    black calc(100% - 0.9rem),
-    transparent
-  );
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    black 0.9rem,
-    black calc(100% - 0.9rem),
-    transparent
-  );
+  padding: 0.4rem 2.7rem 0.6rem;
 }
 .carousel > * {
   scroll-snap-align: start;
