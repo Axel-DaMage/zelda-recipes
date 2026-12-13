@@ -1,7 +1,7 @@
 {
   "app": {
     "title": "Zelda Recipes",
-    "subtitle": "Cooking calculator for Breath of the Wild & Tears of the Kingdom",
+    "subtitle": "BotW & TotK Cooking Calculator",
     "disclaimer": "Unofficial fan project. Not affiliated with, endorsed by, or sponsored by Nintendo. All game names, images and data are property of Nintendo."
   },
   "game": {
@@ -30,7 +30,8 @@
     "tryOther": "No matches — try another effect or quick-add ingredients.",
     "elixirs": "Elixirs",
     "anyMonster": "any monster part",
-    "emptyTitle": "Nothing to cook yet"
+    "emptyTitle": "Nothing to cook yet",
+    "elixirHint": "Add a critter and a monster part to brew elixirs."
   },
   "filters": {
     "allEffects": "All effects",
@@ -73,5 +74,22 @@
   "locations": "Found at",
   "ingredients": "Ingredients",
   "viewRecipe": "Recipe book",
-  "lang": "Language"
+  "lang": "Language",
+  "footer": {
+    "creator": "Created by Axel-DaMage",
+    "legal": "Legal & Credits"
+  },
+  "legal": {
+    "title": "Legal, Credits & Sources",
+    "disclaimerT": "Disclaimer",
+    "disclaimer": "Unofficial fan project. Not affiliated with, endorsed by, or sponsored by Nintendo. The Legend of Zelda, Breath of the Wild and Tears of the Kingdom are trademarks of Nintendo. All game data, names and images are property of Nintendo and used here under fan-project convention.",
+    "dataT": "Data sources",
+    "imagesT": "Images",
+    "imagesNote": "All item icons and artwork are Nintendo game assets, vendored locally — no hotlinking.",
+    "techT": "Technology",
+    "techNote": "the site is fully static, no backend, hosted on GitHub Pages.",
+    "aiNote": "Parts of this codebase and data pipelines were generated with AI assistance (Devin, Cognition); all of it was reviewed, tested and assembled from scratch for this project.",
+    "licenseT": "License",
+    "license": "Source code is released under GPL-3.0. Game data and images remain property of Nintendo; community datasets are used under their respective licenses (MIT, BSD-2, CC-BY-SA)."
+  }
 }

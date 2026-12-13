@@ -73,11 +73,12 @@ export function canCook(
     let remaining = r.qty;
     const candidates = r.anyOf
       ? r.anyOf
-      : data.ingredients
-          .filter((i) => i.category === r.category && i.cookable)
-          .map((i) => i.id);
-    for (const id of candidates) {
+          .map((id) => byId(data).get(id))
+          .filter((i): i is Ingredient => !!i)
+      : data.ingredients.filter((i) => i.category === r.category);
+    for (const ing of candidates) {
       if (remaining <= 0) break;
+      const id = ing.id;
       if (!inv.has(id)) continue;
       while (remaining > 0 && take(id, 1)) remaining--;
     }
@@ -91,9 +92,11 @@ export function cookableRecipes(
   data: GameData,
   inventory: Inventory,
 ): Recipe[] {
-  return data.recipes.filter(
-    (r) => r.method === "pot" && canCook(r, inventory, data),
-  );
+  const score = (r: Recipe) =>
+    (r.effect ? 100 : 0) + (r.hearts ?? 0) + (r.method === "pot" ? 1 : 0);
+  return data.recipes
+    .filter((r) => canCook(r, inventory, data))
+    .sort((a, b) => score(b) - score(a));
 }
 
 /**

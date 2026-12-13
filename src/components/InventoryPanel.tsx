@@ -106,7 +106,9 @@ export function InventoryPanel({
                 {qty > 0 && <span className="qty">×{qty}</span>}
                 <ItemIcon icon={i.icon} game={game} alt={name(i)} />
                 <div className="name">{name(i)}</div>
-                {i.effect && <div className="eff">{t(`effect.${i.effect}`)}</div>}
+                {i.effect && (
+                  <div className="eff">{t(`effect.${i.effect}`)}</div>
+                )}
                 <div className="ctrl" onClick={(e) => e.stopPropagation()}>
                   <button onClick={() => set(i.id, qty - 1)}>−</button>
                   <button onClick={() => set(i.id, qty + 1)}>+</button>

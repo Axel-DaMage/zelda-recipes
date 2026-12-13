@@ -1,7 +1,7 @@
 {
   "app": {
     "title": "Zelda Recipes",
-    "subtitle": "Calculadora de cocina para Breath of the Wild y Tears of the Kingdom",
+    "subtitle": "Calculadora de cocina BotW y TotK",
     "disclaimer": "Proyecto fan no oficial. No afiliado, respaldado ni patrocinado por Nintendo. Todos los nombres, imágenes y datos del juego pertenecen a Nintendo."
   },
   "game": {
@@ -30,7 +30,8 @@
     "tryOther": "Sin coincidencias — prueba otro efecto o el agregado rápido.",
     "elixirs": "Elixires",
     "anyMonster": "cualquier parte de monstruo",
-    "emptyTitle": "Nada para cocinar aún"
+    "emptyTitle": "Nada para cocinar aún",
+    "elixirHint": "Agrega un bicho y una parte de monstruo para crear elixires."
   },
   "filters": {
     "allEffects": "Todos los efectos",
@@ -73,5 +74,22 @@
   "locations": "Se encuentra en",
   "ingredients": "Ingredientes",
   "viewRecipe": "Libro de recetas",
-  "lang": "Idioma"
+  "lang": "Idioma",
+  "footer": {
+    "creator": "Creado por Axel-DaMage",
+    "legal": "Legal y créditos"
+  },
+  "legal": {
+    "title": "Legal, créditos y fuentes",
+    "disclaimerT": "Aviso legal",
+    "disclaimer": "Proyecto fan no oficial. No afiliado, respaldado ni patrocinado por Nintendo. The Legend of Zelda, Breath of the Wild y Tears of the Kingdom son marcas de Nintendo. Todos los datos, nombres e imágenes del juego pertenecen a Nintendo y se usan bajo convención de proyecto fan.",
+    "dataT": "Fuentes de datos",
+    "imagesT": "Imágenes",
+    "imagesNote": "Todos los iconos y artwork son assets del juego de Nintendo, servidos localmente — sin hotlinking.",
+    "techT": "Tecnología",
+    "techNote": "el sitio es 100% estático, sin backend, hospedado en GitHub Pages.",
+    "aiNote": "Partes del código y de los pipelines de datos fueron generadas con asistencia de IA (Devin, Cognition); todo fue revisado, probado y ensamblado desde cero para este proyecto.",
+    "licenseT": "Licencia",
+    "license": "El código fuente se publica bajo GPL-3.0. Los datos e imágenes del juego siguen siendo propiedad de Nintendo; los datasets comunitarios se usan bajo sus licencias respectivas (MIT, BSD-2, CC-BY-SA)."
+  }
 }
