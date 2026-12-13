@@ -1,0 +1,67 @@
+{
+  "app": {
+    "title": "Zelda Recipes",
+    "subtitle": "Cooking calculator for Breath of the Wild & Tears of the Kingdom",
+    "disclaimer": "Unofficial fan project. Not affiliated with, endorsed by, or sponsored by Nintendo. All game names, images and data are property of Nintendo."
+  },
+  "game": { "botw": "Breath of the Wild", "totk": "Tears of the Kingdom" },
+  "inventory": {
+    "title": "Your inventory",
+    "search": "Search ingredients…",
+    "empty": "No ingredients yet — add what you have in-game.",
+    "clear": "Clear all",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items"
+  },
+  "results": {
+    "title": "What you can cook",
+    "nothing": "Add ingredients to see what you can cook.",
+    "hearts": "{{count}} ♥",
+    "level": "Lv. {{level}}",
+    "duration": "{{min}}m {{sec}}s",
+    "suggestions": "Suggestions",
+    "suggestionHint": "Best combos for the selected effect."
+  },
+  "filters": {
+    "allEffects": "All effects",
+    "allCategories": "All categories",
+    "effect": "Effect",
+    "category": "Category",
+    "method": "Method"
+  },
+  "category": {
+    "fruit": "Fruit",
+    "vegetable": "Vegetable",
+    "mushroom": "Mushroom",
+    "meat": "Meat",
+    "fish": "Fish",
+    "seasoning": "Seasoning",
+    "monster": "Monster part",
+    "critter": "Critter",
+    "ore": "Ore",
+    "dairy": "Dairy",
+    "other": "Other"
+  },
+  "effect": {
+    "none": "No effect",
+    "hearty": "Hearty",
+    "enduring": "Enduring",
+    "energizing": "Energizing",
+    "hasty": "Hasty",
+    "spicy": "Spicy",
+    "chilly": "Chilly",
+    "electro": "Electro",
+    "fireproof": "Fireproof",
+    "tough": "Tough",
+    "sneaky": "Sneaky",
+    "mighty": "Mighty",
+    "sticky": "Sticky",
+    "bright": "Bright",
+    "warding": "Warding",
+    "gloomy": "Gloom healing"
+  },
+  "locations": "Found at",
+  "ingredients": "Ingredients",
+  "viewRecipe": "Recipe book",
+  "lang": "Language"
+}

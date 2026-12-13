@@ -1,0 +1,67 @@
+{
+  "app": {
+    "title": "Zelda Recipes",
+    "subtitle": "Calculadora de cocina para Breath of the Wild y Tears of the Kingdom",
+    "disclaimer": "Proyecto fan no oficial. No afiliado, respaldado ni patrocinado por Nintendo. Todos los nombres, imágenes y datos del juego pertenecen a Nintendo."
+  },
+  "game": { "botw": "Breath of the Wild", "totk": "Tears of the Kingdom" },
+  "inventory": {
+    "title": "Tu inventario",
+    "search": "Buscar ingredientes…",
+    "empty": "Sin ingredientes — agrega los que tengas en el juego.",
+    "clear": "Vaciar todo",
+    "items_one": "{{count}} ítem",
+    "items_other": "{{count}} ítems"
+  },
+  "results": {
+    "title": "Lo que puedes cocinar",
+    "nothing": "Agrega ingredientes para ver qué puedes cocinar.",
+    "hearts": "{{count}} ♥",
+    "level": "Nv. {{level}}",
+    "duration": "{{min}}m {{sec}}s",
+    "suggestions": "Sugerencias",
+    "suggestionHint": "Mejores combos para el efecto elegido."
+  },
+  "filters": {
+    "allEffects": "Todos los efectos",
+    "allCategories": "Todas las categorías",
+    "effect": "Efecto",
+    "category": "Categoría",
+    "method": "Método"
+  },
+  "category": {
+    "fruit": "Fruta",
+    "vegetable": "Verdura",
+    "mushroom": "Champiñón",
+    "meat": "Carne",
+    "fish": "Pescado",
+    "seasoning": "Condimento",
+    "monster": "Parte de monstruo",
+    "critter": "Bicho",
+    "ore": "Mineral",
+    "dairy": "Lácteo",
+    "other": "Otro"
+  },
+  "effect": {
+    "none": "Sin efecto",
+    "hearty": "Vivaz",
+    "enduring": "Fortalecedor",
+    "energizing": "Vigorizante",
+    "hasty": "De la prisa",
+    "spicy": "Picante",
+    "chilly": "Refrescante",
+    "electro": "Electrorresistente",
+    "fireproof": "Ignífugo",
+    "tough": "Robusto",
+    "sneaky": "Sigiloso",
+    "mighty": "De fuerza",
+    "sticky": "Adherente",
+    "bright": "Luminoso",
+    "warding": "Antiespectral",
+    "gloomy": "Cura de miasma"
+  },
+  "locations": "Se encuentra en",
+  "ingredients": "Ingredientes",
+  "viewRecipe": "Libro de recetas",
+  "lang": "Idioma"
+}
