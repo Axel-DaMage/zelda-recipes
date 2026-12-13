@@ -76,6 +76,8 @@ export interface Recipe {
   /** in-game recipe book number if applicable (totk 1-228) */
   num?: number;
   name: LocalizedText;
+  /** in-game flavor text */
+  description?: LocalizedText;
   method: CookMethod;
   requirements: RecipeRequirement[];
   /** base hearts when cooked (rough / typical) */

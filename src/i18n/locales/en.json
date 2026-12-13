@@ -4,14 +4,18 @@
     "subtitle": "Cooking calculator for Breath of the Wild & Tears of the Kingdom",
     "disclaimer": "Unofficial fan project. Not affiliated with, endorsed by, or sponsored by Nintendo. All game names, images and data are property of Nintendo."
   },
-  "game": { "botw": "Breath of the Wild", "totk": "Tears of the Kingdom" },
+  "game": {
+    "botw": "Breath of the Wild",
+    "totk": "Tears of the Kingdom"
+  },
   "inventory": {
     "title": "Your inventory",
     "search": "Search ingredients…",
     "empty": "No ingredients yet — add what you have in-game.",
     "clear": "Clear all",
     "items_one": "{{count}} item",
-    "items_other": "{{count}} items"
+    "items_other": "{{count}} items",
+    "fillAll": "Fill all"
   },
   "results": {
     "title": "What you can cook",
@@ -20,7 +24,13 @@
     "level": "Lv. {{level}}",
     "duration": "{{min}}m {{sec}}s",
     "suggestions": "Suggestions",
-    "suggestionHint": "Best combos for the selected effect."
+    "suggestionHint": "Best combos for the selected effect.",
+    "quickAdd": "Quick add",
+    "random": "Surprise me",
+    "tryOther": "No matches — try another effect or quick-add ingredients.",
+    "elixirs": "Elixirs",
+    "anyMonster": "any monster part",
+    "emptyTitle": "Nothing to cook yet"
   },
   "filters": {
     "allEffects": "All effects",

@@ -13,7 +13,10 @@
   ],
   "effect": null,
   "hearts": 7,
-  "icon": "fairy-tonic.png"
+  "icon": "fairy-tonic.png",
+  "description": {
+   "en": "This powerful recovery elixir harnesses the power of fairies. It has a sweet fragrance."
+  }
  },
  {
   "id": "fairy-tonic-2",
@@ -97,7 +100,11 @@
    }
   ],
   "effect": null,
-  "hearts": 7
+  "hearts": 7,
+  "icon": "fairy-tonic.png",
+  "description": {
+   "en": "This powerful recovery elixir harnesses the power of fairies. It has a sweet fragrance."
+  }
  },
  {
   "id": "fairy-tonic-3",
@@ -120,7 +127,11 @@
    }
   ],
   "effect": null,
-  "hearts": 7
+  "hearts": 7,
+  "icon": "fairy-tonic.png",
+  "description": {
+   "en": "This powerful recovery elixir harnesses the power of fairies. It has a sweet fragrance."
+  }
  },
  {
   "id": "fairy-tonic-4",
@@ -157,7 +168,11 @@
    }
   ],
   "effect": null,
-  "hearts": 7
+  "hearts": 7,
+  "icon": "fairy-tonic.png",
+  "description": {
+   "en": "This powerful recovery elixir harnesses the power of fairies. It has a sweet fragrance."
+  }
  },
  {
   "id": "rock-hard-food",
@@ -182,7 +197,10 @@
    }
   ],
   "effect": null,
-  "icon": "rock-hard-food.png"
+  "icon": "rock-hard-food.png",
+  "description": {
+   "en": "A dish gone awry after adding the wrong ingredient. Chewing your way through this won't be fun, but it will fill you up when you're between a rock and a hard place."
+  }
  },
  {
   "id": "elixir",
@@ -273,7 +291,10 @@
   ],
   "effect": null,
   "hearts": 1,
-  "icon": "dubious-food.png"
+  "icon": "dubious-food.png",
+  "description": {
+   "en": "It's too gross to even look at. A bizarre smell issues forth from this heap. Eating it won't hurt you though...probably."
+  }
  },
  {
   "id": "fruitcake",
@@ -312,7 +333,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "fruitcake.png"
+  "icon": "fruitcake.png",
+  "description": {
+   "en": "Making ample use of fruits found all over Hyrule, this cake is a must for celebrations."
+  }
  },
  {
   "id": "seafood-paella",
@@ -347,7 +371,10 @@
   ],
   "effect": null,
   "hearts": 12,
-  "icon": "seafood-paella.png"
+  "icon": "seafood-paella.png",
+  "description": {
+   "en": "No fisherman's birthday bash would be complete without this top-shelf seafood dish."
+  }
  },
  {
   "id": "monster-curry",
@@ -371,7 +398,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "monster-curry.png"
+  "icon": "monster-curry.png",
+  "description": {
+   "en": "This unusual take on curry uses monster extract and doesn't rely on spices."
+  }
  },
  {
   "id": "monster-rice-balls",
@@ -394,7 +424,10 @@
    }
   ],
   "effect": null,
-  "icon": "monster-rice-balls.png"
+  "icon": "monster-rice-balls.png",
+  "description": {
+   "en": "Rice balls flavored with monster extract. Their unique aroma is not for everyone."
+  }
  },
  {
   "id": "monster-cake",
@@ -421,7 +454,10 @@
    }
   ],
   "effect": null,
-  "icon": "monster-cake.png"
+  "icon": "monster-cake.png",
+  "description": {
+   "en": "It's said that once you have a taste of this cake, you'll never forget its sweetness."
+  }
  },
  {
   "id": "monster-soup",
@@ -449,7 +485,10 @@
   ],
   "effect": null,
   "hearts": 6,
-  "icon": "monster-soup.png"
+  "icon": "monster-soup.png",
+  "description": {
+   "en": "Using monster extract as a base, this soup's distinct gaminess is either loved or hated."
+  }
  },
  {
   "id": "monster-stew",
@@ -472,7 +511,10 @@
    }
   ],
   "effect": null,
-  "icon": "monster-stew.png"
+  "icon": "monster-stew.png",
+  "description": {
+   "en": "Meat and seafood simmered in monster extract. A savory dish despite its ingredients."
+  }
  },
  {
   "id": "creamy-heart-soup",
@@ -503,7 +545,10 @@
   ],
   "effect": null,
   "hearts": 8,
-  "icon": "creamy-heart-soup.png"
+  "icon": "creamy-heart-soup.png",
+  "description": {
+   "en": "Enjoying this sweet soup with another person will bring you both closer together."
+  }
  },
  {
   "id": "clam-chowder",
@@ -530,7 +575,10 @@
    }
   ],
   "effect": null,
-  "icon": "clam-chowder.png"
+  "icon": "clam-chowder.png",
+  "description": {
+   "en": "Restores health and temporarily increases your maximum hearts."
+  }
  },
  {
   "id": "pumpkin-stew",
@@ -558,7 +606,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "pumpkin-stew.png"
+  "icon": "pumpkin-stew.png",
+  "description": {
+   "en": "Simply simmer a fortified pumpkin to make this dish. A favorite in Kakariko Village."
+  }
  },
  {
   "id": "gourmet-meat-stew",
@@ -589,7 +640,10 @@
   ],
   "effect": null,
   "hearts": 9,
-  "icon": "gourmet-meat-stew.png"
+  "icon": "gourmet-meat-stew.png",
+  "description": {
+   "en": "The meat has simmered for so long it melts in your mouth. A true bucket-list meal!"
+  }
  },
  {
   "id": "prime-meat-stew",
@@ -620,7 +674,10 @@
   ],
   "effect": null,
   "hearts": 6,
-  "icon": "prime-meat-stew.png"
+  "icon": "prime-meat-stew.png",
+  "description": {
+   "en": "Letting the large portions of choice cuts of meat simmer brought out their savoriness."
+  }
  },
  {
   "id": "meat-stew",
@@ -651,7 +708,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "meat-stew.png"
+  "icon": "meat-stew.png",
+  "description": {
+   "en": "The hearty meat in this mainstay dish leaves bellies satisfied all throughout Hyrule."
+  }
  },
  {
   "id": "gourmet-meat-curry",
@@ -675,7 +735,10 @@
   ],
   "effect": null,
   "hearts": 8,
-  "icon": "gourmet-meat-curry.png"
+  "icon": "gourmet-meat-curry.png",
+  "description": {
+   "en": "The high-quality meat used in this prized dish satisfies meat and curry lovers alike."
+  }
  },
  {
   "id": "gourmet-poultry-curry",
@@ -699,7 +762,10 @@
   ],
   "effect": null,
   "hearts": 8,
-  "icon": "gourmet-poultry-curry.png"
+  "icon": "gourmet-poultry-curry.png",
+  "description": {
+   "en": "Once served in Hyrule Castle, the poultry used in this dish is of immensely high quality."
+  }
  },
  {
   "id": "prime-meat-curry",
@@ -723,7 +789,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "prime-meat-curry.png"
+  "icon": "prime-meat-curry.png",
+  "description": {
+   "en": "The high-quality meat in this curry has given it a deeper taste than most other curries."
+  }
  },
  {
   "id": "prime-poultry-curry",
@@ -747,7 +816,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "prime-poultry-curry.png"
+  "icon": "prime-poultry-curry.png",
+  "description": {
+   "en": "The secret to this curry's flavor is taking it off the heat while you add the spices."
+  }
  },
  {
   "id": "meat-curry",
@@ -771,7 +843,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "meat-curry.png"
+  "icon": "meat-curry.png",
+  "description": {
+   "en": "The heat from the spice allows you to enjoy the large portion of the meat's savoriness."
+  }
  },
  {
   "id": "poultry-curry",
@@ -795,7 +870,10 @@
   ],
   "effect": null,
   "hearts": 6,
-  "icon": "poultry-curry.png"
+  "icon": "poultry-curry.png",
+  "description": {
+   "en": "The savory meat pairs well with the aroma of spice in this common curry."
+  }
  },
  {
   "id": "seafood-curry",
@@ -823,7 +901,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "seafood-curry.png"
+  "icon": "seafood-curry.png",
+  "description": {
+   "en": "This dish brims with treasures from the sea. Its spice packs a kick, so it's not for kids."
+  }
  },
  {
   "id": "vegetable-curry",
@@ -851,7 +932,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "vegetable-curry.png"
+  "icon": "vegetable-curry.png",
+  "description": {
+   "en": "This healthy curry is popular for its mild flavor and moderate spiciness."
+  }
  },
  {
   "id": "pumpkin-pie",
@@ -879,7 +963,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "pumpkin-pie.png"
+  "icon": "pumpkin-pie.png",
+  "description": {
+   "en": "The intense sweetness of fortified pumpkins makes this dessert popular among children."
+  }
  },
  {
   "id": "carrot-cake",
@@ -910,7 +997,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "carrot-cake.png"
+  "icon": "carrot-cake.png",
+  "description": {
+   "en": "Even those who don't like carrots tend to enjoy the mild sweetness of this cake."
+  }
  },
  {
   "id": "wildberry-crepe",
@@ -942,7 +1032,10 @@
   ],
   "effect": null,
   "hearts": 10,
-  "icon": "wildberry-crepe.png"
+  "icon": "wildberry-crepe.png",
+  "description": {
+   "en": "Sweet, tart wildberries are folded into thin, springy dough to make this dessert."
+  }
  },
  {
   "id": "honey-crepe",
@@ -974,7 +1067,10 @@
   ],
   "effect": null,
   "hearts": 10,
-  "icon": "honey-crepe.png"
+  "icon": "honey-crepe.png",
+  "description": {
+   "en": "Honey has been drizzled over thin crepes to bring out their natural sweetness and flavor."
+  }
  },
  {
   "id": "plain-crepe",
@@ -1002,7 +1098,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "plain-crepe.png"
+  "icon": "plain-crepe.png",
+  "description": {
+   "en": "The simplicity of this dish lets the flavor of its ingredients shine."
+  }
  },
  {
   "id": "apple-pie",
@@ -1030,7 +1129,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "apple-pie.png"
+  "icon": "apple-pie.png",
+  "description": {
+   "en": "The crispy, flaky pie crust and sweet apples are a match made in heaven."
+  }
  },
  {
   "id": "nutcake",
@@ -1061,7 +1163,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "nutcake.png"
+  "icon": "nutcake.png",
+  "description": {
+   "en": "Forest nuts give this cake a pleasant texture and a simple, understated sweetness."
+  }
  },
  {
   "id": "egg-tart",
@@ -1089,7 +1194,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "egg-tart.png"
+  "icon": "egg-tart.png",
+  "description": {
+   "en": "You'll know this simple dessert is done baking when it smells just delightful."
+  }
  },
  {
   "id": "egg-pudding",
@@ -1113,7 +1221,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "egg-pudding.png"
+  "icon": "egg-pudding.png",
+  "description": {
+   "en": "Made by cooking eggs and milk in a special mold, its soft texture melts in your mouth."
+  }
  },
  {
   "id": "fried-bananas",
@@ -1137,7 +1248,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "fried-bananas.png"
+  "icon": "fried-bananas.png",
+  "description": {
+   "en": "Children love fried mighty bananas. The trick is frying them over very high heat."
+  }
  },
  {
   "id": "fruit-pie",
@@ -1165,7 +1279,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "fruit-pie.png"
+  "icon": "fruit-pie.png",
+  "description": {
+   "en": "A celebration isn't a celebration until this fruit-filled crust hits the table!"
+  }
  },
  {
   "id": "meat-pie",
@@ -1193,7 +1310,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "meat-pie.png"
+  "icon": "meat-pie.png",
+  "description": {
+   "en": "You'll need an extra napkin to deal with this juicy pie of perfectly baked minced meat."
+  }
  },
  {
   "id": "fish-pie",
@@ -1221,7 +1341,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "fish-pie.png"
+  "icon": "fish-pie.png",
+  "description": {
+   "en": "A mainstay in any fisherman's home, the crisp crust pairs well with the fishy flavor."
+  }
  },
  {
   "id": "salmon-meuniere",
@@ -1244,7 +1367,10 @@
    }
   ],
   "effect": null,
-  "icon": "salmon-meuniere.png"
+  "icon": "salmon-meuniere.png",
+  "description": {
+   "en": "unknown"
+  }
  },
  {
   "id": "salmon-risotto",
@@ -1271,7 +1397,10 @@
    }
   ],
   "effect": null,
-  "icon": "salmon-risotto.png"
+  "icon": "salmon-risotto.png",
+  "description": {
+   "en": "The rice used in this rich risotto permeates the light flavor of the salmon."
+  }
  },
  {
   "id": "crab-risotto",
@@ -1303,7 +1432,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "crab-risotto.png"
+  "icon": "crab-risotto.png",
+  "description": {
+   "en": "An everyday stable of seaside villages, the secret to its delicious flavor lies in crab fat."
+  }
  },
  {
   "id": "vegetable-risotto",
@@ -1335,7 +1467,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "vegetable-risotto.png"
+  "icon": "vegetable-risotto.png",
+  "description": {
+   "en": "The sweetness of the ingredients gives this risotto a mild flavor."
+  }
  },
  {
   "id": "mushroom-risotto",
@@ -1363,7 +1498,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "mushroom-risotto.png"
+  "icon": "mushroom-risotto.png",
+  "description": {
+   "en": "The tantalizing aroma of mushrooms and butter beckons you to the table."
+  }
  },
  {
   "id": "cream-of-mushroom-soup",
@@ -1391,7 +1529,10 @@
   ],
   "effect": null,
   "hearts": 7,
-  "icon": "cream-of-mushroom-soup.png"
+  "icon": "cream-of-mushroom-soup.png",
+  "description": {
+   "en": "The creamy mushroom and vegetable soup is so chunky it eats like a meal!"
+  }
  },
  {
   "id": "veggie-cream-soup",
@@ -1419,7 +1560,10 @@
   ],
   "effect": null,
   "hearts": 1,
-  "icon": "veggie-cream-soup.png"
+  "icon": "veggie-cream-soup.png",
+  "description": {
+   "en": "This creamy soup showcases the sweetness of vegetables in a veritable taste explosion."
+  }
  },
  {
   "id": "creamy-meat-soup",
@@ -1447,7 +1591,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "creamy-meat-soup.png"
+  "icon": "creamy-meat-soup.png",
+  "description": {
+   "en": "This nutritious soup contains serious portions of lightly-braised meat and many vegetables."
+  }
  },
  {
   "id": "creamy-seafood-soup",
@@ -1475,7 +1622,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "creamy-seafood-soup.png"
+  "icon": "creamy-seafood-soup.png",
+  "description": {
+   "en": "Thuck-cut chunks of seafood and stock provides a satisfying savoriness."
+  }
  },
  {
   "id": "cream-of-vegetable-soup",
@@ -1499,7 +1649,10 @@
   ],
   "effect": null,
   "hearts": 1,
-  "icon": "cream-of-vegetable-soup.png"
+  "icon": "cream-of-vegetable-soup.png",
+  "description": {
+   "en": "Made by simmering vegetables in milk, this healthy dish is as simple as the ingredients."
+  }
  },
  {
   "id": "carrot-stew",
@@ -1530,7 +1683,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "carrot-stew.png"
+  "icon": "carrot-stew.png",
+  "description": {
+   "en": "This simple stew sat simmering for a long time to bring out the sweetness of the carrots."
+  }
  },
  {
   "id": "mushroom-omelet",
@@ -1558,7 +1714,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "mushroom-omelet.png"
+  "icon": "mushroom-omelet.png",
+  "description": {
+   "en": "The fluffy texture of this omelet is one of the great joys of this dish, as well as life."
+  }
  },
  {
   "id": "crab-omelet-with-rice",
@@ -1590,7 +1749,10 @@
   ],
   "effect": null,
   "hearts": 6,
-  "icon": "crab-omelet-with-rice.png"
+  "icon": "crab-omelet-with-rice.png",
+  "description": {
+   "en": "The fluffy crab legs pair perfectly with the rice for a truly scrumptious dish."
+  }
  },
  {
   "id": "gourmet-poultry-pilaf",
@@ -1618,7 +1780,10 @@
   ],
   "effect": null,
   "hearts": 10,
-  "icon": "gourmet-poultry-pilaf.png"
+  "icon": "gourmet-poultry-pilaf.png",
+  "description": {
+   "en": "Made with the highest-quality poultry, every bite of this pilaf floods your mouth with flavor."
+  }
  },
  {
   "id": "prime-poultry-pilaf",
@@ -1646,7 +1811,10 @@
   ],
   "effect": null,
   "hearts": 7,
-  "icon": "prime-poultry-pilaf.png"
+  "icon": "prime-poultry-pilaf.png",
+  "description": {
+   "en": "The rice permeates the savory taste of the poultry in this Gerudo-region favorite."
+  }
  },
  {
   "id": "poultry-pilaf",
@@ -1674,7 +1842,10 @@
   ],
   "effect": null,
   "hearts": 6,
-  "icon": "poultry-pilaf.png"
+  "icon": "poultry-pilaf.png",
+  "description": {
+   "en": "Sautaed Hylian rice steamed in poultry broth. Cook on low heat until the rice is fluffy."
+  }
  },
  {
   "id": "vegetable-omelet",
@@ -1702,7 +1873,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "vegetable-omelet.png"
+  "icon": "vegetable-omelet.png",
+  "description": {
+   "en": "This home-style dish mixes fluffy eggs with chopped vegetables for nutritional balance."
+  }
  },
  {
   "id": "porgy-meuniere",
@@ -1729,7 +1903,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "porgy-meuniere.png"
+  "icon": "porgy-meuniere.png",
+  "description": {
+   "en": "Popular among residents of coastal regions, this juicy porgy is a delish dish."
+  }
  },
  {
   "id": "seafood-meuniere",
@@ -1753,7 +1930,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "seafood-meuniere.png"
+  "icon": "seafood-meuniere.png",
+  "description": {
+   "en": "Rich butter flanks fresh seafood. The secret ingredient is lots and lots of love."
+  }
  },
  {
   "id": "seafood-fried-rice",
@@ -1781,7 +1961,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "seafood-fried-rice.png"
+  "icon": "seafood-fried-rice.png",
+  "description": {
+   "en": "Various seafood has been sautéed with rice. The stronger the flame, the tastier the dish!"
+  }
  },
  {
   "id": "curry-pilaf",
@@ -1805,7 +1988,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "curry-pilaf.png"
+  "icon": "curry-pilaf.png",
+  "description": {
+   "en": "The goron spice used in this pilaf has given it a rich, spicy aroma."
+  }
  },
  {
   "id": "gourmet-meat-and-rice-bowl",
@@ -1829,7 +2015,10 @@
   ],
   "effect": null,
   "hearts": 9,
-  "icon": "gourmet-meat-and-rice-bowl.png"
+  "icon": "gourmet-meat-and-rice-bowl.png",
+  "description": {
+   "en": "Only the most carefully selected cuts of high-quality meats go into this dish."
+  }
  },
  {
   "id": "prime-meat-and-rice-bowl",
@@ -1853,7 +2042,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "prime-meat-and-rice-bowl.png"
+  "icon": "prime-meat-and-rice-bowl.png",
+  "description": {
+   "en": "This bowl is loaded with high-quality meat. Your hunt for a serious meal ends here."
+  }
  },
  {
   "id": "meat-and-rice-bowl",
@@ -1877,7 +2069,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "meat-and-rice-bowl.png"
+  "icon": "meat-and-rice-bowl.png",
+  "description": {
+   "en": "This dish of rice and lightly seared meat is a mainstay all throughout Hyrule."
+  }
  },
  {
   "id": "fried-egg-and-rice",
@@ -1896,7 +2091,10 @@
    }
   ],
   "effect": null,
-  "icon": "fried-egg-and-rice.png"
+  "icon": "fried-egg-and-rice.png",
+  "description": {
+   "en": "The soft egg yolk pairs well with the fresh rice in this simple dish."
+  }
  },
  {
   "id": "meaty-rice-balls",
@@ -1916,7 +2114,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "meaty-rice-balls.png"
+  "icon": "meaty-rice-balls.png",
+  "description": {
+   "en": "The sweet and spicy meat stuffed into these rice balls will keep you full for some time."
+  }
  },
  {
   "id": "seafood-rice-balls",
@@ -1936,7 +2137,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "seafood-rice-balls.png"
+  "icon": "seafood-rice-balls.png",
+  "description": {
+   "en": "Stuffed with aromatic seafood, the flavor can vary by ingredients but never disappoints."
+  }
  },
  {
   "id": "mushroom-rice-balls",
@@ -1956,7 +2160,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "mushroom-rice-balls.png"
+  "icon": "mushroom-rice-balls.png",
+  "description": {
+   "en": "The aroma of the mushrooms tickles your nose as you peel back the leafy wrapping."
+  }
  },
  {
   "id": "veggie-rice-balls",
@@ -1976,7 +2183,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "veggie-rice-balls.png"
+  "icon": "veggie-rice-balls.png",
+  "description": {
+   "en": "This home-style dish of Kakariko Village is stuffed with the bounty of the mountains."
+  }
  },
  {
   "id": "hot-buttered-apple",
@@ -1996,7 +2206,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "hot-buttered-apple.png"
+  "icon": "hot-buttered-apple.png",
+  "description": {
+   "en": "The apple's sweetness has been enhanced by smothering it with butter and baking it."
+  }
  },
  {
   "id": "meat-stuffed-pumpkin",
@@ -2056,7 +2269,10 @@
   ],
   "effect": null,
   "hearts": 6,
-  "icon": "glazed-seafood.png"
+  "icon": "glazed-seafood.png",
+  "description": {
+   "en": "A seafood dish that you can actually wolf down whole!"
+  }
  },
  {
   "id": "glazed-mushrooms",
@@ -2075,7 +2291,11 @@
    }
   ],
   "effect": null,
-  "hearts": 5
+  "hearts": 5,
+  "icon": "glazed-mushroom.png",
+  "description": {
+   "en": "The honey in this mushroom dish gives it a sweet, complex taste and a savory finish."
+  }
  },
  {
   "id": "glazed-veggies",
@@ -2095,7 +2315,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "glazed-veggies.png"
+  "icon": "glazed-veggies.png",
+  "description": {
+   "en": "Don't like the taste of vegetables? Simply sauté them in honey for a salty-sweet flavor!"
+  }
  },
  {
   "id": "curry-rice",
@@ -2115,7 +2338,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "curry-rice.png"
+  "icon": "curry-rice.png",
+  "description": {
+   "en": "A favorite all over Hyrule, this simple dish has a flavor you just won't get tired of."
+  }
  },
  {
   "id": "honeyed-apple",
@@ -2155,7 +2381,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "honeyed-fruits.png"
+  "icon": "honeyed-fruits.png",
+  "description": {
+   "en": "A dish that combines the thick sweetness of honey with the acidity of sour fruits."
+  }
  },
  {
   "id": "gourmet-spiced-meat-skewer",
@@ -2175,7 +2404,10 @@
   ],
   "effect": null,
   "hearts": 6,
-  "icon": "gourmet-spiced-meat-skewer.png"
+  "icon": "gourmet-spiced-meat-skewer.png",
+  "description": {
+   "en": "The rich aroma and juicy texture of this high-quality meat puts it in a league of its own."
+  }
  },
  {
   "id": "prime-spiced-meat-skewer",
@@ -2195,7 +2427,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "prime-spiced-meat-skewer.png"
+  "icon": "prime-spiced-meat-skewer.png",
+  "description": {
+   "en": "The simple preparation of this steak dish belies its complex taste profile."
+  }
  },
  {
   "id": "spiced-meat-skewer",
@@ -2215,7 +2450,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "spiced-meat-skewer.png"
+  "icon": "spiced-meat-skewer.png",
+  "description": {
+   "en": "A special Goron spice covers up the scent of the meat, allowing its flavor to shine."
+  }
  },
  {
   "id": "fragrant-mushroom-saute",
@@ -2235,7 +2473,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "fragrant-mushroom-saute.png"
+  "icon": "fragrant-mushroom-saute.png",
+  "description": {
+   "en": "The fragrant aroma of this sautéed spice and mushroom dish makes your mouth water."
+  }
  },
  {
   "id": "herb-saute",
@@ -2254,7 +2495,10 @@
    }
   ],
   "effect": null,
-  "icon": "herb-saute.png"
+  "icon": "herb-saute.png",
+  "description": {
+   "en": "A fragrant mixture of herbs and spices. It's easily recognized by its unique aroma."
+  }
  },
  {
   "id": "salt-grilled-gourmet-meat",
@@ -2277,7 +2521,10 @@
   ],
   "effect": null,
   "hearts": 9,
-  "icon": "salt-grilled-gourmet-meat.png"
+  "icon": "salt-grilled-gourmet-meat.png",
+  "description": {
+   "en": "This lavish grilled dish makes liberal use of high-quality cuts of meat."
+  }
  },
  {
   "id": "salt-grilled-prime-meat",
@@ -2300,7 +2547,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "salt-grilled-prime-meat.png"
+  "icon": "salt-grilled-prime-meat.png",
+  "description": {
+   "en": "A simple yet exquisite dish made by grilling high-quality meat on top of rock salt."
+  }
  },
  {
   "id": "salt-grilled-meat",
@@ -2323,7 +2573,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "salt-grilled-meat.png"
+  "icon": "salt-grilled-meat.png",
+  "description": {
+   "en": "Short on ingredients? Just rub some meat in salt and cook it for a simple, tasty dish."
+  }
  },
  {
   "id": "crab-stir-fry",
@@ -2347,7 +2600,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "crab-stir-fry.png"
+  "icon": "crab-stir-fry.png",
+  "description": {
+   "en": "The Goron spice used in preparing this crab pairs perfectly with the flavor of the meat."
+  }
  },
  {
   "id": "salt-grilled-crab",
@@ -2371,7 +2627,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "salt-grilled-crab.png"
+  "icon": "salt-grilled-crab.png",
+  "description": {
+   "en": "Nine out of ten fishermen agree: crab is best enjoyed grilled and with just a bit of salt."
+  }
  },
  {
   "id": "salt-grilled-fish",
@@ -2391,7 +2650,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "salt-grilled-fish.png"
+  "icon": "salt-grilled-fish.png",
+  "description": {
+   "en": "A simple dish made by rolling a whole fish in natural rock salt before grilling it."
+  }
  },
  {
   "id": "wheat-bread",
@@ -2411,7 +2673,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "wheat-bread.png"
+  "icon": "wheat-bread.png",
+  "description": {
+   "en": "Made with wheat from the Tabantha region, this soft, springy bread smells just heavenly."
+  }
  },
  {
   "id": "salt-grilled-greens",
@@ -2430,7 +2695,10 @@
    }
   ],
   "effect": null,
-  "icon": "salt-grilled-greens.png"
+  "icon": "salt-grilled-greens.png",
+  "description": {
+   "en": "A health-boosting dish made with leafy greens and a touch of salt."
+  }
  },
  {
   "id": "salt-grilled-mushrooms",
@@ -2450,7 +2718,10 @@
   ],
   "effect": null,
   "hearts": 1,
-  "icon": "salt-grilled-mushrooms.png"
+  "icon": "salt-grilled-mushrooms.png",
+  "description": {
+   "en": "A basic mushroom dish made by lightly salting mushrooms and grilling them."
+  }
  },
  {
   "id": "copious-meat-skewers",
@@ -2478,7 +2749,10 @@
   ],
   "effect": null,
   "hearts": 13,
-  "icon": "copious-meat-skewers.png"
+  "icon": "copious-meat-skewers.png",
+  "description": {
+   "en": "Just shove a bunch of meat on to a skewer and you're good to go."
+  }
  },
  {
   "id": "copious-fried-wild-greens",
@@ -2505,7 +2779,10 @@
    }
   ],
   "effect": null,
-  "icon": "copious-fried-wild-greens.png"
+  "icon": "copious-fried-wild-greens.png",
+  "description": {
+   "en": "A healthy dish made by cooking mixed greens over a strong flame."
+  }
  },
  {
   "id": "copious-simmered-fruit",
@@ -2532,7 +2809,11 @@
    }
   ],
   "effect": null,
-  "hearts": 4
+  "hearts": 4,
+  "icon": "copious-simmered-fruits.png",
+  "description": {
+   "en": "The flavors of the various fruits in this simmered dish exist in perfect harmony."
+  }
  },
  {
   "id": "copious-mushroom-skewers",
@@ -2604,7 +2885,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "meat-skewer.png"
+  "icon": "meat-skewer.png",
+  "description": {
+   "en": "A juicy, filling snack made by grilling small chunks of meat on a skewer."
+  }
  },
  {
   "id": "meat-skewer-2",
@@ -2623,7 +2907,11 @@
    }
   ],
   "effect": null,
-  "hearts": 2
+  "hearts": 2,
+  "icon": "meat-skewer.png",
+  "description": {
+   "en": "A juicy, filling snack made by grilling small chunks of meat on a skewer."
+  }
  },
  {
   "id": "simmered-fruit",
@@ -2638,7 +2926,11 @@
    }
   ],
   "effect": null,
-  "hearts": 1
+  "hearts": 1,
+  "icon": "simmered-fruits.png",
+  "description": {
+   "en": "This sweet dish is made by heaping tasty fruits into a pan and simmering until tender."
+  }
  },
  {
   "id": "simmered-fruit-2",
@@ -2657,7 +2949,11 @@
    }
   ],
   "effect": null,
-  "hearts": 1
+  "hearts": 1,
+  "icon": "simmered-fruits.png",
+  "description": {
+   "en": "This sweet dish is made by heaping tasty fruits into a pan and simmering until tender."
+  }
  },
  {
   "id": "mushroom-skewer",
@@ -2673,7 +2969,10 @@
   ],
   "effect": null,
   "hearts": 1,
-  "icon": "mushroom-skewer.png"
+  "icon": "mushroom-skewer.png",
+  "description": {
+   "en": "This simple mushroom-packed skewer has its colorful presentation to thank for its appeal."
+  }
  },
  {
   "id": "mushroom-skewer-2",
@@ -2692,7 +2991,11 @@
    }
   ],
   "effect": null,
-  "hearts": 1
+  "hearts": 1,
+  "icon": "mushroom-skewer.png",
+  "description": {
+   "en": "This simple mushroom-packed skewer has its colorful presentation to thank for its appeal."
+  }
  },
  {
   "id": "fried-wild-greens",
@@ -2707,7 +3010,10 @@
    }
   ],
   "effect": null,
-  "icon": "fried-wild-greens.png"
+  "icon": "fried-wild-greens.png",
+  "description": {
+   "en": "A basic vegetable dish made by sautéing fresh wild plants."
+  }
  },
  {
   "id": "fried-wild-greens-2",
@@ -2725,7 +3031,11 @@
     "qty": 1
    }
   ],
-  "effect": null
+  "effect": null,
+  "icon": "fried-wild-greens.png",
+  "description": {
+   "en": "A basic vegetable dish made by sautéing fresh wild plants."
+  }
  },
  {
   "id": "gourmet-meat-and-seafood-fry",
@@ -2748,7 +3058,10 @@
   ],
   "effect": null,
   "hearts": 8,
-  "icon": "gourmet-meat-and-seafood-fry.png"
+  "icon": "gourmet-meat-and-seafood-fry.png",
+  "description": {
+   "en": "A marriage of the choicest cuts of meat and seafood. As delicious as it is filling!"
+  }
  },
  {
   "id": "prime-meat-and-seafood-fry",
@@ -2771,7 +3084,10 @@
   ],
   "effect": null,
   "hearts": 5,
-  "icon": "prime-meat-and-seafood-fry.png"
+  "icon": "prime-meat-and-seafood-fry.png",
+  "description": {
+   "en": "This comfort dish is made with choice cuts of meat and seafood."
+  }
  },
  {
   "id": "meat-and-seafood-fry",
@@ -2791,7 +3107,10 @@
   ],
   "effect": null,
   "hearts": 4,
-  "icon": "meat-and-seafood-fry.png"
+  "icon": "meat-and-seafood-fry.png",
+  "description": {
+   "en": "A filling dish made by cooking fresh seafood and meat together."
+  }
  },
  {
   "id": "pepper-steak",
@@ -2831,7 +3150,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "pepper-seafood.png"
+  "icon": "pepper-seafood.png",
+  "description": {
+   "en": "The pepper seeds grilled with this seafood draw out its taste and pleasant aroma."
+  }
  },
  {
   "id": "seafood-skewer",
@@ -2852,7 +3174,11 @@
    }
   ],
   "effect": null,
-  "hearts": 2
+  "hearts": 2,
+  "icon": "seafood-skewers.png",
+  "description": {
+   "en": "The natural water in this medley of seafaring creatures makes for a delicious broth."
+  }
  },
  {
   "id": "seafood-skewer-2",
@@ -2877,7 +3203,11 @@
    }
   ],
   "effect": null,
-  "hearts": 2
+  "hearts": 2,
+  "icon": "seafood-skewers.png",
+  "description": {
+   "en": "The natural water in this medley of seafaring creatures makes for a delicious broth."
+  }
  },
  {
   "id": "fish-skewer",
@@ -2893,7 +3223,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "fish-skewer.png"
+  "icon": "fish-skewer.png",
+  "description": {
+   "en": "A simple dish made by cooking chunks of fresh fish on a skewer."
+  }
  },
  {
   "id": "fish-skewer-2",
@@ -2912,7 +3245,11 @@
    }
   ],
   "effect": null,
-  "hearts": 2
+  "hearts": 2,
+  "icon": "fish-skewer.png",
+  "description": {
+   "en": "A simple dish made by cooking chunks of fresh fish on a skewer."
+  }
  },
  {
   "id": "steamed-meat",
@@ -2932,7 +3269,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "steamed-meat.png"
+  "icon": "steamed-meat.png",
+  "description": {
+   "en": "This meat dish has been wrapped in fragrant leaves and steamed to preserve its moisture."
+  }
  },
  {
   "id": "steamed-fish",
@@ -2952,7 +3292,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "steamed-fish.png"
+  "icon": "steamed-fish.png",
+  "description": {
+   "en": "A refined dish made by wrapping a fresh fish in fragrant wild greens and cooking it."
+  }
  },
  {
   "id": "steamed-mushrooms",
@@ -2972,7 +3315,10 @@
   ],
   "effect": null,
   "hearts": 1,
-  "icon": "steamed-mushrooms.png"
+  "icon": "steamed-mushrooms.png",
+  "description": {
+   "en": "A healthy vegetable dish achieved by steaming mushrooms in plant leaves."
+  }
  },
  {
   "id": "steamed-fruit",
@@ -2992,7 +3338,10 @@
   ],
   "effect": null,
   "hearts": 1,
-  "icon": "steamed-fruit.png"
+  "icon": "steamed-fruit.png",
+  "description": {
+   "en": "A regional dish made by steaming near-ripened fruits in the leaves of fragrant plants."
+  }
  },
  {
   "id": "fish-and-mushroom-skewer",
@@ -3012,7 +3361,10 @@
   ],
   "effect": null,
   "hearts": 3,
-  "icon": "fish-and-mushroom-skewer.png"
+  "icon": "fish-and-mushroom-skewer.png",
+  "description": {
+   "en": "A simple dish made by cooking skewered, fresh fish alongside fragrant mushrooms."
+  }
  },
  {
   "id": "meat-and-mushroom-skewer",
@@ -3052,7 +3404,10 @@
   ],
   "effect": null,
   "hearts": 2,
-  "icon": "fruit-and-mushroom-mix.png"
+  "icon": "fruit-and-mushroom-mix.png",
+  "description": {
+   "en": "This dish contrasts the sweetness of fruit with the savoriness of mushrooms."
+  }
  },
  {
   "id": "omelet",
@@ -3067,7 +3422,10 @@
    }
   ],
   "effect": null,
-  "icon": "omelet.png"
+  "icon": "omelet.png",
+  "description": {
+   "en": "This simple dish is common all over Hyrule. Simply fry egg until it's nice and plump."
+  }
  },
  {
   "id": "milk",
@@ -3118,7 +3476,8 @@
     "qty": 1
    }
   ],
-  "effect": null
+  "effect": null,
+  "icon": "sauteed-nuts.png"
  },
  {
   "id": "sauteed-peppers",
@@ -3171,7 +3530,11 @@
     "qty": 1
    }
   ],
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Grants a X-level cooling effect, raising your body's resistance to heat. Crucial for long journeys through the desert."
+  }
  },
  {
   "id": "electro-elixir",
@@ -3192,7 +3555,11 @@
     "qty": 1
    }
   ],
-  "effect": "electro"
+  "effect": "electro",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Grants a X-level resistance to electricity. Useful against enemies with electrical attacks."
+  }
  },
  {
   "id": "energizing-elixir",
@@ -3213,7 +3580,11 @@
     "qty": 1
    }
   ],
-  "effect": "energizing"
+  "effect": "energizing",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Restores your Stamina, which is used when performing physical actions such as climbing walls and swimming."
+  }
  },
  {
   "id": "enduring-elixir",
@@ -3231,7 +3602,11 @@
     "qty": 1
    }
   ],
-  "effect": "enduring"
+  "effect": "enduring",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Restores stamina and temporarily extends your Stamina Wheel. The additional stamina will disappear as it's used."
+  }
  },
  {
   "id": "fireproof-elixir",
@@ -3252,7 +3627,11 @@
     "qty": 1
    }
   ],
-  "effect": "fireproof"
+  "effect": "fireproof",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Grants a fireproof effect, which prevents your body from catching fire. Be sure to pack this when venturing out to explore Death Mountain."
+  }
  },
  {
   "id": "hasty-elixir",
@@ -3273,7 +3652,11 @@
     "qty": 1
    }
   ],
-  "effect": "hasty"
+  "effect": "hasty",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Grants a X-level haste effect, which boosts your movement speed while running, swimming, or climbing."
+  }
  },
  {
   "id": "hearty-elixir",
@@ -3291,7 +3674,11 @@
     "qty": 1
    }
   ],
-  "effect": "hearty"
+  "effect": "hearty",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Restores you to full health and increases your maximum hearts. The additional hearts are lost as you take damage."
+  }
  },
  {
   "id": "mighty-elixir",
@@ -3309,7 +3696,11 @@
     "qty": 1
    }
   ],
-  "effect": "mighty"
+  "effect": "mighty",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Elixer"
+  }
  },
  {
   "id": "sneaky-elixir",
@@ -3327,7 +3718,11 @@
     "qty": 1
    }
   ],
-  "effect": "sneaky"
+  "effect": "sneaky",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Grants a X-level stealth effect, which calms the nerves and silences footfalls. Allows you to move about undetected by monsters and animals."
+  }
  },
  {
   "id": "spicy-elixir",
@@ -3348,7 +3743,11 @@
     "qty": 1
    }
   ],
-  "effect": "spicy"
+  "effect": "spicy",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Warms your body from its core, increasing your resistance to cold environments. Very useful in the snow-covered mountains."
+  }
  },
  {
   "id": "tough-elixir",
@@ -3366,7 +3765,11 @@
     "qty": 1
    }
   ],
-  "effect": "tough"
+  "effect": "tough",
+  "icon": "elixir.png",
+  "description": {
+   "en": "Grants a X-level toughness effect, which fortifies your bones to strengthen your defense. Best to use before facing off against hard-hitting enemies."
+  }
  },
  {
   "id": "roasted-carp",
@@ -3382,7 +3785,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "roasted-carp.png"
+  "icon": "roasted-carp.png",
+  "description": {
+   "en": "Roasting this freshwater carp helped to supress some of its stench, making it easier to stomach. You can really sink your teeth into the thick, meaty flesh."
+  }
  },
  {
   "id": "frozen-carp",
@@ -3398,7 +3804,10 @@
   ],
   "hearts": 1,
   "effect": "chilly",
-  "icon": "frozen-carp.png"
+  "icon": "frozen-carp.png",
+  "description": {
+   "en": "The crunchy, icy texture of this chilled carp is quite the delicacy. Eating it will temporarily increase your heat resistance."
+  }
  },
  {
   "id": "roasted-porgy",
@@ -3414,7 +3823,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "roasted-porgy.png"
+  "icon": "roasted-porgy.png",
+  "description": {
+   "en": "The soft and fluffy texture of this seafaring fish has been enhanced by roasting it over an open fire. The crisp, aromatic skin is particularly delicious."
+  }
  },
  {
   "id": "frozen-porgy",
@@ -3446,7 +3858,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "blackened-crab.png"
+  "icon": "blackened-crab.png",
+  "description": {
+   "en": "A whole crab slow-roasted in its shell. The soft, flaky flesh pairs nicely with the scent of the charred shell for a meal that assaults all five of your senses in all the best ways."
+  }
  },
  {
   "id": "frozen-crab",
@@ -3462,7 +3877,10 @@
   ],
   "hearts": 2,
   "effect": "chilly",
-  "icon": "frozen-crab.png"
+  "icon": "frozen-crab.png",
+  "description": {
+   "en": "Doesn't provide as much companionship as an unfrozen crab, but it won't spoil during your travels. Eat it to gain a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "roasted-trout",
@@ -3478,7 +3896,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "roasted-trout.png"
+  "icon": "roasted-trout.png",
+  "description": {
+   "en": "This trout can be found all over Hyrule. Served river-to-table, it's simply cooked for a soft and flaky flesh with a mild flavor."
+  }
  },
  {
   "id": "frozen-trout",
@@ -3494,7 +3915,10 @@
   ],
   "hearts": 1,
   "effect": "chilly",
-  "icon": "frozen-trout.png"
+  "icon": "frozen-trout.png",
+  "description": {
+   "en": "Being frozen has condensed the taste of fish inside this trout's body. Eating it will provide a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "roasted-hearty-bass",
@@ -3510,7 +3934,10 @@
   ],
   "hearts": 3,
   "effect": null,
-  "icon": "roasted-hearty-bass.png"
+  "icon": "roasted-hearty-bass.png",
+  "description": {
+   "en": "An open flame has crisped the skin of this hearty bass to perfection. It's a sizable portion and contains just the right amount of fat to create an exceptionally tasty dish."
+  }
  },
  {
   "id": "frozen-hearty-bass",
@@ -3526,7 +3953,10 @@
   ],
   "hearts": 2,
   "effect": "chilly",
-  "icon": "frozen-hearty-bass.png"
+  "icon": "frozen-hearty-bass.png",
+  "description": {
+   "en": "This hearty bass has been frozen by cool air. Eating it will be a challenge because it's frozen solid, but if you persevere, it will temporarily increase your heat resistance."
+  }
  },
  {
   "id": "blueshell-escargot",
@@ -3542,7 +3972,10 @@
   ],
   "hearts": 4.5,
   "effect": null,
-  "icon": "blueshell-escargot.png"
+  "icon": "blueshell-escargot.png",
+  "description": {
+   "en": "The shell of this hearty blueshell snail acted as a tiny slow cooker as it was roasted. Some people love the trademark bitterness of its tail meat."
+  }
  },
  {
   "id": "icy-hearty-blueshell-snail",
@@ -3558,7 +3991,10 @@
   ],
   "hearts": 3,
   "effect": "chilly",
-  "icon": "icy-hearty-blueshell-snail.png"
+  "icon": "icy-hearty-blueshell-snail.png",
+  "description": {
+   "en": "It takes a skilled chef to get the meat out of this frozen hearty blueshell snail. Eating this will provide a temporary increase to your heat resistance."
+  }
  },
  {
   "id": "roasted-hearty-salmon",
@@ -3574,7 +4010,10 @@
   ],
   "hearts": 4.5,
   "effect": null,
-  "icon": "roasted-hearty-salmon.png"
+  "icon": "roasted-hearty-salmon.png",
+  "description": {
+   "en": "Healthy fish meal"
+  }
  },
  {
   "id": "frozen-hearty-salmon",
@@ -3590,7 +4029,10 @@
   ],
   "hearts": 4,
   "effect": "chilly",
-  "icon": "frozen-hearty-salmon.png"
+  "icon": "frozen-hearty-salmon.png",
+  "description": {
+   "en": "This salmon doesn't taste quite as fishy because the excess fat has been removed. It's exceptionally cold, so eating it provides a temporary boost to heat resistance."
+  }
  },
  {
   "id": "roasted-bass",
@@ -3606,7 +4048,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "roasted-bass.png"
+  "icon": "roasted-bass.png",
+  "description": {
+   "en": "A bass that's been cooked whole over an open flame. It's flaky and savory smelling. Offers more hearts than the raw version."
+  }
  },
  {
   "id": "frozen-bass",
@@ -3622,7 +4067,10 @@
   ],
   "hearts": 2,
   "effect": "chilly",
-  "icon": "frozen-bass.png"
+  "icon": "frozen-bass.png",
+  "description": {
+   "en": "That's one cold fish. Eating it won't restore many hearts, but it will lower your body temperature a bit."
+  }
  },
  {
   "id": "blackened-crab-2",
@@ -3637,7 +4085,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "blackened-crab.png",
+  "description": {
+   "en": "A whole crab slow-roasted in its shell. The soft, flaky flesh pairs nicely with the scent of the charred shell for a meal that assaults all five of your senses in all the best ways."
+  }
  },
  {
   "id": "frozen-crab-2",
@@ -3652,7 +4104,11 @@
    }
   ],
   "hearts": 2,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-crab.png",
+  "description": {
+   "en": "Doesn't provide as much companionship as an unfrozen crab, but it won't spoil during your travels. Eat it to gain a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "roasted-carp-2",
@@ -3667,7 +4123,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-carp.png",
+  "description": {
+   "en": "Roasting this freshwater carp helped to supress some of its stench, making it easier to stomach. You can really sink your teeth into the thick, meaty flesh."
+  }
  },
  {
   "id": "frozen-carp-2",
@@ -3682,7 +4142,11 @@
    }
   ],
   "hearts": 1,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-carp.png",
+  "description": {
+   "en": "The crunchy, icy texture of this chilled carp is quite the delicacy. Eating it will temporarily increase your heat resistance."
+  }
  },
  {
   "id": "roasted-porgy-2",
@@ -3697,7 +4161,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-porgy.png",
+  "description": {
+   "en": "The soft and fluffy texture of this seafaring fish has been enhanced by roasting it over an open fire. The crisp, aromatic skin is particularly delicious."
+  }
  },
  {
   "id": "frozen-porgy-2",
@@ -3712,7 +4180,8 @@
    }
   ],
   "hearts": 1,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-porgy.png"
  },
  {
   "id": "roasted-bird-drumstick",
@@ -3728,7 +4197,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "roasted-bird-drumstick.png"
+  "icon": "roasted-bird-drumstick.png",
+  "description": {
+   "en": "Raw bird drumstick that's been cooked to a crisp, skin and all. It's devoid of seasoning, but it has a simple, accessible taste. Restores more hearts than the raw variety."
+  }
  },
  {
   "id": "frozen-bird-drumstick",
@@ -3744,7 +4216,10 @@
   ],
   "hearts": 1,
   "effect": "chilly",
-  "icon": "frozen-bird-drumstick.png"
+  "icon": "frozen-bird-drumstick.png",
+  "description": {
+   "en": "It's as hard as a rock but is supposedly edible. It restores a small number of hearts and has a cooling effect."
+  }
  },
  {
   "id": "roasted-bird-thigh",
@@ -3760,7 +4235,10 @@
   ],
   "hearts": 2.25,
   "effect": null,
-  "icon": "roasted-bird-thigh.png"
+  "icon": "roasted-bird-thigh.png",
+  "description": {
+   "en": "Prime meat that's been flame-seared to perfection. The outide is crispy, but the inside is juicy. Eat it to recover hearts."
+  }
  },
  {
   "id": "frozen-bird-thigh",
@@ -3776,7 +4254,10 @@
   ],
   "hearts": 1.5,
   "effect": "chilly",
-  "icon": "frozen-bird-thigh.png"
+  "icon": "frozen-bird-thigh.png",
+  "description": {
+   "en": "High-quality, frozen bird meat. It's so solid it looks like it could be used as a weapon. Eating it will restore some hearts and cool you down, but don't break your teeth on it."
+  }
  },
  {
   "id": "seared-gourmet-steak",
@@ -3792,7 +4273,10 @@
   ],
   "hearts": 4.5,
   "effect": null,
-  "icon": "seared-gourmet-steak.png"
+  "icon": "seared-gourmet-steak.png",
+  "description": {
+   "en": "The highest quality raw gourmet meat, just kissed by an open flame. No additional seasonings have been added, which lets the natural flavor of the meat really shine."
+  }
  },
  {
   "id": "icy-gourmet-meat",
@@ -3808,7 +4292,10 @@
   ],
   "hearts": 3,
   "effect": "chilly",
-  "icon": "icy-gourmet-meat.png"
+  "icon": "icy-gourmet-meat.png",
+  "description": {
+   "en": "This raw gourmet meat has been frozen for easy traveling. It's kept its flavor through the freezing process. Eating it as is will provide a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "seared-steak",
@@ -3824,7 +4311,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "seared-steak.png"
+  "icon": "seared-steak.png",
+  "description": {
+   "en": "Raw meat cooked over an open flame. Cooking it has increased its flavor and the number of hearts it provides."
+  }
  },
  {
   "id": "icy-meat",
@@ -3840,7 +4330,10 @@
   ],
   "hearts": 1,
   "effect": "chilly",
-  "icon": "icy-meat.png"
+  "icon": "icy-meat.png",
+  "description": {
+   "en": "A frozen slab of animal meat. If you can manage to chew it up and swallow it, you'll restore some hearts and lower your body temperature."
+  }
  },
  {
   "id": "seared-prime-steak",
@@ -3856,7 +4349,10 @@
   ],
   "hearts": 2.25,
   "effect": null,
-  "icon": "seared-prime-steak.png"
+  "icon": "seared-prime-steak.png",
+  "description": {
+   "en": "Raw prime meat cooked over an open flame. The outside is perfectly browned, while the inside is mouthwateringly juicy."
+  }
  },
  {
   "id": "icy-prime-meat",
@@ -3872,7 +4368,10 @@
   ],
   "hearts": 1.5,
   "effect": "chilly",
-  "icon": "icy-prime-meat.png"
+  "icon": "icy-prime-meat.png",
+  "description": {
+   "en": "High-quality, frozen animal meat. Doesn't restore many hearts, but it can lower your body temperature."
+  }
  },
  {
   "id": "roasted-whole-bird",
@@ -3888,7 +4387,10 @@
   ],
   "hearts": 4.5,
   "effect": null,
-  "icon": "roasted-whole-bird.png"
+  "icon": "roasted-whole-bird.png",
+  "description": {
+   "en": "This raw whole bird has been tickled by an open flame to bring out its flavor. Less is more, as the lack of additional seasoning allows its natural taste to shine."
+  }
  },
  {
   "id": "frozen-whole-bird",
@@ -3904,7 +4406,10 @@
   ],
   "hearts": 3,
   "effect": "chilly",
-  "icon": "frozen-whole-bird.png"
+  "icon": "frozen-whole-bird.png",
+  "description": {
+   "en": "This raw whole bird may have been frozen solid, but its flavor remains intact. Eating it will provide a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "blackened-crab-3",
@@ -3919,7 +4424,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "blackened-crab.png",
+  "description": {
+   "en": "A whole crab slow-roasted in its shell. The soft, flaky flesh pairs nicely with the scent of the charred shell for a meal that assaults all five of your senses in all the best ways."
+  }
  },
  {
   "id": "frozen-crab-3",
@@ -3934,7 +4443,11 @@
    }
   ],
   "hearts": 2,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-crab.png",
+  "description": {
+   "en": "Doesn't provide as much companionship as an unfrozen crab, but it won't spoil during your travels. Eat it to gain a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "roasted-carp-3",
@@ -3949,7 +4462,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-carp.png",
+  "description": {
+   "en": "Roasting this freshwater carp helped to supress some of its stench, making it easier to stomach. You can really sink your teeth into the thick, meaty flesh."
+  }
  },
  {
   "id": "frozen-carp-3",
@@ -3964,7 +4481,11 @@
    }
   ],
   "hearts": 1,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-carp.png",
+  "description": {
+   "en": "The crunchy, icy texture of this chilled carp is quite the delicacy. Eating it will temporarily increase your heat resistance."
+  }
  },
  {
   "id": "roasted-trout-2",
@@ -3979,7 +4500,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-trout.png",
+  "description": {
+   "en": "This trout can be found all over Hyrule. Served river-to-table, it's simply cooked for a soft and flaky flesh with a mild flavor."
+  }
  },
  {
   "id": "frozen-trout-2",
@@ -3994,7 +4519,11 @@
    }
   ],
   "hearts": 1,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-trout.png",
+  "description": {
+   "en": "Being frozen has condensed the taste of fish inside this trout's body. Eating it will provide a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "sneaky-river-escargot",
@@ -4010,7 +4539,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "sneaky-river-escargot.png"
+  "icon": "sneaky-river-escargot.png",
+  "description": {
+   "en": "Sneaky river snail roasted whole in its shell. The meat is soft and a little chewy. Pulling all the meat from the shell in one go fills you with a sense of accomplishment."
+  }
  },
  {
   "id": "frozen-river-snail",
@@ -4026,7 +4558,10 @@
   ],
   "hearts": 1,
   "effect": "chilly",
-  "icon": "frozen-river-snail.png"
+  "icon": "frozen-river-snail.png",
+  "description": {
+   "en": "The distinct glow of this sneaky river snail has diminished after it's been frozen, but eating it will provide a temporary increase to your heat resistance."
+  }
  },
  {
   "id": "roasted-bass-2",
@@ -4041,7 +4576,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-bass.png",
+  "description": {
+   "en": "A bass that's been cooked whole over an open flame. It's flaky and savory smelling. Offers more hearts than the raw version."
+  }
  },
  {
   "id": "frozen-bass-2",
@@ -4056,7 +4595,11 @@
    }
   ],
   "hearts": 2,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-bass.png",
+  "description": {
+   "en": "That's one cold fish. Eating it won't restore many hearts, but it will lower your body temperature a bit."
+  }
  },
  {
   "id": "roasted-trout-3",
@@ -4071,7 +4614,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-trout.png",
+  "description": {
+   "en": "This trout can be found all over Hyrule. Served river-to-table, it's simply cooked for a soft and flaky flesh with a mild flavor."
+  }
  },
  {
   "id": "frozen-trout-3",
@@ -4086,7 +4633,11 @@
    }
   ],
   "hearts": 1,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-trout.png",
+  "description": {
+   "en": "Being frozen has condensed the taste of fish inside this trout's body. Eating it will provide a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "roasted-trout-4",
@@ -4101,7 +4652,11 @@
    }
   ],
   "hearts": 1.5,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-trout.png",
+  "description": {
+   "en": "This trout can be found all over Hyrule. Served river-to-table, it's simply cooked for a soft and flaky flesh with a mild flavor."
+  }
  },
  {
   "id": "frozen-trout-4",
@@ -4116,7 +4671,11 @@
    }
   ],
   "hearts": 1,
-  "effect": "chilly"
+  "effect": "chilly",
+  "icon": "frozen-trout.png",
+  "description": {
+   "en": "Being frozen has condensed the taste of fish inside this trout's body. Eating it will provide a temporary boost to your heat resistance."
+  }
  },
  {
   "id": "roasted-acorn",
@@ -4132,7 +4691,10 @@
   ],
   "hearts": 0.5,
   "effect": null,
-  "icon": "roasted-acorn.png"
+  "icon": "roasted-acorn.png",
+  "description": {
+   "en": "An acorn cooked with direct ehat. Its nutty armoa has been amplified."
+  }
  },
  {
   "id": "baked-apple",
@@ -4148,7 +4710,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "baked-apple.png"
+  "icon": "baked-apple.png",
+  "description": {
+   "en": "Direct heat has softened and sweetened this apple. Eat it to restore three quarters of a heart."
+  }
  },
  {
   "id": "roasted-armoranth",
@@ -4164,7 +4729,10 @@
   ],
   "hearts": 0.5,
   "effect": null,
-  "icon": "roasted-armoranth.png"
+  "icon": "roasted-armoranth.png",
+  "description": {
+   "en": "Simple, roasted armoranth. The heat has frayed the hard, chewy fiber just enough to make it easy to eat."
+  }
  },
  {
   "id": "roasted-big-radish",
@@ -4180,7 +4748,10 @@
   ],
   "hearts": 6,
   "effect": null,
-  "icon": "roasted-big-radish.png"
+  "icon": "roasted-big-radish.png",
+  "description": {
+   "en": "A roasted big hearty radish. To take such a precious vegetable and put it to the fire is decadent in a way."
+  }
  },
  {
   "id": "toasted-big-hearty-truffle",
@@ -4195,7 +4766,11 @@
    }
   ],
   "hearts": 4.5,
-  "effect": null
+  "effect": null,
+  "icon": "toasted-big-heart-truffle.png",
+  "description": {
+   "en": "This big hearty truffle has been roasted whole. It gets full points for aroma and nutrition. Eat it to recover a lot of hearts."
+  }
  },
  {
   "id": "roasted-tree-nut",
@@ -4211,7 +4786,10 @@
   ],
   "hearts": 0.5,
   "effect": null,
-  "icon": "roasted-tree-nut.png"
+  "icon": "roasted-tree-nut.png",
+  "description": {
+   "en": "A tree seed roasted to amplify its fragrance. Gives more hearts that the raw variety."
+  }
  },
  {
   "id": "toasty-chillshroom",
@@ -4227,7 +4805,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-chillshroom.png"
+  "icon": "toasty-chillshroom.png",
+  "description": {
+   "en": "A fully roasted chillshroom. It's evenly toasted and tastes a low better than when eaten raw. Eating it will restore a bit of health."
+  }
  },
  {
   "id": "roasted-endura-carrot",
@@ -4243,7 +4824,10 @@
   ],
   "hearts": 3,
   "effect": null,
-  "icon": "roasted-endura-carrot.png"
+  "icon": "roasted-endura-carrot.png",
+  "description": {
+   "en": "This flame-kissed endura carrot makes for a truly extravagant single-item dish. The fire really brought out its sweetness."
+  }
  },
  {
   "id": "toasty-endura-shroom",
@@ -4259,7 +4843,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "toasty-endura-shroom.png"
+  "icon": "toasty-endura-shroom.png",
+  "description": {
+   "en": "A toasted endura shroom. It doesn't grant any special effects, but boy is it tasty!"
+  }
  },
  {
   "id": "roasted-lotus-seeds",
@@ -4274,7 +4861,11 @@
    }
   ],
   "hearts": 0.75,
-  "effect": null
+  "effect": null,
+  "icon": "roasted-lotus-seed.png",
+  "description": {
+   "en": "Flame-roasted fleet-lotus seeds. Peel the skin back to get to the soft and flaky center."
+  }
  },
  {
   "id": "baked-fortified-pumpkin",
@@ -4290,7 +4881,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "baked-fortified-pumpkin.png"
+  "icon": "baked-fortified-pumpkin.png",
+  "description": {
+   "en": "This fortified pumpkin has been roasted whole. The hard rind serves as a container for the steamed pumpkin flesh inside."
+  }
  },
  {
   "id": "roasted-hearty-durian",
@@ -4306,7 +4900,10 @@
   ],
   "hearts": 4.5,
   "effect": null,
-  "icon": "roasted-hearty-durian.png"
+  "icon": "roasted-hearty-durian.png",
+  "description": {
+   "en": "This hearty durian was roasted whole inside its hard shell. Unfortunately, roasting it did nothing to remove its distinct odor. Eat it to recover a lot of hearts."
+  }
  },
  {
   "id": "roasted-radish",
@@ -4322,7 +4919,10 @@
   ],
   "hearts": 3.75,
   "effect": null,
-  "icon": "roasted-radish.png"
+  "icon": "roasted-radish.png",
+  "description": {
+   "en": "A roasted hearty radish. Fragrant and warm, it has no special effect but will restore hearts."
+  }
  },
  {
   "id": "toasted-hearty-truffle",
@@ -4338,7 +4938,10 @@
   ],
   "hearts": 3,
   "effect": null,
-  "icon": "toasted-hearty-truffle.png"
+  "icon": "toasted-hearty-truffle.png",
+  "description": {
+   "en": "A hearty truffle with a toasted, crispy outside and warm, gooey inside."
+  }
  },
  {
   "id": "roasted-hydromelon",
@@ -4354,7 +4957,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "roasted-hydromelon.png"
+  "icon": "roasted-hydromelon.png",
+  "description": {
+   "en": "This hydromelon was roasted whole for a very soft and flaky inner flesh with a rather intriguing flavor. Now this is your money melon!"
+  }
  },
  {
   "id": "toasty-hylian-shroom",
@@ -4370,7 +4976,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-hylian-shroom.png"
+  "icon": "toasty-hylian-shroom.png",
+  "description": {
+   "en": "A Hylian Shroom toasted to perfection. The taste and fragrance are amplified, restoring more health to its consumer."
+  }
  },
  {
   "id": "toasty-ironshroom",
@@ -4386,7 +4995,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-ironshroom.png"
+  "icon": "toasty-ironshroom.png",
+  "description": {
+   "en": "An ironshroom exposed to an open flame. Its once-tough exterior is now crunchy and tasty. Restores a bit of health."
+  }
  },
  {
   "id": "roasted-mighty-bananas",
@@ -4402,7 +5014,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "roasted-mighty-bananas.png"
+  "icon": "roasted-mighty-bananas.png",
+  "description": {
+   "en": "These mighty bananas have been roasted whole. Cooking them through has turned the fruit into a sticky, rich, aromatic syrup."
+  }
  },
  {
   "id": "roasted-mighty-thistle",
@@ -4418,7 +5033,10 @@
   ],
   "hearts": 0.5,
   "effect": null,
-  "icon": "roasted-mighty-thistle.png"
+  "icon": "roasted-mighty-thistle.png",
+  "description": {
+   "en": "Lightly toasted mighty thistle. It has no special effects, but now that it's been grilled, the pointy ends go down smooth."
+  }
  },
  {
   "id": "baked-palm-fruit",
@@ -4434,7 +5052,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "baked-palm-fruit.png"
+  "icon": "baked-palm-fruit.png",
+  "description": {
+   "en": "This palm fruit was broiled with direct heat, resulting in steamed flesh inside the rind. Best served at the moment the juices emerge while roasting."
+  }
  },
  {
   "id": "toasty-razorshroom",
@@ -4450,7 +5071,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-razorshroom.png"
+  "icon": "toasty-razorshroom.png",
+  "description": {
+   "en": "A razorshroom that's been exposed to direct heat. Its sharp exterior has softened considerably. Restores a bit of health."
+  }
  },
  {
   "id": "toasty-rushroom",
@@ -4466,7 +5090,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-rushroom.png"
+  "icon": "toasty-rushroom.png",
+  "description": {
+   "en": "A rushroom that's been put to the torch. It may have lost its speedy properties, but at least it tastes good now."
+  }
  },
  {
   "id": "toasty-silent-shroom",
@@ -4482,7 +5109,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-silent-shroom.png"
+  "icon": "toasty-silent-shroom.png",
+  "description": {
+   "en": "A whole, toasted silent shroom. High heat may have destroyed its soft glow, but it's now fragrant and taasty."
+  }
  },
  {
   "id": "charred-pepper",
@@ -4498,7 +5128,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "charred-pepper.png"
+  "icon": "charred-pepper.png",
+  "description": {
+   "en": "A pepper that's been gently caressed by an open flame. It's much less spicy now."
+  }
  },
  {
   "id": "toasty-stamella-shroom",
@@ -4514,7 +5147,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-stamella-shroom.png"
+  "icon": "toasty-stamella-shroom.png",
+  "description": {
+   "en": "This toasted Stamella Shroom doesn't grant any special effects, but it will restore one and a half hearts."
+  }
  },
  {
   "id": "toasty-sunshroom",
@@ -4530,7 +5166,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-sunshroom.png"
+  "icon": "toasty-sunshroom.png",
+  "description": {
+   "en": "It's always a good idea to keep a fully roasted sunshroom or two on hand just in case. Eat it to recover a bit of health."
+  }
  },
  {
   "id": "roasted-swift-carrot",
@@ -4546,7 +5185,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "roasted-swift-carrot.png"
+  "icon": "roasted-swift-carrot.png",
+  "description": {
+   "en": "A fragrant swift carrot that's been lightly roasted. It doesn't have any special effects, but it will restore some health."
+  }
  },
  {
   "id": "roasted-voltfruit",
@@ -4562,7 +5204,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "roasted-voltfruit.png"
+  "icon": "roasted-voltfruit.png",
+  "description": {
+   "en": "This voltfruit from the Gerudo Desert has been charred to really bring out its sweet and sour flavors."
+  }
  },
  {
   "id": "roasted-wildberry",
@@ -4578,7 +5223,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "roasted-wildberry.png"
+  "icon": "roasted-wildberry.png",
+  "description": {
+   "en": "This wildberry was prepared over an open flame to alter its sweet taste. It recovers more health than if eaten raw."
+  }
  },
  {
   "id": "toasty-zapshroom",
@@ -4594,7 +5242,10 @@
   ],
   "hearts": 0.75,
   "effect": null,
-  "icon": "toasty-zapshroom.png"
+  "icon": "toasty-zapshroom.png",
+  "description": {
+   "en": "It's not very shocking that this fully roasted zapshroom is delicious. Eat it to recover a bit of health."
+  }
  },
  {
   "id": "campfire-egg",
@@ -4610,7 +5261,10 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "campfire-egg.png"
+  "icon": "campfire-egg.png",
+  "description": {
+   "en": "Roasting a bird egg whole in its shell like this helps retain water, making the egg a bit chewier than usual."
+  }
  },
  {
   "id": "hard-boiled-egg",
@@ -4626,6 +5280,9 @@
   ],
   "hearts": 1.5,
   "effect": null,
-  "icon": "hard-boiled-egg.png"
+  "icon": "hard-boiled-egg.png",
+  "description": {
+   "en": "A bird egg boiled using water from naturally occurring hot springs. It's popular among children and is easy to make."
+  }
  }
 ]

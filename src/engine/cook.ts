@@ -218,6 +218,38 @@ function genericMealName(flat: Ingredient[]): LocalizedName {
   return { en: "Mixed Dish", es: "Plato mixto" };
 }
 
+/** Build the concrete ingredient picks that satisfy a recipe, or null. */
+export function buildPicks(
+  recipe: Recipe,
+  inventory: Inventory,
+  data: GameData,
+): Inventory | null {
+  const picks: Inventory = {};
+  for (const req of recipe.requirements) {
+    if (req.ingredient) {
+      picks[req.ingredient] = (picks[req.ingredient] ?? 0) + req.qty;
+      continue;
+    }
+    const candidates =
+      req.anyOf ??
+      data.ingredients
+        .filter((i) => i.category === req.category && i.cookable)
+        .map((i) => i.id);
+    let left = req.qty;
+    for (const id of candidates) {
+      const avail = (inventory[id] ?? 0) - (picks[id] ?? 0);
+      const takeN = Math.min(avail, left);
+      if (takeN > 0) {
+        picks[id] = (picks[id] ?? 0) + takeN;
+        left -= takeN;
+      }
+      if (!left) break;
+    }
+    if (left > 0) return null;
+  }
+  return picks;
+}
+
 /**
  * Suggest up to N 5-ingredient picks from inventory that yield the best result
  * for a desired effect (or best hearts when effect is null).
@@ -235,28 +267,8 @@ export function suggestCook(
   // strategy 1: every cookable recipe card
   for (const r of cookableRecipes(data, inventory)) {
     if (desired && r.effect !== desired && r.effect !== null) continue;
-    // build a pick satisfying the recipe
-    const picks: Inventory = {};
-    for (const req of r.requirements) {
-      if (req.ingredient) picks[req.ingredient] = req.qty;
-      else {
-        const candidates =
-          req.anyOf ??
-          data.ingredients
-            .filter((i) => i.category === req.category && i.cookable)
-            .map((i) => i.id);
-        let left = req.qty;
-        for (const id of candidates) {
-          const avail = (inventory[id] ?? 0) - (picks[id] ?? 0);
-          const takeN = Math.min(avail, left);
-          if (takeN > 0) {
-            picks[id] = (picks[id] ?? 0) + takeN;
-            left -= takeN;
-          }
-          if (!left) break;
-        }
-      }
-    }
+    const picks = buildPicks(r, inventory, data);
+    if (!picks) continue;
     results.push(
       simulateCook(
         Object.entries(picks).map(([id, qty]) => ({ id, qty })),

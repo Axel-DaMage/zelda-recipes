@@ -4,14 +4,18 @@
     "subtitle": "Calculadora de cocina para Breath of the Wild y Tears of the Kingdom",
     "disclaimer": "Proyecto fan no oficial. No afiliado, respaldado ni patrocinado por Nintendo. Todos los nombres, imágenes y datos del juego pertenecen a Nintendo."
   },
-  "game": { "botw": "Breath of the Wild", "totk": "Tears of the Kingdom" },
+  "game": {
+    "botw": "Breath of the Wild",
+    "totk": "Tears of the Kingdom"
+  },
   "inventory": {
     "title": "Tu inventario",
     "search": "Buscar ingredientes…",
     "empty": "Sin ingredientes — agrega los que tengas en el juego.",
     "clear": "Vaciar todo",
     "items_one": "{{count}} ítem",
-    "items_other": "{{count}} ítems"
+    "items_other": "{{count}} ítems",
+    "fillAll": "Llenar todo"
   },
   "results": {
     "title": "Lo que puedes cocinar",
@@ -20,7 +24,13 @@
     "level": "Nv. {{level}}",
     "duration": "{{min}}m {{sec}}s",
     "suggestions": "Sugerencias",
-    "suggestionHint": "Mejores combos para el efecto elegido."
+    "suggestionHint": "Mejores combos para el efecto elegido.",
+    "quickAdd": "Agregado rápido",
+    "random": "Sorpréndeme",
+    "tryOther": "Sin coincidencias — prueba otro efecto o el agregado rápido.",
+    "elixirs": "Elixires",
+    "anyMonster": "cualquier parte de monstruo",
+    "emptyTitle": "Nada para cocinar aún"
   },
   "filters": {
     "allEffects": "Todos los efectos",

@@ -69,6 +69,16 @@ export function InventoryPanel({
             </option>
           ))}
         </select>
+        <button
+          className="badge"
+          onClick={() => {
+            const next: Inventory = {};
+            for (const ing of ingredients) next[ing.id] = 99;
+            onChange(next);
+          }}
+        >
+          {t("inventory.fillAll")}
+        </button>
         {ownedCount > 0 && (
           <button className="badge" onClick={() => onChange({})}>
             {t("inventory.clear")}
@@ -85,6 +95,7 @@ export function InventoryPanel({
               <div
                 key={i.id}
                 className={`ing-tile ${qty > 0 ? "owned" : ""}`}
+                data-effect={i.effect ?? undefined}
                 title={
                   i.locations.length
                     ? `${t("locations")}: ${i.locations.join(", ")}`
@@ -95,9 +106,7 @@ export function InventoryPanel({
                 {qty > 0 && <span className="qty">×{qty}</span>}
                 <ItemIcon icon={i.icon} game={game} alt={name(i)} />
                 <div className="name">{name(i)}</div>
-                <div className="eff">
-                  {i.effect ? t(`effect.${i.effect}`) : `${i.hearts}♥`}
-                </div>
+                {i.effect && <div className="eff">{t(`effect.${i.effect}`)}</div>}
                 <div className="ctrl" onClick={(e) => e.stopPropagation()}>
                   <button onClick={() => set(i.id, qty - 1)}>−</button>
                   <button onClick={() => set(i.id, qty + 1)}>+</button>
