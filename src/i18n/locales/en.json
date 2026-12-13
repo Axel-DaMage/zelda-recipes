@@ -69,7 +69,11 @@
     "sticky": "Sticky",
     "bright": "Bright",
     "warding": "Warding",
-    "gloomy": "Gloom healing"
+    "gloomy": "Gloom healing",
+    "rapid": "Swim speed",
+    "scorching": "Hot weather attack",
+    "biting": "Cold weather attack",
+    "stormy": "Stormy weather attack"
   },
   "locations": "Found at",
   "ingredients": "Ingredients",

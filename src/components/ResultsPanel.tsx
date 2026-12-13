@@ -6,7 +6,9 @@ import {
   cookableRecipes,
   simulateCook,
   suggestCook,
+  brewElixirs,
   type Inventory,
+  type CookedResult,
 } from "../engine/cook";
 import { Hearts } from "./Hearts";
 import { RecipeModal, type RecipeDetail } from "./RecipeModal";
@@ -115,44 +117,75 @@ export function ResultsPanel({
   );
 
   const hasItems = Object.values(inventory).some((n) => n > 0);
+  const desiredEffect: EffectId | null =
+    effect === "all" || effect === "none" ? null : effect;
   const recipes = useMemo(
     () => cookableRecipes(data, inventory),
     [data, inventory],
   );
-  const filtered = recipes.filter(
-    (r) =>
-      effect === "all" ||
-      r.effect === effect ||
-      (effect === "none" && !r.effect),
-  );
+
+  // Recipe cards are not filtered by their static/base metadata. Each card is
+  // instantiated with concrete inventory picks and simulated through the same
+  // pot rules as freeform cooking. The resulting effect is the single source
+  // of truth, so unrelated meals/elixirs cannot leak into an effect filter.
+  const filtered = useMemo(() => {
+    const entries: { recipe: Recipe; result: CookedResult | null }[] = [];
+    for (const recipe of recipes) {
+      if (recipe.method !== "pot") {
+        const matches =
+          effect === "all" ||
+          recipe.effect === effect ||
+          (effect === "none" && !recipe.effect);
+        if (matches) entries.push({ recipe, result: null });
+        continue;
+      }
+
+      const picks = buildPicks(recipe, inventory, data, desiredEffect);
+      if (!picks) continue;
+      const result = simulateCook(
+        Object.entries(picks).map(([id, qty]) => ({ id, qty })),
+        data,
+      );
+      // Elixirs are shown in their own section. Failed dishes are validated
+      // by kind; normal meals must additionally best-match back to this exact
+      // recipe, otherwise the picks actually produce a different dish.
+      if (result.kind === "elixir") continue;
+      const failureKind =
+        recipe.id === "dubious-food"
+          ? "dubious"
+          : recipe.id === "rock-hard-food"
+            ? "rock-hard"
+            : null;
+      if (failureKind) {
+        if (result.kind !== failureKind) continue;
+      } else if (result.kind !== "meal" || result.recipe?.id !== recipe.id) {
+        continue;
+      }
+
+      const matches =
+        effect === "all" ||
+        result.effect === effect ||
+        (effect === "none" && !result.effect);
+      if (matches) entries.push({ recipe, result });
+    }
+    return entries;
+  }, [recipes, inventory, data, desiredEffect, effect]);
+
   const suggestions = useMemo(
     () =>
-      hasItems
-        ? suggestCook(inventory, data, effect === "all" ? null : effect, 8)
+      hasItems && effect !== "none"
+        ? suggestCook(inventory, data, desiredEffect, 8)
         : [],
-    [inventory, data, effect, hasItems],
+    [inventory, data, desiredEffect, effect, hasItems],
   );
 
-  const ownedCritters = data.ingredients.filter(
-    (i) => i.critter && i.cookable && (inventory[i.id] ?? 0) > 0,
+  const elixirs = useMemo(
+    () =>
+      hasItems && effect !== "none"
+        ? brewElixirs(inventory, data, desiredEffect, desiredEffect ? 8 : 12)
+        : [],
+    [inventory, data, desiredEffect, effect, hasItems],
   );
-  const ownedMonsterParts = data.ingredients.filter(
-    (i) => i.category === "monster" && i.cookable && (inventory[i.id] ?? 0) > 0,
-  );
-  const elixirs =
-    ownedCritters.length && ownedMonsterParts.length
-      ? ownedCritters.map((c) => ({
-          critter: c,
-          part: ownedMonsterParts[0],
-          result: simulateCook(
-            [
-              { id: c.id, qty: 1 },
-              { id: ownedMonsterParts[0].id, qty: 1 },
-            ],
-            data,
-          ),
-        }))
-      : [];
 
   const effectsInGame = [
     ...new Set(data.ingredients.map((i) => i.effect).filter(Boolean)),
@@ -164,6 +197,9 @@ export function ResultsPanel({
     hearts: r.hearts,
     hearty: r.effect === "hearty",
     effect: r.effect,
+    ...(r.method === "freeze" && r.effect === "chilly"
+      ? { effectLevel: 1, duration: 60 }
+      : {}),
     num: r.num,
     method: r.method,
     description: r.description?.[lang] ?? r.description?.en,
@@ -186,6 +222,33 @@ export function ResultsPanel({
       };
     }),
   });
+
+  const detailForEntry = (entry: {
+    recipe: Recipe;
+    result: CookedResult | null;
+  }): RecipeDetail => {
+    const { recipe, result } = entry;
+    if (!result) return detailFor(recipe);
+    return {
+      title: result.name[lang] ?? result.name.en,
+      icon:
+        result.recipe?.icon ??
+        byId.get(reqIconId(recipe.requirements[0], data) ?? "")?.icon,
+      hearts: result.hearts,
+      hearty: result.effect === "hearty",
+      effect: result.effect,
+      effectLevel: result.effectLevel,
+      duration: result.duration,
+      num: recipe.num,
+      method: recipe.method,
+      description: recipe.description?.[lang] ?? recipe.description?.en,
+      ingredients: result.used.map((u) => ({
+        icon: u.ingredient.icon,
+        label: u.ingredient.name[lang] ?? u.ingredient.name.en,
+        qty: u.qty,
+      })),
+    };
+  };
 
   const chips = (r: Recipe) =>
     r.requirements.map((req, i) => {
@@ -250,6 +313,10 @@ export function ResultsPanel({
                     "electro",
                     "gloomy",
                     "warding",
+                    "rapid",
+                    "scorching",
+                    "biting",
+                    "stormy",
                   ] as const
                 ).map((eff) => {
                   const pool = data.ingredients.filter(
@@ -294,35 +361,85 @@ export function ResultsPanel({
 
         {filtered.length > 0 && (
           <Carousel>
-            {filtered.map((r) => (
-              <div
-                className="dish-card clickable"
-                key={r.id}
-                onClick={() => setSelected(detailFor(r))}
-              >
-                <ItemIcon
-                  icon={
-                    r.icon ??
-                    byId.get(reqIconId(r.requirements[0], data) ?? "")?.icon
-                  }
-                  game={game}
-                  alt={r.name.en}
-                />
-                <h3>{r.name[lang] ?? r.name.en}</h3>
-                <div className="meta">
-                  {r.hearts != null && (
-                    <Hearts value={r.hearts} hearty={r.effect === "hearty"} />
-                  )}
-                  {r.effect && (
-                    <span className="badge">{t(`effect.${r.effect}`)}</span>
-                  )}
-                  {r.method !== "pot" && (
-                    <span className="badge">{r.method}</span>
-                  )}
+            {filtered.map((entry) => {
+              const r = entry.recipe;
+              const outcome = entry.result;
+              const title = outcome
+                ? (outcome.name[lang] ?? outcome.name.en)
+                : (r.name[lang] ?? r.name.en);
+              const shownEffect = outcome ? outcome.effect : r.effect;
+              const shownHearts = outcome ? outcome.hearts : r.hearts;
+              const shownEffectLevel = outcome
+                ? outcome.effectLevel
+                : r.method === "freeze" && r.effect === "chilly"
+                  ? 1
+                  : 0;
+              const shownDuration = outcome
+                ? outcome.duration
+                : r.method === "freeze" && r.effect === "chilly"
+                  ? 60
+                  : 0;
+              return (
+                <div
+                  className="dish-card clickable"
+                  key={r.id}
+                  onClick={() => setSelected(detailForEntry(entry))}
+                >
+                  <ItemIcon
+                    icon={
+                      r.icon ??
+                      byId.get(reqIconId(r.requirements[0], data) ?? "")?.icon
+                    }
+                    game={game}
+                    alt={title}
+                  />
+                  <h3>{title}</h3>
+                  <div className="meta">
+                    {shownHearts != null && shownHearts > 0 && (
+                      <Hearts
+                        value={shownHearts}
+                        hearty={shownEffect === "hearty"}
+                      />
+                    )}
+                    {shownEffect && (
+                      <span className="badge">
+                        {t(`effect.${shownEffect}`)}
+                        {shownEffectLevel > 0
+                          ? ` ${t("results.level", { level: shownEffectLevel })}`
+                          : ""}
+                      </span>
+                    )}
+                    {shownDuration > 0 && (
+                      <span>
+                        {t("results.duration", {
+                          min: fmtDuration(shownDuration).m,
+                          sec: fmtDuration(shownDuration).s,
+                        })}
+                      </span>
+                    )}
+                    {r.method !== "pot" && (
+                      <span className="badge">{r.method}</span>
+                    )}
+                  </div>
+                  <div className="ing-chips">
+                    {outcome
+                      ? outcome.used.map((u, j) => (
+                          <span
+                            key={j}
+                            title={`${u.ingredient.name[lang] ?? u.ingredient.name.en} ×${u.qty}`}
+                          >
+                            <ItemIcon
+                              icon={u.ingredient.icon}
+                              game={game}
+                              alt={u.ingredient.name.en}
+                            />
+                          </span>
+                        ))
+                      : chips(r)}
+                  </div>
                 </div>
-                <div className="ing-chips">{chips(r)}</div>
-              </div>
-            ))}
+              );
+            })}
           </Carousel>
         )}
 
@@ -334,7 +451,7 @@ export function ResultsPanel({
           <>
             <h3 className="section-title">{t("results.elixirs")}</h3>
             <Carousel>
-              {elixirs.map(({ critter, part, result }, i) => (
+              {elixirs.map((result, i) => (
                 <div
                   className="dish-card clickable"
                   key={`e${i}`}
@@ -350,18 +467,11 @@ export function ResultsPanel({
                       description:
                         result.recipe?.description?.[lang] ??
                         result.recipe?.description?.en,
-                      ingredients: [
-                        {
-                          icon: critter.icon,
-                          label: critter.name[lang] ?? critter.name.en,
-                          qty: 1,
-                        },
-                        {
-                          icon: part.icon,
-                          label: `${part.name[lang] ?? part.name.en} (${t("results.anyMonster")})`,
-                          qty: 1,
-                        },
-                      ],
+                      ingredients: result.used.map((u) => ({
+                        icon: u.ingredient.icon,
+                        label: u.ingredient.name[lang] ?? u.ingredient.name.en,
+                        qty: u.qty,
+                      })),
                     })
                   }
                 >
@@ -375,8 +485,10 @@ export function ResultsPanel({
                     {result.hearts > 0 && <Hearts value={result.hearts} />}
                     {result.effect && (
                       <span className="badge">
-                        {t(`effect.${result.effect}`)}{" "}
-                        {t("results.level", { level: result.effectLevel })}
+                        {t(`effect.${result.effect}`)}
+                        {result.effectLevel > 0
+                          ? ` ${t("results.level", { level: result.effectLevel })}`
+                          : ""}
                       </span>
                     )}
                     {result.duration > 0 && (
@@ -389,22 +501,18 @@ export function ResultsPanel({
                     )}
                   </div>
                   <div className="ing-chips">
-                    <span title={critter.name[lang] ?? critter.name.en}>
-                      <ItemIcon
-                        icon={critter.icon}
-                        game={game}
-                        alt={critter.name.en}
-                      />
-                    </span>
-                    <span
-                      title={`${part.name[lang] ?? part.name.en} (${t("results.anyMonster")})`}
-                    >
-                      <ItemIcon
-                        icon={part.icon}
-                        game={game}
-                        alt={part.name.en}
-                      />
-                    </span>
+                    {result.used.map((u, j) => (
+                      <span
+                        key={j}
+                        title={`${u.ingredient.name[lang] ?? u.ingredient.name.en} ×${u.qty}`}
+                      >
+                        <ItemIcon
+                          icon={u.ingredient.icon}
+                          game={game}
+                          alt={u.ingredient.name.en}
+                        />
+                      </span>
+                    ))}
                   </div>
                 </div>
               ))}
@@ -453,8 +561,10 @@ export function ResultsPanel({
                     <Hearts value={s.hearts} hearty={s.effect === "hearty"} />
                     {s.effect && (
                       <span className="badge">
-                        {t(`effect.${s.effect}`)}{" "}
-                        {t("results.level", { level: s.effectLevel })}
+                        {t(`effect.${s.effect}`)}
+                        {s.effectLevel > 0
+                          ? ` ${t("results.level", { level: s.effectLevel })}`
+                          : ""}
                       </span>
                     )}
                     {s.duration > 0 && (

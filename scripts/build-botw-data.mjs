@@ -11,7 +11,7 @@
  *
  * Run: node scripts/build-botw-data.mjs
  */
-import { mkdir, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -420,6 +420,30 @@ recipes.push({
   effect: null,
 })
 
+// Copious dishes require different material types, not several copies of
+// the same material. The datamined table expresses those as repeated slots;
+// consolidate them into one distinct requirement.
+for (const recipe of recipes) {
+  if (!recipe.name.en.startsWith('Copious ')) continue
+  const groups = new Map()
+  for (const req of recipe.requirements) {
+    const key = JSON.stringify({ ...req, qty: 1 })
+    if (!groups.has(key)) groups.set(key, { ...req, qty: 0, distinct: true })
+    groups.get(key).qty++
+  }
+  recipe.requirements = [...groups.values()]
+}
+
+// Fruitcake has two fruit slots with overlapping candidate sets. They are
+// distinct slots: one apple cannot satisfy both sides of the recipe.
+const fruitcake = recipes.find((recipe) => recipe.id === 'fruitcake')
+if (fruitcake) {
+  for (const req of fruitcake.requirements.filter((req) => req.anyOf)) {
+    req.distinct = true
+    req.distinctKey = 'fruitcake-fruit'
+  }
+}
+
 // ---- validation -----------------------------------------------------------
 
 const CATEGORIES = new Set([
@@ -458,6 +482,33 @@ if (errors.length) {
 }
 
 // ---- write -----------------------------------------------------------------
+
+// Preserve curated icon/description enrichment across regeneration.
+async function readExisting(file) {
+  try {
+    return JSON.parse(await readFile(join(OUT_DIR, file), 'utf8'))
+  } catch {
+    return []
+  }
+}
+const previousIngredients = new Map(
+  (await readExisting('ingredients.json')).map((ingredient) => [ingredient.id, ingredient]),
+)
+for (const ingredient of ingredients) {
+  const previous = previousIngredients.get(ingredient.id)
+  if (!ingredient.icon && previous?.icon) ingredient.icon = previous.icon
+  if (!ingredient.description && previous?.description)
+    ingredient.description = previous.description
+}
+const previousRecipes = new Map(
+  (await readExisting('recipes.json')).map((recipe) => [recipe.id, recipe]),
+)
+for (const recipe of recipes) {
+  const previous = previousRecipes.get(recipe.id)
+  if (!recipe.icon && previous?.icon) recipe.icon = previous.icon
+  if (!recipe.description && previous?.description)
+    recipe.description = previous.description
+}
 
 await mkdir(OUT_DIR, { recursive: true })
 await writeFile(join(OUT_DIR, 'ingredients.json'), JSON.stringify(ingredients, null, 2) + '\n')
