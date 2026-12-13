@@ -1,1 +1,2312 @@
-[]
+[
+  {
+    "id": "bladed-rhino-beetle",
+    "name": {
+      "en": "Bladed Rhino Beetle"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "mighty",
+    "locations": [
+      "West Necluda",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "cold-darner",
+    "name": {
+      "en": "Cold Darner"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "chilly",
+    "locations": [
+      "Tabantha Frontier",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "critter": true
+  },
+  {
+    "id": "electric-darner",
+    "name": {
+      "en": "Electric Darner"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "electro",
+    "locations": [
+      "Hyrule Ridge",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "critter": true
+  },
+  {
+    "id": "energetic-rhino-beetle",
+    "name": {
+      "en": "Energetic Rhino Beetle"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "energizing",
+    "locations": [
+      "Akkala Highlands",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 6,
+    "critter": true
+  },
+  {
+    "id": "fairy",
+    "name": {
+      "en": "Fairy"
+    },
+    "category": "critter",
+    "hearts": 5,
+    "effect": null,
+    "locations": [
+      "Greater Hyrule"
+    ],
+    "cookable": true,
+    "critter": true
+  },
+  {
+    "id": "fireproof-lizard",
+    "name": {
+      "en": "Fireproof Lizard"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "fireproof",
+    "locations": [
+      "Eldin Canyon",
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "hearty-lizard",
+    "name": {
+      "en": "Hearty Lizard"
+    },
+    "category": "critter",
+    "hearts": 4,
+    "effect": "hearty",
+    "locations": [
+      "Gerudo Desert",
+      "Necluda Sea"
+    ],
+    "cookable": true,
+    "potency": 16,
+    "critter": true
+  },
+  {
+    "id": "hightail-lizard",
+    "name": {
+      "en": "Hightail Lizard"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "hasty",
+    "locations": [
+      "West Necluda",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "hot-footed-frog",
+    "name": {
+      "en": "Hot-Footed Frog"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "hasty",
+    "locations": [
+      "Lanayru Great Spring",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "critter": true
+  },
+  {
+    "id": "restless-cricket",
+    "name": {
+      "en": "Restless Cricket"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "energizing",
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "rugged-rhino-beetle",
+    "name": {
+      "en": "Rugged Rhino Beetle"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "tough",
+    "locations": [
+      "Hyrule Field",
+      "Faron Grasslands"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "smotherwing-butterfly",
+    "name": {
+      "en": "Smotherwing Butterfly"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "fireproof",
+    "locations": [
+      "Eldin Canyon",
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "critter": true
+  },
+  {
+    "id": "summerwing-butterfly",
+    "name": {
+      "en": "Summerwing Butterfly"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "spicy",
+    "locations": [
+      "Great Hyrule Forest",
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "sunset-firefly",
+    "name": {
+      "en": "Sunset Firefly"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "sneaky",
+    "locations": [
+      "West Necluda",
+      "Great Hyrule Forest"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "thunderwing-butterfly",
+    "name": {
+      "en": "Thunderwing Butterfly"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "electro",
+    "locations": [
+      "Hyrule Ridge",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "tireless-frog",
+    "name": {
+      "en": "Tireless Frog"
+    },
+    "category": "critter",
+    "hearts": 2,
+    "effect": "enduring",
+    "locations": [
+      "Lanayru Great Spring",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "critter": true
+  },
+  {
+    "id": "warm-darner",
+    "name": {
+      "en": "Warm Darner"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "spicy",
+    "locations": [
+      "Akkala Highlands",
+      "Hyrule Field"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "critter": true
+  },
+  {
+    "id": "winterwing-butterfly",
+    "name": {
+      "en": "Winterwing Butterfly"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "chilly",
+    "locations": [
+      "Hyrule Ridge",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "critter": true
+  },
+  {
+    "id": "bird-egg",
+    "name": {
+      "en": "Bird Egg"
+    },
+    "category": "dairy",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Bird nests in trees and on cliffs",
+      "Stables"
+    ],
+    "cookable": true,
+    "duration": 60
+  },
+  {
+    "id": "fresh-milk",
+    "name": {
+      "en": "Fresh Milk"
+    },
+    "category": "dairy",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Hateno Village general store",
+      "Stables"
+    ],
+    "cookable": true,
+    "duration": 50
+  },
+  {
+    "id": "goat-butter",
+    "name": {
+      "en": "Goat Butter"
+    },
+    "category": "dairy",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Kakariko Village general store",
+      "Rito Village general store"
+    ],
+    "cookable": true,
+    "duration": 50
+  },
+  {
+    "id": "armored-carp",
+    "name": {
+      "en": "Armored Carp"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "tough",
+    "locations": [
+      "Lanayru Great Spring",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "armored-porgy",
+    "name": {
+      "en": "Armored Porgy"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "tough",
+    "locations": [
+      "Necluda Sea",
+      "Lanayru Sea"
+    ],
+    "cookable": true,
+    "potency": 3
+  },
+  {
+    "id": "bright-eyed-crab",
+    "name": {
+      "en": "Bright-Eyed Crab"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "energizing",
+    "locations": [
+      "Lanayru Great Spring",
+      "Eldin Canyon"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "chillfin-trout",
+    "name": {
+      "en": "Chillfin Trout"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "chilly",
+    "locations": [
+      "Tabantha Frontier",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "potency": 3
+  },
+  {
+    "id": "hearty-bass",
+    "name": {
+      "en": "Hearty Bass"
+    },
+    "category": "fish",
+    "hearts": 2,
+    "effect": "hearty",
+    "locations": [
+      "West Necluda",
+      "Akkala Highlands"
+    ],
+    "cookable": true,
+    "potency": 8
+  },
+  {
+    "id": "hearty-blueshell-snail",
+    "name": {
+      "en": "Hearty Blueshell Snail"
+    },
+    "category": "fish",
+    "hearts": 3,
+    "effect": "hearty",
+    "locations": [
+      "Lanayru Sea",
+      "Necluda Sea"
+    ],
+    "cookable": true,
+    "potency": 12
+  },
+  {
+    "id": "hearty-salmon",
+    "name": {
+      "en": "Hearty Salmon"
+    },
+    "category": "fish",
+    "hearts": 4,
+    "effect": "hearty",
+    "locations": [
+      "Tabantha Frontier",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "potency": 16
+  },
+  {
+    "id": "hyrule-bass",
+    "name": {
+      "en": "Hyrule Bass"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "ironshell-crab",
+    "name": {
+      "en": "Ironshell Crab"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "tough",
+    "locations": [
+      "Necluda Sea",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "mighty-carp",
+    "name": {
+      "en": "Mighty Carp"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "mighty",
+    "locations": [
+      "Akkala Highlands",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "mighty-porgy",
+    "name": {
+      "en": "Mighty Porgy"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "mighty",
+    "locations": [
+      "Necluda Sea",
+      "Lanayru Sea"
+    ],
+    "cookable": true,
+    "potency": 3
+  },
+  {
+    "id": "razorclaw-crab",
+    "name": {
+      "en": "Razorclaw Crab"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "mighty",
+    "locations": [
+      "Necluda Sea",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "sanke-carp",
+    "name": {
+      "en": "Sanke Carp"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "West Necluda"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "sizzlefin-trout",
+    "name": {
+      "en": "Sizzlefin Trout"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "spicy",
+    "locations": [
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "potency": 3
+  },
+  {
+    "id": "sneaky-river-snail",
+    "name": {
+      "en": "Sneaky River Snail"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "sneaky",
+    "locations": [
+      "West Necluda",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "staminoka-bass",
+    "name": {
+      "en": "Staminoka Bass"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "energizing",
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 4
+  },
+  {
+    "id": "stealthfin-trout",
+    "name": {
+      "en": "Stealthfin Trout"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "sneaky",
+    "locations": [
+      "Great Hyrule Forest",
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "voltfin-trout",
+    "name": {
+      "en": "Voltfin Trout"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "electro",
+    "locations": [
+      "Tabantha Frontier",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 3
+  },
+  {
+    "id": "apple",
+    "name": {
+      "en": "Apple"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "fleet-lotus-seeds",
+    "name": {
+      "en": "Fleet-Lotus Seeds"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "hasty",
+    "locations": [
+      "Lanayru Wetlands",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "hearty-durian",
+    "name": {
+      "en": "Hearty Durian"
+    },
+    "category": "fruit",
+    "hearts": 3,
+    "effect": "hearty",
+    "locations": [
+      "West Necluda",
+      "Faron Grasslands"
+    ],
+    "cookable": true,
+    "potency": 16
+  },
+  {
+    "id": "hydromelon",
+    "name": {
+      "en": "Hydromelon"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "chilly",
+    "locations": [
+      "Gerudo Desert",
+      "Faron Grasslands"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "mighty-bananas",
+    "name": {
+      "en": "Mighty Bananas"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "mighty",
+    "locations": [
+      "Faron"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "palm-fruit",
+    "name": {
+      "en": "Palm Fruit"
+    },
+    "category": "fruit",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "Gerudo Desert"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "spicy-pepper",
+    "name": {
+      "en": "Spicy Pepper"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "spicy",
+    "locations": [
+      "Gerudo Desert",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "voltfruit",
+    "name": {
+      "en": "Voltfruit"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "electro",
+    "locations": [
+      "Gerudo Desert",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "wildberry",
+    "name": {
+      "en": "Wildberry"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "raw-bird-drumstick",
+    "name": {
+      "en": "Raw Bird Drumstick"
+    },
+    "category": "meat",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Dropped by small birds (sparrows, pigeons)"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "raw-bird-thigh",
+    "name": {
+      "en": "Raw Bird Thigh"
+    },
+    "category": "meat",
+    "hearts": 1.5,
+    "effect": null,
+    "locations": [
+      "Dropped by large birds (ducks, herons, seagulls)"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "raw-gourmet-meat",
+    "name": {
+      "en": "Raw Gourmet Meat"
+    },
+    "category": "meat",
+    "hearts": 3,
+    "effect": null,
+    "locations": [
+      "Dropped by large mammals (rare)"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "raw-meat",
+    "name": {
+      "en": "Raw Meat"
+    },
+    "category": "meat",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Dropped by boars, foxes and other small mammals"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "raw-prime-meat",
+    "name": {
+      "en": "Raw Prime Meat"
+    },
+    "category": "meat",
+    "hearts": 1.5,
+    "effect": null,
+    "locations": [
+      "Dropped by large mammals (bears, wolves, moose, buffalo)"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "raw-whole-bird",
+    "name": {
+      "en": "Raw Whole Bird"
+    },
+    "category": "meat",
+    "hearts": 3,
+    "effect": null,
+    "locations": [
+      "Dropped by large birds (rare)"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "ancient-core",
+    "name": {
+      "en": "Ancient Core"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands",
+      "Hyrule Castle",
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "ancient-gear",
+    "name": {
+      "en": "Ancient Gear"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands",
+      "Hyrule Castle",
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "ancient-screw",
+    "name": {
+      "en": "Ancient Screw"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands",
+      "Hyrule Castle",
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "ancient-shaft",
+    "name": {
+      "en": "Ancient Shaft"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands",
+      "Hyrule Castle",
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "ancient-spring",
+    "name": {
+      "en": "Ancient Spring"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands",
+      "Hyrule Castle",
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "bokoblin-fang",
+    "name": {
+      "en": "Bokoblin Fang"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "West Necluda",
+      "Gerudo Desert",
+      "Gerudo Highlands",
+      "Great Hyrule Forest"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "bokoblin-guts",
+    "name": {
+      "en": "Bokoblin Guts"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert",
+      "Gerudo Highlands",
+      "Hyrule Field"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "bokoblin-horn",
+    "name": {
+      "en": "Bokoblin Horn"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "West Necluda",
+      "Gerudo Desert",
+      "Gerudo Highlands",
+      "Great Hyrule Forest"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "chuchu-jelly",
+    "name": {
+      "en": "Chuchu Jelly"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "electric-keese-wing",
+    "name": {
+      "en": "Electric Keese Wing"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "fire-keese-wing",
+    "name": {
+      "en": "Fire Keese Wing"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "giant-ancient-core",
+    "name": {
+      "en": "Giant Ancient Core"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands",
+      "Hyrule Castle"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "hinox-guts",
+    "name": {
+      "en": "Hinox Guts"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "West Necluda",
+      "Hyrule Field",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "hinox-toenail",
+    "name": {
+      "en": "Hinox Toenail"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "West Necluda",
+      "Hyrule Field",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "hinox-tooth",
+    "name": {
+      "en": "Hinox Tooth"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "West Necluda",
+      "Hyrule Field",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "ice-keese-wing",
+    "name": {
+      "en": "Ice Keese Wing"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Mountains",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "icy-lizalfos-tail",
+    "name": {
+      "en": "Icy Lizalfos Tail"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "keese-eyeball",
+    "name": {
+      "en": "Keese Eyeball"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda",
+      "Eldin Canyon",
+      "Eldin Mountains",
+      "Hebra Mountains",
+      "Gerudo Highlands",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "keese-wing",
+    "name": {
+      "en": "Keese Wing"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "lizalfos-horn",
+    "name": {
+      "en": "Lizalfos Horn"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring",
+      "Gerudo Desert",
+      "Tabantha Frontier",
+      "Hyrule Field",
+      "Hebra Mountains",
+      "Hyrule Ridge",
+      "Eldin Canyon",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "lizalfos-tail",
+    "name": {
+      "en": "Lizalfos Tail"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Tabantha Frontier",
+      "Gerudo Desert",
+      "Hyrule Field",
+      "Hebra Mountains",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "lizalfos-talon",
+    "name": {
+      "en": "Lizalfos Talon"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring",
+      "Gerudo Desert",
+      "Tabantha Frontier",
+      "Hyrule Field",
+      "Hebra Mountains",
+      "Hyrule Ridge",
+      "Eldin Canyon",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "lynel-guts",
+    "name": {
+      "en": "Lynel Guts"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring",
+      "Hyrule Field",
+      "Deep Akkala",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "lynel-hoof",
+    "name": {
+      "en": "Lynel Hoof"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring",
+      "Hyrule Field",
+      "Deep Akkala",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "lynel-horn",
+    "name": {
+      "en": "Lynel Horn"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring",
+      "Hyrule Field",
+      "Deep Akkala",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "moblin-fang",
+    "name": {
+      "en": "Moblin Fang"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda",
+      "Deep Akkala",
+      "Eldin Canyon",
+      "Great Hyrule Forest",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "moblin-guts",
+    "name": {
+      "en": "Moblin Guts"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Deep Akkala",
+      "Eldin Canyon"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "moblin-horn",
+    "name": {
+      "en": "Moblin Horn"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda",
+      "Deep Akkala",
+      "Eldin Canyon",
+      "Great Hyrule Forest",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "molduga-fin",
+    "name": {
+      "en": "Molduga Fin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "molduga-guts",
+    "name": {
+      "en": "Molduga Guts"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "octo-balloon",
+    "name": {
+      "en": "Octo Balloon"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "Hyrule Field",
+      "Hyrule Ridge",
+      "Deep Akkala",
+      "Eldin Canyon",
+      "Gerudo Highlands",
+      "Tabantha Frontier",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "octorok-eyeball",
+    "name": {
+      "en": "Octorok Eyeball"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "Hyrule Field",
+      "Hyrule Ridge",
+      "Deep Akkala",
+      "Eldin Canyon",
+      "Gerudo Highlands",
+      "Tabantha Frontier",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "octorok-tentacle",
+    "name": {
+      "en": "Octorok Tentacle"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "Hyrule Field",
+      "Hyrule Ridge",
+      "Deep Akkala",
+      "Eldin Canyon",
+      "Gerudo Highlands",
+      "Tabantha Frontier",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 40
+  },
+  {
+    "id": "red-chuchu-jelly",
+    "name": {
+      "en": "Red Chuchu Jelly"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "red-lizalfos-tail",
+    "name": {
+      "en": "Red Lizalfos Tail"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Canyon",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "white-chuchu-jelly",
+    "name": {
+      "en": "White Chuchu Jelly"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "yellow-chuchu-jelly",
+    "name": {
+      "en": "Yellow Chuchu Jelly"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 80
+  },
+  {
+    "id": "yellow-lizalfos-tail",
+    "name": {
+      "en": "Yellow Lizalfos Tail"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "duration": 160
+  },
+  {
+    "id": "big-hearty-truffle",
+    "name": {
+      "en": "Big Hearty Truffle"
+    },
+    "category": "mushroom",
+    "hearts": 3,
+    "effect": "hearty",
+    "locations": [
+      "Hebra Mountains",
+      "Great Hyrule Forest"
+    ],
+    "cookable": true,
+    "potency": 16
+  },
+  {
+    "id": "chillshroom",
+    "name": {
+      "en": "Chillshroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "chilly",
+    "locations": [
+      "Hebra Mountains",
+      "Mount Lanayru"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "endura-shroom",
+    "name": {
+      "en": "Endura Shroom"
+    },
+    "category": "mushroom",
+    "hearts": 1,
+    "effect": "enduring",
+    "locations": [
+      "Hyrule Ridge",
+      "Hyrule Field"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "hearty-truffle",
+    "name": {
+      "en": "Hearty Truffle"
+    },
+    "category": "mushroom",
+    "hearts": 2,
+    "effect": "hearty",
+    "locations": [
+      "Great Hyrule Forest",
+      "Hyrule Field"
+    ],
+    "cookable": true,
+    "potency": 4
+  },
+  {
+    "id": "hylian-shroom",
+    "name": {
+      "en": "Hylian Shroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "ironshroom",
+    "name": {
+      "en": "Ironshroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "tough",
+    "locations": [
+      "West Necluda",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "razorshroom",
+    "name": {
+      "en": "Razorshroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "mighty",
+    "locations": [
+      "Great Hyrule Forest",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "rushroom",
+    "name": {
+      "en": "Rushroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "hasty",
+    "locations": [
+      "Gerudo Highlands",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "silent-shroom",
+    "name": {
+      "en": "Silent Shroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "sneaky",
+    "locations": [
+      "Lanayru Great Spring",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "stamella-shroom",
+    "name": {
+      "en": "Stamella Shroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "energizing",
+    "locations": [
+      "Hyrule Ridge",
+      "Hyrule Field"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "sunshroom",
+    "name": {
+      "en": "Sunshroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "spicy",
+    "locations": [
+      "Eldin Canyon",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "zapshroom",
+    "name": {
+      "en": "Zapshroom"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "electro",
+    "locations": [
+      "Deep Akkala",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "amber",
+    "name": {
+      "en": "Amber"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "East Necluda",
+      "Gerudo Highlands",
+      "Hyrule Field",
+      "Tabantha Frontier",
+      "Greater Hyrule",
+      "Eldin Canyon",
+      "Eldin Mountains",
+      "Hebra Mountains"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "diamond",
+    "name": {
+      "en": "Diamond"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hyrule Field",
+      "Tabantha Frontier",
+      "Eldin Canyon",
+      "Hebra Mountains"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "flint",
+    "name": {
+      "en": "Flint"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "East Necluda",
+      "Gerudo Highlands",
+      "Hyrule Field",
+      "Tabantha Frontier",
+      "Eldin Canyon",
+      "Hebra Mountains",
+      "Greater Hyrule",
+      "Eldin Mountains"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "luminous-stone",
+    "name": {
+      "en": "Luminous Stone"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hyrule Field"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "opal",
+    "name": {
+      "en": "Opal"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "East Necluda",
+      "Gerudo Highlands",
+      "Hyrule Field",
+      "Tabantha Frontier",
+      "Eldin Canyon",
+      "Hebra Mountains",
+      "Greater Hyrule"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "ruby",
+    "name": {
+      "en": "Ruby"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "East Necluda",
+      "Hyrule Field",
+      "Tabantha Frontier",
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "sapphire",
+    "name": {
+      "en": "Sapphire"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Tabantha Frontier",
+      "Hebra Mountains",
+      "Gerudo Highlands"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "topaz",
+    "name": {
+      "en": "Topaz"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hyrule Field",
+      "Tabantha Frontier"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "acorn",
+    "name": {
+      "en": "Acorn"
+    },
+    "category": "other",
+    "hearts": 0.25,
+    "effect": null,
+    "locations": [
+      "Forest floors under trees",
+      "Dropped by squirrels"
+    ],
+    "cookable": true,
+    "duration": 20
+  },
+  {
+    "id": "chickaloo-tree-nut",
+    "name": {
+      "en": "Chickaloo Tree Nut"
+    },
+    "category": "other",
+    "hearts": 0.25,
+    "effect": null,
+    "locations": [
+      "Forest floors under trees",
+      "Dropped by sparrows"
+    ],
+    "cookable": true,
+    "duration": 10
+  },
+  {
+    "id": "dinraals-claw",
+    "name": {
+      "en": "Dinraal's Claw"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
+    "cookable": true,
+    "duration": 180
+  },
+  {
+    "id": "dinraals-scale",
+    "name": {
+      "en": "Dinraal's Scale"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
+    "cookable": true,
+    "duration": 60
+  },
+  {
+    "id": "faroshs-claw",
+    "name": {
+      "en": "Farosh's Claw"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
+    "cookable": true,
+    "duration": 180
+  },
+  {
+    "id": "faroshs-scale",
+    "name": {
+      "en": "Farosh's Scale"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
+    "cookable": true,
+    "duration": 60
+  },
+  {
+    "id": "monster-extract",
+    "name": {
+      "en": "Monster Extract"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Kilton's Fang and Bone shop"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "naydras-claw",
+    "name": {
+      "en": "Naydra's Claw"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
+    "cookable": true,
+    "duration": 180
+  },
+  {
+    "id": "naydras-scale",
+    "name": {
+      "en": "Naydra's Scale"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
+    "cookable": true,
+    "duration": 60
+  },
+  {
+    "id": "shard-of-dinraals-fang",
+    "name": {
+      "en": "Shard of Dinraal's Fang"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
+    "cookable": true,
+    "duration": 600
+  },
+  {
+    "id": "shard-of-dinraals-horn",
+    "name": {
+      "en": "Shard of Dinraal's Horn"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
+    "cookable": true,
+    "duration": 1800
+  },
+  {
+    "id": "shard-of-faroshs-fang",
+    "name": {
+      "en": "Shard of Farosh's Fang"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
+    "cookable": true,
+    "duration": 600
+  },
+  {
+    "id": "shard-of-faroshs-horn",
+    "name": {
+      "en": "Shard of Farosh's Horn"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
+    "cookable": true,
+    "duration": 1800
+  },
+  {
+    "id": "shard-of-naydras-fang",
+    "name": {
+      "en": "Shard of Naydra's Fang"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
+    "cookable": true,
+    "duration": 600
+  },
+  {
+    "id": "shard-of-naydras-horn",
+    "name": {
+      "en": "Shard of Naydra's Horn"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
+    "cookable": true,
+    "duration": 1800
+  },
+  {
+    "id": "star-fragment",
+    "name": {
+      "en": "Star Fragment"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Shooting stars at night",
+      "Dropped by Lynels (rare)"
+    ],
+    "cookable": true,
+    "duration": 60
+  },
+  {
+    "id": "wood",
+    "name": {
+      "en": "Wood"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Felled trees across Hyrule"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "cane-sugar",
+    "name": {
+      "en": "Cane Sugar"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Goron City general store",
+      "Rito Village general store",
+      "Lurelin Village"
+    ],
+    "cookable": true,
+    "duration": 50
+  },
+  {
+    "id": "courser-bee-honey",
+    "name": {
+      "en": "Courser Bee Honey"
+    },
+    "category": "seasoning",
+    "hearts": 2,
+    "effect": "energizing",
+    "locations": [
+      "Hyrule Field",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "goron-spice",
+    "name": {
+      "en": "Goron Spice"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Goron City general store"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "duration": 60
+  },
+  {
+    "id": "hylian-rice",
+    "name": {
+      "en": "Hylian Rice"
+    },
+    "category": "seasoning",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Kakariko Village general store",
+      "Hateno Village general store"
+    ],
+    "cookable": true,
+    "duration": 30
+  },
+  {
+    "id": "rock-salt",
+    "name": {
+      "en": "Rock Salt"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Ore deposits",
+      "General stores"
+    ],
+    "cookable": true,
+    "duration": 30
+  },
+  {
+    "id": "tabantha-wheat",
+    "name": {
+      "en": "Tabantha Wheat"
+    },
+    "category": "seasoning",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Rito Village general store",
+      "Cut grass in Tabantha"
+    ],
+    "cookable": true,
+    "duration": 30
+  },
+  {
+    "id": "armoranth",
+    "name": {
+      "en": "Armoranth"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "tough",
+    "locations": [
+      "Akkala Highlands",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "big-hearty-radish",
+    "name": {
+      "en": "Big Hearty Radish"
+    },
+    "category": "vegetable",
+    "hearts": 4,
+    "effect": "hearty",
+    "locations": [
+      "Akkala Highlands",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "potency": 20
+  },
+  {
+    "id": "blue-nightshade",
+    "name": {
+      "en": "Blue Nightshade"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "sneaky",
+    "locations": [
+      "West Necluda",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "cool-safflina",
+    "name": {
+      "en": "Cool Safflina"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "chilly",
+    "locations": [
+      "Hebra Mountains",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "electric-safflina",
+    "name": {
+      "en": "Electric Safflina"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "electro",
+    "locations": [
+      "Gerudo Desert",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "endura-carrot",
+    "name": {
+      "en": "Endura Carrot"
+    },
+    "category": "vegetable",
+    "hearts": 2,
+    "effect": "enduring",
+    "locations": [
+      "Hyrule Ridge",
+      "Faron Grasslands"
+    ],
+    "cookable": true,
+    "potency": 4
+  },
+  {
+    "id": "fortified-pumpkin",
+    "name": {
+      "en": "Fortified Pumpkin"
+    },
+    "category": "vegetable",
+    "hearts": 0.5,
+    "effect": "tough",
+    "locations": [
+      "Kakariko Village"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "hearty-radish",
+    "name": {
+      "en": "Hearty Radish"
+    },
+    "category": "vegetable",
+    "hearts": 2.5,
+    "effect": "hearty",
+    "locations": [
+      "Hyrule Ridge",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 12
+  },
+  {
+    "id": "hyrule-herb",
+    "name": {
+      "en": "Hyrule Herb"
+    },
+    "category": "vegetable",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands"
+    ],
+    "cookable": true
+  },
+  {
+    "id": "mighty-thistle",
+    "name": {
+      "en": "Mighty Thistle"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "mighty",
+    "locations": [
+      "West Necluda",
+      "Faron Grasslands"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "silent-princess",
+    "name": {
+      "en": "Silent Princess"
+    },
+    "category": "vegetable",
+    "hearts": 1,
+    "effect": "sneaky",
+    "locations": [
+      "Hyrule Ridge",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 3
+  },
+  {
+    "id": "swift-carrot",
+    "name": {
+      "en": "Swift Carrot"
+    },
+    "category": "vegetable",
+    "hearts": 0.5,
+    "effect": "hasty",
+    "locations": [
+      "Kakariko Village"
+    ],
+    "cookable": true,
+    "potency": 1
+  },
+  {
+    "id": "swift-violet",
+    "name": {
+      "en": "Swift Violet"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "hasty",
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "potency": 2
+  },
+  {
+    "id": "warm-safflina",
+    "name": {
+      "en": "Warm Safflina"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "spicy",
+    "locations": [
+      "Gerudo Desert",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 1
+  }
+]

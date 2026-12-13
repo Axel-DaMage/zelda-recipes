@@ -1,1 +1,4457 @@
-[]
+[
+  {
+    "id": "fairy-tonic",
+    "name": {
+      "en": "Fairy Tonic"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "fairy",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 7
+  },
+  {
+    "id": "fairy-tonic-2",
+    "name": {
+      "en": "Fairy Tonic"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "topaz",
+          "opal",
+          "luminous-stone",
+          "amber",
+          "ruby",
+          "sapphire",
+          "diamond",
+          "flint",
+          "wood",
+          "yellow-chuchu-jelly",
+          "bokoblin-guts",
+          "lizalfos-horn",
+          "white-chuchu-jelly",
+          "octo-balloon",
+          "ancient-shaft",
+          "bokoblin-fang",
+          "red-chuchu-jelly",
+          "lynel-guts",
+          "bokoblin-horn",
+          "ancient-spring",
+          "lizalfos-talon",
+          "lizalfos-tail",
+          "lynel-hoof",
+          "moblin-fang",
+          "moblin-horn",
+          "lynel-horn",
+          "moblin-guts",
+          "octorok-tentacle",
+          "hinox-guts",
+          "octorok-eyeball",
+          "molduga-guts",
+          "giant-ancient-core",
+          "keese-eyeball",
+          "keese-wing",
+          "ancient-core",
+          "molduga-fin",
+          "hinox-toenail",
+          "ancient-gear",
+          "ancient-screw",
+          "hinox-tooth",
+          "chuchu-jelly",
+          "red-lizalfos-tail",
+          "yellow-lizalfos-tail",
+          "icy-lizalfos-tail",
+          "ice-keese-wing",
+          "electric-keese-wing",
+          "fire-keese-wing",
+          "smotherwing-butterfly",
+          "energetic-rhino-beetle",
+          "restless-cricket",
+          "electric-darner",
+          "hearty-lizard",
+          "winterwing-butterfly",
+          "fireproof-lizard",
+          "tireless-frog",
+          "cold-darner",
+          "warm-darner",
+          "hot-footed-frog",
+          "hightail-lizard",
+          "thunderwing-butterfly",
+          "sunset-firefly",
+          "bladed-rhino-beetle",
+          "rugged-rhino-beetle",
+          "summerwing-butterfly"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "fairy",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 7
+  },
+  {
+    "id": "fairy-tonic-3",
+    "name": {
+      "en": "Fairy Tonic"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "critter",
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      },
+      {
+        "ingredient": "fairy",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 7
+  },
+  {
+    "id": "fairy-tonic-4",
+    "name": {
+      "en": "Fairy Tonic"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "topaz",
+          "opal",
+          "luminous-stone",
+          "amber",
+          "ruby",
+          "sapphire",
+          "diamond",
+          "flint",
+          "wood"
+        ],
+        "qty": 1
+      },
+      {
+        "category": "critter",
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      },
+      {
+        "ingredient": "fairy",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 7
+  },
+  {
+    "id": "rock-hard-food",
+    "name": {
+      "en": "Rock-Hard Food"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "topaz",
+          "opal",
+          "luminous-stone",
+          "amber",
+          "ruby",
+          "sapphire",
+          "diamond",
+          "flint",
+          "wood"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "elixir",
+    "name": {
+      "en": "Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "monster",
+        "qty": 1
+      },
+      {
+        "category": "critter",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "dubious-food",
+    "name": {
+      "en": "Dubious Food"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "yellow-chuchu-jelly",
+          "bokoblin-guts",
+          "lizalfos-horn",
+          "white-chuchu-jelly",
+          "octo-balloon",
+          "ancient-shaft",
+          "bokoblin-fang",
+          "red-chuchu-jelly",
+          "lynel-guts",
+          "bokoblin-horn",
+          "ancient-spring",
+          "lizalfos-talon",
+          "lizalfos-tail",
+          "lynel-hoof",
+          "moblin-fang",
+          "moblin-horn",
+          "lynel-horn",
+          "moblin-guts",
+          "octorok-tentacle",
+          "hinox-guts",
+          "octorok-eyeball",
+          "molduga-guts",
+          "giant-ancient-core",
+          "keese-eyeball",
+          "keese-wing",
+          "ancient-core",
+          "molduga-fin",
+          "hinox-toenail",
+          "ancient-gear",
+          "ancient-screw",
+          "hinox-tooth",
+          "chuchu-jelly",
+          "red-lizalfos-tail",
+          "yellow-lizalfos-tail",
+          "icy-lizalfos-tail",
+          "ice-keese-wing",
+          "electric-keese-wing",
+          "fire-keese-wing",
+          "smotherwing-butterfly",
+          "energetic-rhino-beetle",
+          "restless-cricket",
+          "electric-darner",
+          "hearty-lizard",
+          "winterwing-butterfly",
+          "fireproof-lizard",
+          "tireless-frog",
+          "cold-darner",
+          "warm-darner",
+          "hot-footed-frog",
+          "hightail-lizard",
+          "thunderwing-butterfly",
+          "sunset-firefly",
+          "bladed-rhino-beetle",
+          "rugged-rhino-beetle",
+          "summerwing-butterfly"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "fruitcake",
+    "name": {
+      "en": "Fruitcake"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "apple",
+          "wildberry"
+        ],
+        "qty": 1
+      },
+      {
+        "anyOf": [
+          "wildberry",
+          "voltfruit",
+          "hydromelon",
+          "mighty-bananas",
+          "hearty-durian",
+          "palm-fruit",
+          "apple"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "seafood-paella",
+    "name": {
+      "en": "Seafood Paella"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "mighty-porgy",
+          "armored-porgy"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "hearty-blueshell-snail",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 12
+  },
+  {
+    "id": "monster-curry",
+    "name": {
+      "en": "Monster Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      },
+      {
+        "ingredient": "monster-extract",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "monster-rice-balls",
+    "name": {
+      "en": "Monster Rice Balls"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "monster-extract",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "monster-cake",
+    "name": {
+      "en": "Monster Cake"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      },
+      {
+        "ingredient": "monster-extract",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "monster-soup",
+    "name": {
+      "en": "Monster Soup"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "monster-extract",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "monster-stew",
+    "name": {
+      "en": "Monster Stew"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "ingredient": "monster-extract",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "creamy-heart-soup",
+    "name": {
+      "en": "Creamy Heart Soup"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "hearty-radish",
+          "big-hearty-radish"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "voltfruit",
+        "qty": 1
+      },
+      {
+        "ingredient": "hydromelon",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 8
+  },
+  {
+    "id": "clam-chowder",
+    "name": {
+      "en": "Clam Chowder"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hearty-blueshell-snail",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "pumpkin-stew",
+    "name": {
+      "en": "Pumpkin Stew"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "fortified-pumpkin",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "gourmet-meat-stew",
+    "name": {
+      "en": "Gourmet Meat Stew"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "raw-gourmet-meat",
+          "raw-whole-bird"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 9
+  },
+  {
+    "id": "prime-meat-stew",
+    "name": {
+      "en": "Prime Meat Stew"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "raw-prime-meat",
+          "raw-bird-thigh"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "meat-stew",
+    "name": {
+      "en": "Meat Stew"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "raw-meat",
+          "raw-bird-drumstick"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "gourmet-meat-curry",
+    "name": {
+      "en": "Gourmet Meat Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-gourmet-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 8
+  },
+  {
+    "id": "gourmet-poultry-curry",
+    "name": {
+      "en": "Gourmet Poultry Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-whole-bird",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 8
+  },
+  {
+    "id": "prime-meat-curry",
+    "name": {
+      "en": "Prime Meat Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-prime-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "prime-poultry-curry",
+    "name": {
+      "en": "Prime Poultry Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-thigh",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "meat-curry",
+    "name": {
+      "en": "Meat Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "poultry-curry",
+    "name": {
+      "en": "Poultry Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-drumstick",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "seafood-curry",
+    "name": {
+      "en": "Seafood Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "hearty-blueshell-snail",
+          "mighty-porgy",
+          "armored-porgy"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "vegetable-curry",
+    "name": {
+      "en": "Vegetable Curry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "fortified-pumpkin",
+          "swift-carrot",
+          "endura-carrot"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "pumpkin-pie",
+    "name": {
+      "en": "Pumpkin Pie"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "fortified-pumpkin",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "carrot-cake",
+    "name": {
+      "en": "Carrot Cake"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "swift-carrot",
+          "endura-carrot"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "wildberry-crepe",
+    "name": {
+      "en": "Wildberry Crepe"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      },
+      {
+        "ingredient": "wildberry",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 10
+  },
+  {
+    "id": "honey-crepe",
+    "name": {
+      "en": "Honey Crepe"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      },
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 10
+  },
+  {
+    "id": "plain-crepe",
+    "name": {
+      "en": "Plain Crepe"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "apple-pie",
+    "name": {
+      "en": "Apple Pie"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "apple",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "nutcake",
+    "name": {
+      "en": "Nutcake"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      },
+      {
+        "anyOf": [
+          "chickaloo-tree-nut",
+          "acorn"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "egg-tart",
+    "name": {
+      "en": "Egg Tart"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "egg-pudding",
+    "name": {
+      "en": "Egg Pudding"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "fried-bananas",
+    "name": {
+      "en": "Fried Bananas"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "mighty-bananas",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "fruit-pie",
+    "name": {
+      "en": "Fruit Pie"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fruit",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "cane-sugar",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "meat-pie",
+    "name": {
+      "en": "Meat Pie"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "fish-pie",
+    "name": {
+      "en": "Fish Pie"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "salmon-meuniere",
+    "name": {
+      "en": "Salmon Meunière"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hearty-salmon",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "salmon-risotto",
+    "name": {
+      "en": "Salmon Risotto"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hearty-salmon",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "crab-risotto",
+    "name": {
+      "en": "Crab Risotto"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "vegetable-risotto",
+    "name": {
+      "en": "Vegetable Risotto"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "fortified-pumpkin",
+          "swift-carrot",
+          "endura-carrot"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "mushroom-risotto",
+    "name": {
+      "en": "Mushroom Risotto"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "cream-of-mushroom-soup",
+    "name": {
+      "en": "Cream of Mushroom Soup"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 7
+  },
+  {
+    "id": "veggie-cream-soup",
+    "name": {
+      "en": "Veggie Cream Soup"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "fortified-pumpkin",
+          "swift-carrot",
+          "endura-carrot"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "creamy-meat-soup",
+    "name": {
+      "en": "Creamy Meat Soup"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "creamy-seafood-soup",
+    "name": {
+      "en": "Creamy Seafood Soup"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "cream-of-vegetable-soup",
+    "name": {
+      "en": "Cream of Vegetable Soup"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "carrot-stew",
+    "name": {
+      "en": "Carrot Stew"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "swift-carrot",
+          "endura-carrot"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "mushroom-omelet",
+    "name": {
+      "en": "Mushroom Omelet"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "crab-omelet-with-rice",
+    "name": {
+      "en": "Crab Omelet with Rice"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "gourmet-poultry-pilaf",
+    "name": {
+      "en": "Gourmet Poultry Pilaf"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-whole-bird",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 10
+  },
+  {
+    "id": "prime-poultry-pilaf",
+    "name": {
+      "en": "Prime Poultry Pilaf"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-thigh",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 7
+  },
+  {
+    "id": "poultry-pilaf",
+    "name": {
+      "en": "Poultry Pilaf"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-drumstick",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "vegetable-omelet",
+    "name": {
+      "en": "Vegetable Omelet"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "porgy-meuniere",
+    "name": {
+      "en": "Porgy Meunière"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "mighty-porgy",
+          "armored-porgy"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "seafood-meuniere",
+    "name": {
+      "en": "Seafood Meunière"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      },
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "seafood-fried-rice",
+    "name": {
+      "en": "Seafood Fried Rice"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "hearty-blueshell-snail",
+          "mighty-porgy",
+          "armored-porgy"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "curry-pilaf",
+    "name": {
+      "en": "Curry Pilaf"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "gourmet-meat-and-rice-bowl",
+    "name": {
+      "en": "Gourmet Meat and Rice Bowl"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-gourmet-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 9
+  },
+  {
+    "id": "prime-meat-and-rice-bowl",
+    "name": {
+      "en": "Prime Meat and Rice Bowl"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-prime-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "meat-and-rice-bowl",
+    "name": {
+      "en": "Meat and Rice Bowl"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "fried-egg-and-rice",
+    "name": {
+      "en": "Fried Egg and Rice"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "meaty-rice-balls",
+    "name": {
+      "en": "Meaty Rice Balls"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "seafood-rice-balls",
+    "name": {
+      "en": "Seafood Rice Balls"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "mushroom-rice-balls",
+    "name": {
+      "en": "Mushroom Rice Balls"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "veggie-rice-balls",
+    "name": {
+      "en": "Veggie Rice Balls"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "hot-buttered-apple",
+    "name": {
+      "en": "Hot Buttered Apple"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "apple",
+        "qty": 1
+      },
+      {
+        "ingredient": "goat-butter",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "meat-stuffed-pumpkin",
+    "name": {
+      "en": "Meat-Stuffed Pumpkin"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "fortified-pumpkin",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "glazed-meat",
+    "name": {
+      "en": "Glazed Meat"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "glazed-seafood",
+    "name": {
+      "en": "Glazed Seafood"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "glazed-mushrooms",
+    "name": {
+      "en": "Glazed Mushrooms"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "glazed-veggies",
+    "name": {
+      "en": "Glazed Veggies"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "curry-rice",
+    "name": {
+      "en": "Curry Rice"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hylian-rice",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "honeyed-apple",
+    "name": {
+      "en": "Honeyed Apple"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "apple",
+        "qty": 1
+      },
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "honeyed-fruits",
+    "name": {
+      "en": "Honeyed Fruits"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fruit",
+        "qty": 1
+      },
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "gourmet-spiced-meat-skewer",
+    "name": {
+      "en": "Gourmet Spiced Meat Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-gourmet-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 6
+  },
+  {
+    "id": "prime-spiced-meat-skewer",
+    "name": {
+      "en": "Prime Spiced Meat Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-prime-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "spiced-meat-skewer",
+    "name": {
+      "en": "Spiced Meat Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "raw-meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "fragrant-mushroom-saute",
+    "name": {
+      "en": "Fragrant Mushroom Sauté"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "herb-saute",
+    "name": {
+      "en": "Herb Sauté"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "salt-grilled-gourmet-meat",
+    "name": {
+      "en": "Salt-Grilled Gourmet Meat"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "raw-gourmet-meat",
+          "raw-whole-bird"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 9
+  },
+  {
+    "id": "salt-grilled-prime-meat",
+    "name": {
+      "en": "Salt-Grilled Prime Meat"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "raw-bird-thigh",
+          "raw-prime-meat"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "salt-grilled-meat",
+    "name": {
+      "en": "Salt-Grilled Meat"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "raw-meat",
+          "raw-bird-drumstick"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "crab-stir-fry",
+    "name": {
+      "en": "Crab Stir-Fry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "goron-spice",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "salt-grilled-crab",
+    "name": {
+      "en": "Salt-Grilled Crab"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "salt-grilled-fish",
+    "name": {
+      "en": "Salt-Grilled Fish"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "wheat-bread",
+    "name": {
+      "en": "Wheat Bread"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tabantha-wheat",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "salt-grilled-greens",
+    "name": {
+      "en": "Salt-Grilled Greens"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "salt-grilled-mushrooms",
+    "name": {
+      "en": "Salt-Grilled Mushrooms"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "ingredient": "rock-salt",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "copious-meat-skewers",
+    "name": {
+      "en": "Copious Meat Skewers"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "category": "meat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 13
+  },
+  {
+    "id": "copious-fried-wild-greens",
+    "name": {
+      "en": "Copious Fried Wild Greens"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "vegetable",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "copious-simmered-fruit",
+    "name": {
+      "en": "Copious Simmered Fruit"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fruit",
+        "qty": 1
+      },
+      {
+        "category": "fruit",
+        "qty": 1
+      },
+      {
+        "category": "fruit",
+        "qty": 1
+      },
+      {
+        "category": "fruit",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "copious-mushroom-skewers",
+    "name": {
+      "en": "Copious Mushroom Skewers"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "mushroom",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "copious-seafood-skewers",
+    "name": {
+      "en": "Copious Seafood Skewers"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "meat-skewer",
+    "name": {
+      "en": "Meat Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "meat-skewer-2",
+    "name": {
+      "en": "Meat Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "category": "meat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "simmered-fruit",
+    "name": {
+      "en": "Simmered Fruit"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fruit",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "simmered-fruit-2",
+    "name": {
+      "en": "Simmered Fruit"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fruit",
+        "qty": 1
+      },
+      {
+        "category": "fruit",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "mushroom-skewer",
+    "name": {
+      "en": "Mushroom Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "mushroom-skewer-2",
+    "name": {
+      "en": "Mushroom Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "mushroom",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "fried-wild-greens",
+    "name": {
+      "en": "Fried Wild Greens"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "fried-wild-greens-2",
+    "name": {
+      "en": "Fried Wild Greens"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "vegetable",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "gourmet-meat-and-seafood-fry",
+    "name": {
+      "en": "Gourmet Meat and Seafood Fry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "anyOf": [
+          "raw-gourmet-meat",
+          "raw-whole-bird"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 8
+  },
+  {
+    "id": "prime-meat-and-seafood-fry",
+    "name": {
+      "en": "Prime Meat and Seafood Fry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "anyOf": [
+          "raw-prime-meat",
+          "raw-bird-thigh"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 5
+  },
+  {
+    "id": "meat-and-seafood-fry",
+    "name": {
+      "en": "Meat and Seafood Fry"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 4
+  },
+  {
+    "id": "pepper-steak",
+    "name": {
+      "en": "Pepper Steak"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "meat",
+        "qty": 1
+      },
+      {
+        "ingredient": "spicy-pepper",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "pepper-seafood",
+    "name": {
+      "en": "Pepper Seafood"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "ingredient": "spicy-pepper",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "seafood-skewer",
+    "name": {
+      "en": "Seafood Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "hearty-blueshell-snail",
+          "sneaky-river-snail",
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "seafood-skewer-2",
+    "name": {
+      "en": "Seafood Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "anyOf": [
+          "hearty-blueshell-snail",
+          "sneaky-river-snail",
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "fish-skewer",
+    "name": {
+      "en": "Fish Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "fish-skewer-2",
+    "name": {
+      "en": "Fish Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "fish",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "steamed-meat",
+    "name": {
+      "en": "Steamed Meat"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "meat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "steamed-fish",
+    "name": {
+      "en": "Steamed Fish"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "steamed-mushrooms",
+    "name": {
+      "en": "Steamed Mushrooms"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "mushroom",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "steamed-fruit",
+    "name": {
+      "en": "Steamed Fruit"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "vegetable",
+        "qty": 1
+      },
+      {
+        "category": "fruit",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "fish-and-mushroom-skewer",
+    "name": {
+      "en": "Fish and Mushroom Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "fish",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "meat-and-mushroom-skewer",
+    "name": {
+      "en": "Meat and Mushroom Skewer"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "meat",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 3
+  },
+  {
+    "id": "fruit-and-mushroom-mix",
+    "name": {
+      "en": "Fruit and Mushroom Mix"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "category": "mushroom",
+        "qty": 1
+      },
+      {
+        "category": "fruit",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "omelet",
+    "name": {
+      "en": "Omelet"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "milk",
+    "name": {
+      "en": "Milk"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "fresh-milk",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "sauteed-nuts",
+    "name": {
+      "en": "Sautéed Nuts"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "acorn",
+          "chickaloo-tree-nut"
+        ],
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "sauteed-nuts-2",
+    "name": {
+      "en": "Sautéed Nuts"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "acorn",
+        "qty": 1
+      },
+      {
+        "ingredient": "chickaloo-tree-nut",
+        "qty": 1
+      }
+    ],
+    "effect": null
+  },
+  {
+    "id": "sauteed-peppers",
+    "name": {
+      "en": "Sautéed Peppers"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "spicy-pepper",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 1
+  },
+  {
+    "id": "honey-candy",
+    "name": {
+      "en": "Honey Candy"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "courser-bee-honey",
+        "qty": 1
+      }
+    ],
+    "effect": null,
+    "hearts": 2
+  },
+  {
+    "id": "chilly-elixir",
+    "name": {
+      "en": "Chilly Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "winterwing-butterfly",
+          "cold-darner"
+        ],
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "chilly"
+  },
+  {
+    "id": "electro-elixir",
+    "name": {
+      "en": "Electro Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "thunderwing-butterfly",
+          "electric-darner"
+        ],
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "electro"
+  },
+  {
+    "id": "energizing-elixir",
+    "name": {
+      "en": "Energizing Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "restless-cricket",
+          "energetic-rhino-beetle"
+        ],
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "energizing"
+  },
+  {
+    "id": "enduring-elixir",
+    "name": {
+      "en": "Enduring Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "tireless-frog",
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "enduring"
+  },
+  {
+    "id": "fireproof-elixir",
+    "name": {
+      "en": "Fireproof Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "fireproof-lizard",
+          "smotherwing-butterfly"
+        ],
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "fireproof"
+  },
+  {
+    "id": "hasty-elixir",
+    "name": {
+      "en": "Hasty Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "hightail-lizard",
+          "hot-footed-frog"
+        ],
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "hasty"
+  },
+  {
+    "id": "hearty-elixir",
+    "name": {
+      "en": "Hearty Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "hearty-lizard",
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "hearty"
+  },
+  {
+    "id": "mighty-elixir",
+    "name": {
+      "en": "Mighty Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "bladed-rhino-beetle",
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "mighty"
+  },
+  {
+    "id": "sneaky-elixir",
+    "name": {
+      "en": "Sneaky Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "sunset-firefly",
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "sneaky"
+  },
+  {
+    "id": "spicy-elixir",
+    "name": {
+      "en": "Spicy Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "anyOf": [
+          "summerwing-butterfly",
+          "warm-darner"
+        ],
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "spicy"
+  },
+  {
+    "id": "tough-elixir",
+    "name": {
+      "en": "Tough Elixir"
+    },
+    "method": "pot",
+    "requirements": [
+      {
+        "ingredient": "rugged-rhino-beetle",
+        "qty": 1
+      },
+      {
+        "category": "monster",
+        "qty": 1
+      }
+    ],
+    "effect": "tough"
+  },
+  {
+    "id": "roasted-carp",
+    "name": {
+      "en": "Roasted Carp"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "armored-carp",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-carp",
+    "name": {
+      "en": "Frozen Carp"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "armored-carp",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-porgy",
+    "name": {
+      "en": "Roasted Porgy"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "armored-porgy",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-porgy",
+    "name": {
+      "en": "Frozen Porgy"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "armored-porgy",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "blackened-crab",
+    "name": {
+      "en": "Blackened Crab"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "bright-eyed-crab",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-crab",
+    "name": {
+      "en": "Frozen Crab"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "bright-eyed-crab",
+        "qty": 1
+      }
+    ],
+    "hearts": 2,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-trout",
+    "name": {
+      "en": "Roasted Trout"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "chillfin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-trout",
+    "name": {
+      "en": "Frozen Trout"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "chillfin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-hearty-bass",
+    "name": {
+      "en": "Roasted Hearty Bass"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hearty-bass",
+        "qty": 1
+      }
+    ],
+    "hearts": 3,
+    "effect": null
+  },
+  {
+    "id": "frozen-hearty-bass",
+    "name": {
+      "en": "Frozen Hearty Bass"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "hearty-bass",
+        "qty": 1
+      }
+    ],
+    "hearts": 2,
+    "effect": "chilly"
+  },
+  {
+    "id": "blueshell-escargot",
+    "name": {
+      "en": "Blueshell Escargot"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hearty-blueshell-snail",
+        "qty": 1
+      }
+    ],
+    "hearts": 4.5,
+    "effect": null
+  },
+  {
+    "id": "icy-hearty-blueshell-snail",
+    "name": {
+      "en": "Icy Hearty Blueshell Snail"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "hearty-blueshell-snail",
+        "qty": 1
+      }
+    ],
+    "hearts": 3,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-hearty-salmon",
+    "name": {
+      "en": "Roasted Hearty Salmon"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hearty-salmon",
+        "qty": 1
+      }
+    ],
+    "hearts": 4.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-hearty-salmon",
+    "name": {
+      "en": "Frozen Hearty Salmon"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "hearty-salmon",
+        "qty": 1
+      }
+    ],
+    "hearts": 4,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-bass",
+    "name": {
+      "en": "Roasted Bass"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hyrule-bass",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-bass",
+    "name": {
+      "en": "Frozen Bass"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "hyrule-bass",
+        "qty": 1
+      }
+    ],
+    "hearts": 2,
+    "effect": "chilly"
+  },
+  {
+    "id": "blackened-crab-2",
+    "name": {
+      "en": "Blackened Crab"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "ironshell-crab",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-crab-2",
+    "name": {
+      "en": "Frozen Crab"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "ironshell-crab",
+        "qty": 1
+      }
+    ],
+    "hearts": 2,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-carp-2",
+    "name": {
+      "en": "Roasted Carp"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "mighty-carp",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-carp-2",
+    "name": {
+      "en": "Frozen Carp"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "mighty-carp",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-porgy-2",
+    "name": {
+      "en": "Roasted Porgy"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "mighty-porgy",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-porgy-2",
+    "name": {
+      "en": "Frozen Porgy"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "mighty-porgy",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-bird-drumstick",
+    "name": {
+      "en": "Roasted Bird Drumstick"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-drumstick",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-bird-drumstick",
+    "name": {
+      "en": "Frozen Bird Drumstick"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-drumstick",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-bird-thigh",
+    "name": {
+      "en": "Roasted Bird Thigh"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-thigh",
+        "qty": 1
+      }
+    ],
+    "hearts": 2.25,
+    "effect": null
+  },
+  {
+    "id": "frozen-bird-thigh",
+    "name": {
+      "en": "Frozen Bird Thigh"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "raw-bird-thigh",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": "chilly"
+  },
+  {
+    "id": "seared-gourmet-steak",
+    "name": {
+      "en": "Seared Gourmet Steak"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "raw-gourmet-meat",
+        "qty": 1
+      }
+    ],
+    "hearts": 4.5,
+    "effect": null
+  },
+  {
+    "id": "icy-gourmet-meat",
+    "name": {
+      "en": "Icy Gourmet Meat"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "raw-gourmet-meat",
+        "qty": 1
+      }
+    ],
+    "hearts": 3,
+    "effect": "chilly"
+  },
+  {
+    "id": "seared-steak",
+    "name": {
+      "en": "Seared Steak"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "raw-meat",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "icy-meat",
+    "name": {
+      "en": "Icy Meat"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "raw-meat",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "seared-prime-steak",
+    "name": {
+      "en": "Seared Prime Steak"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "raw-prime-meat",
+        "qty": 1
+      }
+    ],
+    "hearts": 2.25,
+    "effect": null
+  },
+  {
+    "id": "icy-prime-meat",
+    "name": {
+      "en": "Icy Prime Meat"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "raw-prime-meat",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-whole-bird",
+    "name": {
+      "en": "Roasted Whole Bird"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "raw-whole-bird",
+        "qty": 1
+      }
+    ],
+    "hearts": 4.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-whole-bird",
+    "name": {
+      "en": "Frozen Whole Bird"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "raw-whole-bird",
+        "qty": 1
+      }
+    ],
+    "hearts": 3,
+    "effect": "chilly"
+  },
+  {
+    "id": "blackened-crab-3",
+    "name": {
+      "en": "Blackened Crab"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "razorclaw-crab",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-crab-3",
+    "name": {
+      "en": "Frozen Crab"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "razorclaw-crab",
+        "qty": 1
+      }
+    ],
+    "hearts": 2,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-carp-3",
+    "name": {
+      "en": "Roasted Carp"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "sanke-carp",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-carp-3",
+    "name": {
+      "en": "Frozen Carp"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "sanke-carp",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-trout-2",
+    "name": {
+      "en": "Roasted Trout"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "sizzlefin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-trout-2",
+    "name": {
+      "en": "Frozen Trout"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "sizzlefin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "sneaky-river-escargot",
+    "name": {
+      "en": "Sneaky River Escargot"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "sneaky-river-snail",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-river-snail",
+    "name": {
+      "en": "Frozen River Snail"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "sneaky-river-snail",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-bass-2",
+    "name": {
+      "en": "Roasted Bass"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "staminoka-bass",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-bass-2",
+    "name": {
+      "en": "Frozen Bass"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "staminoka-bass",
+        "qty": 1
+      }
+    ],
+    "hearts": 2,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-trout-3",
+    "name": {
+      "en": "Roasted Trout"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "stealthfin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-trout-3",
+    "name": {
+      "en": "Frozen Trout"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "stealthfin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-trout-4",
+    "name": {
+      "en": "Roasted Trout"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "voltfin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "frozen-trout-4",
+    "name": {
+      "en": "Frozen Trout"
+    },
+    "method": "freeze",
+    "requirements": [
+      {
+        "ingredient": "voltfin-trout",
+        "qty": 1
+      }
+    ],
+    "hearts": 1,
+    "effect": "chilly"
+  },
+  {
+    "id": "roasted-acorn",
+    "name": {
+      "en": "Roasted Acorn"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "acorn",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.5,
+    "effect": null
+  },
+  {
+    "id": "baked-apple",
+    "name": {
+      "en": "Baked Apple"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "apple",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-armoranth",
+    "name": {
+      "en": "Roasted Armoranth"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "armoranth",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.5,
+    "effect": null
+  },
+  {
+    "id": "roasted-big-radish",
+    "name": {
+      "en": "Roasted Big Radish"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "big-hearty-radish",
+        "qty": 1
+      }
+    ],
+    "hearts": 6,
+    "effect": null
+  },
+  {
+    "id": "toasted-big-hearty-truffle",
+    "name": {
+      "en": "Toasted Big Hearty Truffle"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "big-hearty-truffle",
+        "qty": 1
+      }
+    ],
+    "hearts": 4.5,
+    "effect": null
+  },
+  {
+    "id": "roasted-tree-nut",
+    "name": {
+      "en": "Roasted Tree Nut"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "chickaloo-tree-nut",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.5,
+    "effect": null
+  },
+  {
+    "id": "toasty-chillshroom",
+    "name": {
+      "en": "Toasty Chillshroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "chillshroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-endura-carrot",
+    "name": {
+      "en": "Roasted Endura Carrot"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "endura-carrot",
+        "qty": 1
+      }
+    ],
+    "hearts": 3,
+    "effect": null
+  },
+  {
+    "id": "toasty-endura-shroom",
+    "name": {
+      "en": "Toasty Endura Shroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "endura-shroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "roasted-lotus-seeds",
+    "name": {
+      "en": "Roasted Lotus Seeds"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "fleet-lotus-seeds",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "baked-fortified-pumpkin",
+    "name": {
+      "en": "Baked Fortified Pumpkin"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "fortified-pumpkin",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-hearty-durian",
+    "name": {
+      "en": "Roasted Hearty Durian"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hearty-durian",
+        "qty": 1
+      }
+    ],
+    "hearts": 4.5,
+    "effect": null
+  },
+  {
+    "id": "roasted-radish",
+    "name": {
+      "en": "Roasted Radish"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hearty-radish",
+        "qty": 1
+      }
+    ],
+    "hearts": 3.75,
+    "effect": null
+  },
+  {
+    "id": "toasted-hearty-truffle",
+    "name": {
+      "en": "Toasted Hearty Truffle"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hearty-truffle",
+        "qty": 1
+      }
+    ],
+    "hearts": 3,
+    "effect": null
+  },
+  {
+    "id": "roasted-hydromelon",
+    "name": {
+      "en": "Roasted Hydromelon"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hydromelon",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "toasty-hylian-shroom",
+    "name": {
+      "en": "Toasty Hylian Shroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "hylian-shroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "toasty-ironshroom",
+    "name": {
+      "en": "Toasty Ironshroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "ironshroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-mighty-bananas",
+    "name": {
+      "en": "Roasted Mighty Bananas"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "mighty-bananas",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-mighty-thistle",
+    "name": {
+      "en": "Roasted Mighty Thistle"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "mighty-thistle",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.5,
+    "effect": null
+  },
+  {
+    "id": "baked-palm-fruit",
+    "name": {
+      "en": "Baked Palm Fruit"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "palm-fruit",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "toasty-razorshroom",
+    "name": {
+      "en": "Toasty Razorshroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "razorshroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "toasty-rushroom",
+    "name": {
+      "en": "Toasty Rushroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "rushroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "toasty-silent-shroom",
+    "name": {
+      "en": "Toasty Silent Shroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "silent-shroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "charred-pepper",
+    "name": {
+      "en": "Charred Pepper"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "spicy-pepper",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "toasty-stamella-shroom",
+    "name": {
+      "en": "Toasty Stamella Shroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "stamella-shroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "toasty-sunshroom",
+    "name": {
+      "en": "Toasty Sunshroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "sunshroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-swift-carrot",
+    "name": {
+      "en": "Roasted Swift Carrot"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "swift-carrot",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-voltfruit",
+    "name": {
+      "en": "Roasted Voltfruit"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "voltfruit",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "roasted-wildberry",
+    "name": {
+      "en": "Roasted Wildberry"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "wildberry",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "toasty-zapshroom",
+    "name": {
+      "en": "Toasty Zapshroom"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "zapshroom",
+        "qty": 1
+      }
+    ],
+    "hearts": 0.75,
+    "effect": null
+  },
+  {
+    "id": "campfire-egg",
+    "name": {
+      "en": "Campfire Egg"
+    },
+    "method": "fire",
+    "requirements": [
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  },
+  {
+    "id": "hard-boiled-egg",
+    "name": {
+      "en": "Hard-Boiled Egg"
+    },
+    "method": "hot-spring",
+    "requirements": [
+      {
+        "ingredient": "bird-egg",
+        "qty": 1
+      }
+    ],
+    "hearts": 1.5,
+    "effect": null
+  }
+]
