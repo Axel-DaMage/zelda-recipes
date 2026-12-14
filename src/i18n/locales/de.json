@@ -108,6 +108,19 @@
     "hearts_one": "{{count}} Herz",
     "hearts_other": "{{count}} Herzen"
   },
+  "map": {
+    "open": "Auf der Karte ansehen",
+    "title": "Hier findest du {{name}}",
+    "region": "Region",
+    "coords": "Koordinaten",
+    "representative": "Beispielhafte Fundorte — nicht jeder Spawnpunkt",
+    "enemyDrop": "Erhältlich durch das Besiegen von Gegnern — keine festen Fundorte",
+    "dragonPart": "Erhältlich von Drachen, die über Hyrule fliegen — keine festen Fundorte",
+    "roamingCritter": "Erscheint dynamisch in der Wildnis — keine festen Fundorte",
+    "merchantOnly": "Wird von Händlern verkauft — schau in den Läden der Dörfer nach",
+    "special": "Keine festen Fundortdaten für diese Zutat",
+    "markerLabel": "{{name}} in {{region}}: {{x}}, {{z}}"
+  },
   "share": "Link zum Teilen kopieren",
   "copied": "Kopiert!"
 }
