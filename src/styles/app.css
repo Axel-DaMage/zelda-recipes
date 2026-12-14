@@ -1271,9 +1271,10 @@ footer.foot svg {
   grid-template-columns: repeat(auto-fill, minmax(94px, 1fr));
   gap: 10px 6px;
   align-content: start;
-  /* stretch (default) pins buttons to their min-height in Chromium —
-     labels overflow the tile; start lets tiles grow with content */
-  align-items: start;
+  /* Chromium cannot size <button> grid items intrinsically (anonymous
+     content box) — rows collapsed and labels overlapped. Explicit row
+     height sidesteps intrinsic sizing entirely; 92px fits icon + 2 lines */
+  grid-auto-rows: 92px;
   padding: 4px 6px 4px 2px;
   border-right: 1px solid var(--border);
   scrollbar-width: thin;
@@ -1285,6 +1286,7 @@ footer.foot svg {
   display: block;
   text-align: center;
   padding: 7px 3px 6px;
+  height: 100%;
   background: none;
   border: 1px solid transparent;
   border-radius: 0.45rem;
@@ -1327,6 +1329,7 @@ footer.foot svg {
   background: rgba(111, 214, 127, 0.16);
 }
 .map-stage {
+  position: relative;
   flex: 1;
   min-width: 0;
   display: flex;
@@ -1454,4 +1457,25 @@ footer.foot svg {
   border-radius: 999px;
   padding: 1px 7px;
   vertical-align: middle;
+}
+
+.map-stage > .map-notice,
+.map-stage > .map-empty-mark + .map-notice {
+  position: relative;
+  z-index: 1;
+}
+.map-empty-mark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  font-size: clamp(9rem, 30vw, 20rem);
+  font-weight: 700;
+  color: var(--accent);
+  opacity: 0.16;
+  filter: blur(14px);
+  user-select: none;
+  z-index: 0;
 }
