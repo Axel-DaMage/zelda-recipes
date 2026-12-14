@@ -1,0 +1,700 @@
+{
+  "version": 1,
+  "map": {
+    "image": "maps/botw-surface.webp",
+    "width": 4800,
+    "height": 4000,
+    "xMin": -6000,
+    "xMax": 6000,
+    "zMin": -5000,
+    "zMax": 5000,
+    "yVertical": true,
+    "coordNote": "Game world units. x: east+/west-. z: south+/north- (north is negative, matching in-game coordinates). y: vertical height (surface ≈ 0+, sky islands high positive, Depths negative). Pixel mapping is linear over [xMin,xMax]×[zMin,zMax] onto width×height."
+  },
+  "regions": {
+    "Akkala Highlands": [
+      {
+        "x": 3964.9,
+        "y": 230,
+        "z": -1615,
+        "label": "Tarrey Town"
+      },
+      {
+        "x": 3008.5,
+        "y": 330,
+        "z": -1242.9,
+        "label": "Akkala Span"
+      },
+      {
+        "x": 3309.3,
+        "y": 220,
+        "z": -1201.9,
+        "label": "Akkala Parade Ground Ruins"
+      },
+      {
+        "x": 3149.8,
+        "y": 340,
+        "z": -1692.7,
+        "label": "South Akkala Stable"
+      }
+    ],
+    "Bird nests in trees and on cliffs": [],
+    "Cut grass in Tabantha": [
+      {
+        "x": -2319.5,
+        "y": 280,
+        "z": -1918,
+        "label": "Tabantha Village Ruins"
+      },
+      {
+        "x": -2931.6,
+        "y": 320,
+        "z": -547.6,
+        "label": "Tabantha Bridge Stable"
+      },
+      {
+        "x": -3255.6,
+        "y": 260,
+        "z": -1757.6,
+        "label": "Rito Stable"
+      }
+    ],
+    "Death Mountain": [
+      {
+        "x": 1685.2,
+        "y": 450,
+        "z": -2467.5,
+        "label": "Goron City"
+      },
+      {
+        "x": 2210.3,
+        "y": 630,
+        "z": -2349.7,
+        "label": "Bridge of Eldin"
+      },
+      {
+        "x": 2402.6,
+        "y": 150,
+        "z": -1320,
+        "label": "Maw of Death Mountain"
+      },
+      {
+        "x": 2537.3,
+        "y": 800,
+        "z": -2600,
+        "label": "Death Mountain summit (approx)"
+      }
+    ],
+    "Deep Akkala": [
+      {
+        "x": 4515.6,
+        "y": 90,
+        "z": -3164.5,
+        "label": "Akkala Ancient Tech Lab"
+      },
+      {
+        "x": 4227.8,
+        "y": 280,
+        "z": -2747.8,
+        "label": "East Akkala Stable"
+      },
+      {
+        "x": 3754.3,
+        "y": 100,
+        "z": -2672.1,
+        "label": "Spring of Power"
+      },
+      {
+        "x": 4654.3,
+        "y": 160,
+        "z": -3649.9,
+        "label": "Lomei Labyrinth Island"
+      }
+    ],
+    "Dinraal — Eldin Mountains, Tanagar Canyon": [
+      {
+        "x": -3119.2,
+        "y": 300,
+        "z": -627.8,
+        "label": "Tanagar Canyon (Dinraal route)"
+      },
+      {
+        "x": 1700,
+        "y": 550,
+        "z": -2900,
+        "label": "Eldin Mountains (Dinraal route, approx)"
+      },
+      {
+        "x": 2400,
+        "y": 600,
+        "z": -2600,
+        "label": "Death Mountain flank (Dinraal route, approx)"
+      }
+    ],
+    "Dropped by Lynels (rare)": [],
+    "Dropped by boars, foxes and other small mammals": [],
+    "Dropped by large birds (ducks, herons, seagulls)": [],
+    "Dropped by large birds (rare)": [],
+    "Dropped by large mammals (bears, wolves, moose, buffalo)": [],
+    "Dropped by large mammals (rare)": [],
+    "Dropped by small birds (sparrows, pigeons)": [],
+    "Dropped by sparrows": [],
+    "Dropped by squirrels": [],
+    "East Necluda": [
+      {
+        "x": 3592.7,
+        "y": 340,
+        "z": 2121.8,
+        "label": "Hateno Village"
+      },
+      {
+        "x": 3778.6,
+        "y": 330,
+        "z": 2128,
+        "label": "Hateno Ancient Tech Lab"
+      },
+      {
+        "x": 3447,
+        "y": 10,
+        "z": 3339,
+        "label": "Palmorae Ruins"
+      },
+      {
+        "x": 2944.6,
+        "y": 140,
+        "z": 3437,
+        "label": "Lurelin Village"
+      }
+    ],
+    "Eldin Canyon": [
+      {
+        "x": 1065.7,
+        "y": 170,
+        "z": -1141.6,
+        "label": "Woodland Stable"
+      },
+      {
+        "x": 2613.3,
+        "y": 250,
+        "z": -1143.5,
+        "label": "Foothill Stable"
+      },
+      {
+        "x": 2402.6,
+        "y": 150,
+        "z": -1320,
+        "label": "Maw of Death Mountain"
+      }
+    ],
+    "Eldin Mountains": [
+      {
+        "x": 2674,
+        "y": 300,
+        "z": -3511.5,
+        "label": "Gut Check Rock"
+      },
+      {
+        "x": 1547.5,
+        "y": 250,
+        "z": -3697.5,
+        "label": "Eldin Great Skeleton"
+      },
+      {
+        "x": 1900,
+        "y": 550,
+        "z": -2900,
+        "label": "Eldin Mountains range (approx)"
+      }
+    ],
+    "Faron": [
+      {
+        "x": 842.5,
+        "y": 70,
+        "z": 2965,
+        "label": "Zonai Ruins"
+      },
+      {
+        "x": 876.9,
+        "y": 100,
+        "z": 2371.4,
+        "label": "Spring of Courage"
+      },
+      {
+        "x": 1025.6,
+        "y": 120,
+        "z": 3236.3,
+        "label": "Sarjon Bridge"
+      },
+      {
+        "x": 1331.2,
+        "y": 500,
+        "z": 3273.7,
+        "label": "Faron Tower"
+      }
+    ],
+    "Faron Grasslands": [
+      {
+        "x": 529.6,
+        "y": 200,
+        "z": 3450.9,
+        "label": "Highland Stable"
+      },
+      {
+        "x": 801.4,
+        "y": 40,
+        "z": 3704.2,
+        "label": "Malanya Spring"
+      },
+      {
+        "x": 590.1,
+        "y": 160,
+        "z": 3739.2,
+        "label": "Horse God Bridge"
+      },
+      {
+        "x": 1065,
+        "y": 15,
+        "z": 3376.5,
+        "label": "Guchini Plain Barrows"
+      }
+    ],
+    "Farosh — Lake Floria, Riola Spring": [
+      {
+        "x": 1737.9,
+        "y": 30,
+        "z": 3467.9,
+        "label": "Floria Bridge (Farosh route)"
+      },
+      {
+        "x": 1552,
+        "y": 210,
+        "z": 3537.8,
+        "label": "Lakeside Stable (Lake Floria)"
+      },
+      {
+        "x": 1700,
+        "y": 60,
+        "z": 2880,
+        "label": "Riola Spring (approx)"
+      }
+    ],
+    "Felled trees across Hyrule": [],
+    "Forest floors under trees": [],
+    "General stores": [],
+    "Gerudo Desert": [
+      {
+        "x": -3835,
+        "y": 140,
+        "z": 2915,
+        "label": "Gerudo Town"
+      },
+      {
+        "x": -3237.7,
+        "y": 0,
+        "z": 2558.1,
+        "label": "Kara Kara Bazaar"
+      },
+      {
+        "x": -2918.2,
+        "y": 30,
+        "z": 2322.4,
+        "label": "Gerudo Desert Gateway"
+      },
+      {
+        "x": -4150.9,
+        "y": 130,
+        "z": 3817.6,
+        "label": "Arbiter's Grounds"
+      }
+    ],
+    "Gerudo Highlands": [
+      {
+        "x": -3666,
+        "y": 600,
+        "z": 1828.6,
+        "label": "Gerudo Tower"
+      },
+      {
+        "x": -3592.5,
+        "y": 430,
+        "z": 1380.5,
+        "label": "Yiga Clan Hideout"
+      },
+      {
+        "x": -4362.7,
+        "y": 570,
+        "z": 502,
+        "label": "Statue of the Eighth Heroine"
+      },
+      {
+        "x": -4203,
+        "y": 500,
+        "z": 640,
+        "label": "Gerudo Summit (approx)"
+      }
+    ],
+    "Goron City general store": [
+      {
+        "x": 1685.2,
+        "y": 450,
+        "z": -2467.5,
+        "label": "Goron City"
+      }
+    ],
+    "Great Hyrule Forest": [
+      {
+        "x": 428,
+        "y": 0,
+        "z": -2137.5,
+        "label": "Korok Forest"
+      },
+      {
+        "x": 741.5,
+        "y": 240,
+        "z": -1912.5,
+        "label": "Lost Woods"
+      },
+      {
+        "x": 824,
+        "y": 200,
+        "z": -1474.5,
+        "label": "Military Training Camp"
+      }
+    ],
+    "Greater Hyrule": [
+      {
+        "x": -254,
+        "y": 130,
+        "z": -76.5,
+        "label": "Sacred Ground Ruins"
+      },
+      {
+        "x": 339.2,
+        "y": 145,
+        "z": 1095.3,
+        "label": "Riverside Stable"
+      },
+      {
+        "x": -1449.5,
+        "y": 180,
+        "z": 1269,
+        "label": "Outskirt Stable"
+      }
+    ],
+    "Hateno Village general store": [
+      {
+        "x": 3592.7,
+        "y": 340,
+        "z": 2121.8,
+        "label": "Hateno Village"
+      }
+    ],
+    "Hebra Mountains": [
+      {
+        "x": -1654.9,
+        "y": 380,
+        "z": -2572.2,
+        "label": "Snowfield Stable"
+      },
+      {
+        "x": -2963.9,
+        "y": 650,
+        "z": -3140.4,
+        "label": "Selmie's Spot"
+      },
+      {
+        "x": -3572.4,
+        "y": 230,
+        "z": -2275.7,
+        "label": "Hebra Trailhead Lodge"
+      },
+      {
+        "x": -3443.5,
+        "y": 0,
+        "z": -3574.5,
+        "label": "Goflam's Secret Hot Spring"
+      }
+    ],
+    "Hyrule Castle": [
+      {
+        "x": -254,
+        "y": 200,
+        "z": -611.4,
+        "label": "Hyrule Castle"
+      },
+      {
+        "x": -681.7,
+        "y": 90,
+        "z": -841,
+        "label": "Castle Town Prison"
+      },
+      {
+        "x": 80.8,
+        "y": 110,
+        "z": -408.2,
+        "label": "Castle Town Watchtower"
+      },
+      {
+        "x": -253.9,
+        "y": 130,
+        "z": -385.5,
+        "label": "Central Square"
+      }
+    ],
+    "Hyrule Field": [
+      {
+        "x": 339.2,
+        "y": 145,
+        "z": 1095.3,
+        "label": "Riverside Stable"
+      },
+      {
+        "x": -1449.5,
+        "y": 180,
+        "z": 1269,
+        "label": "Outskirt Stable"
+      },
+      {
+        "x": -255,
+        "y": 0,
+        "z": -306,
+        "label": "Hyrule Castle Town Ruins"
+      },
+      {
+        "x": -57.5,
+        "y": 0,
+        "z": 174.5,
+        "label": "Mabe Village Ruins"
+      }
+    ],
+    "Hyrule Ridge": [
+      {
+        "x": -2229.2,
+        "y": 0,
+        "z": -960,
+        "label": "Thundra Plateau"
+      },
+      {
+        "x": -1629.7,
+        "y": 250,
+        "z": 688,
+        "label": "Sanidin Park Ruins"
+      },
+      {
+        "x": -1689.9,
+        "y": 190,
+        "z": 130.8,
+        "label": "Jeddo Bridge"
+      },
+      {
+        "x": -1755.3,
+        "y": 400,
+        "z": -774.3,
+        "label": "Ridgeland Tower"
+      }
+    ],
+    "Kakariko Village": [
+      {
+        "x": 1854.7,
+        "y": 220,
+        "z": 981.3,
+        "label": "Kakariko Village"
+      },
+      {
+        "x": 1785.4,
+        "y": 100,
+        "z": 1533.2,
+        "label": "Kakariko Bridge"
+      }
+    ],
+    "Kakariko Village general store": [
+      {
+        "x": 1854.7,
+        "y": 220,
+        "z": 981.3,
+        "label": "Kakariko Village"
+      }
+    ],
+    "Kilton's Fang and Bone shop": [],
+    "Lanayru Great Spring": [
+      {
+        "x": 3271.9,
+        "y": 240,
+        "z": -401.5,
+        "label": "Zora's Domain"
+      },
+      {
+        "x": 3645.8,
+        "y": 120,
+        "z": -119.7,
+        "label": "East Reservoir Lake"
+      },
+      {
+        "x": 3075.7,
+        "y": 260,
+        "z": 3.8,
+        "label": "Luto's Crossing"
+      },
+      {
+        "x": 2344.5,
+        "y": 120,
+        "z": -248,
+        "label": "Inogo Bridge"
+      }
+    ],
+    "Lanayru Sea": [
+      {
+        "x": 4600,
+        "y": 0,
+        "z": -1000,
+        "label": "Lanayru Sea (approx)"
+      },
+      {
+        "x": 4400,
+        "y": 0,
+        "z": -500,
+        "label": "Lanayru Sea (approx)"
+      }
+    ],
+    "Lanayru Wetlands": [
+      {
+        "x": 888.1,
+        "y": 170,
+        "z": 173.7,
+        "label": "Wetland Stable"
+      },
+      {
+        "x": 1616.7,
+        "y": 110,
+        "z": 263.2,
+        "label": "Goponga Village Ruins"
+      },
+      {
+        "x": 1520.3,
+        "y": 70,
+        "z": -169.8,
+        "label": "Moor Garrison Ruins"
+      }
+    ],
+    "Lurelin Village": [
+      {
+        "x": 2944.6,
+        "y": 140,
+        "z": 3437,
+        "label": "Lurelin Village"
+      }
+    ],
+    "Mount Lanayru": [
+      {
+        "x": 3945.6,
+        "y": 550,
+        "z": 1343.2,
+        "label": "Spring of Wisdom"
+      },
+      {
+        "x": 3600,
+        "y": 400,
+        "z": 1340,
+        "label": "Naydra Snowfield (approx)"
+      }
+    ],
+    "Naydra — Mount Lanayru, Lanayru Promenade": [
+      {
+        "x": 3945.6,
+        "y": 550,
+        "z": 1343.2,
+        "label": "Spring of Wisdom (Naydra)"
+      },
+      {
+        "x": 2709.4,
+        "y": 80,
+        "z": 1163.7,
+        "label": "Lanayru Promenade"
+      }
+    ],
+    "Necluda Sea": [
+      {
+        "x": 4605,
+        "y": 0,
+        "z": 3646.8,
+        "label": "Eventide Island"
+      },
+      {
+        "x": 3100,
+        "y": 0,
+        "z": 3700,
+        "label": "Necluda Sea off Lurelin (approx)"
+      },
+      {
+        "x": 3650,
+        "y": 0,
+        "z": 3200,
+        "label": "Necluda Sea off Cape Cales (approx)"
+      }
+    ],
+    "Ore deposits": [],
+    "Rito Village general store": [
+      {
+        "x": -3618.1,
+        "y": 210,
+        "z": -1807.6,
+        "label": "Rito Village"
+      }
+    ],
+    "Shooting stars at night": [],
+    "Stables": [],
+    "Tabantha Frontier": [
+      {
+        "x": -3618.1,
+        "y": 210,
+        "z": -1807.6,
+        "label": "Rito Village"
+      },
+      {
+        "x": -2319.5,
+        "y": 280,
+        "z": -1918,
+        "label": "Tabantha Village Ruins"
+      },
+      {
+        "x": -3116.1,
+        "y": 260,
+        "z": -581.3,
+        "label": "Tabantha Great Bridge"
+      },
+      {
+        "x": -3986.7,
+        "y": 380,
+        "z": -1751.6,
+        "label": "Warbler's Nest"
+      }
+    ],
+    "West Necluda": [
+      {
+        "x": 1854.7,
+        "y": 220,
+        "z": 981.3,
+        "label": "Kakariko Village"
+      },
+      {
+        "x": 1761.3,
+        "y": 160,
+        "z": 1926.2,
+        "label": "Dueling Peaks Stable"
+      },
+      {
+        "x": 1671.9,
+        "y": 80,
+        "z": 2033.6,
+        "label": "Big Twin Bridge"
+      },
+      {
+        "x": 353,
+        "y": 110,
+        "z": 1953.3,
+        "label": "Deya Village Ruins"
+      }
+    ]
+  },
+  "unmappable": {}
+}
