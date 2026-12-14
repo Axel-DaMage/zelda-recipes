@@ -1443,3 +1443,15 @@ footer.foot svg {
   scrollbar-width: thin;
   scrollbar-color: color-mix(in srgb, var(--accent) 32%, transparent) transparent;
 }
+
+.map-popup-secret {
+  display: inline-block;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0d1f10;
+  background: var(--accent);
+  border-radius: 999px;
+  padding: 1px 7px;
+  vertical-align: middle;
+}

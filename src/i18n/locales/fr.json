@@ -127,7 +127,8 @@
     "surface": "Surface",
     "sky": "Ciel",
     "depths": "Profondeurs",
-    "noPointsHere": "Aucun emplacement connu sur cette couche"
+    "noPointsHere": "Aucun emplacement connu sur cette couche",
+    "secret": "secret"
   },
   "share": "Copier le lien de partage",
   "copied": "Copié !"

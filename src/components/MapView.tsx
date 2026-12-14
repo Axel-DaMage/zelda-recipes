@@ -56,6 +56,7 @@ const popupNode = (
   spot: MapSpot,
   regionLabel: string,
   coordsLabel: string,
+  secretLabel: string,
 ): HTMLElement => {
   const root = document.createElement("div");
   root.className = "map-popup";
@@ -63,6 +64,12 @@ const popupNode = (
     const label = document.createElement("div");
     label.className = "map-popup-label";
     label.textContent = spot.point.label;
+    if (spot.point.secret) {
+      const tag = document.createElement("span");
+      tag.className = "map-popup-secret";
+      tag.textContent = secretLabel;
+      label.append(" ", tag);
+    }
     root.append(label);
   }
   const region = document.createElement("div");
@@ -170,7 +177,9 @@ export default function MapView({
         title: ariaLabel,
         keyboard: true,
       });
-      marker.bindPopup(popupNode(spot, t("map.region"), t("map.coords")));
+      marker.bindPopup(
+        popupNode(spot, t("map.region"), t("map.coords"), t("map.secret")),
+      );
       marker.addTo(ctx.group);
       // divIcons render as <div> (no alt attribute hook) — put the
       // accessible name on the focusable element Leaflet created.

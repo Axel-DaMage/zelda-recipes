@@ -112,7 +112,8 @@
     "surface": "Superficie",
     "sky": "Cielo",
     "depths": "Profundidades",
-    "noPointsHere": "No hay ubicaciones conocidas en esta capa"
+    "noPointsHere": "No hay ubicaciones conocidas en esta capa",
+    "secret": "secreto"
   },
   "footer": {
     "creator": "Creado por Axel-DaMage",

@@ -127,7 +127,8 @@
     "surface": "Oberfläche",
     "sky": "Himmel",
     "depths": "Tiefen",
-    "noPointsHere": "Keine bekannten Fundorte auf dieser Ebene"
+    "noPointsHere": "Keine bekannten Fundorte auf dieser Ebene",
+    "secret": "geheim"
   },
   "share": "Link zum Teilen kopieren",
   "copied": "Kopiert!"
