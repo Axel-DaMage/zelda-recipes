@@ -88,7 +88,8 @@
     "close": "Cerrar",
     "carouselPrev": "Elementos anteriores",
     "carouselNext": "Siguientes elementos",
-    "hearts": "{{count}} corazones"
+    "hearts_one": "{{count}} corazón",
+    "hearts_other": "{{count}} corazones"
   },
   "footer": {
     "creator": "Creado por Axel-DaMage",

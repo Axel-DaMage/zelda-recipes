@@ -93,6 +93,15 @@ export default function App() {
     localStorage.setItem("lang", lng);
   };
 
+  useEffect(() => {
+    if (!langOpen) return;
+    const menu = langRef.current?.querySelector<HTMLElement>(".lang-menu");
+    const current =
+      menu?.querySelector<HTMLElement>('[aria-checked="true"]') ??
+      menu?.querySelector<HTMLElement>('[role="menuitemradio"]');
+    current?.focus();
+  }, [langOpen]);
+
   const [loaded, setLoaded] = useState<{
     game: Game;
     data: GameData;
@@ -148,7 +157,31 @@ export default function App() {
             {LANGS.find(([l]) => l === i18n.language)?.[1] ?? "🌐"}
           </button>
           {langOpen && (
-            <div className="lang-menu" role="menu" aria-label={t("lang")}>
+            <div
+              className="lang-menu"
+              role="menu"
+              aria-label={t("lang")}
+              onKeyDown={(e) => {
+                const items = Array.from(
+                  e.currentTarget.querySelectorAll<HTMLElement>(
+                    '[role="menuitemradio"]',
+                  ),
+                );
+                const idx = items.indexOf(
+                  document.activeElement as HTMLElement,
+                );
+                let next = -1;
+                if (e.key === "ArrowDown") next = (idx + 1) % items.length;
+                else if (e.key === "ArrowUp")
+                  next = (idx - 1 + items.length) % items.length;
+                else if (e.key === "Home") next = 0;
+                else if (e.key === "End") next = items.length - 1;
+                if (next >= 0) {
+                  e.preventDefault();
+                  items[next]?.focus();
+                }
+              }}
+            >
               {LANGS.map(([lng, flag, name]) => (
                 <button
                   key={lng}

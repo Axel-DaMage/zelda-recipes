@@ -16,6 +16,12 @@ export function useDialog<T extends HTMLElement>(
   onClose: () => void,
 ) {
   const ref = useRef<T>(null);
+  // onClose is deliberately kept in a ref: callers pass inline arrows, so
+  // depending on it would tear down and re-run the whole effect on every
+  // parent render — recapturing activeElement from inside the dialog and
+  // yanking focus back to the first element mid-Tab.
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
 
   useEffect(() => {
     if (!open) return;
@@ -33,7 +39,7 @@ export function useDialog<T extends HTMLElement>(
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         e.stopPropagation();
-        onClose();
+        onCloseRef.current();
         return;
       }
       if (e.key !== "Tab") return;
@@ -44,7 +50,11 @@ export function useDialog<T extends HTMLElement>(
       }
       const first = items[0];
       const last = items[items.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
+      if (!el.contains(document.activeElement)) {
+        // focus escaped onto the container itself or outside — pull it back
+        first.focus();
+        e.preventDefault();
+      } else if (e.shiftKey && document.activeElement === first) {
         last.focus();
         e.preventDefault();
       } else if (!e.shiftKey && document.activeElement === last) {
@@ -58,7 +68,7 @@ export function useDialog<T extends HTMLElement>(
       window.removeEventListener("keydown", onKey, true);
       prev?.focus();
     };
-  }, [open, onClose]);
+  }, [open]);
 
   return ref;
 }
