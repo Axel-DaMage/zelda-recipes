@@ -239,21 +239,24 @@ export default function MapModal({
               <p className="map-notice">
                 {failed ? t("map.loadError") : t("app.loading")}
               </p>
-            ) : !selected ? (
+            ) : !selected || kind ? (
               <>
+                <img
+                  className="map-empty-bg"
+                  src={`${import.meta.env.BASE_URL}${mapData.map.layers.surface.image}`}
+                  alt=""
+                  aria-hidden="true"
+                />
                 <div className="map-empty-mark" aria-hidden="true">
                   ?
                 </div>
-                <p className="map-notice">{t("map.selectPrompt")}</p>
-              </>
-            ) : kind ? (
-              <>
-                <div className="map-empty-mark" aria-hidden="true">
-                  ?
-                </div>
-                <p className="map-notice">
-                  {t(KIND_KEYS[kind] ?? "map.special")}
-                </p>
+                {!selected ? (
+                  <p className="map-notice">{t("map.selectPrompt")}</p>
+                ) : (
+                  <p className="visually-hidden">
+                    {t(kind ? (KIND_KEYS[kind] ?? "map.special") : "map.special")}
+                  </p>
+                )}
               </>
             ) : allSpots > 0 ? (
               <>
@@ -300,10 +303,16 @@ export default function MapModal({
               </>
             ) : (
               <>
+                <img
+                  className="map-empty-bg"
+                  src={`${import.meta.env.BASE_URL}${mapData.map.layers.surface.image}`}
+                  alt=""
+                  aria-hidden="true"
+                />
                 <div className="map-empty-mark" aria-hidden="true">
                   ?
                 </div>
-                <p className="map-notice">{t("map.special")}</p>
+                <p className="visually-hidden">{t("map.special")}</p>
               </>
             )}
           </div>
