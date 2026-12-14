@@ -2,6 +2,12 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { Game, GameData } from "./types";
 import type { Inventory } from "./engine/cook";
+import {
+  buildShareHash,
+  decodeInventory,
+  encodeInventory,
+  parseShareHash,
+} from "./engine/share";
 import { InventoryPanel } from "./components/InventoryPanel";
 import { ResultsPanel } from "./components/ResultsPanel";
 import { LegalModal } from "./components/LegalModal";
@@ -44,10 +50,43 @@ export default function App() {
   );
   const [langOpen, setLangOpen] = useState(false);
   const [legalOpen, setLegalOpen] = useState(false);
+  const [copied, setCopied] = useState(false);
   const [inventories, setInventories] = useState<Record<Game, Inventory>>({
     botw: loadInv("botw"),
     totk: loadInv("totk"),
   });
+
+  // Ordered ingredient ids per game, filled as datasets load: index-based
+  // encoding needs them both for writing and reading share links.
+  const orderRef = useRef<Partial<Record<Game, string[]>>>({});
+  // `#inv=` segments from the URL the app was opened with, kept verbatim so
+  // the hash survives until the matching dataset is decoded and applied.
+  const pendingSegRef = useRef<Partial<Record<Game, string>>>(
+    parseShareHash(window.location.hash),
+  );
+
+  // Shared link wins over localStorage: decode each `#inv=` segment once its
+  // game's dataset is available and replace that game's inventory.
+  useEffect(() => {
+    let live = true;
+    for (const g of ["botw", "totk"] as Game[]) {
+      const enc = pendingSegRef.current[g];
+      if (!enc) continue;
+      void loadGameData(g)
+        .then((d) => {
+          const order = d.ingredients.map((i) => i.id);
+          orderRef.current[g] = order;
+          const inv = decodeInventory(enc, order);
+          if (live && Object.keys(inv).length)
+            setInventories((prev) => ({ ...prev, [g]: inv }));
+          delete pendingSegRef.current[g];
+        })
+        .catch(() => {});
+    }
+    return () => {
+      live = false;
+    };
+  }, []);
 
   useEffect(() => {
     localStorage.setItem("game", game);
@@ -108,9 +147,11 @@ export default function App() {
   } | null>(null);
   useEffect(() => {
     let live = true;
-    loadGameData(game).then((d) => {
-      if (live) setLoaded({ game, data: d });
-    });
+    loadGameData(game)
+      .then((d) => {
+        if (live) setLoaded({ game, data: d });
+      })
+      .catch(() => {});
     return () => {
       live = false;
     };
@@ -118,6 +159,76 @@ export default function App() {
   // Never render stale data from the other game: icons are namespaced per
   // game, so a mismatch would flash broken images while the chunk loads.
   const data = loaded?.game === game ? loaded.data : null;
+
+  // Keep the URL hash in sync with the inventories so the address bar is
+  // always a valid share link. replaceState avoids history spam; a fully
+  // empty inventory removes the hash entirely.
+  useEffect(() => {
+    if (data) orderRef.current[game] = data.ingredients.map((i) => i.id);
+    const segments: Partial<Record<Game, string>> = {};
+    for (const g of ["botw", "totk"] as Game[]) {
+      const order = orderRef.current[g];
+      if (order) {
+        const enc = encodeInventory(inventories[g], order);
+        if (enc) segments[g] = enc;
+      } else if (pendingSegRef.current[g]) {
+        // dataset not loaded yet — keep the incoming segment untouched
+        segments[g] = pendingSegRef.current[g];
+      } else if (Object.keys(inventories[g] ?? {}).length) {
+        // inventory exists but the dataset order was never loaded (user
+        // never switched to this game): fetch it so the hash becomes a
+        // complete share link instead of silently dropping this game
+        void loadGameData(g)
+          .then((d) => {
+            orderRef.current[g] = d.ingredients.map((i) => i.id);
+            setInventories((prev) => ({ ...prev }));
+          })
+          .catch(() => {});
+      }
+    }
+    const hash = buildShareHash(segments);
+    const base = window.location.pathname + window.location.search;
+    window.history.replaceState(null, "", hash ? `${base}${hash}` : base);
+  }, [data, game, inventories]);
+
+  const copyShareLink = async () => {
+    // Make sure both datasets are loaded so the link carries both games.
+    for (const g of ["botw", "totk"] as Game[]) {
+      if (orderRef.current[g]) continue;
+      try {
+        const d = await loadGameData(g);
+        orderRef.current[g] = d.ingredients.map((i) => i.id);
+      } catch {
+        // leave that game's segment out of the link
+      }
+    }
+    const segments: Partial<Record<Game, string>> = {};
+    for (const g of ["botw", "totk"] as Game[]) {
+      const order = orderRef.current[g];
+      if (!order) continue;
+      const enc = encodeInventory(inventories[g], order);
+      if (enc) segments[g] = enc;
+    }
+    const url = `${window.location.origin}${window.location.pathname}${window.location.search}${buildShareHash(segments)}`;
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch {
+      // clipboard API unavailable (insecure context, denied permission):
+      // fall back to the legacy selection-based copy
+      const ta = document.createElement("textarea");
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+      } catch {
+        // nothing else we can do
+      }
+      document.body.removeChild(ta);
+    }
+    setCopied(true);
+    window.setTimeout(() => setCopied(false), 1800);
+  };
 
   return (
     <div className="app" data-game={game}>
@@ -200,6 +311,35 @@ export default function App() {
             </div>
           )}
         </div>
+        <button
+          className={`game-switch-btn${copied ? " copied" : ""}`}
+          onClick={copyShareLink}
+          aria-label={t(copied ? "copied" : "share")}
+          title={t(copied ? "copied" : "share")}
+        >
+          {copied ? (
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0" />
+            </svg>
+          ) : (
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z" />
+              <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z" />
+            </svg>
+          )}
+        </button>
         <a
           className="game-switch-btn"
           href="https://github.com/Axel-DaMage/zelda-recipes"

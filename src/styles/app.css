@@ -961,6 +961,10 @@ footer.foot svg {
   color: var(--accent);
   border-color: var(--accent);
 }
+.game-switch-btn.copied {
+  color: var(--accent);
+  border-color: var(--accent);
+}
 
 /* legal modal */
 .legal-modal {
