@@ -1061,7 +1061,7 @@ footer.foot svg {
 /* Sibling of .tile-btn / .ctrl — not nested inside the tile's main button.
    44px hit area; revealed on tile hover/focus, always visible on touch. */
 @media (hover: none) {
-  }
+}
 
 .map-modal {
   position: relative;
@@ -1333,6 +1333,71 @@ footer.foot svg {
   flex: 1;
   height: auto;
   min-height: 0;
+}
+
+/* layer switcher overlay (TotK surface/sky/depths) */
+.map-view-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.map-layers {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  z-index: 500;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  background: rgba(16, 24, 19, 0.88);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  backdrop-filter: blur(6px);
+}
+.map-layer-btn {
+  padding: 0.3rem 0.7rem;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 0.45rem;
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.72rem;
+  cursor: pointer;
+  opacity: 0.8;
+  min-height: 30px;
+}
+.map-layer-btn:hover {
+  background: rgba(111, 214, 127, 0.1);
+  opacity: 1;
+}
+.map-layer-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.map-layer-btn.active {
+  border-color: var(--accent);
+  background: rgba(111, 214, 127, 0.16);
+  color: var(--accent);
+  opacity: 1;
+}
+.map-layer-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 0.8rem;
+  transform: translateX(-50%);
+  z-index: 500;
+  margin: 0;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.72rem;
+  color: var(--fg);
+  opacity: 0.85;
+  background: rgba(16, 24, 19, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  white-space: nowrap;
+  pointer-events: none;
 }
 @media (max-width: 720px) {
   .map-modal-full .map-modal-body {

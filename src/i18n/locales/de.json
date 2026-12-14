@@ -123,7 +123,12 @@
     "loadError": "Kartendaten konnten nicht geladen werden — bitte erneut versuchen",
     "explore": "Zutatenkarte",
     "search": "Zutat suchen…",
-    "selectPrompt": "Wähle links eine Zutat, um zu sehen, wo sie zu finden ist."
+    "selectPrompt": "Wähle links eine Zutat, um zu sehen, wo sie zu finden ist.",
+    "layers": "Kartenebenen",
+    "surface": "Oberfläche",
+    "sky": "Himmel",
+    "depths": "Tiefen",
+    "noPointsHere": "Keine bekannten Fundorte auf dieser Ebene"
   },
   "share": "Link zum Teilen kopieren",
   "copied": "Kopiert!"

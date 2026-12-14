@@ -123,7 +123,12 @@
     "loadError": "Impossibile caricare i dati della mappa — riprova",
     "explore": "Mappa degli ingredienti",
     "search": "Cerca un ingrediente…",
-    "selectPrompt": "Seleziona un ingrediente a sinistra per vedere dove si può trovare."
+    "selectPrompt": "Seleziona un ingrediente a sinistra per vedere dove si può trovare.",
+    "layers": "Livelli della mappa",
+    "surface": "Superficie",
+    "sky": "Cielo",
+    "depths": "Profondità",
+    "noPointsHere": "Nessuna posizione nota su questo livello"
   },
   "share": "Copia il link di condivisione",
   "copied": "Copiato!"
