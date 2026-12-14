@@ -120,7 +120,10 @@
     "merchantOnly": "Wird von Händlern verkauft — schau in den Läden der Dörfer nach",
     "special": "Keine festen Fundortdaten für diese Zutat",
     "markerLabel": "{{name}} in {{region}}: {{x}}, {{z}}",
-    "loadError": "Kartendaten konnten nicht geladen werden — bitte erneut versuchen"
+    "loadError": "Kartendaten konnten nicht geladen werden — bitte erneut versuchen",
+    "explore": "Zutatenkarte",
+    "search": "Zutat suchen…",
+    "selectPrompt": "Suche oben nach einer Zutat, um zu sehen, wo sie zu finden ist."
   },
   "share": "Link zum Teilen kopieren",
   "copied": "Kopiert!"

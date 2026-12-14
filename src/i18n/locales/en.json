@@ -105,7 +105,10 @@
     "merchantOnly": "Sold by merchants — check shops in villages",
     "special": "No fixed location data for this ingredient",
     "markerLabel": "{{name}} at {{region}}: {{x}}, {{z}}",
-    "loadError": "Map data failed to load — please try again"
+    "loadError": "Map data failed to load — please try again",
+    "explore": "Ingredient map",
+    "search": "Search an ingredient…",
+    "selectPrompt": "Search for an ingredient above to see where it can be found."
   },
   "footer": {
     "creator": "Created by Axel-DaMage",

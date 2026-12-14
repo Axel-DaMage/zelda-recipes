@@ -120,7 +120,10 @@
     "merchantOnly": "Venduto dai mercanti — controlla i negozi dei villaggi",
     "special": "Nessun dato di posizione fissa per questo ingrediente",
     "markerLabel": "{{name}} a {{region}}: {{x}}, {{z}}",
-    "loadError": "Impossibile caricare i dati della mappa — riprova"
+    "loadError": "Impossibile caricare i dati della mappa — riprova",
+    "explore": "Mappa degli ingredienti",
+    "search": "Cerca un ingrediente…",
+    "selectPrompt": "Cerca un ingrediente qui sopra per vedere dove si può trovare."
   },
   "share": "Copia il link di condivisione",
   "copied": "Copiato!"

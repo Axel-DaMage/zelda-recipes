@@ -1060,43 +1060,8 @@ footer.foot svg {
 /* ---- ingredient map (quick selector pin + map modal) ---- */
 /* Sibling of .tile-btn / .ctrl — not nested inside the tile's main button.
    44px hit area; revealed on tile hover/focus, always visible on touch. */
-.ing-tile .map-pin {
-  position: absolute;
-  top: 2px;
-  left: 2px;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(0, 0, 0, 0.45);
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  color: var(--fg);
-  cursor: pointer;
-  opacity: 0;
-  transition:
-    opacity 0.15s,
-    color 0.15s,
-    border-color 0.15s;
-}
-.ing-tile .map-pin svg {
-  display: block;
-}
-.ing-tile:hover .map-pin,
-.ing-tile:focus-within .map-pin {
-  opacity: 1;
-}
 @media (hover: none) {
-  .ing-tile .map-pin {
-    opacity: 0.85;
   }
-}
-.ing-tile .map-pin:hover {
-  color: var(--accent);
-  border-color: var(--accent);
-}
 
 .map-modal {
   position: relative;
@@ -1179,11 +1144,17 @@ footer.foot svg {
 }
 .leaflet-marker-icon.map-marker {
   background: var(--accent);
-  border: 2px solid #0b0f0c;
+  border: 2.5px solid #fff;
   border-radius: 50%;
   box-shadow:
-    0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent),
-    0 2px 6px rgba(0, 0, 0, 0.55);
+    0 0 0 2.5px color-mix(in srgb, var(--accent) 55%, transparent),
+    0 0 10px 3px color-mix(in srgb, var(--accent) 65%, transparent),
+    0 2px 8px rgba(0, 0, 0, 0.7);
+}
+.leaflet-marker-icon.map-marker:focus,
+.leaflet-marker-icon.map-marker:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 .map-container .leaflet-popup-content-wrapper {
   background: rgba(18, 26, 20, 0.95);
@@ -1238,4 +1209,110 @@ footer.foot svg {
   background: var(--panel);
   border: 1px solid var(--panel-border);
   color: var(--muted);
+}
+
+/* Full-viewport map explorer modal */
+.map-modal-full {
+  width: min(1400px, 96vw);
+  height: 94vh;
+  max-height: 94vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.map-modal-full .map-modal-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.8rem;
+}
+.map-modal-full .map-modal-title {
+  margin: 0;
+  flex: 0 1 auto;
+  white-space: nowrap;
+}
+.map-modal-full .map-modal-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.map-modal-full .map-container {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+}
+.map-search {
+  position: relative;
+  flex: 1 1 280px;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: 2.2rem;
+}
+.map-search input {
+  width: 100%;
+}
+.map-search ul {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 1200;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  max-height: 320px;
+  overflow-y: auto;
+}
+.map-search ul button {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  background: none;
+  border: none;
+  border-radius: 0.35rem;
+  color: var(--fg);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  min-height: 44px;
+}
+.map-search ul button:hover,
+.map-search ul button:focus-visible {
+  background: rgba(111, 214, 127, 0.14);
+  outline: none;
+}
+.map-search ul button img,
+.map-search ul button .icon-fallback {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+.map-open-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+@media (max-width: 640px) {
+  .map-modal-full {
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+  .map-search {
+    margin-right: 0;
+    max-width: none;
+    flex-basis: 100%;
+    order: 2;
+  }
 }

@@ -120,7 +120,10 @@
     "merchantOnly": "Vendido por comerciantes — confira as lojas das vilas",
     "special": "Sem dados de local fixo para este ingrediente",
     "markerLabel": "{{name}} em {{region}}: {{x}}, {{z}}",
-    "loadError": "Falha ao carregar os dados do mapa — tente novamente"
+    "loadError": "Falha ao carregar os dados do mapa — tente novamente",
+    "explore": "Mapa de ingredientes",
+    "search": "Buscar um ingrediente…",
+    "selectPrompt": "Busque um ingrediente acima para ver onde ele pode ser encontrado."
   },
   "share": "Copiar link para compartilhar",
   "copied": "Copiado!"
