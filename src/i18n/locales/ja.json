@@ -108,6 +108,19 @@
     "hearts_one": "ハート{{count}}個",
     "hearts_other": "ハート{{count}}個"
   },
+  "map": {
+    "open": "マップで見る",
+    "title": "{{name}}の生息場所",
+    "region": "地方",
+    "coords": "座標",
+    "representative": "代表的な出現場所です — すべての出現ポイントではありません",
+    "enemyDrop": "魔物を倒すと入手できます — 固定の出現場所はありません",
+    "dragonPart": "ハイラルを飛ぶドラゴンから入手できます — 固定の出現場所はありません",
+    "roamingCritter": "野外でランダムに出現します — 固定の出現場所はありません",
+    "merchantOnly": "商人が販売しています — 村のお店を確認してください",
+    "special": "この食材には固定の出現場所データがありません",
+    "markerLabel": "{{name}}（{{region}}）：{{x}}, {{z}}"
+  },
   "share": "共有リンクをコピー",
   "copied": "コピーしました！"
 }

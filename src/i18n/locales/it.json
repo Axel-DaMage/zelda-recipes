@@ -108,6 +108,19 @@
     "hearts_one": "{{count}} cuore",
     "hearts_other": "{{count}} cuori"
   },
+  "map": {
+    "open": "Mostra sulla mappa",
+    "title": "Dove trovare {{name}}",
+    "region": "Regione",
+    "coords": "Coordinate",
+    "representative": "Posizioni rappresentative — non tutti i punti di apparizione",
+    "enemyDrop": "Si ottiene sconfiggendo i nemici — nessuna posizione fissa",
+    "dragonPart": "Si ottiene dai draghi che sorvolano Hyrule — nessuna posizione fissa",
+    "roamingCritter": "Appare dinamicamente in natura — nessuna posizione fissa",
+    "merchantOnly": "Venduto dai mercanti — controlla i negozi dei villaggi",
+    "special": "Nessun dato di posizione fissa per questo ingrediente",
+    "markerLabel": "{{name}} a {{region}}: {{x}}, {{z}}"
+  },
   "share": "Copia il link di condivisione",
   "copied": "Copiato!"
 }

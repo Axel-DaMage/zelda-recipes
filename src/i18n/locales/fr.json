@@ -108,6 +108,19 @@
     "hearts_one": "{{count}} cœur",
     "hearts_other": "{{count}} cœurs"
   },
+  "map": {
+    "open": "Voir sur la carte",
+    "title": "Où trouver {{name}}",
+    "region": "Région",
+    "coords": "Coordonnées",
+    "representative": "Emplacements représentatifs — pas tous les points d'apparition",
+    "enemyDrop": "S'obtient en battant des ennemis — sans emplacements fixes",
+    "dragonPart": "S'obtient auprès des dragons qui survolent Hyrule — sans emplacements fixes",
+    "roamingCritter": "Apparaît de manière dynamique dans la nature — sans emplacements fixes",
+    "merchantOnly": "Vendu par des marchands — consultez les boutiques des villages",
+    "special": "Aucune donnée d'emplacement fixe pour cet ingrédient",
+    "markerLabel": "{{name}} à {{region}} : {{x}}, {{z}}"
+  },
   "share": "Copier le lien de partage",
   "copied": "Copié !"
 }

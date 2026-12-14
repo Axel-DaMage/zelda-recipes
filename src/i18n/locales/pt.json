@@ -108,6 +108,19 @@
     "hearts_one": "{{count}} coração",
     "hearts_other": "{{count}} corações"
   },
+  "map": {
+    "open": "Ver no mapa",
+    "title": "Onde encontrar {{name}}",
+    "region": "Região",
+    "coords": "Coordenadas",
+    "representative": "Locais representativos — não inclui todos os pontos de surgimento",
+    "enemyDrop": "Obtido ao derrotar inimigos — sem locais fixos",
+    "dragonPart": "Obtido de dragões que sobrevoam Hyrule — sem locais fixos",
+    "roamingCritter": "Aparece dinamicamente na natureza — sem locais fixos",
+    "merchantOnly": "Vendido por comerciantes — confira as lojas das vilas",
+    "special": "Sem dados de local fixo para este ingrediente",
+    "markerLabel": "{{name}} em {{region}}: {{x}}, {{z}}"
+  },
   "share": "Copiar link para compartilhar",
   "copied": "Copiado!"
 }
