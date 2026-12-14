@@ -915,7 +915,7 @@ footer.foot {
   flex-wrap: wrap;
   padding: 0.55rem 1.4rem;
   font-family: system-ui, "Segoe UI", sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   opacity: 0.85;
   background: rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(8px);
@@ -1213,9 +1213,9 @@ footer.foot svg {
 
 /* Full-viewport map explorer modal */
 .map-modal-full {
-  width: min(1400px, 96vw);
-  height: 94vh;
-  max-height: 94vh;
+  width: 98.5vw;
+  height: 96vh;
+  max-height: 96vh;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -1264,12 +1264,12 @@ footer.foot svg {
   gap: 0.9rem;
 }
 .map-picker {
-  flex: 0 0 316px;
+  flex: 0 0 336px;
   overflow-y: auto;
   overflow-x: hidden;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(62px, 1fr));
-  gap: 4px;
+  grid-template-columns: repeat(auto-fill, minmax(94px, 1fr));
+  gap: 6px;
   align-content: start;
   padding: 4px 6px 4px 2px;
   border-right: 1px solid var(--border);
@@ -1279,8 +1279,8 @@ footer.foot svg {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
-  padding: 5px 2px 4px;
+  gap: 4px;
+  padding: 7px 3px 6px;
   background: none;
   border: 1px solid transparent;
   border-radius: 0.45rem;
@@ -1291,8 +1291,8 @@ footer.foot svg {
 }
 .map-pick img,
 .map-pick .icon-fallback {
-  width: 30px;
-  height: 30px;
+  width: 42px;
+  height: 42px;
   object-fit: contain;
 }
 .map-pick .icon-fallback {
@@ -1302,15 +1302,11 @@ footer.foot svg {
   font-size: 0.8rem;
 }
 .map-pick-name {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   line-height: 1.15;
   text-align: center;
   opacity: 1;
   max-width: 100%;
-  overflow: hidden;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
 }
 .map-pick:hover {
   background: rgba(111, 214, 127, 0.1);
@@ -1363,7 +1359,7 @@ footer.foot svg {
   border-radius: 0.45rem;
   color: var(--fg);
   font: inherit;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   cursor: pointer;
   opacity: 0.8;
   min-height: 30px;
@@ -1390,7 +1386,7 @@ footer.foot svg {
   z-index: 500;
   margin: 0;
   padding: 0.3rem 0.8rem;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: var(--fg);
   opacity: 0.85;
   background: rgba(16, 24, 19, 0.85);

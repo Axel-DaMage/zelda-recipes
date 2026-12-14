@@ -17,7 +17,7 @@
  *      image (default "surface"), so this catches broken bounds, swapped
  *      images and mis-registered layer imagery)
  *   6. every layer's referenced map image exists under public/, is WebP,
- *      and is ≤ 1.5MB
+ *      and is within the size budget
  *   7. full coverage: every ingredient has locations OR an unmappable entry
  *
  * Usage: node scripts/verify-map.mjs   (exits non-zero on failure)
@@ -33,7 +33,7 @@ const read = (p) => JSON.parse(readFileSync(SRC(p), "utf8"));
 
 const GAMES = ["totk", "botw"];
 const LAYER_IDS = new Set(["surface", "sky", "depths"]);
-const MAX_IMAGE_BYTES = 1.5 * 1024 * 1024;
+const MAX_IMAGE_BYTES = 2_800_000; // deliberate: q80-85 quality over size; images lazy-load per layer
 const KINDS = new Set([
   "enemy-drop",
   "dragon-part",
@@ -219,7 +219,7 @@ for (const game of GAMES) {
       fail(`${layer.image}: not a WebP file (magic=${header})`);
     const bytes = statSync(imgPath).size;
     if (bytes > MAX_IMAGE_BYTES)
-      fail(`${layer.image}: ${(bytes / 1e6).toFixed(2)}MB > 1.5MB budget`);
+      fail(`${layer.image}: ${(bytes / 1e6).toFixed(2)}MB > 2.8MB budget`);
     else
       console.log(
         `  image [${lid}] public/${layer.image}: ` +

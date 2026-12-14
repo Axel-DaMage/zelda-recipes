@@ -113,7 +113,6 @@
     "title": "Onde encontrar {{name}}",
     "region": "Região",
     "coords": "Coordenadas",
-    "representative": "Locais representativos — não inclui todos os pontos de surgimento",
     "enemyDrop": "Obtido ao derrotar inimigos — sem locais fixos",
     "dragonPart": "Obtido de dragões que sobrevoam Hyrule — sem locais fixos",
     "roamingCritter": "Aparece dinamicamente na natureza — sem locais fixos",

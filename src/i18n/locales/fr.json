@@ -113,7 +113,6 @@
     "title": "Où trouver {{name}}",
     "region": "Région",
     "coords": "Coordonnées",
-    "representative": "Emplacements représentatifs — pas tous les points d'apparition",
     "enemyDrop": "S'obtient en battant des ennemis — sans emplacements fixes",
     "dragonPart": "S'obtient auprès des dragons qui survolent Hyrule — sans emplacements fixes",
     "roamingCritter": "Apparaît de manière dynamique dans la nature — sans emplacements fixes",

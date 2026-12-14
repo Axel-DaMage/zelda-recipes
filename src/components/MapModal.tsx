@@ -281,7 +281,6 @@ export default function MapModal({
                     <p className="map-layer-hint">{t("map.noPointsHere")}</p>
                   )}
                 </div>
-                <p className="map-disclaimer">{t("map.representative")}</p>
               </>
             ) : (
               <p className="map-notice">{t("map.special")}</p>
