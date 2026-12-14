@@ -108,7 +108,12 @@
     "loadError": "Map data failed to load — please try again",
     "explore": "Ingredient map",
     "search": "Search an ingredient…",
-    "selectPrompt": "Select an ingredient on the left to see where it can be found."
+    "selectPrompt": "Select an ingredient on the left to see where it can be found.",
+    "layers": "Map layers",
+    "surface": "Surface",
+    "sky": "Sky",
+    "depths": "Depths",
+    "noPointsHere": "No known locations on this layer"
   },
   "footer": {
     "creator": "Created by Axel-DaMage",

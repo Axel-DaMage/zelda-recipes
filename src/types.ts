@@ -123,24 +123,42 @@ export interface MapPoint {
   label: string;
 }
 
-export interface GameMapInfo {
+/** vertical map layer; TotK has all three, BotW only 'surface' */
+export type MapLayerId = "surface" | "sky" | "depths";
+
+export interface MapLayerInfo {
   /** image path under the site base, e.g. 'maps/totk-surface.webp' */
   image: string;
   /** source image dimensions in px */
   width: number;
   height: number;
-  /** game-coordinate range covered by the image */
+}
+
+/**
+ * World bounds shared by every layer (all TotK layers cover the same x/z
+ * extent — sky above, depths directly below — so one linear transform
+ * serves all images) plus the per-layer imagery. 'surface' is mandatory.
+ */
+export interface GameMapInfo {
+  /** game-coordinate range covered by every layer image */
   xMin: number;
   xMax: number;
   zMin: number;
   zMax: number;
+  layers: { surface: MapLayerInfo } & Partial<Record<MapLayerId, MapLayerInfo>>;
+}
+
+/** one named region and the layer its points render on */
+export interface GameMapRegion {
+  layer: MapLayerId;
+  points: MapPoint[];
 }
 
 export interface GameMapData {
   version: number;
   map: GameMapInfo;
-  /** region name (matches Ingredient.locations) → representative points */
-  regions: Record<string, MapPoint[]>;
+  /** region name (matches Ingredient.locations) → layer + representative points */
+  regions: Record<string, GameMapRegion>;
   /** ingredient id → why it has no fixed map locations */
   unmappable?: Record<string, { kind: UnmappableKind }>;
 }

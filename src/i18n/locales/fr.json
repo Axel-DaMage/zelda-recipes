@@ -123,7 +123,12 @@
     "loadError": "Échec du chargement des données de la carte — veuillez réessayer",
     "explore": "Carte des ingrédients",
     "search": "Rechercher un ingrédient…",
-    "selectPrompt": "Sélectionnez un ingrédient à gauche pour voir où le trouver."
+    "selectPrompt": "Sélectionnez un ingrédient à gauche pour voir où le trouver.",
+    "layers": "Couches de la carte",
+    "surface": "Surface",
+    "sky": "Ciel",
+    "depths": "Profondeurs",
+    "noPointsHere": "Aucun emplacement connu sur cette couche"
   },
   "share": "Copier le lien de partage",
   "copied": "Copié !"

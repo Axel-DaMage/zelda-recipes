@@ -39,6 +39,42 @@
       "expectedPx": [2931, 2620],
       "tolerancePx": 60,
       "note": "Village with Ring Ruins. Verified visually."
+    },
+    {
+      "name": "Starview Island (sky)",
+      "layer": "sky",
+      "x": -3488.5,
+      "z": 317.0,
+      "expectedPx": [757, 1894],
+      "tolerancePx": 60,
+      "note": "Circular island in the North Gerudo Sky Archipelago. Centroid of the rendered island mass verified on sky-medium.png (expectedPx in the 3600px shipped image space)."
+    },
+    {
+      "name": "Lightcast Island (sky)",
+      "layer": "sky",
+      "x": -3607.2,
+      "z": -1032.0,
+      "expectedPx": [712, 1494],
+      "tolerancePx": 60,
+      "note": "Island in the North Tabantha Sky Archipelago. Centroid verified on sky-medium.png."
+    },
+    {
+      "name": "Camobatures Lightroot (depths)",
+      "layer": "depths",
+      "x": -177.855,
+      "z": -1169.736,
+      "expectedPx": [1746, 1450],
+      "tolerancePx": 45,
+      "note": "Lightroot glow dot verified on depths-medium.png; sits below the surface per lud99/totk-unexplored map_data.json."
+    },
+    {
+      "name": "Netinet Lightroot (depths)",
+      "layer": "depths",
+      "x": -73.916,
+      "z": 1115.669,
+      "expectedPx": [1778, 2133],
+      "tolerancePx": 45,
+      "note": "Directly below Teniten Shrine (x=-74.9, z=1115.7). Glow-dot centroid verified on depths-medium.png."
     }
   ],
   "botw": [
