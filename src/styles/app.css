@@ -1056,3 +1056,173 @@ footer.foot svg {
     animation: none;
   }
 }
+
+/* ---- ingredient map (quick selector pin + map modal) ---- */
+/* Sibling of .tile-btn / .ctrl — not nested inside the tile's main button.
+   44px hit area; revealed on tile hover/focus, always visible on touch. */
+.ing-tile .map-pin {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--fg);
+  cursor: pointer;
+  opacity: 0;
+  transition:
+    opacity 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+.ing-tile .map-pin svg {
+  display: block;
+}
+.ing-tile:hover .map-pin,
+.ing-tile:focus-within .map-pin {
+  opacity: 1;
+}
+@media (hover: none) {
+  .ing-tile .map-pin {
+    opacity: 0.85;
+  }
+}
+.ing-tile .map-pin:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.map-modal {
+  position: relative;
+  width: min(900px, 90vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.3rem 1.2rem;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  animation: modalIn 0.18s ease-out;
+}
+.map-modal .map-modal-title {
+  font-family: "Cinzel", serif;
+  color: var(--accent);
+  font-size: 1.1rem;
+  margin: 0 0 0.9rem;
+  text-align: center;
+}
+.map-modal .modal-close {
+  color: var(--fg);
+}
+.map-modal:focus-visible {
+  outline: none;
+}
+.map-notice {
+  text-align: center;
+  opacity: 0.85;
+  font-size: 0.9rem;
+  padding: 1.4rem 0.6rem;
+  margin: 0;
+}
+.map-disclaimer {
+  font-size: 0.7rem;
+  opacity: 0.6;
+  text-align: center;
+  margin: 0.5rem 0 0;
+}
+.map-container {
+  height: min(58vh, 560px);
+  min-height: 300px;
+  border-radius: 0.6rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.map-container.map-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* leaflet theming (styles for the lazy-loaded map chunk) */
+.map-container.leaflet-container {
+  background: #0b0f0c;
+  font: inherit;
+  color: var(--fg);
+}
+.map-container .leaflet-bar a {
+  background: rgba(16, 24, 19, 0.9);
+  color: var(--fg);
+  border-color: var(--border);
+}
+.map-container .leaflet-bar a:hover,
+.map-container .leaflet-bar a:focus-visible {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+/* .leaflet-container doubles a class so these beat leaflet's own rules even
+   though the lazy leaflet.css loads after this stylesheet. */
+.map-container.leaflet-container .leaflet-control-attribution {
+  background: rgba(0, 0, 0, 0.55);
+  color: rgba(235, 235, 220, 0.55);
+  font-size: 0.6rem;
+  padding: 1px 5px;
+}
+.map-container.leaflet-container .leaflet-control-attribution a {
+  color: rgba(235, 235, 220, 0.7);
+}
+.leaflet-marker-icon.map-marker {
+  background: var(--accent);
+  border: 2px solid #0b0f0c;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent),
+    0 2px 6px rgba(0, 0, 0, 0.55);
+}
+.map-container .leaflet-popup-content-wrapper {
+  background: rgba(18, 26, 20, 0.95);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+.map-container .leaflet-popup-tip {
+  background: rgba(18, 26, 20, 0.95);
+  border: 1px solid var(--border);
+}
+.map-container .leaflet-popup-content {
+  font: inherit;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  margin: 0.6rem 0.9rem;
+  text-align: center;
+}
+.map-container a.leaflet-popup-close-button {
+  color: var(--fg);
+}
+.map-popup-label {
+  font-weight: 700;
+}
+.map-popup-region {
+  opacity: 0.85;
+}
+.map-popup-coords {
+  opacity: 0.65;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 640px) {
+  .map-modal {
+    width: 94vw;
+    padding: 1rem 0.7rem;
+  }
+  .map-container {
+    height: 55vh;
+    min-height: 260px;
+  }
+}

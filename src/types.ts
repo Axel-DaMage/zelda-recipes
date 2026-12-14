@@ -103,3 +103,44 @@ export interface GameData {
   ingredients: Ingredient[];
   recipes: Recipe[];
 }
+
+/* ---- ingredient map data (src/data/{game}/mapdata.json) ---- */
+
+/** why an ingredient cannot be pinned to fixed map locations */
+export type UnmappableKind =
+  | "enemy-drop"
+  | "dragon-part"
+  | "roaming-critter"
+  | "merchant-only"
+  | "special";
+
+/** a representative spawn point in game coordinates (x east, z south, y up) */
+export interface MapPoint {
+  x: number;
+  y: number;
+  z: number;
+  /** free-form description of the exact spot, e.g. 'Central Hyrule Field' */
+  label?: string;
+}
+
+export interface GameMapInfo {
+  /** image path under the site base, e.g. 'maps/totk-surface.webp' */
+  image: string;
+  /** source image dimensions in px */
+  width: number;
+  height: number;
+  /** game-coordinate range covered by the image */
+  xMin: number;
+  xMax: number;
+  zMin: number;
+  zMax: number;
+}
+
+export interface GameMapData {
+  version: number;
+  map: GameMapInfo;
+  /** region name (matches Ingredient.locations) → representative points */
+  regions: Record<string, MapPoint[]>;
+  /** ingredient id → why it has no fixed map locations */
+  unmappable?: Record<string, { kind: UnmappableKind }>;
+}

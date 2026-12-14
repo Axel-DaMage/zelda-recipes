@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "map": {
+    "image": "maps/totk-surface.webp",
+    "width": 4500,
+    "height": 4500,
+    "xMin": -6000,
+    "xMax": 6000,
+    "zMin": -5000,
+    "zMax": 5000
+  },
+  "regions": {
+    "Hyrule Field": [
+      { "x": -400, "y": 25, "z": 900, "label": "Central Hyrule Field" },
+      { "x": 1200, "y": 30, "z": -600, "label": "North Hyrule Field" }
+    ],
+    "Hyrule Ridge": [
+      { "x": -2800, "y": 60, "z": -1200, "label": "Ridgeland foothills" }
+    ],
+    "East Necluda": [
+      { "x": 3200, "y": 40, "z": 1800, "label": "Hateno Village outskirts" }
+    ]
+  },
+  "unmappable": {
+    "bokoblin-horn": { "kind": "enemy-drop" }
+  }
+}
