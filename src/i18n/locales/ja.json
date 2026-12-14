@@ -16,7 +16,10 @@
     "clear": "すべてクリア",
     "items_one": "{{count}} 個",
     "items_other": "{{count}} 個",
-    "fillAll": "すべて追加"
+    "fillAll": "すべて追加",
+    "tileLabel": "{{name}}、数量 {{count}}、効果 {{effect}} — Enterキーで1つ追加",
+    "decrease": "{{name}}を1つ外す",
+    "increase": "{{name}}を1つ追加"
   },
   "results": {
     "title": "作れる料理",
@@ -32,7 +35,8 @@
     "elixirs": "薬",
     "anyMonster": "任意の魔物素材",
     "emptyTitle": "まだ作れる料理がありません",
-    "elixirHint": "小動物と魔物素材を追加すると薬を作れます。"
+    "elixirHint": "小動物と魔物素材を追加すると薬を作れます。",
+    "openDetails": "{{name}}の詳細を開く"
   },
   "filters": {
     "allEffects": "すべての効果",
@@ -96,5 +100,14 @@
     "aiNote": "本コードベースとデータパイプラインの一部は AI（Devin, Cognition）の支援で生成され、すべてレビュー・テストを経て本プロジェクト用に一から組み立てられています。",
     "licenseT": "ライセンス",
     "license": "ソースコードは GPL-3.0 で公開しています。ゲームデータと画像は任天堂の所有物のままで、コミュニティ製データセットはそれぞれのライセンス（MIT, BSD-2, CC-BY-SA）に基づき使用しています。"
-  }
+  },
+  "a11y": {
+    "close": "閉じる",
+    "carouselPrev": "前の項目",
+    "carouselNext": "次の項目",
+    "hearts_one": "ハート{{count}}個",
+    "hearts_other": "ハート{{count}}個"
+  },
+  "share": "共有リンクをコピー",
+  "copied": "コピーしました！"
 }

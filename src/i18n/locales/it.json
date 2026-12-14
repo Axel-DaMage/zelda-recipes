@@ -16,7 +16,10 @@
     "clear": "Svuota tutto",
     "items_one": "{{count}} oggetto",
     "items_other": "{{count}} oggetti",
-    "fillAll": "Riempi tutto"
+    "fillAll": "Riempi tutto",
+    "tileLabel": "{{name}}, quantità {{count}}, effetto {{effect}} — premi Invio per aggiungerne uno",
+    "decrease": "Rimuovi un {{name}}",
+    "increase": "Aggiungi un {{name}}"
   },
   "results": {
     "title": "Cosa puoi cucinare",
@@ -32,7 +35,8 @@
     "elixirs": "Pozioni",
     "anyMonster": "qualsiasi parte di mostro",
     "emptyTitle": "Niente da cucinare per ora",
-    "elixirHint": "Aggiungi un piccolo animale e una parte di mostro per preparare pozioni."
+    "elixirHint": "Aggiungi un piccolo animale e una parte di mostro per preparare pozioni.",
+    "openDetails": "Apri i dettagli di {{name}}"
   },
   "filters": {
     "allEffects": "Tutti gli effetti",
@@ -96,5 +100,14 @@
     "aiNote": "Parti del codice e delle pipeline di dati sono state generate con l'assistenza di un'IA (Devin, Cognition); tutto è stato revisionato, testato e assemblato da zero per questo progetto.",
     "licenseT": "Licenza",
     "license": "Il codice sorgente è rilasciato sotto GPL-3.0. I dati e le immagini di gioco restano proprietà di Nintendo; i dataset della community sono usati con le rispettive licenze (MIT, BSD-2, CC-BY-SA)."
-  }
+  },
+  "a11y": {
+    "close": "Chiudi",
+    "carouselPrev": "Elementi precedenti",
+    "carouselNext": "Elementi successivi",
+    "hearts_one": "{{count}} cuore",
+    "hearts_other": "{{count}} cuori"
+  },
+  "share": "Copia il link di condivisione",
+  "copied": "Copiato!"
 }

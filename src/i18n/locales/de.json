@@ -16,7 +16,10 @@
     "clear": "Alles löschen",
     "items_one": "{{count}} Zutat",
     "items_other": "{{count}} Zutaten",
-    "fillAll": "Alle auffüllen"
+    "fillAll": "Alle auffüllen",
+    "tileLabel": "{{name}}, Anzahl {{count}}, Effekt {{effect}} — Eingabetaste drücken, um eines hinzuzufügen",
+    "decrease": "Ein {{name}} entfernen",
+    "increase": "Ein {{name}} hinzufügen"
   },
   "results": {
     "title": "Was du kochen kannst",
@@ -32,7 +35,8 @@
     "elixirs": "Medizin",
     "anyMonster": "beliebiges Monsterteil",
     "emptyTitle": "Noch nichts zu kochen",
-    "elixirHint": "Füge ein Kleintier und ein Monsterteil hinzu, um Medizin zu brauen."
+    "elixirHint": "Füge ein Kleintier und ein Monsterteil hinzu, um Medizin zu brauen.",
+    "openDetails": "Details zu {{name}} öffnen"
   },
   "filters": {
     "allEffects": "Alle Effekte",
@@ -96,5 +100,14 @@
     "aiNote": "Teile des Codes und der Daten-Pipelines wurden mit KI-Unterstützung erstellt (Devin, Cognition); alles wurde für dieses Projekt geprüft, getestet und von Grund auf zusammengestellt.",
     "licenseT": "Lizenz",
     "license": "Der Quellcode steht unter GPL-3.0. Spieldaten und -bilder bleiben Eigentum von Nintendo; Community-Datensätze werden unter ihren jeweiligen Lizenzen genutzt (MIT, BSD-2, CC-BY-SA)."
-  }
+  },
+  "a11y": {
+    "close": "Schließen",
+    "carouselPrev": "Vorherige Elemente",
+    "carouselNext": "Nächste Elemente",
+    "hearts_one": "{{count}} Herz",
+    "hearts_other": "{{count}} Herzen"
+  },
+  "share": "Link zum Teilen kopieren",
+  "copied": "Kopiert!"
 }

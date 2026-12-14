@@ -486,7 +486,7 @@ export function ResultsPanel({
                   className="dish-card clickable"
                   key={`e${i}`}
                   aria-label={t("results.openDetails", {
-                    name: result.name[lang] ?? result.name.en,
+                    name: localize(result.name, lang),
                   })}
                   onClick={() =>
                     setSelected({
@@ -567,7 +567,7 @@ export function ResultsPanel({
                   className="dish-card clickable"
                   key={`s${i}`}
                   aria-label={t("results.openDetails", {
-                    name: s.name[lang] ?? s.name.en,
+                    name: localize(s.name, lang),
                   })}
                   onClick={() =>
                     setSelected({
