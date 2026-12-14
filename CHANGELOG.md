@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-14
+
+Interactive ingredient map — find where every ingredient actually spawns.
+
+### Added
+
+- Full-viewport map explorer for both games, opened from the toolbar: real in-game coordinate pins on the actual world maps, zoomable and pannable.
+- Tears of the Kingdom in three layers — Surface, Sky, Depths — with automatic layer selection per ingredient; the Depths and Sky maps ship at native 4500px, alignment verified against shrine/lightroot pairs (delta 0-7px).
+- Visual ingredient picker: every ingredient as a clickable icon tile with its name, keyboard-navigable with arrow keys.
+- Honest unmapped ingredients: monster/dragon parts and roaming critters show an atmospheric blurred-map "?" state instead of fabricated pins.
+- Secret-spot tags on pins inside wells, caves, grottos and fountains; pin cap of 10 per ingredient per layer with round-robin regional fairness.
+- Spawn-accurate fairy locations: 6 sky-island clusters and stable wells extracted from the game's own Banc placement data.
+
+### Changed
+
+- README emojis replaced with a custom green Zelda-style SVG icon set; Spanish README moved to docs/.
+
+### Fixed
+
+- Picker tiles overlapping (Chromium grid/button intrinsic-sizing quirk) and invisible ingredient names.
+
+[1.1.0]: https://github.com/Axel-DaMage/zelda-recipes/compare/v1.0.0...v1.1.0
+
 ## [1.0.0] - 2026-12-14
 
 First stable release — feature-complete cooking calculator for both games.
