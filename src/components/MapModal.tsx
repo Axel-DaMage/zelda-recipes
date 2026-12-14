@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { Game, GameMapData, Ingredient, UnmappableKind } from "../types";
 import { localize } from "../i18n/localize";
@@ -62,17 +62,24 @@ export default function MapModal({
     };
   }, [open, game]);
 
+  // Memoized so re-renders (language switch, state transitions) don't
+  // rebuild the Leaflet map and reset the user's pan/zoom.
+  const spots: MapSpot[] = useMemo(
+    () =>
+      !mapData || !ingredient
+        ? []
+        : ingredient.locations.flatMap((region) =>
+            (mapData.regions[region] ?? []).map((point) => ({ region, point })),
+          ),
+    [mapData, ingredient],
+  );
+
   if (!ingredient) return null;
   const name = localize(ingredient.name, i18n.language);
 
   const kind = mapData?.unmappable?.[ingredient.id]?.kind;
   // Ingredient.locations hold region names; mapdata.regions is keyed by the
   // same strings and lists representative points per region.
-  const spots: MapSpot[] = !mapData
-    ? []
-    : ingredient.locations.flatMap((region) =>
-        (mapData.regions[region] ?? []).map((point) => ({ region, point })),
-      );
 
   return (
     <div className="modal-backdrop" onClick={onClose}>
@@ -97,7 +104,7 @@ export default function MapModal({
         </h3>
         {!mapData ? (
           <p className="map-notice">
-            {failed ? t("map.special") : t("app.loading")}
+            {failed ? t("map.loadError") : t("app.loading")}
           </p>
         ) : kind ? (
           <p className="map-notice">{t(KIND_KEYS[kind] ?? "map.special")}</p>

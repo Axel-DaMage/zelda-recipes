@@ -119,7 +119,8 @@
     "roamingCritter": "Aparece dinamicamente na natureza — sem locais fixos",
     "merchantOnly": "Vendido por comerciantes — confira as lojas das vilas",
     "special": "Sem dados de local fixo para este ingrediente",
-    "markerLabel": "{{name}} em {{region}}: {{x}}, {{z}}"
+    "markerLabel": "{{name}} em {{region}}: {{x}}, {{z}}",
+    "loadError": "Falha ao carregar os dados do mapa — tente novamente"
   },
   "share": "Copiar link para compartilhar",
   "copied": "Copiado!"

@@ -104,7 +104,8 @@
     "roamingCritter": "Appears dynamically in the wild — no fixed locations",
     "merchantOnly": "Sold by merchants — check shops in villages",
     "special": "No fixed location data for this ingredient",
-    "markerLabel": "{{name}} at {{region}}: {{x}}, {{z}}"
+    "markerLabel": "{{name}} at {{region}}: {{x}}, {{z}}",
+    "loadError": "Map data failed to load — please try again"
   },
   "footer": {
     "creator": "Created by Axel-DaMage",

@@ -119,7 +119,8 @@
     "roamingCritter": "野外でランダムに出現します — 固定の出現場所はありません",
     "merchantOnly": "商人が販売しています — 村のお店を確認してください",
     "special": "この食材には固定の出現場所データがありません",
-    "markerLabel": "{{name}}（{{region}}）：{{x}}, {{z}}"
+    "markerLabel": "{{name}}（{{region}}）：{{x}}, {{z}}",
+    "loadError": "マップデータを読み込めませんでした — もう一度お試しください"
   },
   "share": "共有リンクをコピー",
   "copied": "コピーしました！"

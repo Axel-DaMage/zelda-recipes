@@ -119,7 +119,8 @@
     "roamingCritter": "Appare dinamicamente in natura — nessuna posizione fissa",
     "merchantOnly": "Venduto dai mercanti — controlla i negozi dei villaggi",
     "special": "Nessun dato di posizione fissa per questo ingrediente",
-    "markerLabel": "{{name}} a {{region}}: {{x}}, {{z}}"
+    "markerLabel": "{{name}} a {{region}}: {{x}}, {{z}}",
+    "loadError": "Impossibile caricare i dati della mappa — riprova"
   },
   "share": "Copia il link di condivisione",
   "copied": "Copiato!"

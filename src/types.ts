@@ -120,7 +120,7 @@ export interface MapPoint {
   y: number;
   z: number;
   /** free-form description of the exact spot, e.g. 'Central Hyrule Field' */
-  label?: string;
+  label: string;
 }
 
 export interface GameMapInfo {
