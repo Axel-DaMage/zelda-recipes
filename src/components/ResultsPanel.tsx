@@ -40,6 +40,23 @@ function Carousel({
   useEffect(() => {
     ref.current?.scrollTo({ left: 0, behavior: "instant" as ScrollBehavior });
   }, [resetKey]);
+  // Turn vertical mouse-wheel input into horizontal scrolling, but only while
+  // the carousel can actually move in that direction — otherwise the gesture
+  // chains through to the page as usual.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const onWheel = (e: WheelEvent) => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      const atStart = el.scrollLeft <= 0;
+      const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
+      if ((e.deltaY < 0 && atStart) || (e.deltaY > 0 && atEnd)) return;
+      e.preventDefault();
+      el.scrollBy({ left: e.deltaY, behavior: "smooth" });
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => el.removeEventListener("wheel", onWheel);
+  }, []);
   return (
     <div className="carousel-wrap">
       <button
@@ -82,32 +99,32 @@ export function ResultsPanel({
     const pool =
       game === "totk"
         ? [
-            "cookset.png",
-            "dubious-food.png",
-            "rock-hard-food.png",
-            "monster-cake.png",
-            "monster-curry.png",
-            "dark-curry.png",
-            "fairy-tonic.png",
-            "campfire-egg.png",
-            "hateno-cheese.png",
-            "cheesecake.png",
-            "steamed-mushrooms.png",
-            "elixir.png",
+            "cookset.webp",
+            "dubious-food.webp",
+            "rock-hard-food.webp",
+            "monster-cake.webp",
+            "monster-curry.webp",
+            "dark-curry.webp",
+            "fairy-tonic.webp",
+            "campfire-egg.webp",
+            "hateno-cheese.webp",
+            "cheesecake.webp",
+            "steamed-mushrooms.webp",
+            "elixir.webp",
           ]
         : [
-            "meat-skewer.png",
-            "dubious-food.png",
-            "rock-hard-food.png",
-            "monster-cake.png",
-            "monster-curry.png",
-            "fairy.png",
-            "campfire-egg.png",
-            "baked-apple.png",
-            "curry-rice.png",
-            "steamed-mushrooms.png",
-            "fruitcake.png",
-            "elixir.png",
+            "meat-skewer.webp",
+            "dubious-food.webp",
+            "rock-hard-food.webp",
+            "monster-cake.webp",
+            "monster-curry.webp",
+            "fairy.webp",
+            "campfire-egg.webp",
+            "baked-apple.webp",
+            "curry-rice.webp",
+            "steamed-mushrooms.webp",
+            "fruitcake.webp",
+            "elixir.webp",
           ];
     return pool[Math.floor(Math.random() * pool.length)];
   }, [game]);
@@ -458,7 +475,7 @@ export function ResultsPanel({
                   onClick={() =>
                     setSelected({
                       title: result.name[lang] ?? result.name.en,
-                      icon: "elixir.png",
+                      icon: "elixir.webp",
                       hearts: result.hearts > 0 ? result.hearts : undefined,
                       hearty: result.effect === "hearty",
                       effect: result.effect,
@@ -476,7 +493,7 @@ export function ResultsPanel({
                   }
                 >
                   <ItemIcon
-                    icon="elixir.png"
+                    icon="elixir.webp"
                     game={game}
                     alt={result.name.en}
                   />

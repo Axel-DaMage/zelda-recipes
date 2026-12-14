@@ -1,7 +1,6 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import type { Game } from "./types";
-import { gameData } from "./data";
+import type { Game, GameData } from "./types";
 import type { Inventory } from "./engine/cook";
 import { InventoryPanel } from "./components/InventoryPanel";
 import { ResultsPanel } from "./components/ResultsPanel";
@@ -20,6 +19,24 @@ const LANGS = [
   ["es", "🇪🇸", "Español"],
 ] as const;
 
+// Game datasets are large JSON payloads; split them out of the main chunk and
+// fetch only the active game, caching the result for instant switching back.
+const dataCache = new Map<Game, Promise<GameData>>();
+const loadGameData = (game: Game): Promise<GameData> => {
+  let pending = dataCache.get(game);
+  if (!pending) {
+    pending = Promise.all([
+      import(`./data/${game}/ingredients.json`),
+      import(`./data/${game}/recipes.json`),
+    ]).then(([ingredients, recipes]) => ({
+      ingredients: ingredients.default as GameData["ingredients"],
+      recipes: recipes.default as GameData["recipes"],
+    }));
+    dataCache.set(game, pending);
+  }
+  return pending;
+};
+
 export default function App() {
   const { t, i18n } = useTranslation();
   const [game, setGame] = useState<Game>(
@@ -37,15 +54,32 @@ export default function App() {
     localStorage.setItem(`inv-${game}`, JSON.stringify(inventories[game]));
   }, [game, inventories]);
 
-  const setInventory = (inv: Inventory) =>
-    setInventories((prev) => ({ ...prev, [game]: inv }));
+  const setInventory = useCallback(
+    (inv: Inventory) => setInventories((prev) => ({ ...prev, [game]: inv })),
+    [game],
+  );
 
   const setLang = (lng: string) => {
     i18n.changeLanguage(lng);
     localStorage.setItem("lang", lng);
   };
 
-  const data = gameData[game];
+  const [loaded, setLoaded] = useState<{
+    game: Game;
+    data: GameData;
+  } | null>(null);
+  useEffect(() => {
+    let live = true;
+    loadGameData(game).then((d) => {
+      if (live) setLoaded({ game, data: d });
+    });
+    return () => {
+      live = false;
+    };
+  }, [game]);
+  // Never render stale data from the other game: icons are namespaced per
+  // game, so a mismatch would flash broken images while the chunk loads.
+  const data = loaded?.game === game ? loaded.data : null;
 
   return (
     <div className="app" data-game={game}>
@@ -118,23 +152,29 @@ export default function App() {
       </header>
 
       <main className="layout">
-        <InventoryPanel
-          game={game}
-          ingredients={data.ingredients}
-          inventory={inventories[game]}
-          onChange={setInventory}
-        />
-        <ResultsPanel
-          game={game}
-          data={data}
-          inventory={inventories[game]}
-          onQuickAdd={(picks) => {
-            const next = { ...inventories[game] };
-            for (const [id, q] of Object.entries(picks))
-              next[id] = (next[id] ?? 0) + q;
-            setInventory(next);
-          }}
-        />
+        {data ? (
+          <>
+            <InventoryPanel
+              game={game}
+              ingredients={data.ingredients}
+              inventory={inventories[game]}
+              onChange={setInventory}
+            />
+            <ResultsPanel
+              game={game}
+              data={data}
+              inventory={inventories[game]}
+              onQuickAdd={(picks) => {
+                const next = { ...inventories[game] };
+                for (const [id, q] of Object.entries(picks))
+                  next[id] = (next[id] ?? 0) + q;
+                setInventory(next);
+              }}
+            />
+          </>
+        ) : (
+          <p className="loading-note">{t("app.loading")}</p>
+        )}
       </main>
 
       <footer className="foot">
