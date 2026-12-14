@@ -94,7 +94,7 @@ export default function MapView({
       map,
     );
 
-    const icon = L.divIcon({ className: "map-marker", iconSize: [14, 14] });
+    const icon = L.divIcon({ className: "map-marker", iconSize: [18, 18] });
     // NOTE: the group must be added to the map BEFORE markers join it,
     // otherwise marker.getElement() is null and aria-labels are lost.
     const group = L.featureGroup().addTo(map);

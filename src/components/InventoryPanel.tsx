@@ -8,6 +8,7 @@ import {
   useState,
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
+import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import type { Game, Ingredient, IngredientCategory } from "../types";
 import type { Inventory } from "../engine/cook";
@@ -28,10 +29,8 @@ const IngTile = memo(function IngTile({
   tileLabel,
   decreaseLabel,
   increaseLabel,
-  mapLabel,
   onSet,
   onKeyNav,
-  onShowMap,
 }: {
   ing: Ingredient;
   qty: number;
@@ -42,10 +41,8 @@ const IngTile = memo(function IngTile({
   tileLabel: string;
   decreaseLabel: string;
   increaseLabel: string;
-  mapLabel: string;
   onSet: (id: string, qty: number) => void;
   onKeyNav: (e: ReactKeyboardEvent<HTMLButtonElement>) => void;
-  onShowMap: (ing: Ingredient) => void;
 }) {
   return (
     <div
@@ -68,26 +65,6 @@ const IngTile = memo(function IngTile({
         <ItemIcon icon={ing.icon} game={game} alt={label} />
         <div className="name">{label}</div>
         {ing.effect && <div className="eff">{effectLabel}</div>}
-      </button>
-      {/* Quick map action: a sibling button (never nested inside tile-btn),
-          same pattern as the −/+ controls, so no interactive element wraps
-          another. */}
-      <button
-        type="button"
-        className="map-pin"
-        aria-label={`${label} — ${mapLabel}`}
-        title={mapLabel}
-        onClick={() => onShowMap(ing)}
-      >
-        <svg
-          width="16"
-          height="16"
-          viewBox="0 0 16 16"
-          fill="currentColor"
-          aria-hidden="true"
-        >
-          <path d="M8 0a5.5 5.5 0 0 0-5.5 5.5c0 3.6 4.3 8.7 5.1 9.6a.6.6 0 0 0 .8 0c.8-.9 5.1-6 5.1-9.6A5.5 5.5 0 0 0 8 0zm0 7.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4z" />
-        </svg>
       </button>
       <div className="ctrl">
         <button
@@ -123,7 +100,7 @@ export function InventoryPanel({
   const { t, i18n } = useTranslation();
   const [q, setQ] = useState("");
   const [cat, setCat] = useState<IngredientCategory | "all">("all");
-  const [mapIng, setMapIng] = useState<Ingredient | null>(null);
+  const [mapOpen, setMapOpen] = useState(false);
 
   const lang = i18n.language;
   const name = (i: Ingredient) => localize(i.name, lang);
@@ -210,6 +187,24 @@ export function InventoryPanel({
           ))}
         </select>
         <button
+          type="button"
+          className="badge map-open-btn"
+          aria-label={t("map.open")}
+          title={t("map.open")}
+          onClick={() => setMapOpen(true)}
+        >
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 16 16"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path d="M8 0a5.5 5.5 0 0 0-5.5 5.5c0 3.6 4.3 8.7 5.1 9.6a.6.6 0 0 0 .8 0c.8-.9 5.1-6 5.1-9.6A5.5 5.5 0 0 0 8 0zm0 7.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4z" />
+          </svg>
+          {t("map.open")}
+        </button>
+        <button
           className="badge"
           onClick={() => {
             const next: Inventory = {};
@@ -249,32 +244,32 @@ export function InventoryPanel({
               })}
               decreaseLabel={t("inventory.decrease", { name: name(i) })}
               increaseLabel={t("inventory.increase", { name: name(i) })}
-              mapLabel={t("map.open")}
               onSet={set}
               onKeyNav={onTileKeyNav}
-              onShowMap={setMapIng}
             />
           ))}
         </div>
       )}
-      {/* gated on mapIng so the lazy chunk is not fetched until first use */}
-      {mapIng != null && (
-        <Suspense
-          fallback={
-            <div className="modal-backdrop">
-              <div className="map-modal-loading" aria-busy="true">
-                {t("app.loading")}
+      {/* gated on mapOpen so the lazy chunk is not fetched until first use */}
+      {mapOpen &&
+        createPortal(
+          <Suspense
+            fallback={
+              <div className="modal-backdrop">
+                <div className="map-modal-loading" aria-busy="true">
+                  {t("app.loading")}
+                </div>
               </div>
-            </div>
-          }
-        >
-          <MapModal
-            game={game}
-            ingredient={mapIng}
-            onClose={() => setMapIng(null)}
-          />
-        </Suspense>
-      )}
+            }
+          >
+            <MapModal
+              game={game}
+              ingredients={ingredients}
+              onClose={() => setMapOpen(false)}
+            />
+          </Suspense>,
+          document.body,
+        )}
     </section>
   );
 }

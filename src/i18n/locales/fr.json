@@ -120,7 +120,10 @@
     "merchantOnly": "Vendu par des marchands — consultez les boutiques des villages",
     "special": "Aucune donnée d'emplacement fixe pour cet ingrédient",
     "markerLabel": "{{name}} à {{region}} : {{x}}, {{z}}",
-    "loadError": "Échec du chargement des données de la carte — veuillez réessayer"
+    "loadError": "Échec du chargement des données de la carte — veuillez réessayer",
+    "explore": "Carte des ingrédients",
+    "search": "Rechercher un ingrédient…",
+    "selectPrompt": "Recherchez un ingrédient ci-dessus pour voir où le trouver."
   },
   "share": "Copier le lien de partage",
   "copied": "Copié !"
