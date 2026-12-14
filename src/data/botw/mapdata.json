@@ -351,7 +351,26 @@
     },
     "Forest floors under trees": {
       "layer": "surface",
-      "points": []
+      "points": [
+        {
+          "x": 192.7,
+          "y": 120,
+          "z": -931.6,
+          "label": "Hyrule Forest Park"
+        },
+        {
+          "x": 741.5,
+          "y": 240,
+          "z": -1912.5,
+          "label": "Lost Woods"
+        },
+        {
+          "x": 395.1,
+          "y": 50,
+          "z": 3037.6,
+          "label": "Faron Woods"
+        }
+      ]
     },
     "General stores": {
       "layer": "surface",
@@ -469,6 +488,12 @@
           "y": 180,
           "z": 1269,
           "label": "Outskirt Stable"
+        },
+        {
+          "x": 1976.2,
+          "y": 280,
+          "z": 846,
+          "label": "Cotera's Great Fairy Fountain (Kakariko)"
         }
       ]
     },
@@ -789,7 +814,32 @@
     },
     "Stables": {
       "layer": "surface",
-      "points": []
+      "points": [
+        {
+          "x": -2931.6,
+          "y": 319,
+          "z": -547.6,
+          "label": "Tabantha Bridge Stable"
+        },
+        {
+          "x": 4227.8,
+          "y": 275,
+          "z": -2747.8,
+          "label": "East Akkala Stable"
+        },
+        {
+          "x": 339.2,
+          "y": 145,
+          "z": 1095.3,
+          "label": "Riverside Stable"
+        },
+        {
+          "x": 529.6,
+          "y": 200,
+          "z": 3450.9,
+          "label": "Highland Stable"
+        }
+      ]
     },
     "Tabantha Frontier": {
       "layer": "surface",

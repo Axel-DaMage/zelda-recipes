@@ -221,6 +221,17 @@ const METHOD = {
 };
 
 const CRITTER_CATEGORIES = new Set(["Insect", "Frog", "Lizard", "Fairy"]);
+
+// Region strings appended to specific ingredients' fextralife-derived
+// `locations` — fextra's table under-reports these. Keys are ingredient ids;
+// every value must exist in scripts/map-sources/regions-totk.json (enforced
+// by scripts/build-map-data.mjs).
+const LOCATION_ADDITIONS = {
+  // Fairy: Banc spawn placements (vetyst/TotK-Banc-Data) show fixed fairy
+  // spawns inside Hyrule caves and around surface stables (stable wells,
+  // East Akkala Stable) in addition to sky islands.
+  fairy: ["Hyrule Caves", "Stables"],
+};
 const MONSTER_CATEGORIES = new Set([
   "Enemy",
   "EnemyBlade",
@@ -502,7 +513,12 @@ async function main() {
       category: mapCategory(row),
       hearts: Number.isFinite(hearts) ? hearts : 0,
       effect,
-      locations: locationsByName.get(en.toLowerCase()) ?? [],
+      locations: [
+        ...new Set([
+          ...(locationsByName.get(en.toLowerCase()) ?? []),
+          ...(LOCATION_ADDITIONS[slug(en)] ?? []),
+        ]),
+      ],
       cookable: isCookable(row),
     };
     if (effect && Number.isFinite(potency)) ing.potency = potency;

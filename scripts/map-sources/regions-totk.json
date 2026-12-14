@@ -133,7 +133,9 @@
   ],
   "Eventide Island": [
     { "x": 4586.2, "y": 140.4, "z": 3629.9, "label": "Eventide Island" },
-    { "x": 4507.1, "y": 60.0, "z": 3459.3, "label": "Eventide Island Chasm" }
+    { "x": 4507.1, "y": 60.0, "z": 3459.3, "label": "Eventide Island Chasm" },
+    { "x": 4569.4, "y": 127.4, "z": 3484.0, "label": "Eventide banana grove" },
+    { "x": 4602.1, "y": 126.3, "z": 3604.4, "label": "Eventide banana grove" }
   ],
   "Faron": [
     { "x": 889.9, "y": 74.1, "z": 2937.3, "label": "Zonai Ruins" },
@@ -340,8 +342,42 @@
     }
   ],
   "Hyrule Caves Hyrule Sky Islands": [
-    { "x": 37.3, "y": 124.2, "z": 198.9, "label": "Ranch Ruins Cave" },
-    { "x": 394.5, "y": 1937.5, "z": 1259.8, "label": "Great Sky Island (sky)" }
+    {
+      "x": -2333.7,
+      "y": 717.0,
+      "z": -808.0,
+      "label": "Courage Island (sky)"
+    },
+    {
+      "x": 206.6,
+      "y": 860.5,
+      "z": -2026.4,
+      "label": "Bravery Island (sky)"
+    },
+    {
+      "x": -3622.9,
+      "y": 1898.2,
+      "z": -1019.0,
+      "label": "Lightcast Island (sky)"
+    },
+    {
+      "x": -975.1,
+      "y": 1123.6,
+      "z": 1740.4,
+      "label": "South Hyrule Sky Archipelago (sky)"
+    },
+    {
+      "x": 3849.9,
+      "y": 1290.0,
+      "z": -1778.0,
+      "label": "Sokkala Sky Archipelago (sky)"
+    },
+    {
+      "x": 4476.3,
+      "y": 1222.4,
+      "z": 835.3,
+      "label": "Valor Island (sky)"
+    }
   ],
   "Hyrule Caves The Depths": [
     { "x": 37.3, "y": 124.2, "z": 198.9, "label": "Ranch Ruins Cave" },
@@ -350,6 +386,12 @@
       "y": -351.1,
       "z": 830.9,
       "label": "Plains Bargainer Statue (Depths)"
+    },
+    {
+      "x": -383.4,
+      "y": -410.2,
+      "z": 1544.1,
+      "label": "Grove of Time (Depths)"
     }
   ],
   "Hyrule Field": [
@@ -410,6 +452,18 @@
       "y": 20.0,
       "z": 3600.0,
       "label": "Lake Floria center (approx)"
+    },
+    {
+      "x": 2091.7,
+      "y": 201.7,
+      "z": 3536.2,
+      "label": "Lake Floria banana grove"
+    },
+    {
+      "x": 2174.7,
+      "y": 127.3,
+      "z": 3446.5,
+      "label": "Lake Floria banana grove"
     }
   ],
   "Lake Hylia": [
@@ -445,6 +499,12 @@
       "y": 2000.0,
       "z": -535.5,
       "label": "Wellspring Island (sky)"
+    },
+    {
+      "x": 2916.0,
+      "y": 948.0,
+      "z": -534.0,
+      "label": "Jirutagumac Shrine sphere (sky)"
     }
   ],
   "Lanayru Wetlands": [
@@ -488,6 +548,18 @@
       "y": 2000.0,
       "z": 864.0,
       "label": "North Necluda Sky Archipelago (sky)"
+    },
+    {
+      "x": 1758.0,
+      "y": 921.0,
+      "z": 1208.0,
+      "label": "Josiu Shrine island (sky)"
+    },
+    {
+      "x": 1933.0,
+      "y": 962.0,
+      "z": 1064.0,
+      "label": "Island that Glows in the Night Sky (sky)"
     }
   ],
   "North Tabantha Sky Archipelago": [
@@ -502,6 +574,12 @@
       "y": 2000.0,
       "z": -1032.0,
       "label": "Lightcast Island (sky)"
+    },
+    {
+      "x": -3615.4,
+      "y": 1803.2,
+      "z": -407.9,
+      "label": "North Tabantha Sky Archipelago island (sky)"
     }
   ],
   "Pristine Sanctum": [
@@ -545,7 +623,39 @@
       "z": 1254.6,
       "label": "South Lanayru Sky Archipelago (sky)"
     },
-    { "x": 4579.1, "y": 2724.0, "z": 919.5, "label": "Valor Island (sky)" }
+    { "x": 4579.1, "y": 2724.0, "z": 919.5, "label": "Valor Island (sky)" },
+    {
+      "x": 4613.0,
+      "y": 1786.0,
+      "z": 947.0,
+      "label": "Mayanas Shrine island (sky)"
+    }
+  ],
+  "Stables": [
+    {
+      "x": -1667.3,
+      "y": 320.4,
+      "z": -2585.3,
+      "label": "Snowfield Stable Well"
+    },
+    {
+      "x": 4264.7,
+      "y": 211.7,
+      "z": -2809.7,
+      "label": "East Akkala Stable"
+    },
+    {
+      "x": -1414.2,
+      "y": 120.9,
+      "z": 1281.2,
+      "label": "Outskirt Stable Well"
+    },
+    {
+      "x": 1764.6,
+      "y": 48.4,
+      "z": 1915.7,
+      "label": "Dueling Peaks Stable Well"
+    }
   ],
   "Tabantha Frontier": [
     { "x": -3620.8, "y": 208.7, "z": -1799.8, "label": "Rito Village" },
@@ -590,6 +700,12 @@
       "y": 2000.0,
       "z": 3380.8,
       "label": "Dragonhead Island (sky)"
+    },
+    {
+      "x": 1075.0,
+      "y": 783.0,
+      "z": 3348.0,
+      "label": "Joku-usin Shrine island (sky)"
     }
   ],
   "Thyphlo Ruins": [
