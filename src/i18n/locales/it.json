@@ -127,7 +127,8 @@
     "surface": "Superficie",
     "sky": "Cielo",
     "depths": "Profondità",
-    "noPointsHere": "Nessuna posizione nota su questo livello"
+    "noPointsHere": "Nessuna posizione nota su questo livello",
+    "secret": "segreto"
   },
   "share": "Copia il link di condivisione",
   "copied": "Copiato!"

@@ -328,7 +328,8 @@
           "x": 2206.3,
           "y": 510.9,
           "z": -3075.3,
-          "label": "Lizard's Burrow cave"
+          "label": "Lizard's Burrow cave",
+          "secret": true
         },
         {
           "x": 1700,
@@ -421,7 +422,8 @@
           "x": 486.9,
           "y": 113.2,
           "z": 3831.1,
-          "label": "Komo Shoreline Cave"
+          "label": "Komo Shoreline Cave",
+          "secret": true
         }
       ]
     },
@@ -795,25 +797,29 @@
           "x": 37.3,
           "y": 124.2,
           "z": 198.9,
-          "label": "Ranch Ruins Cave"
+          "label": "Ranch Ruins Cave",
+          "secret": true
         },
         {
           "x": -72.1,
           "y": 122.9,
           "z": 1046,
-          "label": "Whistling Hill Cave"
+          "label": "Whistling Hill Cave",
+          "secret": true
         },
         {
           "x": 845.9,
           "y": 121.3,
           "z": -31.5,
-          "label": "Rebonae Bridge Cave"
+          "label": "Rebonae Bridge Cave",
+          "secret": true
         },
         {
           "x": 1328.4,
           "y": 240,
           "z": 1156.2,
-          "label": "Sahasra Slope Cave"
+          "label": "Sahasra Slope Cave",
+          "secret": true
         }
       ]
     },
@@ -824,7 +830,8 @@
           "x": 2593.6,
           "y": 256.5,
           "z": -1330.4,
-          "label": "Cephla Lake Cave (Eldin)"
+          "label": "Cephla Lake Cave (Eldin)",
+          "secret": true
         },
         {
           "x": 1649.1,
@@ -841,7 +848,8 @@
           "x": 2593.6,
           "y": 256.5,
           "z": -1330.4,
-          "label": "Cephla Lake Cave (Eldin)"
+          "label": "Cephla Lake Cave (Eldin)",
+          "secret": true
         },
         {
           "x": 1649.1,
@@ -858,7 +866,8 @@
           "x": -3763.3,
           "y": 120.4,
           "z": 2420.8,
-          "label": "Gerudo Sanctuary cave"
+          "label": "Gerudo Sanctuary cave",
+          "secret": true
         },
         {
           "x": -3815.9,
@@ -916,7 +925,8 @@
           "x": 37.3,
           "y": 124.2,
           "z": 198.9,
-          "label": "Ranch Ruins Cave"
+          "label": "Ranch Ruins Cave",
+          "secret": true
         },
         {
           "x": 456,
@@ -1455,7 +1465,8 @@
           "x": -1667.3,
           "y": 320.4,
           "z": -2585.3,
-          "label": "Snowfield Stable Well"
+          "label": "Snowfield Stable Well",
+          "secret": true
         },
         {
           "x": 4264.7,
@@ -1467,13 +1478,15 @@
           "x": -1414.2,
           "y": 120.9,
           "z": 1281.2,
-          "label": "Outskirt Stable Well"
+          "label": "Outskirt Stable Well",
+          "secret": true
         },
         {
           "x": 1764.6,
           "y": 48.4,
           "z": 1915.7,
-          "label": "Dueling Peaks Stable Well"
+          "label": "Dueling Peaks Stable Well",
+          "secret": true
         }
       ]
     },

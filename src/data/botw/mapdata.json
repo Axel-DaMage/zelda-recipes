@@ -493,7 +493,8 @@
           "x": 1976.2,
           "y": 280,
           "z": 846,
-          "label": "Cotera's Great Fairy Fountain (Kakariko)"
+          "label": "Cotera's Great Fairy Fountain (Kakariko)",
+          "secret": true
         }
       ]
     },

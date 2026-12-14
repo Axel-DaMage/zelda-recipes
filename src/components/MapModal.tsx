@@ -145,17 +145,23 @@ export default function MapModal({
   // Memoized so re-renders (language switch, state transitions) don't
   // rebuild the Leaflet map and reset the user's pan/zoom. Only the active
   // layer's region points become markers.
-  const spots: MapSpot[] = useMemo(
-    () =>
-      !mapData || !selected
-        ? []
-        : selected.locations.flatMap((region) => {
-            const reg = mapData.regions[region];
-            if (!reg || reg.layer !== layer) return [];
-            return reg.points.map((point) => ({ region, point }));
-          }),
-    [mapData, selected, layer],
-  );
+  const spots: MapSpot[] = useMemo(() => {
+    if (!mapData || !selected) return [];
+    const byRegion = selected.locations.flatMap((region) => {
+      const reg = mapData.regions[region];
+      if (!reg || reg.layer !== layer) return [];
+      return [reg.points.map((point) => ({ region, point }))];
+    });
+    // cap at 10 pins, round-robin across regions so every region keeps
+    // representation instead of truncating the tail regions
+    const out: MapSpot[] = [];
+    for (let i = 0; out.length < 10; i++) {
+      const before = out.length;
+      for (const list of byRegion) if (i < list.length) out.push(list[i]);
+      if (out.length === before) break;
+    }
+    return out.slice(0, 10);
+  }, [mapData, selected, layer]);
 
   const allSpots = useMemo(
     () => (mapData && selected ? totalPoints(mapData, selected) : 0),

@@ -127,7 +127,8 @@
     "surface": "Superfície",
     "sky": "Céu",
     "depths": "Profundezas",
-    "noPointsHere": "Nenhum local conhecido nesta camada"
+    "noPointsHere": "Nenhum local conhecido nesta camada",
+    "secret": "secreto"
   },
   "share": "Copiar link para compartilhar",
   "copied": "Copiado!"

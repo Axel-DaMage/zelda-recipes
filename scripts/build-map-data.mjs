@@ -211,7 +211,13 @@ for (const [game, map] of Object.entries(GAMES)) {
   const layerCounts = { surface: 0, sky: 0, depths: 0 };
   const regions = Object.fromEntries(
     [...usedLocations].sort().map((l) => {
-      const points = regionAnchors[l] ?? [];
+      // flag hidden/interior spots (wells, caves, grottos, fountains) —
+      // rendered with a "secret" tag in the popup
+      const points = (regionAnchors[l] ?? []).map((p) =>
+        /\b(well|cave|grotto|fountain|tunnel)\b/i.test(p.label ?? "")
+          ? { ...p, secret: true }
+          : p,
+      );
       const layer = classifyRegion(l, points);
       // Sanity: a region may never reference a layer the game lacks.
       const safeLayer = map.layers[layer] ? layer : "surface";

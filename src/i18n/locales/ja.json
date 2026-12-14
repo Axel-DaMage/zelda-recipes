@@ -127,7 +127,8 @@
     "surface": "地上",
     "sky": "空",
     "depths": "地底",
-    "noPointsHere": "この層には既知の場所がありません"
+    "noPointsHere": "この層には既知の場所がありません",
+    "secret": "隠しスポット"
   },
   "share": "共有リンクをコピー",
   "copied": "コピーしました！"

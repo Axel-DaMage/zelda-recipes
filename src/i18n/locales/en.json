@@ -112,7 +112,8 @@
     "surface": "Surface",
     "sky": "Sky",
     "depths": "Depths",
-    "noPointsHere": "No known locations on this layer"
+    "noPointsHere": "No known locations on this layer",
+    "secret": "secret"
   },
   "footer": {
     "creator": "Created by Axel-DaMage",

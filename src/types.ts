@@ -121,6 +121,8 @@ export interface MapPoint {
   z: number;
   /** free-form description of the exact spot, e.g. 'Central Hyrule Field' */
   label: string;
+  /** hidden/interior spot (well, cave, grotto, fountain…) — tagged in popup */
+  secret?: boolean;
 }
 
 /** vertical map layer; TotK has all three, BotW only 'surface' */
