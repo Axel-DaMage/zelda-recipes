@@ -148,7 +148,13 @@
   "Greater Hyrule": [
     { "x": -254.0, "y": 130.0, "z": -76.5, "label": "Sacred Ground Ruins" },
     { "x": 339.2, "y": 145.0, "z": 1095.3, "label": "Riverside Stable" },
-    { "x": -1449.5, "y": 180.0, "z": 1269.0, "label": "Outskirt Stable" }
+    { "x": -1449.5, "y": 180.0, "z": 1269.0, "label": "Outskirt Stable" },
+    {
+      "x": 1976.2,
+      "y": 280.0,
+      "z": 846.0,
+      "label": "Cotera's Great Fairy Fountain (Kakariko)"
+    }
   ],
   "Hateno Village general store": [
     { "x": 3592.7, "y": 340.0, "z": 2121.8, "label": "Hateno Village" }
@@ -276,10 +282,29 @@
   "Dropped by sparrows": [],
   "Dropped by squirrels": [],
   "Felled trees across Hyrule": [],
-  "Forest floors under trees": [],
+  "Forest floors under trees": [
+    { "x": 192.7, "y": 120.0, "z": -931.6, "label": "Hyrule Forest Park" },
+    { "x": 741.5, "y": 240.0, "z": -1912.5, "label": "Lost Woods" },
+    { "x": 395.1, "y": 50.0, "z": 3037.6, "label": "Faron Woods" }
+  ],
   "General stores": [],
   "Kilton's Fang and Bone shop": [],
   "Ore deposits": [],
   "Shooting stars at night": [],
-  "Stables": []
+  "Stables": [
+    {
+      "x": -2931.6,
+      "y": 319.0,
+      "z": -547.6,
+      "label": "Tabantha Bridge Stable"
+    },
+    {
+      "x": 4227.8,
+      "y": 275.0,
+      "z": -2747.8,
+      "label": "East Akkala Stable"
+    },
+    { "x": 339.2, "y": 145.0, "z": 1095.3, "label": "Riverside Stable" },
+    { "x": 529.6, "y": 200.0, "z": 3450.9, "label": "Highland Stable" }
+  ]
 }

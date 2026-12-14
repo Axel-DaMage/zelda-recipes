@@ -1649,7 +1649,7 @@
     "category": "critter",
     "hearts": 5,
     "effect": null,
-    "locations": ["Hyrule Caves Hyrule Sky Islands"],
+    "locations": ["Hyrule Caves Hyrule Sky Islands", "Hyrule Caves", "Stables"],
     "cookable": true,
     "critter": true,
     "icon": "fairy.webp"
