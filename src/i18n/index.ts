@@ -7,6 +7,7 @@ import de from "./locales/de.json";
 import ja from "./locales/ja.json";
 import pt from "./locales/pt.json";
 import it from "./locales/it.json";
+import { detectLanguage } from "./detect";
 
 i18n.use(initReactI18next).init({
   resources: {
@@ -18,7 +19,7 @@ i18n.use(initReactI18next).init({
     pt: { translation: pt },
     it: { translation: it },
   },
-  lng: localStorage.getItem("lang") ?? "en",
+  lng: detectLanguage(),
   fallbackLng: "en",
   interpolation: { escapeValue: false },
 });
