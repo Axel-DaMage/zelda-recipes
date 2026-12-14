@@ -1269,17 +1269,21 @@ footer.foot svg {
   overflow-x: hidden;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(94px, 1fr));
-  gap: 6px;
+  gap: 10px 6px;
   align-content: start;
+  /* stretch (default) pins buttons to their min-height in Chromium —
+     labels overflow the tile; start lets tiles grow with content */
+  align-items: start;
   padding: 4px 6px 4px 2px;
   border-right: 1px solid var(--border);
   scrollbar-width: thin;
 }
 .map-pick {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
+  /* NOTE: no flex/grid here — Chromium sizes <button> contents through an
+     anonymous box, so flex children don't contribute to intrinsic height
+     (tiles collapse and labels overlap). Plain block flow works. */
+  display: block;
+  text-align: center;
   padding: 7px 3px 6px;
   background: none;
   border: 1px solid transparent;
@@ -1294,6 +1298,8 @@ footer.foot svg {
   width: 42px;
   height: 42px;
   object-fit: contain;
+  display: block;
+  margin: 0 auto 4px;
 }
 .map-pick .icon-fallback {
   display: flex;
@@ -1302,8 +1308,9 @@ footer.foot svg {
   font-size: 0.8rem;
 }
 .map-pick-name {
+  display: block;
   font-size: 0.8rem;
-  line-height: 1.15;
+  line-height: 1.2;
   text-align: center;
   opacity: 1;
   max-width: 100%;
