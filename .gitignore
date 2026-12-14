@@ -4,3 +4,6 @@ dist
 .DS_Store
 /tmp
 .playwright-mcp
+
+# browser-test screenshot artifacts (never commit)
+/*.png
