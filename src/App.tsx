@@ -72,13 +72,16 @@ export default function App() {
     for (const g of ["botw", "totk"] as Game[]) {
       const enc = pendingSegRef.current[g];
       if (!enc) continue;
-      void loadGameData(g).then((d) => {
-        const order = d.ingredients.map((i) => i.id);
-        orderRef.current[g] = order;
-        const inv = decodeInventory(enc, order);
-        if (live && Object.keys(inv).length)
-          setInventories((prev) => ({ ...prev, [g]: inv }));
-      });
+      void loadGameData(g)
+        .then((d) => {
+          const order = d.ingredients.map((i) => i.id);
+          orderRef.current[g] = order;
+          const inv = decodeInventory(enc, order);
+          if (live && Object.keys(inv).length)
+            setInventories((prev) => ({ ...prev, [g]: inv }));
+          delete pendingSegRef.current[g];
+        })
+        .catch(() => {});
     }
     return () => {
       live = false;
@@ -144,9 +147,11 @@ export default function App() {
   } | null>(null);
   useEffect(() => {
     let live = true;
-    loadGameData(game).then((d) => {
-      if (live) setLoaded({ game, data: d });
-    });
+    loadGameData(game)
+      .then((d) => {
+        if (live) setLoaded({ game, data: d });
+      })
+      .catch(() => {});
     return () => {
       live = false;
     };
@@ -169,6 +174,16 @@ export default function App() {
       } else if (pendingSegRef.current[g]) {
         // dataset not loaded yet — keep the incoming segment untouched
         segments[g] = pendingSegRef.current[g];
+      } else if (Object.keys(inventories[g] ?? {}).length) {
+        // inventory exists but the dataset order was never loaded (user
+        // never switched to this game): fetch it so the hash becomes a
+        // complete share link instead of silently dropping this game
+        void loadGameData(g)
+          .then((d) => {
+            orderRef.current[g] = d.ingredients.map((i) => i.id);
+            setInventories((prev) => ({ ...prev }));
+          })
+          .catch(() => {});
       }
     }
     const hash = buildShareHash(segments);
