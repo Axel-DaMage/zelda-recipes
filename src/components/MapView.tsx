@@ -25,6 +25,9 @@ const fmtCoord = (v: number) => {
  * so lat = height - py, lng = px.
  */
 const toLatLng = (map: GameMapInfo, x: number, z: number): L.LatLngTuple => {
+  // Degenerate bounds would divide by zero; verify-map enforces xMin < xMax
+  // at the data level, this is cheap insurance for hand-edited JSON.
+  if (!(map.xMax > map.xMin) || !(map.zMax > map.zMin)) return [0, 0];
   const px = ((x - map.xMin) * map.width) / (map.xMax - map.xMin);
   const py = ((z - map.zMin) * map.height) / (map.zMax - map.zMin);
   return [map.height - py, px];
@@ -92,6 +95,8 @@ export default function MapView({
     );
 
     const icon = L.divIcon({ className: "map-marker", iconSize: [14, 14] });
+    // NOTE: the group must be added to the map BEFORE markers join it,
+    // otherwise marker.getElement() is null and aria-labels are lost.
     const group = L.featureGroup().addTo(map);
     for (const spot of spots) {
       const { x, z } = spot.point;

@@ -259,7 +259,15 @@ export function InventoryPanel({
       )}
       {/* gated on mapIng so the lazy chunk is not fetched until first use */}
       {mapIng != null && (
-        <Suspense fallback={null}>
+        <Suspense
+          fallback={
+            <div className="modal-backdrop">
+              <div className="map-modal-loading" aria-busy="true">
+                {t("app.loading")}
+              </div>
+            </div>
+          }
+        >
           <MapModal
             game={game}
             ingredient={mapIng}

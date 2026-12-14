@@ -119,7 +119,8 @@
     "roamingCritter": "Erscheint dynamisch in der Wildnis — keine festen Fundorte",
     "merchantOnly": "Wird von Händlern verkauft — schau in den Läden der Dörfer nach",
     "special": "Keine festen Fundortdaten für diese Zutat",
-    "markerLabel": "{{name}} in {{region}}: {{x}}, {{z}}"
+    "markerLabel": "{{name}} in {{region}}: {{x}}, {{z}}",
+    "loadError": "Kartendaten konnten nicht geladen werden — bitte erneut versuchen"
   },
   "share": "Link zum Teilen kopieren",
   "copied": "Kopiert!"

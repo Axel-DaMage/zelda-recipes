@@ -119,7 +119,8 @@
     "roamingCritter": "Apparaît de manière dynamique dans la nature — sans emplacements fixes",
     "merchantOnly": "Vendu par des marchands — consultez les boutiques des villages",
     "special": "Aucune donnée d'emplacement fixe pour cet ingrédient",
-    "markerLabel": "{{name}} à {{region}} : {{x}}, {{z}}"
+    "markerLabel": "{{name}} à {{region}} : {{x}}, {{z}}",
+    "loadError": "Échec du chargement des données de la carte — veuillez réessayer"
   },
   "share": "Copier le lien de partage",
   "copied": "Copié !"

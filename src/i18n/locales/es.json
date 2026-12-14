@@ -104,7 +104,8 @@
     "roamingCritter": "Aparece dinámicamente en la naturaleza — sin ubicaciones fijas",
     "merchantOnly": "Lo venden comerciantes — revisa las tiendas de los pueblos",
     "special": "Sin datos de ubicación fija para este ingrediente",
-    "markerLabel": "{{name}} en {{region}}: {{x}}, {{z}}"
+    "markerLabel": "{{name}} en {{region}}: {{x}}, {{z}}",
+    "loadError": "No se pudieron cargar los datos del mapa — inténtalo de nuevo"
   },
   "footer": {
     "creator": "Creado por Axel-DaMage",

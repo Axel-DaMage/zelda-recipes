@@ -1226,3 +1226,16 @@ footer.foot svg {
     min-height: 260px;
   }
 }
+
+.map-modal-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 200px;
+  min-height: 100px;
+  padding: 24px 32px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  color: var(--muted);
+}
