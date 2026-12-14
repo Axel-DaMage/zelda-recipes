@@ -93,6 +93,19 @@
   },
   "share": "Copiar enlace para compartir",
   "copied": "¡Copiado!",
+  "map": {
+    "open": "Ver en el mapa",
+    "title": "Dónde encontrar {{name}}",
+    "region": "Región",
+    "coords": "Coordenadas",
+    "representative": "Ubicaciones representativas — no todos los puntos de aparición",
+    "enemyDrop": "Se obtiene al derrotar enemigos — sin ubicaciones fijas",
+    "dragonPart": "Se obtiene de los dragones que sobrevuelan Hyrule — sin ubicaciones fijas",
+    "roamingCritter": "Aparece dinámicamente en la naturaleza — sin ubicaciones fijas",
+    "merchantOnly": "Lo venden comerciantes — revisa las tiendas de los pueblos",
+    "special": "Sin datos de ubicación fija para este ingrediente",
+    "markerLabel": "{{name}} en {{region}}: {{x}}, {{z}}"
+  },
   "footer": {
     "creator": "Creado por Axel-DaMage",
     "legal": "Legal y créditos"

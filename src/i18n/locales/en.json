@@ -93,6 +93,19 @@
   },
   "share": "Copy share link",
   "copied": "Copied!",
+  "map": {
+    "open": "View on map",
+    "title": "Where to find {{name}}",
+    "region": "Region",
+    "coords": "Coordinates",
+    "representative": "Representative locations — not every spawn point",
+    "enemyDrop": "Obtained by defeating enemies — no fixed locations",
+    "dragonPart": "Obtained from dragons flying across Hyrule — no fixed locations",
+    "roamingCritter": "Appears dynamically in the wild — no fixed locations",
+    "merchantOnly": "Sold by merchants — check shops in villages",
+    "special": "No fixed location data for this ingredient",
+    "markerLabel": "{{name}} at {{region}}: {{x}}, {{z}}"
+  },
   "footer": {
     "creator": "Created by Axel-DaMage",
     "legal": "Legal & Credits"
