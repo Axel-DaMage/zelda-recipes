@@ -91,6 +91,8 @@
     "hearts_one": "{{count}} heart",
     "hearts_other": "{{count}} hearts"
   },
+  "share": "Copy share link",
+  "copied": "Copied!",
   "footer": {
     "creator": "Created by Axel-DaMage",
     "legal": "Legal & Credits"
