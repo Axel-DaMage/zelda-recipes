@@ -9,6 +9,7 @@ import {
 import { useTranslation } from "react-i18next";
 import type { Game, Ingredient, IngredientCategory } from "../types";
 import type { Inventory } from "../engine/cook";
+import { localize } from "../i18n/localize";
 import { ItemIcon } from "./Icon";
 
 const IngTile = memo(function IngTile({
@@ -93,11 +94,11 @@ export function InventoryPanel({
   const [q, setQ] = useState("");
   const [cat, setCat] = useState<IngredientCategory | "all">("all");
 
-  const lang = i18n.language as "en" | "es";
-  const name = (i: Ingredient) => i.name[lang] ?? i.name.en;
+  const lang = i18n.language;
+  const name = (i: Ingredient) => localize(i.name, lang);
 
   const filtered = useMemo(() => {
-    const name = (i: Ingredient) => i.name[lang] ?? i.name.en;
+    const name = (i: Ingredient) => localize(i.name, lang);
     const needle = q.trim().toLowerCase();
     return ingredients.filter(
       (i) =>

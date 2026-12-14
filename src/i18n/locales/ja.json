@@ -1,0 +1,100 @@
+{
+  "app": {
+    "title": "Zelda Recipes",
+    "subtitle": "BotW・TotK 料理シミュレーター",
+    "disclaimer": "非公式のファンプロジェクトです。任天堂とは提携・承認・後援の関係はありません。ゲーム内の名称・画像・データはすべて任天堂の所有物です。",
+    "loading": "レシピを読み込み中…"
+  },
+  "game": {
+    "botw": "ブレス オブ ザ ワイルド",
+    "totk": "ティアーズ オブ ザ キングダム"
+  },
+  "inventory": {
+    "title": "持ち物",
+    "search": "食材を検索…",
+    "empty": "まだ食材がありません。ゲーム内の所持品を追加してください。",
+    "clear": "すべてクリア",
+    "items_one": "{{count}} 個",
+    "items_other": "{{count}} 個",
+    "fillAll": "すべて追加"
+  },
+  "results": {
+    "title": "作れる料理",
+    "nothing": "食材を追加すると、作れる料理が表示されます。",
+    "hearts": "{{count}} ♥",
+    "level": "Lv. {{level}}",
+    "duration": "{{min}}分 {{sec}}秒",
+    "suggestions": "おすすめ",
+    "suggestionHint": "選択した効果に最適な組み合わせ。",
+    "quickAdd": "クイック追加",
+    "random": "おまかせ",
+    "tryOther": "一致なし。別の効果を選ぶか食材を追加してください。",
+    "elixirs": "薬",
+    "anyMonster": "任意の魔物素材",
+    "emptyTitle": "まだ作れる料理がありません",
+    "elixirHint": "小動物と魔物素材を追加すると薬を作れます。"
+  },
+  "filters": {
+    "allEffects": "すべての効果",
+    "allCategories": "すべてのカテゴリ",
+    "effect": "効果",
+    "category": "カテゴリ",
+    "method": "調理法"
+  },
+  "category": {
+    "fruit": "果物",
+    "vegetable": "野菜",
+    "mushroom": "キノコ",
+    "meat": "肉",
+    "fish": "魚",
+    "seasoning": "調味料",
+    "monster": "魔物素材",
+    "critter": "小動物",
+    "ore": "鉱石",
+    "dairy": "乳製品",
+    "other": "その他"
+  },
+  "effect": {
+    "none": "効果なし",
+    "hearty": "ハツラツ",
+    "enduring": "スタミナ",
+    "energizing": "ガンバリ",
+    "hasty": "ゴーゴー",
+    "spicy": "ポカポカ",
+    "chilly": "ヒンヤリ",
+    "electro": "ビリビリ",
+    "fireproof": "モエズ",
+    "tough": "カチコチ",
+    "sneaky": "シノビ",
+    "mighty": "チカラ",
+    "sticky": "ハリツキ",
+    "bright": "アカリ",
+    "warding": "瘴気ガード",
+    "gloomy": "瘴気回復",
+    "rapid": "スイスイ",
+    "scorching": "ポカポカ攻撃",
+    "biting": "ヒンヤリ攻撃",
+    "stormy": "ビリビリ攻撃"
+  },
+  "locations": "生息場所",
+  "ingredients": "材料",
+  "viewRecipe": "レシピブック",
+  "lang": "言語",
+  "footer": {
+    "creator": "制作：Axel-DaMage",
+    "legal": "法的表記とクレジット"
+  },
+  "legal": {
+    "title": "法的表記・クレジット・出典",
+    "disclaimerT": "免責事項",
+    "disclaimer": "非公式のファンプロジェクトです。任天堂とは提携・承認・後援の関係はありません。『ゼルダの伝説』『ブレス オブ ザ ワイルド』『ティアーズ オブ ザ キングダム』は任天堂の商標です。ゲームデータ・名称・画像はすべて任天堂の所有物であり、ファンプロジェクトの慣例に基づき使用しています。",
+    "dataT": "データ出典",
+    "imagesT": "画像",
+    "imagesNote": "すべてのアイテムアイコンとアートワークは任天堂のゲーム素材で、ローカルに保存しています（外部リンクなし）。",
+    "techT": "技術",
+    "techNote": "このサイトは完全に静的で、バックエンドはなく、GitHub Pages でホストされています。",
+    "aiNote": "本コードベースとデータパイプラインの一部は AI（Devin, Cognition）の支援で生成され、すべてレビュー・テストを経て本プロジェクト用に一から組み立てられています。",
+    "licenseT": "ライセンス",
+    "license": "ソースコードは GPL-3.0 で公開しています。ゲームデータと画像は任天堂の所有物のままで、コミュニティ製データセットはそれぞれのライセンス（MIT, BSD-2, CC-BY-SA）に基づき使用しています。"
+  }
+}

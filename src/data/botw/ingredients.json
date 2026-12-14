@@ -3,12 +3,20 @@
     "id": "bladed-rhino-beetle",
     "name": {
       "en": "Bladed Rhino Beetle",
-      "es": "Escarabajo recio"
+      "es": "Escarabajo recio",
+      "fr": "Scarebée lame",
+      "de": "Schwertkäfer",
+      "it": "Scarabeo spadaccino",
+      "ja": "ツルギカブト",
+      "pt": "Escaravelho brigão"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "mighty",
-    "locations": ["West Necluda", "East Necluda"],
+    "locations": [
+      "West Necluda",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -18,12 +26,20 @@
     "id": "cold-darner",
     "name": {
       "en": "Cold Darner",
-      "es": "Libélula gélida"
+      "es": "Libélula gélida",
+      "fr": "Libellule glagla",
+      "de": "Frostlibelle",
+      "it": "Libellula del gelo",
+      "ja": "ヒンヤリヤンマ",
+      "pt": "Libélula gélida"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "chilly",
-    "locations": ["Tabantha Frontier", "Hyrule Ridge"],
+    "locations": [
+      "Tabantha Frontier",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 2,
     "critter": true,
@@ -33,12 +49,20 @@
     "id": "electric-darner",
     "name": {
       "en": "Electric Darner",
-      "es": "Libélula electro"
+      "es": "Libélula electro",
+      "fr": "Libellule volt",
+      "de": "Zitterlibelle",
+      "it": "Libellula saetta",
+      "ja": "ビリビリヤンマ",
+      "pt": "Libélula do relâmpago"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "electro",
-    "locations": ["Hyrule Ridge", "Gerudo Desert"],
+    "locations": [
+      "Hyrule Ridge",
+      "Gerudo Desert"
+    ],
     "cookable": true,
     "potency": 2,
     "critter": true,
@@ -48,12 +72,20 @@
     "id": "energetic-rhino-beetle",
     "name": {
       "en": "Energetic Rhino Beetle",
-      "es": "Escarabajo vigoroso"
+      "es": "Escarabajo vigoroso",
+      "fr": "Scarebée enduro",
+      "de": "Ausdauerkäfer",
+      "it": "Scarabeo atlante",
+      "ja": "ガンバリカブト",
+      "pt": "Escaravelho vibrante"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "energizing",
-    "locations": ["Akkala Highlands", "West Necluda"],
+    "locations": [
+      "Akkala Highlands",
+      "West Necluda"
+    ],
     "cookable": true,
     "potency": 6,
     "critter": true,
@@ -63,12 +95,19 @@
     "id": "fairy",
     "name": {
       "en": "Fairy",
-      "es": "Hada"
+      "es": "Hada",
+      "fr": "Fée",
+      "de": "Fee",
+      "it": "Fata",
+      "ja": "妖精",
+      "pt": "Fada"
     },
     "category": "critter",
     "hearts": 5,
     "effect": null,
-    "locations": ["Greater Hyrule"],
+    "locations": [
+      "Greater Hyrule"
+    ],
     "cookable": true,
     "critter": true,
     "icon": "fairy.webp"
@@ -77,12 +116,20 @@
     "id": "fireproof-lizard",
     "name": {
       "en": "Fireproof Lizard",
-      "es": "Lagarto ignífugo"
+      "es": "Lagarto ignífugo",
+      "fr": "Lézard ignifus",
+      "de": "Löschechse",
+      "it": "Lucertola focus",
+      "ja": "ヒケシトカゲ",
+      "pt": "Lagarto corta-fogo"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "fireproof",
-    "locations": ["Eldin Canyon", "Death Mountain"],
+    "locations": [
+      "Eldin Canyon",
+      "Death Mountain"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -92,12 +139,20 @@
     "id": "hearty-lizard",
     "name": {
       "en": "Hearty Lizard",
-      "es": "Lagarto vivaz"
+      "es": "Lagarto vivaz",
+      "fr": "Lézard max",
+      "de": "Maxi-Echse",
+      "it": "Lucertola vivax",
+      "ja": "マックストカゲ",
+      "pt": "Lagarto nutritivo"
     },
     "category": "critter",
     "hearts": 4,
     "effect": "hearty",
-    "locations": ["Gerudo Desert", "Necluda Sea"],
+    "locations": [
+      "Gerudo Desert",
+      "Necluda Sea"
+    ],
     "cookable": true,
     "potency": 16,
     "critter": true,
@@ -107,12 +162,20 @@
     "id": "hightail-lizard",
     "name": {
       "en": "Hightail Lizard",
-      "es": "Lagarto raudo"
+      "es": "Lagarto raudo",
+      "fr": "Lézard tempo",
+      "de": "Spurtechse",
+      "it": "Lucertola velox",
+      "ja": "ゴーゴートカゲ",
+      "pt": "Lagarto fujão"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "hasty",
-    "locations": ["West Necluda", "East Necluda"],
+    "locations": [
+      "West Necluda",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -122,12 +185,20 @@
     "id": "hot-footed-frog",
     "name": {
       "en": "Hot-Footed Frog",
-      "es": "Rana rauda"
+      "es": "Rana rauda",
+      "fr": "Grenouille tempo",
+      "de": "Spurtkröte",
+      "it": "Rana lesta",
+      "ja": "ゴーゴーガエル",
+      "pt": "Sapo apressado"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "hasty",
-    "locations": ["Lanayru Great Spring", "Hyrule Ridge"],
+    "locations": [
+      "Lanayru Great Spring",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 2,
     "critter": true,
@@ -137,12 +208,20 @@
     "id": "restless-cricket",
     "name": {
       "en": "Restless Cricket",
-      "es": "Grillo vigoroso"
+      "es": "Grillo vigoroso",
+      "fr": "Sauterelle enduro",
+      "de": "Aysdauerschrecke",
+      "it": "Cavalletta vigor",
+      "ja": "ガンバリバッタ",
+      "pt": "Gafanhoto agitado"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "energizing",
-    "locations": ["Hyrule Field", "East Necluda"],
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -152,12 +231,20 @@
     "id": "rugged-rhino-beetle",
     "name": {
       "en": "Rugged Rhino Beetle",
-      "es": "Escarabajo robusto"
+      "es": "Escarabajo robusto",
+      "fr": "Scarebée armo",
+      "de": "Rüstungskäfer",
+      "it": "Scarabeo corazzato",
+      "ja": "ヨロイカブト",
+      "pt": "Escaravelho resguardado"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "tough",
-    "locations": ["Hyrule Field", "Faron Grasslands"],
+    "locations": [
+      "Hyrule Field",
+      "Faron Grasslands"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -167,12 +254,20 @@
     "id": "smotherwing-butterfly",
     "name": {
       "en": "Smotherwing Butterfly",
-      "es": "Mariposa ignífuga"
+      "es": "Mariposa ignífuga",
+      "fr": "Papillon ignifus",
+      "de": "Löschflügler",
+      "it": "Farfalla ignifuga",
+      "ja": "ヒケシアゲハ",
+      "pt": "Borboleta abrasadora"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "fireproof",
-    "locations": ["Eldin Canyon", "Death Mountain"],
+    "locations": [
+      "Eldin Canyon",
+      "Death Mountain"
+    ],
     "cookable": true,
     "potency": 2,
     "critter": true,
@@ -182,12 +277,20 @@
     "id": "summerwing-butterfly",
     "name": {
       "en": "Summerwing Butterfly",
-      "es": "Mariposa ígnea"
+      "es": "Mariposa ígnea",
+      "fr": "Palillon piment",
+      "de": "Glutflügler",
+      "it": "Farfalla del sole",
+      "ja": "ポカポカアゲハ",
+      "pt": "Borboleta estival"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "spicy",
-    "locations": ["Great Hyrule Forest", "Eldin Mountains"],
+    "locations": [
+      "Great Hyrule Forest",
+      "Eldin Mountains"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -197,12 +300,20 @@
     "id": "sunset-firefly",
     "name": {
       "en": "Sunset Firefly",
-      "es": "Luciérnaga sigilosa"
+      "es": "Luciérnaga sigilosa",
+      "fr": "Luciole de la sérénité",
+      "de": "Schleichwürmchen",
+      "it": "Lucciola silente",
+      "ja": "シズカホタル",
+      "pt": "Vaga-lume do poente"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "sneaky",
-    "locations": ["West Necluda", "Great Hyrule Forest"],
+    "locations": [
+      "West Necluda",
+      "Great Hyrule Forest"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -212,12 +323,20 @@
     "id": "thunderwing-butterfly",
     "name": {
       "en": "Thunderwing Butterfly",
-      "es": "Mariposa electro"
+      "es": "Mariposa electro",
+      "fr": "Papillon volt",
+      "de": "Zitterflügler",
+      "it": "Farfalla saetta",
+      "ja": "ビリビリアゲハ",
+      "pt": "Borboleta trovejante"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "electro",
-    "locations": ["Hyrule Ridge", "Gerudo Highlands"],
+    "locations": [
+      "Hyrule Ridge",
+      "Gerudo Highlands"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -227,12 +346,20 @@
     "id": "tireless-frog",
     "name": {
       "en": "Tireless Frog",
-      "es": "Rana briosa"
+      "es": "Rana briosa",
+      "fr": "Grenouille vigeur",
+      "de": "Fitkröte",
+      "it": "Rana tosta",
+      "ja": "ガッツガエル",
+      "pt": "Sapo obstinado"
     },
     "category": "critter",
     "hearts": 2,
     "effect": "enduring",
-    "locations": ["Lanayru Great Spring", "Hyrule Ridge"],
+    "locations": [
+      "Lanayru Great Spring",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 2,
     "critter": true,
@@ -242,12 +369,20 @@
     "id": "warm-darner",
     "name": {
       "en": "Warm Darner",
-      "es": "Libélula ígnea"
+      "es": "Libélula ígnea",
+      "fr": "Libellule piment",
+      "de": "Glutlibelle",
+      "it": "Libellula del sole",
+      "ja": "ポカポカヤンマ",
+      "pt": "Libélula cálida"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "spicy",
-    "locations": ["Akkala Highlands", "Hyrule Field"],
+    "locations": [
+      "Akkala Highlands",
+      "Hyrule Field"
+    ],
     "cookable": true,
     "potency": 2,
     "critter": true,
@@ -257,12 +392,20 @@
     "id": "winterwing-butterfly",
     "name": {
       "en": "Winterwing Butterfly",
-      "es": "Mariposa gélida"
+      "es": "Mariposa gélida",
+      "fr": "Papillon glagla",
+      "de": "Frostflügler",
+      "it": "Farfalla del gelo",
+      "ja": "ヒンヤリアゲハ",
+      "pt": "Borboleta invernal"
     },
     "category": "critter",
     "hearts": 0,
     "effect": "chilly",
-    "locations": ["Hyrule Ridge", "Tabantha Frontier"],
+    "locations": [
+      "Hyrule Ridge",
+      "Tabantha Frontier"
+    ],
     "cookable": true,
     "potency": 1,
     "critter": true,
@@ -272,12 +415,19 @@
     "id": "bird-egg",
     "name": {
       "en": "Bird Egg",
-      "es": "Huevo de ave"
+      "es": "Huevo de ave",
+      "fr": "Œuf de volatile",
+      "de": "Ei",
+      "it": "Uovo",
+      "ja": "トリのタマゴ"
     },
     "category": "dairy",
     "hearts": 1,
     "effect": null,
-    "locations": ["Bird nests in trees and on cliffs", "Stables"],
+    "locations": [
+      "Bird nests in trees and on cliffs",
+      "Stables"
+    ],
     "cookable": true,
     "duration": 60,
     "icon": "bird-egg.webp"
@@ -286,12 +436,19 @@
     "id": "fresh-milk",
     "name": {
       "en": "Fresh Milk",
-      "es": "Leche fresca"
+      "es": "Leche fresca",
+      "fr": "Bouteille de lait frais",
+      "de": "Milch",
+      "it": "Latte fresco",
+      "ja": "フレッシュミルク"
     },
     "category": "dairy",
     "hearts": 0.5,
     "effect": null,
-    "locations": ["Hateno Village general store", "Stables"],
+    "locations": [
+      "Hateno Village general store",
+      "Stables"
+    ],
     "cookable": true,
     "duration": 50,
     "icon": "fresh-milk.webp"
@@ -300,7 +457,11 @@
     "id": "goat-butter",
     "name": {
       "en": "Goat Butter",
-      "es": "Manteca de cabra"
+      "es": "Manteca de cabra",
+      "fr": "Motte de beurre",
+      "de": "Ziegenbutter",
+      "it": "Burro di capra",
+      "ja": "ヤギのバター"
     },
     "category": "dairy",
     "hearts": 0,
@@ -317,12 +478,20 @@
     "id": "armored-carp",
     "name": {
       "en": "Armored Carp",
-      "es": "Carpa robusta"
+      "es": "Carpa robusta",
+      "fr": "Carpe armo",
+      "de": "Rüstungskarpfen",
+      "it": "Carpa corazzata",
+      "ja": "ヨロイゴイ",
+      "pt": "Carpa blindada"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "tough",
-    "locations": ["Lanayru Great Spring", "East Necluda"],
+    "locations": [
+      "Lanayru Great Spring",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "armored-carp.webp"
@@ -331,12 +500,20 @@
     "id": "armored-porgy",
     "name": {
       "en": "Armored Porgy",
-      "es": "Dorada robusta"
+      "es": "Dorada robusta",
+      "fr": "Daurade armo",
+      "de": "Rüstungsschnapper",
+      "it": "Orata corazzata",
+      "ja": "ヨロイダイ",
+      "pt": "Pargo blindado"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "tough",
-    "locations": ["Necluda Sea", "Lanayru Sea"],
+    "locations": [
+      "Necluda Sea",
+      "Lanayru Sea"
+    ],
     "cookable": true,
     "potency": 3,
     "icon": "armored-porgy.webp"
@@ -345,12 +522,20 @@
     "id": "bright-eyed-crab",
     "name": {
       "en": "Bright-Eyed Crab",
-      "es": "Cangrejo vigoroso"
+      "es": "Cangrejo vigoroso",
+      "fr": "Crabe enduro",
+      "de": "Ausdauerkrabbe",
+      "it": "Granchio podista",
+      "ja": "ガンバリガニ",
+      "pt": "Caranguejo esperto"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "energizing",
-    "locations": ["Lanayru Great Spring", "Eldin Canyon"],
+    "locations": [
+      "Lanayru Great Spring",
+      "Eldin Canyon"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "bright-eyed-crab.webp"
@@ -359,12 +544,20 @@
     "id": "chillfin-trout",
     "name": {
       "en": "Chillfin Trout",
-      "es": "Trucha gélida"
+      "es": "Trucha gélida",
+      "fr": "Truite glagla",
+      "de": "Fortforelle",
+      "it": "Trota gelida",
+      "ja": "ヒンヤリマス",
+      "pt": "Truta glacial"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "chilly",
-    "locations": ["Tabantha Frontier", "Hebra Mountains"],
+    "locations": [
+      "Tabantha Frontier",
+      "Hebra Mountains"
+    ],
     "cookable": true,
     "potency": 3,
     "icon": "chillfin-trout.webp"
@@ -373,12 +566,20 @@
     "id": "hearty-bass",
     "name": {
       "en": "Hearty Bass",
-      "es": "Lubina vivaz"
+      "es": "Lubina vivaz",
+      "fr": "Perche max",
+      "de": "Maxi-Barsch",
+      "it": "Aspio vivax",
+      "ja": "マックスバス",
+      "pt": "Robalo nutritivo"
     },
     "category": "fish",
     "hearts": 2,
     "effect": "hearty",
-    "locations": ["West Necluda", "Akkala Highlands"],
+    "locations": [
+      "West Necluda",
+      "Akkala Highlands"
+    ],
     "cookable": true,
     "potency": 8,
     "icon": "hearty-bass.webp"
@@ -387,12 +588,20 @@
     "id": "hearty-blueshell-snail",
     "name": {
       "en": "Hearty Blueshell Snail",
-      "es": "Caracol vivaz"
+      "es": "Caracol vivaz",
+      "fr": "Turbo max",
+      "de": "Maxi-Muschel",
+      "it": "Lumaca vivax",
+      "ja": "マックスサザエ",
+      "pt": "Caramujo nutritivo"
     },
     "category": "fish",
     "hearts": 3,
     "effect": "hearty",
-    "locations": ["Lanayru Sea", "Necluda Sea"],
+    "locations": [
+      "Lanayru Sea",
+      "Necluda Sea"
+    ],
     "cookable": true,
     "potency": 12,
     "icon": "hearty-blueshell-snail.webp"
@@ -401,12 +610,20 @@
     "id": "hearty-salmon",
     "name": {
       "en": "Hearty Salmon",
-      "es": "Salmón vivaz"
+      "es": "Salmón vivaz",
+      "fr": "Saumon max",
+      "de": "Maxi-Lachs",
+      "it": "Salmone vivax",
+      "ja": "マックスサーモン",
+      "pt": "Salmão nutritivo"
     },
     "category": "fish",
     "hearts": 4,
     "effect": "hearty",
-    "locations": ["Tabantha Frontier", "Hebra Mountains"],
+    "locations": [
+      "Tabantha Frontier",
+      "Hebra Mountains"
+    ],
     "cookable": true,
     "potency": 16,
     "icon": "hearty-salmon.webp"
@@ -415,12 +632,20 @@
     "id": "hyrule-bass",
     "name": {
       "en": "Hyrule Bass",
-      "es": "Lubina de Hyrule"
+      "es": "Lubina de Hyrule",
+      "fr": "Perche d'Hyrule",
+      "de": "Hyrulebarsch",
+      "it": "Aspio Hyrule",
+      "ja": "ハイラルバス",
+      "pt": "Robalo hyruliano"
     },
     "category": "fish",
     "hearts": 1,
     "effect": null,
-    "locations": ["Hyrule Field", "West Necluda"],
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
     "cookable": true,
     "icon": "hyrule-bass.webp"
   },
@@ -428,12 +653,20 @@
     "id": "ironshell-crab",
     "name": {
       "en": "Ironshell Crab",
-      "es": "Cangrejo robusto"
+      "es": "Cangrejo robusto",
+      "fr": "Crabe armo",
+      "de": "Rüstungskrabbe",
+      "it": "Granchio corazzato",
+      "ja": "ヨロイガニ",
+      "pt": "Caranguejo couraçado"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "tough",
-    "locations": ["Necluda Sea", "East Necluda"],
+    "locations": [
+      "Necluda Sea",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "ironshell-crab.webp"
@@ -442,12 +675,20 @@
     "id": "mighty-carp",
     "name": {
       "en": "Mighty Carp",
-      "es": "Carpa recia"
+      "es": "Carpa recia",
+      "fr": "Carpe lame",
+      "de": "Schwertschnapper",
+      "it": "Carpa spada",
+      "ja": "ツルギゴイ",
+      "pt": "Carpa valente"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "mighty",
-    "locations": ["Akkala Highlands", "Lanayru Great Spring"],
+    "locations": [
+      "Akkala Highlands",
+      "Lanayru Great Spring"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "mighty-carp.webp"
@@ -456,12 +697,20 @@
     "id": "mighty-porgy",
     "name": {
       "en": "Mighty Porgy",
-      "es": "Dorada recia"
+      "es": "Dorada recia",
+      "fr": "Daurade lame",
+      "de": "Schwertschnapper",
+      "it": "Orata spada",
+      "ja": "ツルギダイ",
+      "pt": "Pargo valente"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "mighty",
-    "locations": ["Necluda Sea", "Lanayru Sea"],
+    "locations": [
+      "Necluda Sea",
+      "Lanayru Sea"
+    ],
     "cookable": true,
     "potency": 3,
     "icon": "mighty-porgy.webp"
@@ -470,12 +719,20 @@
     "id": "razorclaw-crab",
     "name": {
       "en": "Razorclaw Crab",
-      "es": "Cangrejo recio"
+      "es": "Cangrejo recio",
+      "fr": "Crabe lame",
+      "de": "Schwertkrabbe",
+      "it": "Granchio spadaccino",
+      "ja": "ツルギガニ",
+      "pt": "Caranguejo espadachim"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "mighty",
-    "locations": ["Necluda Sea", "East Necluda"],
+    "locations": [
+      "Necluda Sea",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "razorclaw-crab.webp"
@@ -484,12 +741,19 @@
     "id": "sanke-carp",
     "name": {
       "en": "Sanke Carp",
-      "es": "Carpa tricolor"
+      "es": "Carpa tricolor",
+      "fr": "Carpe tricolore",
+      "de": "Dreifarb-Karpfen",
+      "it": "Carpa tricolore",
+      "ja": "サンケゴイ",
+      "pt": "Carpa tricolor"
     },
     "category": "fish",
     "hearts": 1,
     "effect": null,
-    "locations": ["West Necluda"],
+    "locations": [
+      "West Necluda"
+    ],
     "cookable": true,
     "icon": "sanke-carp.webp"
   },
@@ -497,12 +761,20 @@
     "id": "sizzlefin-trout",
     "name": {
       "en": "Sizzlefin Trout",
-      "es": "Trucha ígnea"
+      "es": "Trucha ígnea",
+      "fr": "Truite piment",
+      "de": "Glutforelle",
+      "it": "Trota ignea",
+      "ja": "ポカポカマス",
+      "pt": "Truta rescaldada"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "spicy",
-    "locations": ["Eldin Canyon", "Eldin Mountains"],
+    "locations": [
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
     "cookable": true,
     "potency": 3,
     "icon": "sizzlefin-trout.webp"
@@ -511,12 +783,20 @@
     "id": "sneaky-river-snail",
     "name": {
       "en": "Sneaky River Snail",
-      "es": "Caracol sigiloso"
+      "es": "Caracol sigiloso",
+      "fr": "Escargot silencio",
+      "de": "Schleichschnecke",
+      "it": "Lumaca silente",
+      "ja": "シノビタニシ",
+      "pt": "Caramujo discreto"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "sneaky",
-    "locations": ["West Necluda", "Lanayru Great Spring"],
+    "locations": [
+      "West Necluda",
+      "Lanayru Great Spring"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "sneaky-river-snail.webp"
@@ -525,12 +805,20 @@
     "id": "staminoka-bass",
     "name": {
       "en": "Staminoka Bass",
-      "es": "Lubina vigorosa"
+      "es": "Lubina vigorosa",
+      "fr": "Perche enduro",
+      "de": "Ausdauerbarsch",
+      "it": "Aspio vigor",
+      "ja": "ガンバリバス",
+      "pt": "Robalo enérgico"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "energizing",
-    "locations": ["Hyrule Field", "West Necluda"],
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
     "cookable": true,
     "potency": 4,
     "icon": "staminoka-bass.webp"
@@ -539,12 +827,20 @@
     "id": "stealthfin-trout",
     "name": {
       "en": "Stealthfin Trout",
-      "es": "Trucha sigilosa"
+      "es": "Trucha sigilosa",
+      "fr": "Truite silencio",
+      "de": "Schleichforelle",
+      "it": "Trota fugace",
+      "ja": "シノビマス",
+      "pt": "Truta discreta"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "sneaky",
-    "locations": ["Great Hyrule Forest", "Eldin Mountains"],
+    "locations": [
+      "Great Hyrule Forest",
+      "Eldin Mountains"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "stealthfin-trout.webp"
@@ -553,12 +849,20 @@
     "id": "voltfin-trout",
     "name": {
       "en": "Voltfin Trout",
-      "es": "Trucha electro"
+      "es": "Trucha electro",
+      "fr": "Truite volt",
+      "de": "Zitterforelle",
+      "it": "Trota scossa",
+      "ja": "ビリビリマス",
+      "pt": "Truta voltaica"
     },
     "category": "fish",
     "hearts": 1,
     "effect": "electro",
-    "locations": ["Tabantha Frontier", "Hyrule Ridge"],
+    "locations": [
+      "Tabantha Frontier",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 3,
     "icon": "voltfin-trout.webp"
@@ -567,12 +871,19 @@
     "id": "apple",
     "name": {
       "en": "Apple",
-      "es": "Manzana"
+      "es": "Manzana",
+      "fr": "Pomme",
+      "de": "Apfel",
+      "it": "Mela",
+      "ja": "リンゴ"
     },
     "category": "fruit",
     "hearts": 0.5,
     "effect": null,
-    "locations": ["Hyrule Field", "East Necluda"],
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
     "cookable": true,
     "icon": "apple.webp"
   },
@@ -580,12 +891,19 @@
     "id": "fleet-lotus-seeds",
     "name": {
       "en": "Fleet-Lotus Seeds",
-      "es": "Semilla de loto rauda"
+      "es": "Semilla de loto rauda",
+      "fr": "Fruit de lotus tempo",
+      "de": "Spurtlotos",
+      "it": "Slancioloto",
+      "ja": "ゴーゴーハスの実"
     },
     "category": "fruit",
     "hearts": 0.5,
     "effect": "hasty",
-    "locations": ["Lanayru Wetlands", "Lanayru Great Spring"],
+    "locations": [
+      "Lanayru Wetlands",
+      "Lanayru Great Spring"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "fleet-lotus-seeds.webp"
@@ -594,12 +912,19 @@
     "id": "hearty-durian",
     "name": {
       "en": "Hearty Durian",
-      "es": "Durián vivaz"
+      "es": "Durián vivaz",
+      "fr": "Durian max",
+      "de": "Maxi-Durian",
+      "it": "Durian vivax",
+      "ja": "マックスドリアン"
     },
     "category": "fruit",
     "hearts": 3,
     "effect": "hearty",
-    "locations": ["West Necluda", "Faron Grasslands"],
+    "locations": [
+      "West Necluda",
+      "Faron Grasslands"
+    ],
     "cookable": true,
     "potency": 16,
     "icon": "hearty-durian.webp"
@@ -608,12 +933,19 @@
     "id": "hydromelon",
     "name": {
       "en": "Hydromelon",
-      "es": "Sandía gélida"
+      "es": "Sandía gélida",
+      "fr": "Melon glagla",
+      "de": "Frostmelone",
+      "it": "Melone fresco",
+      "ja": "ヒンヤリメロン"
     },
     "category": "fruit",
     "hearts": 0.5,
     "effect": "chilly",
-    "locations": ["Gerudo Desert", "Faron Grasslands"],
+    "locations": [
+      "Gerudo Desert",
+      "Faron Grasslands"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "hydromelon.webp"
@@ -622,12 +954,18 @@
     "id": "mighty-bananas",
     "name": {
       "en": "Mighty Bananas",
-      "es": "Plátanos recios"
+      "es": "Plátanos recios",
+      "fr": "Bananes lame",
+      "de": "Schwertbanane",
+      "it": "Bananalame",
+      "ja": "ツルギバナナ"
     },
     "category": "fruit",
     "hearts": 0.5,
     "effect": "mighty",
-    "locations": ["Faron"],
+    "locations": [
+      "Faron"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "mighty-bananas.webp"
@@ -636,12 +974,19 @@
     "id": "palm-fruit",
     "name": {
       "en": "Palm Fruit",
-      "es": "Coco"
+      "es": "Coco",
+      "fr": "Noix de coco",
+      "de": "Palmfrucht",
+      "it": "Noce di palma",
+      "ja": "ヤシの実"
     },
     "category": "fruit",
     "hearts": 1,
     "effect": null,
-    "locations": ["East Necluda", "Gerudo Desert"],
+    "locations": [
+      "East Necluda",
+      "Gerudo Desert"
+    ],
     "cookable": true,
     "icon": "palm-fruit.webp"
   },
@@ -649,12 +994,19 @@
     "id": "spicy-pepper",
     "name": {
       "en": "Spicy Pepper",
-      "es": "Baya ígnea"
+      "es": "Baya ígnea",
+      "fr": "Piment",
+      "de": "Chili",
+      "it": "Caldoperone",
+      "ja": "ポカポカ草の実"
     },
     "category": "fruit",
     "hearts": 0.5,
     "effect": "spicy",
-    "locations": ["Gerudo Desert", "Tabantha Frontier"],
+    "locations": [
+      "Gerudo Desert",
+      "Tabantha Frontier"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "spicy-pepper.webp"
@@ -663,12 +1015,19 @@
     "id": "voltfruit",
     "name": {
       "en": "Voltfruit",
-      "es": "Fruta electro"
+      "es": "Fruta electro",
+      "fr": "Fruit volt",
+      "de": "Zitterfrucht",
+      "it": "Frutto shock",
+      "ja": "ビリビリフルーツ"
     },
     "category": "fruit",
     "hearts": 0.5,
     "effect": "electro",
-    "locations": ["Gerudo Desert", "Gerudo Highlands"],
+    "locations": [
+      "Gerudo Desert",
+      "Gerudo Highlands"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "voltfruit.webp"
@@ -677,12 +1036,19 @@
     "id": "wildberry",
     "name": {
       "en": "Wildberry",
-      "es": "Frambuesa"
+      "es": "Frambuesa",
+      "fr": "Baie",
+      "de": "Wildbeere",
+      "it": "Fragola",
+      "ja": "イチゴ"
     },
     "category": "fruit",
     "hearts": 0.5,
     "effect": null,
-    "locations": ["Gerudo Highlands", "Hebra Mountains"],
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
     "cookable": true,
     "icon": "wildberry.webp"
   },
@@ -690,12 +1056,18 @@
     "id": "raw-bird-drumstick",
     "name": {
       "en": "Raw Bird Drumstick",
-      "es": "Carne de ave"
+      "es": "Carne de ave",
+      "fr": "Viande de volaille",
+      "de": "Geflugel",
+      "it": "Pollame",
+      "ja": "トリ肉"
     },
     "category": "meat",
     "hearts": 1,
     "effect": null,
-    "locations": ["Dropped by small birds (sparrows, pigeons)"],
+    "locations": [
+      "Dropped by small birds (sparrows, pigeons)"
+    ],
     "cookable": true,
     "icon": "raw-bird-drumstick.webp"
   },
@@ -703,12 +1075,18 @@
     "id": "raw-bird-thigh",
     "name": {
       "en": "Raw Bird Thigh",
-      "es": "Carne de ave XL"
+      "es": "Carne de ave XL",
+      "fr": "Viande de volaille fine",
+      "de": "Edelgeflügel",
+      "it": "Pollame XL",
+      "ja": "上トリ肉"
     },
     "category": "meat",
     "hearts": 1.5,
     "effect": null,
-    "locations": ["Dropped by large birds (ducks, herons, seagulls)"],
+    "locations": [
+      "Dropped by large birds (ducks, herons, seagulls)"
+    ],
     "cookable": true,
     "icon": "raw-bird-thigh.webp"
   },
@@ -716,12 +1094,18 @@
     "id": "raw-gourmet-meat",
     "name": {
       "en": "Raw Gourmet Meat",
-      "es": "Carne de caza XXL"
+      "es": "Carne de caza XXL",
+      "fr": "Venaison divine",
+      "de": "Luxuswild",
+      "it": "Carne XXL",
+      "ja": "極上ケモノ肉"
     },
     "category": "meat",
     "hearts": 3,
     "effect": null,
-    "locations": ["Dropped by large mammals (rare)"],
+    "locations": [
+      "Dropped by large mammals (rare)"
+    ],
     "cookable": true,
     "icon": "raw-gourmet-meat.webp"
   },
@@ -729,12 +1113,18 @@
     "id": "raw-meat",
     "name": {
       "en": "Raw Meat",
-      "es": "Carne de caza"
+      "es": "Carne de caza",
+      "fr": "Venaison",
+      "de": "Wild",
+      "it": "Carne",
+      "ja": "ケモノ肉"
     },
     "category": "meat",
     "hearts": 1,
     "effect": null,
-    "locations": ["Dropped by boars, foxes and other small mammals"],
+    "locations": [
+      "Dropped by boars, foxes and other small mammals"
+    ],
     "cookable": true,
     "icon": "raw-meat.webp"
   },
@@ -742,12 +1132,18 @@
     "id": "raw-prime-meat",
     "name": {
       "en": "Raw Prime Meat",
-      "es": "Carne de caza XL"
+      "es": "Carne de caza XL",
+      "fr": "Venaison fine",
+      "de": "Edelwild",
+      "it": "Carne XL",
+      "ja": "上ケモノ肉"
     },
     "category": "meat",
     "hearts": 1.5,
     "effect": null,
-    "locations": ["Dropped by large mammals (bears, wolves, moose, buffalo)"],
+    "locations": [
+      "Dropped by large mammals (bears, wolves, moose, buffalo)"
+    ],
     "cookable": true,
     "icon": "raw-prime-meat.webp"
   },
@@ -755,19 +1151,29 @@
     "id": "raw-whole-bird",
     "name": {
       "en": "Raw Whole Bird",
-      "es": "Carne de ave XXL"
+      "es": "Carne de ave XXL",
+      "fr": "Volaille divine",
+      "de": "Luxusgeflügel",
+      "it": "Pollame XXL",
+      "ja": "極上トリ肉"
     },
     "category": "meat",
     "hearts": 3,
     "effect": null,
-    "locations": ["Dropped by large birds (rare)"],
+    "locations": [
+      "Dropped by large birds (rare)"
+    ],
     "cookable": true
   },
   {
     "id": "ancient-core",
     "name": {
       "en": "Ancient Core",
-      "es": "Núcleo ancestral"
+      "es": "Núcleo ancestral",
+      "fr": "Cœur antique",
+      "de": "Antiker Reaktorkern",
+      "it": "Nucleo ancestrale",
+      "ja": "古代のコア"
     },
     "category": "monster",
     "hearts": 0,
@@ -786,7 +1192,11 @@
     "id": "ancient-gear",
     "name": {
       "en": "Ancient Gear",
-      "es": "Engranaje ancestral"
+      "es": "Engranaje ancestral",
+      "fr": "Rouage antique",
+      "de": "Antikes Zahnrad",
+      "it": "Ingranaggio ancestrale",
+      "ja": "古代の歯車"
     },
     "category": "monster",
     "hearts": 0,
@@ -805,7 +1215,11 @@
     "id": "ancient-screw",
     "name": {
       "en": "Ancient Screw",
-      "es": "Tornillo ancestral"
+      "es": "Tornillo ancestral",
+      "fr": "Vis antique",
+      "de": "Antike Schraube",
+      "it": "Vite ancestrale",
+      "ja": "古代のネジ"
     },
     "category": "monster",
     "hearts": 0,
@@ -824,7 +1238,11 @@
     "id": "ancient-shaft",
     "name": {
       "en": "Ancient Shaft",
-      "es": "Eje ancestral"
+      "es": "Eje ancestral",
+      "fr": "Arbre antique",
+      "de": "Antike Achse",
+      "it": "Asse ancestrale",
+      "ja": "古代のシャフト"
     },
     "category": "monster",
     "hearts": 0,
@@ -843,7 +1261,11 @@
     "id": "ancient-spring",
     "name": {
       "en": "Ancient Spring",
-      "es": "Resorte ancestral"
+      "es": "Resorte ancestral",
+      "fr": "Ressort antique",
+      "de": "Antike Feder",
+      "it": "Molla ancestale",
+      "ja": "古代のバネ"
     },
     "category": "monster",
     "hearts": 0,
@@ -862,7 +1284,11 @@
     "id": "bokoblin-fang",
     "name": {
       "en": "Bokoblin Fang",
-      "es": "Colmillo de bokoblin"
+      "es": "Colmillo de bokoblin",
+      "fr": "Croc de Bokoblin",
+      "de": "Bokblin-Hauer",
+      "it": "Zanna di boblin",
+      "ja": "ボコブリンの牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -882,12 +1308,20 @@
     "id": "bokoblin-guts",
     "name": {
       "en": "Bokoblin Guts",
-      "es": "Víscera de bokoblin"
+      "es": "Víscera de bokoblin",
+      "fr": "Viscère de Bokoblin",
+      "de": "Bokblin-Herz",
+      "it": "Cuore di boblin",
+      "ja": "ボコブリンの肝"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Desert", "Gerudo Highlands", "Hyrule Field"],
+    "locations": [
+      "Gerudo Desert",
+      "Gerudo Highlands",
+      "Hyrule Field"
+    ],
     "cookable": true,
     "duration": 160,
     "icon": "bokoblin-guts.webp"
@@ -896,7 +1330,11 @@
     "id": "bokoblin-horn",
     "name": {
       "en": "Bokoblin Horn",
-      "es": "Cuerno de bokoblin"
+      "es": "Cuerno de bokoblin",
+      "fr": "Corne de Bokoblin",
+      "de": "Bokblin-Horn",
+      "it": "Corno di boblin",
+      "ja": "ボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -916,12 +1354,19 @@
     "id": "chuchu-jelly",
     "name": {
       "en": "Chuchu Jelly",
-      "es": "Gelatina de chuchu"
+      "es": "Gelatina de chuchu",
+      "fr": "Gelée chuchu",
+      "de": "Schleim-Gelee",
+      "it": "Gelatina chuchu",
+      "ja": "チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Hyrule Field", "West Necluda"],
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
     "cookable": true,
     "duration": 40,
     "icon": "chuchu-jelly.webp"
@@ -930,12 +1375,19 @@
     "id": "electric-keese-wing",
     "name": {
       "en": "Electric Keese Wing",
-      "es": "Ala de keese eléctrico"
+      "es": "Ala de keese eléctrico",
+      "fr": "Aile électrique",
+      "de": "Elektro-Flederbeißerflügel",
+      "it": "Ala di pipistrello elettrico",
+      "ja": "エレキースの羽"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Lanayru Great Spring", "East Necluda"],
+    "locations": [
+      "Lanayru Great Spring",
+      "East Necluda"
+    ],
     "cookable": true,
     "duration": 80,
     "icon": "electric-keese-wing.webp"
@@ -944,12 +1396,19 @@
     "id": "fire-keese-wing",
     "name": {
       "en": "Fire Keese Wing",
-      "es": "Ala de keese de fuego"
+      "es": "Ala de keese de fuego",
+      "fr": "Aile de feu",
+      "de": "Feuer-Flederbeißerflügel",
+      "it": "Ala di pipistrello igneo",
+      "ja": "ファイアキースの羽"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Eldin Canyon", "Eldin Mountains"],
+    "locations": [
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
     "cookable": true,
     "duration": 80,
     "icon": "fire-keese-wing.webp"
@@ -958,12 +1417,20 @@
     "id": "giant-ancient-core",
     "name": {
       "en": "Giant Ancient Core",
-      "es": "Gran núcleo ancestral"
+      "es": "Gran núcleo ancestral",
+      "fr": "Cœur antique géant",
+      "de": "Antiker Riesenkern",
+      "it": "Gran nucleo ancestrale",
+      "ja": "古代の巨大なコア"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Hyrule Field", "Akkala Highlands", "Hyrule Castle"],
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands",
+      "Hyrule Castle"
+    ],
     "cookable": true,
     "duration": 160,
     "icon": "giant-ancient-core.webp"
@@ -972,7 +1439,11 @@
     "id": "hinox-guts",
     "name": {
       "en": "Hinox Guts",
-      "es": "Víscera de hinox"
+      "es": "Víscera de hinox",
+      "fr": "Viscère d'Hinox",
+      "de": "Hinox-Herz",
+      "it": "Cuore di hinox",
+      "ja": "ヒノックスの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -991,7 +1462,11 @@
     "id": "hinox-toenail",
     "name": {
       "en": "Hinox Toenail",
-      "es": "Uña de hinox"
+      "es": "Uña de hinox",
+      "fr": "Ongle d'Hinox",
+      "de": "Hinox-Fußnagel",
+      "it": "Unghia di hinox",
+      "ja": "ヒノックスの爪"
     },
     "category": "monster",
     "hearts": 0,
@@ -1010,7 +1485,11 @@
     "id": "hinox-tooth",
     "name": {
       "en": "Hinox Tooth",
-      "es": "Colmillo de hinox"
+      "es": "Colmillo de hinox",
+      "fr": "Dent d'Hinox",
+      "de": "Hinox-Zahn",
+      "it": "Dente di hinox",
+      "ja": "ヒノックスの牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -1029,12 +1508,19 @@
     "id": "ice-keese-wing",
     "name": {
       "en": "Ice Keese Wing",
-      "es": "Ala de keese de hielo"
+      "es": "Ala de keese de hielo",
+      "fr": "Aile de glace",
+      "de": "Eis-Flederbeißerflügel",
+      "it": "Ala di pipistrello glaciale",
+      "ja": "アイスキースの羽"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Hebra Mountains", "Gerudo Highlands"],
+    "locations": [
+      "Hebra Mountains",
+      "Gerudo Highlands"
+    ],
     "cookable": true,
     "duration": 80,
     "icon": "ice-keese-wing.webp"
@@ -1043,12 +1529,19 @@
     "id": "icy-lizalfos-tail",
     "name": {
       "en": "Icy Lizalfos Tail",
-      "es": "Cola de lizalfos gélido"
+      "es": "Cola de lizalfos gélido",
+      "fr": "Queue bleue de Lézalfos",
+      "de": "Echsalfos-Schwanz (blau)",
+      "it": "Coda di lizalfos glaciale",
+      "ja": "リザルフォスの青しっぽ"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Highlands", "Hebra Mountains"],
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
     "cookable": true,
     "duration": 160,
     "icon": "icy-lizalfos-tail.webp"
@@ -1057,7 +1550,11 @@
     "id": "keese-eyeball",
     "name": {
       "en": "Keese Eyeball",
-      "es": "Ojo de keese"
+      "es": "Ojo de keese",
+      "fr": "Œil de Chause-souris",
+      "de": "Flederbeißerauge",
+      "it": "Occhio di pipistrello",
+      "ja": "キースの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1079,12 +1576,19 @@
     "id": "keese-wing",
     "name": {
       "en": "Keese Wing",
-      "es": "Ala de keese"
+      "es": "Ala de keese",
+      "fr": "Aile griffue",
+      "de": "Flederbeißerflügel",
+      "it": "Ala di pipistrello",
+      "ja": "キースの羽"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Hyrule Field", "East Necluda"],
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
     "cookable": true,
     "duration": 40,
     "icon": "keese-wing.webp"
@@ -1093,7 +1597,11 @@
     "id": "lizalfos-horn",
     "name": {
       "en": "Lizalfos Horn",
-      "es": "Cuerno de lizalfos"
+      "es": "Cuerno de lizalfos",
+      "fr": "Corne de Lézalfos",
+      "de": "Echsalfos-Horn",
+      "it": "Corno di lizalfos",
+      "ja": "リザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -1116,7 +1624,11 @@
     "id": "lizalfos-tail",
     "name": {
       "en": "Lizalfos Tail",
-      "es": "Cola de lizalfos"
+      "es": "Cola de lizalfos",
+      "fr": "Queue de Lézalfos",
+      "de": "Echsalfos-Schwanz",
+      "it": "Coda di lizalfos",
+      "ja": "リザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -1136,7 +1648,11 @@
     "id": "lizalfos-talon",
     "name": {
       "en": "Lizalfos Talon",
-      "es": "Garra de lizalfos"
+      "es": "Garra de lizalfos",
+      "fr": "Griffe de Lézalfos",
+      "de": "Echsalfos-Sporn",
+      "it": "Artiglio di lizalfos",
+      "ja": "リザルフォスの爪"
     },
     "category": "monster",
     "hearts": 0,
@@ -1159,7 +1675,11 @@
     "id": "lynel-guts",
     "name": {
       "en": "Lynel Guts",
-      "es": "Víscera de centaleón"
+      "es": "Víscera de centaleón",
+      "fr": "Viscère de Lynel",
+      "de": "Leunen-Herz",
+      "it": "Cuore di lynel",
+      "ja": "ライネルの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1178,7 +1698,11 @@
     "id": "lynel-hoof",
     "name": {
       "en": "Lynel Hoof",
-      "es": "Pezuña de centaleón"
+      "es": "Pezuña de centaleón",
+      "fr": "Sabot de Lynel",
+      "de": "Leunen-Huf",
+      "it": "Zoccolo di lynel",
+      "ja": "ライネルのひづめ"
     },
     "category": "monster",
     "hearts": 0,
@@ -1197,7 +1721,11 @@
     "id": "lynel-horn",
     "name": {
       "en": "Lynel Horn",
-      "es": "Cuerno de centaleón"
+      "es": "Cuerno de centaleón",
+      "fr": "Corne de Lynel",
+      "de": "Leunen-Horn",
+      "it": "Corno di lynel",
+      "ja": "ライネルの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -1216,7 +1744,11 @@
     "id": "moblin-fang",
     "name": {
       "en": "Moblin Fang",
-      "es": "Colmillo de moblin"
+      "es": "Colmillo de moblin",
+      "fr": "Croc de Moblin",
+      "de": "Moblin-Hauer",
+      "it": "Zanna di grublin",
+      "ja": "モリブリンの牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -1237,12 +1769,20 @@
     "id": "moblin-guts",
     "name": {
       "en": "Moblin Guts",
-      "es": "Víscera de moblin"
+      "es": "Víscera de moblin",
+      "fr": "Viscère de Moblin",
+      "de": "Moblin-Herz",
+      "it": "Cuore di grublin",
+      "ja": "モリブリンの肝"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Hyrule Field", "Deep Akkala", "Eldin Canyon"],
+    "locations": [
+      "Hyrule Field",
+      "Deep Akkala",
+      "Eldin Canyon"
+    ],
     "cookable": true,
     "duration": 160,
     "icon": "moblin-guts.webp"
@@ -1251,7 +1791,11 @@
     "id": "moblin-horn",
     "name": {
       "en": "Moblin Horn",
-      "es": "Cuerno de moblin"
+      "es": "Cuerno de moblin",
+      "fr": "Corne de Moblin",
+      "de": "Moblin-Horn",
+      "it": "Corno di grublin",
+      "ja": "モリブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -1272,12 +1816,18 @@
     "id": "molduga-fin",
     "name": {
       "en": "Molduga Fin",
-      "es": "Aleta de moldora"
+      "es": "Aleta de moldora",
+      "fr": "Aileron de Moldarquor",
+      "de": "Moldora-Flosse",
+      "it": "Pinna di moldenottera",
+      "ja": "モルドラジークの背びれ"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Desert"],
+    "locations": [
+      "Gerudo Desert"
+    ],
     "cookable": true,
     "duration": 80,
     "icon": "molduga-fin.webp"
@@ -1286,12 +1836,18 @@
     "id": "molduga-guts",
     "name": {
       "en": "Molduga Guts",
-      "es": "Víscera de moldora"
+      "es": "Víscera de moldora",
+      "fr": "Viscère de Moldarquor",
+      "de": "Moldora-Herz",
+      "it": "Cuore di moldenottera",
+      "ja": "モルドラジークの肝"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Desert"],
+    "locations": [
+      "Gerudo Desert"
+    ],
     "cookable": true,
     "duration": 160,
     "icon": "molduga-guts.webp"
@@ -1300,7 +1856,11 @@
     "id": "octo-balloon",
     "name": {
       "en": "Octo Balloon",
-      "es": "Globo de octorok"
+      "es": "Globo de octorok",
+      "fr": "Baudruche octo",
+      "de": "Oktorok-Ballon",
+      "it": "Octopallone",
+      "ja": "オクタ風船"
     },
     "category": "monster",
     "hearts": 0,
@@ -1323,7 +1883,11 @@
     "id": "octorok-eyeball",
     "name": {
       "en": "Octorok Eyeball",
-      "es": "Ojo de octorok"
+      "es": "Ojo de octorok",
+      "fr": "Œil octo",
+      "de": "Oktorok-Auge",
+      "it": "Occhio octo",
+      "ja": "オクタの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1346,7 +1910,11 @@
     "id": "octorok-tentacle",
     "name": {
       "en": "Octorok Tentacle",
-      "es": "Tentáculo de octorok"
+      "es": "Tentáculo de octorok",
+      "fr": "Tentacule octo",
+      "de": "Oktorok-Tentakel",
+      "it": "Tentacolo octo",
+      "ja": "オクタの足"
     },
     "category": "monster",
     "hearts": 0,
@@ -1369,12 +1937,19 @@
     "id": "red-chuchu-jelly",
     "name": {
       "en": "Red Chuchu Jelly",
-      "es": "Gelatina ígnea"
+      "es": "Gelatina ígnea",
+      "fr": "Gelée chuchu rouge",
+      "de": "Rotes Schleim-Gelee",
+      "it": "Gelatina chuchu rossa",
+      "ja": "赤チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Eldin Canyon", "Eldin Mountains"],
+    "locations": [
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
     "cookable": true,
     "duration": 80,
     "icon": "red-chuchu-jelly.webp"
@@ -1383,12 +1958,19 @@
     "id": "red-lizalfos-tail",
     "name": {
       "en": "Red Lizalfos Tail",
-      "es": "Cola de lizalfos ígneo"
+      "es": "Cola de lizalfos ígneo",
+      "fr": "Queue rouge de Lézalfos",
+      "de": "Echsalfos-Schwanz (rot)",
+      "it": "Coda di lizalfos igneo",
+      "ja": "リザルフォスの赤しっぽ"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Eldin Canyon", "Gerudo Desert"],
+    "locations": [
+      "Eldin Canyon",
+      "Gerudo Desert"
+    ],
     "cookable": true,
     "duration": 160,
     "icon": "red-lizalfos-tail.webp"
@@ -1397,12 +1979,19 @@
     "id": "white-chuchu-jelly",
     "name": {
       "en": "White Chuchu Jelly",
-      "es": "Gelatina gélida"
+      "es": "Gelatina gélida",
+      "fr": "Gelée chuchu blanche",
+      "de": "Weißes Schleim-Gelee",
+      "it": "Gelatina chuchu bianca",
+      "ja": "白チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Highlands", "Hebra Mountains"],
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
     "cookable": true,
     "duration": 80,
     "icon": "white-chuchu-jelly.webp"
@@ -1411,12 +2000,19 @@
     "id": "yellow-chuchu-jelly",
     "name": {
       "en": "Yellow Chuchu Jelly",
-      "es": "Gelatina eléctrica"
+      "es": "Gelatina eléctrica",
+      "fr": "Gelée chuchu jaune",
+      "de": "Gelbes Schleim-Gelee",
+      "it": "Gelatina chuchu gialla",
+      "ja": "黄チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Highlands", "East Necluda"],
+    "locations": [
+      "Gerudo Highlands",
+      "East Necluda"
+    ],
     "cookable": true,
     "duration": 80,
     "icon": "yellow-chuchu-jelly.webp"
@@ -1425,12 +2021,19 @@
     "id": "yellow-lizalfos-tail",
     "name": {
       "en": "Yellow Lizalfos Tail",
-      "es": "Cola de lizalfos eléctrico"
+      "es": "Cola de lizalfos eléctrico",
+      "fr": "Queue jaune de Lézalfos",
+      "de": "Echsalfos-Schwanz (gelb)",
+      "it": "Coda di lizalfos elettrico",
+      "ja": "リザルフォスの黄しっぽ"
     },
     "category": "monster",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Desert", "Hyrule Ridge"],
+    "locations": [
+      "Gerudo Desert",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "duration": 160,
     "icon": "yellow-lizalfos-tail.webp"
@@ -1439,12 +2042,19 @@
     "id": "big-hearty-truffle",
     "name": {
       "en": "Big Hearty Truffle",
-      "es": "Trufón vivaz"
+      "es": "Trufón vivaz",
+      "fr": "Grosse truffe max",
+      "de": "Maxi-Edeltrüffel",
+      "it": "Cuortufo bianco",
+      "ja": "大マックストリュフ"
     },
     "category": "mushroom",
     "hearts": 3,
     "effect": "hearty",
-    "locations": ["Hebra Mountains", "Great Hyrule Forest"],
+    "locations": [
+      "Hebra Mountains",
+      "Great Hyrule Forest"
+    ],
     "cookable": true,
     "potency": 16,
     "icon": "big-hearty-truffle.webp"
@@ -1453,12 +2063,19 @@
     "id": "chillshroom",
     "name": {
       "en": "Chillshroom",
-      "es": "Seta gélida"
+      "es": "Seta gélida",
+      "fr": "Champi glagla",
+      "de": "Frostling",
+      "it": "Ghiaccino",
+      "ja": "ヒンヤリダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "chilly",
-    "locations": ["Hebra Mountains", "Mount Lanayru"],
+    "locations": [
+      "Hebra Mountains",
+      "Mount Lanayru"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "chillshroom.webp"
@@ -1467,12 +2084,19 @@
     "id": "endura-shroom",
     "name": {
       "en": "Endura Shroom",
-      "es": "Seta briosa"
+      "es": "Seta briosa",
+      "fr": "Champi vigueur",
+      "de": "Fittling",
+      "it": "Gagliardello",
+      "ja": "ガンバリダケ"
     },
     "category": "mushroom",
     "hearts": 1,
     "effect": "enduring",
-    "locations": ["Hyrule Ridge", "Hyrule Field"],
+    "locations": [
+      "Hyrule Ridge",
+      "Hyrule Field"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "endura-shroom.webp"
@@ -1481,12 +2105,19 @@
     "id": "hearty-truffle",
     "name": {
       "en": "Hearty Truffle",
-      "es": "Trufa vivaz"
+      "es": "Trufa vivaz",
+      "fr": "Truffe max",
+      "de": "Maxi-Trüffel",
+      "it": "Cuortufo nero",
+      "ja": "マックストリュフ"
     },
     "category": "mushroom",
     "hearts": 2,
     "effect": "hearty",
-    "locations": ["Great Hyrule Forest", "Hyrule Field"],
+    "locations": [
+      "Great Hyrule Forest",
+      "Hyrule Field"
+    ],
     "cookable": true,
     "potency": 4,
     "icon": "hearty-truffle.webp"
@@ -1495,12 +2126,19 @@
     "id": "hylian-shroom",
     "name": {
       "en": "Hylian Shroom",
-      "es": "Seta de Hyrule"
+      "es": "Seta de Hyrule",
+      "fr": "Champi d'Hyrule",
+      "de": "Hyrule-Pilz",
+      "it": "Hyrulino",
+      "ja": "ハイラルダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": null,
-    "locations": ["Hyrule Field", "West Necluda"],
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
     "cookable": true,
     "icon": "hylian-shroom.webp"
   },
@@ -1508,12 +2146,19 @@
     "id": "ironshroom",
     "name": {
       "en": "Ironshroom",
-      "es": "Seta robusta"
+      "es": "Seta robusta",
+      "fr": "Champi armo",
+      "de": "Rüstling",
+      "it": "Chiodone",
+      "ja": "ヨロイダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "tough",
-    "locations": ["West Necluda", "East Necluda"],
+    "locations": [
+      "West Necluda",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "ironshroom.webp"
@@ -1522,12 +2167,19 @@
     "id": "razorshroom",
     "name": {
       "en": "Razorshroom",
-      "es": "Seta recia"
+      "es": "Seta recia",
+      "fr": "Champi lame",
+      "de": "Schwertling",
+      "it": "Spadarolo",
+      "ja": "ツルギダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "mighty",
-    "locations": ["Great Hyrule Forest", "Tabantha Frontier"],
+    "locations": [
+      "Great Hyrule Forest",
+      "Tabantha Frontier"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "razorshroom.webp"
@@ -1536,12 +2188,19 @@
     "id": "rushroom",
     "name": {
       "en": "Rushroom",
-      "es": "Seta rauda"
+      "es": "Seta rauda",
+      "fr": "Champi tempo",
+      "de": "Spurtling",
+      "it": "Scattola",
+      "ja": "ゴーゴーダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "hasty",
-    "locations": ["Gerudo Highlands", "Hyrule Ridge"],
+    "locations": [
+      "Gerudo Highlands",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "rushroom.webp"
@@ -1550,12 +2209,19 @@
     "id": "silent-shroom",
     "name": {
       "en": "Silent Shroom",
-      "es": "Seta sigilosa"
+      "es": "Seta sigilosa",
+      "fr": "Champi silencio",
+      "de": "Schleichling",
+      "it": "Furtivolo",
+      "ja": "シノビダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "sneaky",
-    "locations": ["Lanayru Great Spring", "West Necluda"],
+    "locations": [
+      "Lanayru Great Spring",
+      "West Necluda"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "silent-shroom.webp"
@@ -1564,12 +2230,19 @@
     "id": "stamella-shroom",
     "name": {
       "en": "Stamella Shroom",
-      "es": "Seta vigorosa"
+      "es": "Seta vigorosa",
+      "fr": "Champi enduro",
+      "de": "Ausdauerling",
+      "it": "Gagliardello",
+      "ja": "ガンバリダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "energizing",
-    "locations": ["Hyrule Ridge", "Hyrule Field"],
+    "locations": [
+      "Hyrule Ridge",
+      "Hyrule Field"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "stamella-shroom.webp"
@@ -1578,12 +2251,19 @@
     "id": "sunshroom",
     "name": {
       "en": "Sunshroom",
-      "es": "Seta ígnea"
+      "es": "Seta ígnea",
+      "fr": "Champi piment",
+      "de": "Glutling",
+      "it": "Caldoncello",
+      "ja": "ポカポカダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "spicy",
-    "locations": ["Eldin Canyon", "Gerudo Highlands"],
+    "locations": [
+      "Eldin Canyon",
+      "Gerudo Highlands"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "sunshroom.webp"
@@ -1592,12 +2272,19 @@
     "id": "zapshroom",
     "name": {
       "en": "Zapshroom",
-      "es": "Seta electro"
+      "es": "Seta electro",
+      "fr": "Champi volt",
+      "de": "Zitterling",
+      "it": "Fulminaccio",
+      "ja": "ビリビリダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
     "effect": "electro",
-    "locations": ["Deep Akkala", "Gerudo Highlands"],
+    "locations": [
+      "Deep Akkala",
+      "Gerudo Highlands"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "zapshroom.webp"
@@ -1606,7 +2293,11 @@
     "id": "amber",
     "name": {
       "en": "Amber",
-      "es": "Ámbar"
+      "es": "Ámbar",
+      "fr": "Ambre brut",
+      "de": "Bernstein",
+      "it": "Ambra",
+      "ja": "コハク"
     },
     "category": "ore",
     "hearts": 0,
@@ -1629,7 +2320,11 @@
     "id": "diamond",
     "name": {
       "en": "Diamond",
-      "es": "Diamante"
+      "es": "Diamante",
+      "fr": "Diamant brut",
+      "de": "Diamant",
+      "it": "Diamante",
+      "ja": "ダイヤモンド"
     },
     "category": "ore",
     "hearts": 0,
@@ -1648,7 +2343,11 @@
     "id": "flint",
     "name": {
       "en": "Flint",
-      "es": "Pedernal"
+      "es": "Pedernal",
+      "fr": "Silex",
+      "de": "Feuerstein",
+      "it": "Pietra focaia",
+      "ja": "火打ち石"
     },
     "category": "ore",
     "hearts": 0,
@@ -1671,12 +2370,19 @@
     "id": "luminous-stone",
     "name": {
       "en": "Luminous Stone",
-      "es": "Gema luminosa"
+      "es": "Gema luminosa",
+      "fr": "Gemme nox",
+      "de": "Leuchtstein",
+      "it": "Lumiserite",
+      "ja": "夜光石"
     },
     "category": "ore",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Highlands", "Hyrule Field"],
+    "locations": [
+      "Gerudo Highlands",
+      "Hyrule Field"
+    ],
     "cookable": true,
     "icon": "luminous-stone.webp"
   },
@@ -1684,7 +2390,11 @@
     "id": "opal",
     "name": {
       "en": "Opal",
-      "es": "Ópalo"
+      "es": "Ópalo",
+      "fr": "Opale brute",
+      "de": "Opal",
+      "it": "Opale",
+      "ja": "オパール"
     },
     "category": "ore",
     "hearts": 0,
@@ -1706,7 +2416,11 @@
     "id": "ruby",
     "name": {
       "en": "Ruby",
-      "es": "Rubí"
+      "es": "Rubí",
+      "fr": "Rubis brut",
+      "de": "Rhodonit",
+      "it": "Rubino",
+      "ja": "ルビー"
     },
     "category": "ore",
     "hearts": 0,
@@ -1726,7 +2440,11 @@
     "id": "sapphire",
     "name": {
       "en": "Sapphire",
-      "es": "Zafiro"
+      "es": "Zafiro",
+      "fr": "Saphir brut",
+      "de": "Saphir",
+      "it": "Zaffiro",
+      "ja": "サファイア"
     },
     "category": "ore",
     "hearts": 0,
@@ -1744,12 +2462,20 @@
     "id": "topaz",
     "name": {
       "en": "Topaz",
-      "es": "Topacio"
+      "es": "Topacio",
+      "fr": "Topaze brute",
+      "de": "Topas",
+      "it": "Topazio",
+      "ja": "トパーズ"
     },
     "category": "ore",
     "hearts": 0,
     "effect": null,
-    "locations": ["Gerudo Highlands", "Hyrule Field", "Tabantha Frontier"],
+    "locations": [
+      "Gerudo Highlands",
+      "Hyrule Field",
+      "Tabantha Frontier"
+    ],
     "cookable": true,
     "icon": "topaz.webp"
   },
@@ -1757,12 +2483,19 @@
     "id": "acorn",
     "name": {
       "en": "Acorn",
-      "es": "Bellota"
+      "es": "Bellota",
+      "fr": "Gland",
+      "de": "Eichel",
+      "it": "Ghianda",
+      "ja": "どんくり"
     },
     "category": "other",
     "hearts": 0.25,
     "effect": null,
-    "locations": ["Forest floors under trees", "Dropped by squirrels"],
+    "locations": [
+      "Forest floors under trees",
+      "Dropped by squirrels"
+    ],
     "cookable": true,
     "duration": 20,
     "icon": "acorn.webp"
@@ -1771,12 +2504,19 @@
     "id": "chickaloo-tree-nut",
     "name": {
       "en": "Chickaloo Tree Nut",
-      "es": "Fruto de árbol"
+      "es": "Fruto de árbol",
+      "fr": "Fruit d'oiseau",
+      "de": "Vogelnuss",
+      "it": "Nocciola degli uccellini",
+      "ja": "小鳥の木の実"
     },
     "category": "other",
     "hearts": 0.25,
     "effect": null,
-    "locations": ["Forest floors under trees", "Dropped by sparrows"],
+    "locations": [
+      "Forest floors under trees",
+      "Dropped by sparrows"
+    ],
     "cookable": true,
     "duration": 10,
     "icon": "chickaloo-tree-nut.webp"
@@ -1785,12 +2525,18 @@
     "id": "dinraals-claw",
     "name": {
       "en": "Dinraal's Claw",
-      "es": "Garra de Elden"
+      "es": "Garra de Elden",
+      "fr": "Griffe d'Ordrac",
+      "de": "Eldra-Klaue",
+      "it": "Artiglio di Oldra",
+      "ja": "オルドラの爪"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Dinraal — Eldin Mountains, Tanagar Canyon"],
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
     "cookable": true,
     "duration": 180,
     "icon": "dinraals-claw.webp"
@@ -1799,12 +2545,18 @@
     "id": "dinraals-scale",
     "name": {
       "en": "Dinraal's Scale",
-      "es": "Escama de Elden"
+      "es": "Escama de Elden",
+      "fr": "Écaille d'Ordrac",
+      "de": "Eldra-Schuppe",
+      "it": "Squama di Oldra",
+      "ja": "オルドラのウロコ"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Dinraal — Eldin Mountains, Tanagar Canyon"],
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
     "cookable": true,
     "duration": 60,
     "icon": "dinraals-scale.webp"
@@ -1813,12 +2565,18 @@
     "id": "faroshs-claw",
     "name": {
       "en": "Farosh's Claw",
-      "es": "Garra de Faren"
+      "es": "Garra de Faren",
+      "fr": "Griffe de Rordrac",
+      "de": "Farodra-Klaue",
+      "it": "Artiglio di Firodra",
+      "ja": "フロドラの爪"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Farosh — Lake Floria, Riola Spring"],
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
     "cookable": true,
     "duration": 180,
     "icon": "faroshs-claw.webp"
@@ -1827,12 +2585,18 @@
     "id": "faroshs-scale",
     "name": {
       "en": "Farosh's Scale",
-      "es": "Escama de Faren"
+      "es": "Escama de Faren",
+      "fr": "Écaille de Rordrac",
+      "de": "Farodra-Schuppe",
+      "it": "Squama di Firodra",
+      "ja": "フロドラのウロコ"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Farosh — Lake Floria, Riola Spring"],
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
     "cookable": true,
     "duration": 60,
     "icon": "faroshs-scale.webp"
@@ -1841,12 +2605,18 @@
     "id": "monster-extract",
     "name": {
       "en": "Monster Extract",
-      "es": "Esencia de monstruo"
+      "es": "Esencia de monstruo",
+      "fr": "Extrait de monstre",
+      "de": "Monster-Essenz",
+      "it": "Essenza di mostro",
+      "ja": "ケモノエキス"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Kilton's Fang and Bone shop"],
+    "locations": [
+      "Kilton's Fang and Bone shop"
+    ],
     "cookable": true,
     "icon": "monster-extract.webp"
   },
@@ -1854,12 +2624,18 @@
     "id": "naydras-claw",
     "name": {
       "en": "Naydra's Claw",
-      "es": "Garra de Nayen"
+      "es": "Garra de Nayen",
+      "fr": "Griffe de Nedrac",
+      "de": "Naydra-Klaue",
+      "it": "Artiglio di Neldra",
+      "ja": "ネルドラの爪"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Naydra — Mount Lanayru, Lanayru Promenade"],
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
     "cookable": true,
     "duration": 180,
     "icon": "naydras-claw.webp"
@@ -1868,12 +2644,18 @@
     "id": "naydras-scale",
     "name": {
       "en": "Naydra's Scale",
-      "es": "Escama de Nayen"
+      "es": "Escama de Nayen",
+      "fr": "Écaille de Nedrac",
+      "de": "Naydra-Schuppe",
+      "it": "Squama di Neldra",
+      "ja": "ネルドラのウロコ"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Naydra — Mount Lanayru, Lanayru Promenade"],
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
     "cookable": true,
     "duration": 60,
     "icon": "naydras-scale.webp"
@@ -1882,12 +2664,18 @@
     "id": "shard-of-dinraals-fang",
     "name": {
       "en": "Shard of Dinraal's Fang",
-      "es": "Colmillo de Elden"
+      "es": "Colmillo de Elden",
+      "fr": "Éclat de croc d'Ordrac",
+      "de": "Eldra-Zahn",
+      "it": "Dente di Oldra",
+      "ja": "オルドラの牙のかけら"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Dinraal — Eldin Mountains, Tanagar Canyon"],
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
     "cookable": true,
     "duration": 600,
     "icon": "shard-of-dinraals-fang.webp"
@@ -1896,12 +2684,18 @@
     "id": "shard-of-dinraals-horn",
     "name": {
       "en": "Shard of Dinraal's Horn",
-      "es": "Cuerno de Elden"
+      "es": "Cuerno de Elden",
+      "fr": "Éclat de corne d'Ordrac",
+      "de": "Eldra-Hornsplitter",
+      "it": "Pezzo di corno di Oldra",
+      "ja": "オルドラの角のかけら"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Dinraal — Eldin Mountains, Tanagar Canyon"],
+    "locations": [
+      "Dinraal — Eldin Mountains, Tanagar Canyon"
+    ],
     "cookable": true,
     "duration": 1800,
     "icon": "shard-of-dinraals-horn.webp"
@@ -1910,12 +2704,18 @@
     "id": "shard-of-faroshs-fang",
     "name": {
       "en": "Shard of Farosh's Fang",
-      "es": "Colmillo de Faren"
+      "es": "Colmillo de Faren",
+      "fr": "Éclat de croc de Rordrac",
+      "de": "Farodra-Zahn",
+      "it": "Dente di Firodra",
+      "ja": "フロドラの牙のかけら"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Farosh — Lake Floria, Riola Spring"],
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
     "cookable": true,
     "duration": 600,
     "icon": "shard-of-faroshs-fang.webp"
@@ -1924,12 +2724,18 @@
     "id": "shard-of-faroshs-horn",
     "name": {
       "en": "Shard of Farosh's Horn",
-      "es": "Cuerno de Faren"
+      "es": "Cuerno de Faren",
+      "fr": "Éclat de corne de Rordrac",
+      "de": "Farodra-Hornsplitter",
+      "it": "Pezzo di corno di Firodra",
+      "ja": "フロドラの角のかけら"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Farosh — Lake Floria, Riola Spring"],
+    "locations": [
+      "Farosh — Lake Floria, Riola Spring"
+    ],
     "cookable": true,
     "duration": 1800,
     "icon": "shard-of-faroshs-horn.webp"
@@ -1938,12 +2744,18 @@
     "id": "shard-of-naydras-fang",
     "name": {
       "en": "Shard of Naydra's Fang",
-      "es": "Colmillo de Nayen"
+      "es": "Colmillo de Nayen",
+      "fr": "Éclat de croc de Nedrac",
+      "de": "Naydra-Zahn",
+      "it": "Dente di Neldra",
+      "ja": "ネルドラの牙のかけら"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Naydra — Mount Lanayru, Lanayru Promenade"],
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
     "cookable": true,
     "duration": 600,
     "icon": "shard-of-naydras-fang.webp"
@@ -1952,12 +2764,18 @@
     "id": "shard-of-naydras-horn",
     "name": {
       "en": "Shard of Naydra's Horn",
-      "es": "Cuerno de Nayen"
+      "es": "Cuerno de Nayen",
+      "fr": "Éclat de corne de Nedrac",
+      "de": "Naydra-Hornsplitter",
+      "it": "Pezzo di corno di Neldra",
+      "ja": "ネルドラの角のかけら"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Naydra — Mount Lanayru, Lanayru Promenade"],
+    "locations": [
+      "Naydra — Mount Lanayru, Lanayru Promenade"
+    ],
     "cookable": true,
     "duration": 1800,
     "icon": "shard-of-naydras-horn.webp"
@@ -1966,12 +2784,19 @@
     "id": "star-fragment",
     "name": {
       "en": "Star Fragment",
-      "es": "Fragmento de estrella"
+      "es": "Fragmento de estrella",
+      "fr": "Fragment d'étoile",
+      "de": "Sternsplitter",
+      "it": "Scheggia di stella",
+      "ja": "星のかけら"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Shooting stars at night", "Dropped by Lynels (rare)"],
+    "locations": [
+      "Shooting stars at night",
+      "Dropped by Lynels (rare)"
+    ],
     "cookable": true,
     "duration": 60,
     "icon": "star-fragment.webp"
@@ -1980,12 +2805,18 @@
     "id": "wood",
     "name": {
       "en": "Wood",
-      "es": "Montón de leña"
+      "es": "Montón de leña",
+      "fr": "Fagot de bois",
+      "de": "Holzbündel",
+      "it": "Fascio di legna",
+      "ja": "薪の束"
     },
     "category": "other",
     "hearts": 0,
     "effect": null,
-    "locations": ["Felled trees across Hyrule"],
+    "locations": [
+      "Felled trees across Hyrule"
+    ],
     "cookable": true,
     "icon": "wood.webp"
   },
@@ -1993,7 +2824,11 @@
     "id": "cane-sugar",
     "name": {
       "en": "Cane Sugar",
-      "es": "Caña de azúcar"
+      "es": "Caña de azúcar",
+      "fr": "Canne à sucre",
+      "de": "Rohrzucker",
+      "it": "Canna da zucchero",
+      "ja": "きび砂糖"
     },
     "category": "seasoning",
     "hearts": 0,
@@ -2011,12 +2846,19 @@
     "id": "courser-bee-honey",
     "name": {
       "en": "Courser Bee Honey",
-      "es": "Miel de vigor"
+      "es": "Miel de vigor",
+      "fr": "Rayon de miel enduro",
+      "de": "Ausdauerhonig",
+      "it": "Miele di ape briosa",
+      "ja": "ガンバリバチのハチミツ"
     },
     "category": "seasoning",
     "hearts": 2,
     "effect": "energizing",
-    "locations": ["Hyrule Field", "Tabantha Frontier"],
+    "locations": [
+      "Hyrule Field",
+      "Tabantha Frontier"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "courser-bee-honey.webp"
@@ -2025,12 +2867,18 @@
     "id": "goron-spice",
     "name": {
       "en": "Goron Spice",
-      "es": "Especias goron"
+      "es": "Especias goron",
+      "fr": "Flacon d'épices gorons",
+      "de": "Goronengewürz",
+      "it": "Spezie Goron",
+      "ja": "ゴロンの香辛粉"
     },
     "category": "seasoning",
     "hearts": 0,
     "effect": null,
-    "locations": ["Goron City general store"],
+    "locations": [
+      "Goron City general store"
+    ],
     "cookable": true,
     "potency": 1,
     "duration": 60,
@@ -2040,7 +2888,11 @@
     "id": "hylian-rice",
     "name": {
       "en": "Hylian Rice",
-      "es": "Arroz de Hyrule"
+      "es": "Arroz de Hyrule",
+      "fr": "Boisseau de riz",
+      "de": "Hyrule-Reis",
+      "it": "Riso di Hyrule",
+      "ja": "ハイラル米"
     },
     "category": "seasoning",
     "hearts": 1,
@@ -2057,12 +2909,19 @@
     "id": "rock-salt",
     "name": {
       "en": "Rock Salt",
-      "es": "Halita"
+      "es": "Halita",
+      "fr": "Cristal de sel",
+      "de": "Steinsalz",
+      "it": "Salgemma",
+      "ja": "岩塩"
     },
     "category": "seasoning",
     "hearts": 0,
     "effect": null,
-    "locations": ["Ore deposits", "General stores"],
+    "locations": [
+      "Ore deposits",
+      "General stores"
+    ],
     "cookable": true,
     "duration": 30,
     "icon": "rock-salt.webp"
@@ -2071,12 +2930,19 @@
     "id": "tabantha-wheat",
     "name": {
       "en": "Tabantha Wheat",
-      "es": "Trigo de Tabanta"
+      "es": "Trigo de Tabanta",
+      "fr": "Boisseau de blé",
+      "de": "Tabanta-Weizen",
+      "it": "Grano di Colbacco",
+      "ja": "タバンタ小麦"
     },
     "category": "seasoning",
     "hearts": 1,
     "effect": null,
-    "locations": ["Rito Village general store", "Cut grass in Tabantha"],
+    "locations": [
+      "Rito Village general store",
+      "Cut grass in Tabantha"
+    ],
     "cookable": true,
     "duration": 30,
     "icon": "tabantha-wheat.webp"
@@ -2085,12 +2951,19 @@
     "id": "armoranth",
     "name": {
       "en": "Armoranth",
-      "es": "Bulbo robusto"
+      "es": "Bulbo robusto",
+      "fr": "Fleur armo",
+      "de": "Rüstgras",
+      "it": "Carapacciofo",
+      "ja": "ヨロイソウ"
     },
     "category": "vegetable",
     "hearts": 0,
     "effect": "tough",
-    "locations": ["Akkala Highlands", "Hyrule Ridge"],
+    "locations": [
+      "Akkala Highlands",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "armoranth.webp"
@@ -2099,12 +2972,19 @@
     "id": "big-hearty-radish",
     "name": {
       "en": "Big Hearty Radish",
-      "es": "Rábano vivaz grande"
+      "es": "Rábano vivaz grande",
+      "fr": "Gros radis max",
+      "de": "Große Maxi-Rübe",
+      "it": "Cuoranello grande",
+      "ja": "大マックスラディッシュ"
     },
     "category": "vegetable",
     "hearts": 4,
     "effect": "hearty",
-    "locations": ["Akkala Highlands", "Lanayru Great Spring"],
+    "locations": [
+      "Akkala Highlands",
+      "Lanayru Great Spring"
+    ],
     "cookable": true,
     "potency": 20,
     "icon": "big-hearty-radish.webp"
@@ -2113,12 +2993,19 @@
     "id": "blue-nightshade",
     "name": {
       "en": "Blue Nightshade",
-      "es": "Flor sigilosa"
+      "es": "Flor sigilosa",
+      "fr": "Fleur silencio",
+      "de": "Schleichglöckchen",
+      "it": "Silentella",
+      "ja": "しのび草"
     },
     "category": "vegetable",
     "hearts": 0,
     "effect": "sneaky",
-    "locations": ["West Necluda", "Lanayru Great Spring"],
+    "locations": [
+      "West Necluda",
+      "Lanayru Great Spring"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "blue-nightshade.webp"
@@ -2127,12 +3014,19 @@
     "id": "cool-safflina",
     "name": {
       "en": "Cool Safflina",
-      "es": "Hierba gélida"
+      "es": "Hierba gélida",
+      "fr": "Herbes glagla",
+      "de": "Frostkraut",
+      "it": "Erba del gelo",
+      "ja": "ヒンヤリハーブ"
     },
     "category": "vegetable",
     "hearts": 0,
     "effect": "chilly",
-    "locations": ["Hebra Mountains", "Gerudo Highlands"],
+    "locations": [
+      "Hebra Mountains",
+      "Gerudo Highlands"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "cool-safflina.webp"
@@ -2141,12 +3035,19 @@
     "id": "electric-safflina",
     "name": {
       "en": "Electric Safflina",
-      "es": "Hierba electro"
+      "es": "Hierba electro",
+      "fr": "Herbes volt",
+      "de": "Zitterkraut",
+      "it": "Erba shock",
+      "ja": "ビリビリハーブ"
     },
     "category": "vegetable",
     "hearts": 0,
     "effect": "electro",
-    "locations": ["Gerudo Desert", "Hyrule Ridge"],
+    "locations": [
+      "Gerudo Desert",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "electric-safflina.webp"
@@ -2155,12 +3056,19 @@
     "id": "endura-carrot",
     "name": {
       "en": "Endura Carrot",
-      "es": "Zanahoria briosa"
+      "es": "Zanahoria briosa",
+      "fr": "Carotte vigueur",
+      "de": "Fitkarotte",
+      "it": "Briocarota",
+      "ja": "ガッツニンジン"
     },
     "category": "vegetable",
     "hearts": 2,
     "effect": "enduring",
-    "locations": ["Hyrule Ridge", "Faron Grasslands"],
+    "locations": [
+      "Hyrule Ridge",
+      "Faron Grasslands"
+    ],
     "cookable": true,
     "potency": 4,
     "icon": "endura-carrot.webp"
@@ -2169,12 +3077,18 @@
     "id": "fortified-pumpkin",
     "name": {
       "en": "Fortified Pumpkin",
-      "es": "Calabaza robusta"
+      "es": "Calabaza robusta",
+      "fr": "Citrouille armo",
+      "de": "Rüstungskürbis",
+      "it": "Corazzucca",
+      "ja": "ヨロイカボチャ"
     },
     "category": "vegetable",
     "hearts": 0.5,
     "effect": "tough",
-    "locations": ["Kakariko Village"],
+    "locations": [
+      "Kakariko Village"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "fortified-pumpkin.webp"
@@ -2183,12 +3097,19 @@
     "id": "hearty-radish",
     "name": {
       "en": "Hearty Radish",
-      "es": "Rábano vivaz"
+      "es": "Rábano vivaz",
+      "fr": "Radis max",
+      "de": "Maxi-Rübe",
+      "it": "Cuoranello",
+      "ja": "マックスラディッシュ"
     },
     "category": "vegetable",
     "hearts": 2.5,
     "effect": "hearty",
-    "locations": ["Hyrule Ridge", "East Necluda"],
+    "locations": [
+      "Hyrule Ridge",
+      "East Necluda"
+    ],
     "cookable": true,
     "potency": 12,
     "icon": "hearty-radish.webp"
@@ -2197,12 +3118,19 @@
     "id": "hyrule-herb",
     "name": {
       "en": "Hyrule Herb",
-      "es": "Hierba de Hyrule"
+      "es": "Hierba de Hyrule",
+      "fr": "Herbes d'Hyrule",
+      "de": "Hyrule-Gras",
+      "it": "Erba di Hyrule",
+      "ja": "ハイラル草"
     },
     "category": "vegetable",
     "hearts": 1,
     "effect": null,
-    "locations": ["Hyrule Field", "Akkala Highlands"],
+    "locations": [
+      "Hyrule Field",
+      "Akkala Highlands"
+    ],
     "cookable": true,
     "icon": "hyrule-herb.webp"
   },
@@ -2210,12 +3138,19 @@
     "id": "mighty-thistle",
     "name": {
       "en": "Mighty Thistle",
-      "es": "Bulbo recio"
+      "es": "Bulbo recio",
+      "fr": "Fleur lame",
+      "de": "Schwertgras",
+      "it": "Spadacciofo",
+      "ja": "ツルギソウ"
     },
     "category": "vegetable",
     "hearts": 0,
     "effect": "mighty",
-    "locations": ["West Necluda", "Faron Grasslands"],
+    "locations": [
+      "West Necluda",
+      "Faron Grasslands"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "mighty-thistle.webp"
@@ -2224,12 +3159,19 @@
     "id": "silent-princess",
     "name": {
       "en": "Silent Princess",
-      "es": "Princesa de la calma"
+      "es": "Princesa de la calma",
+      "fr": "Princesse de la sérénité",
+      "de": "Prinzessinnen-Enzian",
+      "it": "Principessa serena",
+      "ja": "姫しずか"
     },
     "category": "vegetable",
     "hearts": 1,
     "effect": "sneaky",
-    "locations": ["Hyrule Ridge", "West Necluda"],
+    "locations": [
+      "Hyrule Ridge",
+      "West Necluda"
+    ],
     "cookable": true,
     "potency": 3,
     "icon": "silent-princess.webp"
@@ -2238,12 +3180,18 @@
     "id": "swift-carrot",
     "name": {
       "en": "Swift Carrot",
-      "es": "Zanahoria rauda"
+      "es": "Zanahoria rauda",
+      "fr": "Carotte tempo",
+      "de": "Spurtkraut",
+      "it": "Carota sprint",
+      "ja": "ゴーゴーニンジン"
     },
     "category": "vegetable",
     "hearts": 0.5,
     "effect": "hasty",
-    "locations": ["Kakariko Village"],
+    "locations": [
+      "Kakariko Village"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "swift-carrot.webp"
@@ -2252,12 +3200,19 @@
     "id": "swift-violet",
     "name": {
       "en": "Swift Violet",
-      "es": "Violeta rauda"
+      "es": "Violeta rauda",
+      "fr": "Violettes tempo",
+      "de": "Spurtveilchen",
+      "it": "Viola sprint",
+      "ja": "ゴーゴースミレ"
     },
     "category": "vegetable",
     "hearts": 0,
     "effect": "hasty",
-    "locations": ["Gerudo Highlands", "Hebra Mountains"],
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
     "cookable": true,
     "potency": 2,
     "icon": "swift-violet.webp"
@@ -2266,12 +3221,19 @@
     "id": "warm-safflina",
     "name": {
       "en": "Warm Safflina",
-      "es": "Hierba ígnea"
+      "es": "Hierba ígnea",
+      "fr": "Herbes piment",
+      "de": "Glutkraut",
+      "it": "Erba del sole",
+      "ja": "ポカポカハーブ"
     },
     "category": "vegetable",
     "hearts": 0,
     "effect": "spicy",
-    "locations": ["Gerudo Desert", "Hyrule Ridge"],
+    "locations": [
+      "Gerudo Desert",
+      "Hyrule Ridge"
+    ],
     "cookable": true,
     "potency": 1,
     "icon": "warm-safflina.webp"

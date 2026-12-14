@@ -38,6 +38,11 @@ export type EffectId =
 export interface LocalizedText {
   en: string;
   es?: string;
+  fr?: string;
+  de?: string;
+  it?: string;
+  ja?: string;
+  pt?: string;
 }
 
 export interface Ingredient {

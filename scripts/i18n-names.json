@@ -1,0 +1,5137 @@
+{
+  "totk/ingredients/golden-apple": {
+    "fr": "Pomme d'or",
+    "de": "Goldapfel",
+    "it": "Mela dorata",
+    "ja": "金のリンゴ"
+  },
+  "totk/ingredients/palm-fruit": {
+    "fr": "Noix de coco",
+    "de": "Palmfrucht",
+    "it": "Noce di palma",
+    "ja": "ヤシの実"
+  },
+  "totk/ingredients/hylian-tomato": {
+    "fr": "Grappe de tomates d'Hyrule",
+    "de": "Hyrule-Tomate",
+    "it": "Pomodorini di Hyrule",
+    "ja": "ハイラルトマト"
+  },
+  "totk/ingredients/apple": {
+    "fr": "Pomme",
+    "de": "Apfel",
+    "it": "Mela",
+    "ja": "リンゴ"
+  },
+  "totk/ingredients/wildberry": {
+    "fr": "Baie",
+    "de": "Wildbeere",
+    "it": "Lampone",
+    "ja": "イチゴ"
+  },
+  "totk/ingredients/voltfruit": {
+    "fr": "Fruit volt",
+    "de": "Zitterfrucht",
+    "it": "Frutto shock",
+    "ja": "ビリビリフルーツ"
+  },
+  "totk/ingredients/fleet-lotus-seeds": {
+    "fr": "Fruit de lotus tempo",
+    "de": "Spurtlotos",
+    "it": "Slancioloto",
+    "ja": "ゴーゴーハスの実"
+  },
+  "totk/ingredients/hydromelon": {
+    "fr": "Melon glagla",
+    "de": "Frostmelone",
+    "it": "Melone fresco",
+    "ja": "ヒンヤリメロン"
+  },
+  "totk/ingredients/mighty-bananas": {
+    "fr": "Bananes lame",
+    "de": "Schwertbanane",
+    "it": "Bananalame",
+    "ja": "ツルギバナナ"
+  },
+  "totk/ingredients/spicy-pepper": {
+    "fr": "Piment",
+    "de": "Chili",
+    "it": "Caldoperone",
+    "ja": "ポカポカ草の実"
+  },
+  "totk/ingredients/fire-fruit": {
+    "fr": "Fruit de feu",
+    "de": "Feuerfrucht",
+    "it": "Frutto igneo",
+    "ja": "火炎の実"
+  },
+  "totk/ingredients/ice-fruit": {
+    "fr": "Fruit de gel",
+    "de": "Eisfrucht",
+    "it": "Frutto glaciale",
+    "ja": "冷気の実"
+  },
+  "totk/ingredients/shock-fruit": {
+    "fr": "Fruit de foudre",
+    "de": "Elektrofrucht",
+    "it": "Frutto elettrico",
+    "ja": "電気の実"
+  },
+  "totk/ingredients/splash-fruit": {
+    "fr": "Fruit d'eau",
+    "de": "Wasserfrucht",
+    "it": "Idrofrutto",
+    "ja": "水の実"
+  },
+  "totk/ingredients/dazzlefruit": {
+    "fr": "Fruit de clarté",
+    "de": "Funkelfrucht",
+    "it": "Lucino",
+    "ja": "カガヤキの実"
+  },
+  "totk/ingredients/bomb-flower": {
+    "fr": "Fleur bombe",
+    "de": "Donnerblume",
+    "it": "Fiore bomba",
+    "ja": "バクダン花"
+  },
+  "totk/ingredients/puffshroom": {
+    "fr": "Champi fumigène",
+    "de": "Qualmerling",
+    "it": "Affumiceto",
+    "ja": "ケムリダケ"
+  },
+  "totk/ingredients/muddle-bud": {
+    "fr": "Fleur de confusion",
+    "de": "Irrknospe",
+    "it": "Fiore frastornante",
+    "ja": "コンラン花"
+  },
+  "totk/ingredients/big-hearty-truffle": {
+    "fr": "Grosse truffe max",
+    "de": "Maxi-Edeltrüffel",
+    "it": "Cuortufo bianco",
+    "ja": "大マックストリュフ"
+  },
+  "totk/ingredients/hearty-truffle": {
+    "fr": "Truffe max",
+    "de": "Maxi-Trüffel",
+    "it": "Cuortufo nero",
+    "ja": "マックストリュフ"
+  },
+  "totk/ingredients/endura-shroom": {
+    "fr": "Champi vigueur",
+    "de": "Fittling",
+    "it": "Gagliardello",
+    "ja": "ガッツダケ"
+  },
+  "totk/ingredients/rushroom": {
+    "fr": "Champi tempo",
+    "de": "Spurtling",
+    "it": "Scattola",
+    "ja": "ゴーゴーダケ"
+  },
+  "totk/ingredients/brightcap": {
+    "fr": "Champi lumos",
+    "de": "Leuchtpilz",
+    "it": "Lucentino",
+    "ja": "アカリダケ"
+  },
+  "totk/ingredients/stamella-shroom": {
+    "fr": "Champi enduro",
+    "de": "Ausdauerling",
+    "it": "Vigorino",
+    "ja": "ガンバリダケ"
+  },
+  "totk/ingredients/chillshroom": {
+    "fr": "Champi glagla",
+    "de": "Frostling",
+    "it": "Ghiaccino",
+    "ja": "ヒンヤリダケ"
+  },
+  "totk/ingredients/sunshroom": {
+    "fr": "Champi piment",
+    "de": "Glutling",
+    "it": "Caldoncello",
+    "ja": "ポカポカダケ"
+  },
+  "totk/ingredients/hylian-shroom": {
+    "fr": "Champi d'Hyrule",
+    "de": "Hyrule-Pilz",
+    "it": "Hyrulino",
+    "ja": "ハイラルダケ"
+  },
+  "totk/ingredients/zapshroom": {
+    "fr": "Champi volt",
+    "de": "Zitterling",
+    "it": "Fulminaccio",
+    "ja": "ビリビリダケ"
+  },
+  "totk/ingredients/silent-shroom": {
+    "fr": "Champi silencio",
+    "de": "Schleichling",
+    "it": "Furtivolo",
+    "ja": "シノビダケ"
+  },
+  "totk/ingredients/razorshroom": {
+    "fr": "Champi lame",
+    "de": "Schwertling",
+    "it": "Spadarolo",
+    "ja": "ツルギダケ"
+  },
+  "totk/ingredients/ironshroom": {
+    "fr": "Champi armo",
+    "de": "Rüstling",
+    "it": "Chiodone",
+    "ja": "ヨロイダケ"
+  },
+  "totk/ingredients/skyshroom": {
+    "fr": "Champi céleste",
+    "de": "Himmelspilz",
+    "it": "Celestiolo",
+    "ja": "ソラダケ"
+  },
+  "totk/ingredients/big-hearty-radish": {
+    "fr": "Gros radis max",
+    "de": "Große Maxi-Rübe",
+    "it": "Cuoranello grande",
+    "ja": "大マックスラディッシュ"
+  },
+  "totk/ingredients/hearty-radish": {
+    "fr": "Radis max",
+    "de": "Maxi-Rübe",
+    "it": "Cuoranello",
+    "ja": "マックスラディッシュ"
+  },
+  "totk/ingredients/endura-carrot": {
+    "fr": "Carotte vigueur",
+    "de": "Fitkarotte",
+    "it": "Briocarota",
+    "ja": "ガッツニンジン"
+  },
+  "totk/ingredients/hyrule-herb": {
+    "fr": "Herbes d'Hyrule",
+    "de": "Hyrule-Gras",
+    "it": "Erba di Hyrule",
+    "ja": "ハイラル草"
+  },
+  "totk/ingredients/silent-princess": {
+    "fr": "Princesse de la sérénité",
+    "de": "Prinzessinnen-Enzian",
+    "it": "Principessa serena",
+    "ja": "姫しずか"
+  },
+  "totk/ingredients/fortified-pumpkin": {
+    "fr": "Citrouille armo",
+    "de": "Rüstungskürbis",
+    "it": "Corazzucca",
+    "ja": "ヨロイカボチャ"
+  },
+  "totk/ingredients/sun-pumpkin": {
+    "fr": "Citrouille radieuse",
+    "de": "Sonnenkürbis",
+    "it": "Eliozucca",
+    "ja": "ヒダマリカボチャ"
+  },
+  "totk/ingredients/swift-carrot": {
+    "fr": "Carotte tempo",
+    "de": "Spurtkarotte",
+    "it": "Carota sprint",
+    "ja": "ゴーゴーニンジン"
+  },
+  "totk/ingredients/stambulb": {
+    "fr": "Gousse enduro",
+    "de": "Ausdauerknolle",
+    "it": "Pianta del vigore",
+    "ja": "ガンバリ草"
+  },
+  "totk/ingredients/korok-frond": {
+    "fr": "Feuille korogu",
+    "de": "Krog-Wedel",
+    "it": "Foglia Korogu",
+    "ja": "コログの葉"
+  },
+  "totk/ingredients/cool-safflina": {
+    "fr": "Herbes glagla",
+    "de": "Frostkraut",
+    "it": "Erba del gelo",
+    "ja": "ヒンヤリハーブ"
+  },
+  "totk/ingredients/warm-safflina": {
+    "fr": "Herbes piment",
+    "de": "Glutkraut",
+    "it": "Erba del sole",
+    "ja": "ポカポカハーブ"
+  },
+  "totk/ingredients/mighty-thistle": {
+    "fr": "Fleur lame",
+    "de": "Schwertgras",
+    "it": "Spadacciofo",
+    "ja": "ツルギソウ"
+  },
+  "totk/ingredients/armoranth": {
+    "fr": "Fleur armo",
+    "de": "Rüstgras",
+    "it": "Carapacciofo",
+    "ja": "ヨロイソウ"
+  },
+  "totk/ingredients/blue-nightshade": {
+    "fr": "Fleur silencio",
+    "de": "Schleichglöckchen",
+    "it": "Silentella",
+    "ja": "しのび草"
+  },
+  "totk/ingredients/electric-safflina": {
+    "fr": "Herbes volt",
+    "de": "Zitterkraut",
+    "it": "Erba shock",
+    "ja": "ビリビリハーブ"
+  },
+  "totk/ingredients/swift-violet": {
+    "fr": "Violettes tempo",
+    "de": "Spurtveilchen",
+    "it": "Viola sprint",
+    "ja": "ゴーゴースミレ"
+  },
+  "totk/ingredients/sundelion": {
+    "fr": "Fleur radieuse",
+    "de": "Sonnenfleckchen",
+    "it": "Tarassaco del sole",
+    "ja": "ヒダマリ草"
+  },
+  "totk/ingredients/raw-gourmet-meat": {
+    "fr": "Venaison divine",
+    "de": "Luxuswild",
+    "it": "Carne XXL",
+    "ja": "極上ケモノ肉"
+  },
+  "totk/ingredients/raw-whole-bird": {
+    "fr": "Volaille divine",
+    "de": "Luxusgeflügel",
+    "it": "Pollame XXL",
+    "ja": "極上トリ肉"
+  },
+  "totk/ingredients/raw-prime-meat": {
+    "fr": "Venaison fine",
+    "de": "Edelwild",
+    "it": "Carne XL",
+    "ja": "上ケモノ肉"
+  },
+  "totk/ingredients/raw-bird-thigh": {
+    "fr": "Viande de volaille fine",
+    "de": "Edelgeflügel",
+    "it": "Pollame XL",
+    "ja": "上トリ肉"
+  },
+  "totk/ingredients/raw-meat": {
+    "fr": "Venaison",
+    "de": "Wild",
+    "it": "Carne",
+    "ja": "ケモノ肉"
+  },
+  "totk/ingredients/raw-bird-drumstick": {
+    "fr": "Viande de volaille",
+    "de": "Geflügel",
+    "it": "Pollame",
+    "ja": "トリ肉"
+  },
+  "totk/ingredients/courser-bee-honey": {
+    "fr": "Rayon de miel enduro",
+    "de": "Ausdauerhonig",
+    "it": "Miele di ape briosa",
+    "ja": "ガンバリバチのハチミツ"
+  },
+  "totk/ingredients/hylian-rice": {
+    "fr": "Boisseau de riz",
+    "de": "Hyrule-Reis",
+    "it": "Riso di Hyrule",
+    "ja": "ハイラル米"
+  },
+  "totk/ingredients/bird-egg": {
+    "fr": "Œuf de volatile",
+    "de": "Ei",
+    "it": "Uovo",
+    "ja": "トリのタマゴ"
+  },
+  "totk/ingredients/tabantha-wheat": {
+    "fr": "Boisseau de blé",
+    "de": "Tabanta-Weizen",
+    "it": "Grano di Colbacco",
+    "ja": "タバンタ小麦"
+  },
+  "totk/ingredients/hateno-cheese": {
+    "fr": "Fromage d'Elimith",
+    "de": "Hateno-Käse",
+    "it": "Formaggio di Finterra",
+    "ja": "ハテノチーズ"
+  },
+  "totk/ingredients/fresh-milk": {
+    "fr": "Bouteille de lait frais",
+    "de": "Milch",
+    "it": "Latte fresco",
+    "ja": "フレッシュミルク"
+  },
+  "totk/ingredients/acorn": {
+    "fr": "Gland",
+    "de": "Eichel",
+    "it": "Ghianda",
+    "ja": "どんぐり"
+  },
+  "totk/ingredients/chickaloo-tree-nut": {
+    "fr": "Fruit d'oiseau",
+    "de": "Vogelnuss",
+    "it": "Nocciola degli uccellini",
+    "ja": "小鳥の木の実"
+  },
+  "totk/ingredients/cane-sugar": {
+    "fr": "Canne à sucre",
+    "de": "Rohrzucker",
+    "it": "Canna da zucchero",
+    "ja": "きび砂糖"
+  },
+  "totk/ingredients/goron-spice": {
+    "fr": "Flacon d'épices gorons",
+    "de": "Goronengewürz",
+    "it": "Spezie Goron",
+    "ja": "ゴロンの香辛粉"
+  },
+  "totk/ingredients/goat-butter": {
+    "fr": "Motte de beurre",
+    "de": "Ziegenbutter",
+    "it": "Burro di capra",
+    "ja": "ヤギのバター"
+  },
+  "totk/ingredients/monster-extract": {
+    "fr": "Extrait de monstre",
+    "de": "Monster-Essenz",
+    "it": "Essenza di mostro",
+    "ja": "マモノエキス"
+  },
+  "totk/ingredients/oil-jar": {
+    "fr": "Bouteille d'huile",
+    "de": "Ölflasche",
+    "it": "Bottiglia d'olio",
+    "ja": "油ツボ"
+  },
+  "totk/ingredients/dark-clump": {
+    "fr": "Amas de ténèbres",
+    "de": "Finsterklumpen",
+    "it": "Grumo di oscurità",
+    "ja": "闇の塊"
+  },
+  "totk/ingredients/rock-salt": {
+    "fr": "Cristal de sel",
+    "de": "Steinsalz",
+    "it": "Salgemma",
+    "ja": "岩塩"
+  },
+  "totk/ingredients/star-fragment": {
+    "fr": "Fragment d'étoile",
+    "de": "Sternensplitter",
+    "it": "Scheggia di stella",
+    "ja": "星のかけら"
+  },
+  "totk/ingredients/hearty-salmon": {
+    "fr": "Saumon max",
+    "de": "Maxi-Lachs",
+    "it": "Salmone vivax",
+    "ja": "マックスサーモン",
+    "pt": "Salmão nutritivo"
+  },
+  "totk/ingredients/hearty-bass": {
+    "fr": "Perche max",
+    "de": "Maxi-Barsch",
+    "it": "Aspio vivax",
+    "ja": "マックスバス",
+    "pt": "Robalo nutritivo"
+  },
+  "totk/ingredients/hyrule-bass": {
+    "fr": "Perche d'Hyrule",
+    "de": "Hyrulebarsch",
+    "it": "Aspio Hyrule",
+    "ja": "ハイラルバス",
+    "pt": "Robalo hyruliano"
+  },
+  "totk/ingredients/staminoka-bass": {
+    "fr": "Perche enduro",
+    "de": "Ausdauerbarsch",
+    "it": "Aspio vigor",
+    "ja": "ガンバリバス",
+    "pt": "Robalo enérgico"
+  },
+  "totk/ingredients/chillfin-trout": {
+    "fr": "Truite glagla",
+    "de": "Frostforelle",
+    "it": "Trota gelida",
+    "ja": "ヒンヤリマス",
+    "pt": "Truta glacial"
+  },
+  "totk/ingredients/sizzlefin-trout": {
+    "fr": "Truite piment",
+    "de": "Glutforelle",
+    "it": "Trota ignea",
+    "ja": "ポカポカマス",
+    "pt": "Truta rescaldada"
+  },
+  "totk/ingredients/voltfin-trout": {
+    "fr": "Truite volt",
+    "de": "Zitterforelle",
+    "it": "Trota scossa",
+    "ja": "ビリビリマス",
+    "pt": "Truta voltaica"
+  },
+  "totk/ingredients/stealthfin-trout": {
+    "fr": "Truite silencio",
+    "de": "Schleichforelle",
+    "it": "Trota fugace",
+    "ja": "シノビマス",
+    "pt": "Truta discreta"
+  },
+  "totk/ingredients/mighty-carp": {
+    "fr": "Carpe lame",
+    "de": "Schwertkarpfen",
+    "it": "Carpa spada",
+    "ja": "ツルギゴイ",
+    "pt": "Carpa valente"
+  },
+  "totk/ingredients/armored-carp": {
+    "fr": "Carpe armo",
+    "de": "Rüstungskarpfen",
+    "it": "Carpa corazzata",
+    "ja": "ヨロイゴイ",
+    "pt": "Carpa blindada"
+  },
+  "totk/ingredients/sanke-carp": {
+    "fr": "Carpe tricolore",
+    "de": "Dreifarb-Karpfen",
+    "it": "Carpa tricolore",
+    "ja": "サンケゴイ",
+    "pt": "Carpa tricolor"
+  },
+  "totk/ingredients/ancient-arowana": {
+    "fr": "Arowana ancien",
+    "de": "Uralter Arowana",
+    "it": "Antico arowana",
+    "ja": "ムカシアロワナ"
+  },
+  "totk/ingredients/glowing-cave-fish": {
+    "fr": "Troglodus lumos",
+    "de": "Leucht-Höhlenfisch",
+    "it": "Cavernario luminoso",
+    "ja": "アカリホラウオ"
+  },
+  "totk/ingredients/mighty-porgy": {
+    "fr": "Daurade lame",
+    "de": "Schwertschnapper",
+    "it": "Orata spada",
+    "ja": "ツルギダイ",
+    "pt": "Pargo valente"
+  },
+  "totk/ingredients/armored-porgy": {
+    "fr": "Daurade armo",
+    "de": "Rüstungsschnapper",
+    "it": "Orata corazzata",
+    "ja": "ヨロイダイ",
+    "pt": "Pargo blindado"
+  },
+  "totk/ingredients/sneaky-river-snail": {
+    "fr": "Escargot silencio",
+    "de": "Schleichschnecke",
+    "it": "Lumaca silente",
+    "ja": "シノビタニシ",
+    "pt": "Caramujo discreto"
+  },
+  "totk/ingredients/razorclaw-crab": {
+    "fr": "Crabe lame",
+    "de": "Schwertkrabbe",
+    "it": "Granchio spadaccino",
+    "ja": "ツルギガニ",
+    "pt": "Caranguejo espadachim"
+  },
+  "totk/ingredients/ironshell-crab": {
+    "fr": "Crabe armo",
+    "de": "Rüstungskrabbe",
+    "it": "Granchio corazzato",
+    "ja": "ヨロイガニ",
+    "pt": "Caranguejo couraçado"
+  },
+  "totk/ingredients/bright-eyed-crab": {
+    "fr": "Crabe enduro",
+    "de": "Ausdauerkrabbe",
+    "it": "Granchio podista",
+    "ja": "ガンバリガニ",
+    "pt": "Caranguejo esperto"
+  },
+  "totk/ingredients/fairy": {
+    "fr": "Fée",
+    "de": "Fee",
+    "it": "Fata",
+    "ja": "妖精",
+    "pt": "Fada"
+  },
+  "totk/ingredients/winterwing-butterfly": {
+    "fr": "Papillon glagla",
+    "de": "Frostflügler",
+    "it": "Farfalla del gelo",
+    "ja": "ヒンヤリアゲハ",
+    "pt": "Borboleta invernal"
+  },
+  "totk/ingredients/summerwing-butterfly": {
+    "fr": "Papillon piment",
+    "de": "Glutflügler",
+    "it": "Farfalla del sole",
+    "ja": "ポカポカアゲハ",
+    "pt": "Borboleta estival"
+  },
+  "totk/ingredients/thunderwing-butterfly": {
+    "fr": "Papillon volt",
+    "de": "Zitterflügler",
+    "it": "Farfalla saetta",
+    "ja": "ビリビリアゲハ",
+    "pt": "Borboleta trovejante"
+  },
+  "totk/ingredients/smotherwing-butterfly": {
+    "fr": "Papillon ignifus",
+    "de": "Löschflügler",
+    "it": "Farfalla ignifuga",
+    "ja": "ヒケシアゲハ",
+    "pt": "Borboleta abrasadora"
+  },
+  "totk/ingredients/cold-darner": {
+    "fr": "Libellule glagla",
+    "de": "Frostlibelle",
+    "it": "Libellula del gelo",
+    "ja": "ヒンヤリヤンマ",
+    "pt": "Libélula gélida"
+  },
+  "totk/ingredients/warm-darner": {
+    "fr": "Libellule piment",
+    "de": "Glutlibelle",
+    "it": "Libellula del sole",
+    "ja": "ポカポカヤンマ",
+    "pt": "Libélula cálida"
+  },
+  "totk/ingredients/electric-darner": {
+    "fr": "Libellule volt",
+    "de": "Zitterlibelle",
+    "it": "Libellula saetta",
+    "ja": "ビリビリヤンマ",
+    "pt": "Libélula do relâmpago"
+  },
+  "totk/ingredients/energetic-rhino-beetle": {
+    "fr": "Scarabée enduro",
+    "de": "Ausdauerkäfer",
+    "it": "Scarabeo aitante",
+    "ja": "ガンバリカブト",
+    "pt": "Escaravelho vibrante"
+  },
+  "totk/ingredients/bladed-rhino-beetle": {
+    "fr": "Scarabée lame",
+    "de": "Schwertkäfer",
+    "it": "Scarabeo spadaccino",
+    "ja": "ツルギカブト",
+    "pt": "Escaravelho brigão"
+  },
+  "totk/ingredients/rugged-rhino-beetle": {
+    "fr": "Scarabée armo",
+    "de": "Rüstungskäfer",
+    "it": "Scarabeo corazzato",
+    "ja": "ヨロイカブト",
+    "pt": "Escaravelho resguardado"
+  },
+  "totk/ingredients/sunset-firefly": {
+    "fr": "Luciole de la sérénité",
+    "de": "Schleichwürmchen",
+    "it": "Lucciola silente",
+    "ja": "シズカホタル",
+    "pt": "Vaga-lume do poente"
+  },
+  "totk/ingredients/deep-firefly": {
+    "fr": "Luciole de l'ombre",
+    "de": "Düsterwürmchen",
+    "it": "Lucciola d'ombra",
+    "ja": "ヤミホタル"
+  },
+  "totk/ingredients/restless-cricket": {
+    "fr": "Sauterelle enduro",
+    "de": "Ausdauerschrecke",
+    "it": "Cavalletta vigor",
+    "ja": "ガンバリバッタ",
+    "pt": "Gafanhoto agitado"
+  },
+  "totk/ingredients/tireless-frog": {
+    "fr": "Grenouille vigueur",
+    "de": "Fitkröte",
+    "it": "Rana tosta",
+    "ja": "ガッツガエル",
+    "pt": "Sapo obstinado"
+  },
+  "totk/ingredients/hot-footed-frog": {
+    "fr": "Grenouille tempo",
+    "de": "Spurtkröte",
+    "it": "Rana lesta",
+    "ja": "ゴーゴーガエル",
+    "pt": "Sapo apressado"
+  },
+  "totk/ingredients/sticky-frog": {
+    "fr": "Grenouille adhésio",
+    "de": "Klammerkröte",
+    "it": "Rana scalatrice",
+    "ja": "ハリツキガエル"
+  },
+  "totk/ingredients/hearty-lizard": {
+    "fr": "Lézard max",
+    "de": "Maxi-Echse",
+    "it": "Lucertola vivax",
+    "ja": "マックストカゲ",
+    "pt": "Lagarto nutritivo"
+  },
+  "totk/ingredients/hightail-lizard": {
+    "fr": "Lézard tempo",
+    "de": "Spurtechse",
+    "it": "Lucertola velox",
+    "ja": "ゴーゴートカゲ",
+    "pt": "Lagarto fujão"
+  },
+  "totk/ingredients/fireproof-lizard": {
+    "fr": "Lézard ignifus",
+    "de": "Löschechse",
+    "it": "Lucertola focus",
+    "ja": "ヒケシトカゲ",
+    "pt": "Lagarto corta-fogo"
+  },
+  "totk/ingredients/sticky-lizard": {
+    "fr": "Lézard adhésio",
+    "de": "Klammerechse",
+    "it": "Lucertola scalatrice",
+    "ja": "ハリツキトカゲ"
+  },
+  "totk/ingredients/diamond": {
+    "fr": "Diamant brut",
+    "de": "Diamant",
+    "it": "Diamante",
+    "ja": "ダイヤモンド"
+  },
+  "totk/ingredients/ruby": {
+    "fr": "Rubis brut",
+    "de": "Rhodonit",
+    "it": "Rubino",
+    "ja": "ルビー"
+  },
+  "totk/ingredients/sapphire": {
+    "fr": "Saphir brut",
+    "de": "Saphir",
+    "it": "Zaffiro",
+    "ja": "サファイア"
+  },
+  "totk/ingredients/topaz": {
+    "fr": "Topaze brute",
+    "de": "Topas",
+    "it": "Topazio",
+    "ja": "トパーズ"
+  },
+  "totk/ingredients/opal": {
+    "fr": "Opale brute",
+    "de": "Opal",
+    "it": "Opale",
+    "ja": "オパール"
+  },
+  "totk/ingredients/amber": {
+    "fr": "Ambre brut",
+    "de": "Bernstein",
+    "it": "Ambra",
+    "ja": "コハク"
+  },
+  "totk/ingredients/luminous-stone": {
+    "fr": "Gemme nox",
+    "de": "Leuchtstein",
+    "it": "Lumiserite",
+    "ja": "夜光石"
+  },
+  "totk/ingredients/flint": {
+    "fr": "Silex",
+    "de": "Feuerstein",
+    "it": "Pietra focaia",
+    "ja": "火打ち石"
+  },
+  "totk/ingredients/bokoblin-guts": {
+    "fr": "Viscère de Bokoblin",
+    "de": "Bokblin-Herz",
+    "it": "Cuore di boblin",
+    "ja": "ボコブリンの肝"
+  },
+  "totk/ingredients/moblin-guts": {
+    "fr": "Viscère de Moblin",
+    "de": "Moblin-Herz",
+    "it": "Cuore di grublin",
+    "ja": "モリブリンの肝"
+  },
+  "totk/ingredients/horriblin-guts": {
+    "fr": "Viscère de Trogloblin",
+    "de": "Horrorblin-Herz",
+    "it": "Cuore di obbroblin",
+    "ja": "ホラブリンの肝"
+  },
+  "totk/ingredients/gibdo-guts": {
+    "fr": "Viscère de Gibdo",
+    "de": "Gibdo-Herz",
+    "it": "Cuore di ghibdo",
+    "ja": "ギブドの肝"
+  },
+  "totk/ingredients/boss-bokoblin-guts": {
+    "fr": "Viscère de Chef boko",
+    "de": "Bossbok-Herz",
+    "it": "Cuore di capo boblin",
+    "ja": "ボスボコブリンの肝"
+  },
+  "totk/ingredients/lynel-guts": {
+    "fr": "Viscère de Lynel",
+    "de": "Leunen-Herz",
+    "it": "Cuore di lynel",
+    "ja": "ライネルの肝"
+  },
+  "totk/ingredients/gleeok-guts": {
+    "fr": "Viscère de Griock",
+    "de": "Griock-Herz",
+    "it": "Cuore di griock",
+    "ja": "グリオークの肝"
+  },
+  "totk/ingredients/frox-guts": {
+    "fr": "Viscère de Gigatracien",
+    "de": "Gigama-Herz",
+    "it": "Cuore di granfibio",
+    "ja": "デグガーマの肝"
+  },
+  "totk/ingredients/molduga-guts": {
+    "fr": "Viscère de Moldarquor",
+    "de": "Moldora-Herz",
+    "it": "Cuore di moldenottera",
+    "ja": "モルドラジークの肝"
+  },
+  "totk/ingredients/hinox-guts": {
+    "fr": "Viscère d'Hinox",
+    "de": "Hinox-Herz",
+    "it": "Cuore di hinox",
+    "ja": "ヒノックスの肝"
+  },
+  "totk/ingredients/red-chuchu-jelly": {
+    "fr": "Gelée chuchu rouge",
+    "de": "Rotes Schleim-Gelee",
+    "it": "Gelatina chuchu rossa",
+    "ja": "赤チュチュゼリー"
+  },
+  "totk/ingredients/white-chuchu-jelly": {
+    "fr": "Gelée chuchu blanche",
+    "de": "Weißes Schleim-Gelee",
+    "it": "Gelatina chuchu bianca",
+    "ja": "白チュチュゼリー"
+  },
+  "totk/ingredients/yellow-chuchu-jelly": {
+    "fr": "Gelée chuchu jaune",
+    "de": "Gelbes Schleim-Gelee",
+    "it": "Gelatina chuchu gialla",
+    "ja": "黄チュチュゼリー"
+  },
+  "totk/ingredients/chuchu-jelly": {
+    "fr": "Gelée chuchu",
+    "de": "Schleim-Gelee",
+    "it": "Gelatina chuchu",
+    "ja": "チュチュゼリー"
+  },
+  "totk/ingredients/octo-balloon": {
+    "fr": "Baudruche octo",
+    "de": "Oktorok-Ballon",
+    "it": "Octopallone",
+    "ja": "オクタ風船"
+  },
+  "totk/ingredients/keese-eyeball": {
+    "fr": "Œil de Chauve-souris",
+    "de": "Flederbeißerauge",
+    "it": "Occhio di pipistrello",
+    "ja": "キースの目玉"
+  },
+  "totk/ingredients/fire-keese-eyeball": {
+    "fr": "Œil de feu",
+    "de": "Feuer-Flederbeißerauge",
+    "it": "Occhio di pipistrello igneo",
+    "ja": "ファイアキースの目玉"
+  },
+  "totk/ingredients/ice-keese-eyeball": {
+    "fr": "Œil de glace",
+    "de": "Eis-Flederbeißerauge",
+    "it": "Occhio di pipistrello glaciale",
+    "ja": "アイスキースの目玉"
+  },
+  "totk/ingredients/electric-keese-eyeball": {
+    "fr": "Œil électrique",
+    "de": "Elektro-Flederbeißerauge",
+    "it": "Occhio di pipistrello elettrico",
+    "ja": "エレキースの目玉"
+  },
+  "totk/ingredients/octorok-eyeball": {
+    "fr": "Œil octo",
+    "de": "Oktorok-Auge",
+    "it": "Occhio octo",
+    "ja": "オクタの目玉"
+  },
+  "totk/ingredients/aerocuda-eyeball": {
+    "fr": "Œil de Kakuda",
+    "de": "Kakuda-Auge",
+    "it": "Occhio di kakuda",
+    "ja": "カックーダの目玉"
+  },
+  "totk/ingredients/keese-wing": {
+    "fr": "Aile griffue",
+    "de": "Flederbeißerflügel",
+    "it": "Ala di pipistrello",
+    "ja": "キースの羽"
+  },
+  "totk/ingredients/fire-keese-wing": {
+    "fr": "Aile de feu",
+    "de": "Feuer-Flederbeißerflügel",
+    "it": "Ala di pipistrello igneo",
+    "ja": "ファイアキースの羽"
+  },
+  "totk/ingredients/ice-keese-wing": {
+    "fr": "Aile de glace",
+    "de": "Eis-Flederbeißerflügel",
+    "it": "Ala di pipistrello glaciale",
+    "ja": "アイスキースの羽"
+  },
+  "totk/ingredients/electric-keese-wing": {
+    "fr": "Aile électrique",
+    "de": "Elektro-Flederbeißerflügel",
+    "it": "Ala di pipistrello elettrico",
+    "ja": "エレキースの羽"
+  },
+  "totk/ingredients/aerocuda-wing": {
+    "fr": "Aile de Kakuda",
+    "de": "Kakuda-Flügel",
+    "it": "Ala di kakuda",
+    "ja": "カックーダの羽"
+  },
+  "totk/ingredients/gibdo-wing": {
+    "fr": "Aile de Gibdo",
+    "de": "Gibdo-Flügel",
+    "it": "Ala di ghibdo",
+    "ja": "ギブドの羽"
+  },
+  "totk/ingredients/gleeok-wing": {
+    "fr": "Aile de Griock",
+    "de": "Griock-Flügel",
+    "it": "Ala di griock",
+    "ja": "グリオークの羽"
+  },
+  "totk/ingredients/molduga-fin": {
+    "fr": "Aileron de Moldarquor",
+    "de": "Moldora-Flosse",
+    "it": "Pinna di moldenottera",
+    "ja": "モルドラジークの背びれ"
+  },
+  "totk/ingredients/bokoblin-horn": {
+    "fr": "Corne de Bokoblin",
+    "de": "Bokblin-Horn",
+    "it": "Corno di boblin",
+    "ja": "ボコブリンの角"
+  },
+  "totk/ingredients/blue-bokoblin-horn": {
+    "fr": "Corne de Bokoblin bleu",
+    "de": "Blauer-Bokblin-Horn",
+    "it": "Corno di boblin blu",
+    "ja": "青ボコブリンの角"
+  },
+  "totk/ingredients/black-bokoblin-horn": {
+    "fr": "Corne de Bokoblin noir",
+    "de": "Schwarzer-Bokblin-Horn",
+    "it": "Corno di boblin nero",
+    "ja": "黒ボコブリンの角"
+  },
+  "totk/ingredients/silver-bokoblin-horn": {
+    "fr": "Corne de Bokoblin d'argent",
+    "de": "Silberner-Bokblin-Horn",
+    "it": "Corno di boblin d'argento",
+    "ja": "白銀ボコブリンの角"
+  },
+  "totk/ingredients/boss-bokoblin-horn": {
+    "fr": "Corne de Chef boko",
+    "de": "Bossbok-Horn",
+    "it": "Corno di capo boblin",
+    "ja": "ボスボコブリンの角"
+  },
+  "totk/ingredients/blue-boss-bokoblin-horn": {
+    "fr": "Corne de Chef boko bleu",
+    "de": "Blauer-Bossbok-Horn",
+    "it": "Corno di capo boblin blu",
+    "ja": "青ボスボコブリンの角"
+  },
+  "totk/ingredients/black-boss-bokoblin-horn": {
+    "fr": "Corne de Chef boko noir",
+    "de": "Schwarzer-Bossbok-Horn",
+    "it": "Corno di capo boblin nero",
+    "ja": "黒ボスボコブリンの角"
+  },
+  "totk/ingredients/silver-boss-bokoblin-horn": {
+    "fr": "Corne de Chef boko d'argent",
+    "de": "Silberner-Bossbok-Horn",
+    "it": "Corno di capo boblin d'argento",
+    "ja": "白銀ボスボコブリンの角"
+  },
+  "totk/ingredients/lizalfos-horn": {
+    "fr": "Corne de Lézalfos",
+    "de": "Echsalfos-Horn",
+    "it": "Corno di lizalfos",
+    "ja": "リザルフォスの角"
+  },
+  "totk/ingredients/blue-lizalfos-horn": {
+    "fr": "Corne de Lézalfos bleu",
+    "de": "Blauer-Echsalfos-Horn",
+    "it": "Corno di lizalfos blu",
+    "ja": "青リザルフォスの角"
+  },
+  "totk/ingredients/black-lizalfos-horn": {
+    "fr": "Corne de Lézalfos noir",
+    "de": "Schwarzer-Echsalfos-Horn",
+    "it": "Corno di lizalfos nero",
+    "ja": "黒リザルフォスの角"
+  },
+  "totk/ingredients/silver-lizalfos-horn": {
+    "fr": "Corne de Lézalfos d'argent",
+    "de": "Silberner-Echsalfos-Horn",
+    "it": "Corno di lizalfos d'argento",
+    "ja": "白銀リザルフォスの角"
+  },
+  "totk/ingredients/fire-breath-lizalfos-horn": {
+    "fr": "Corne de Lézalfos de feu",
+    "de": "Feuer-Echsalfos-Horn",
+    "it": "Corno di lizalfos igneo",
+    "ja": "火吹きリザルフォスの角"
+  },
+  "totk/ingredients/ice-breath-lizalfos-horn": {
+    "fr": "Corne de Lézalfos de glace",
+    "de": "Eis-Echsalfos-Horn",
+    "it": "Corno di lizalfos glaciale",
+    "ja": "雹吐きリザルフォスの角"
+  },
+  "totk/ingredients/electric-lizalfos-horn": {
+    "fr": "Corne de Lézalfos électrique",
+    "de": "Elektro-Echsalfos-Horn",
+    "it": "Corno di lizalfos elettrico",
+    "ja": "シビレリザルフォスの角"
+  },
+  "totk/ingredients/lynel-saber-horn": {
+    "fr": "Corne affilée de Lynel",
+    "de": "Leunen-Säbelhorn",
+    "it": "Corno fino di lynel",
+    "ja": "ライネルの刃角"
+  },
+  "totk/ingredients/blue-maned-lynel-saber-horn": {
+    "fr": "Corne affilée de Lynel bleu",
+    "de": "Blauer-Leune-Säbelhorn",
+    "it": "Corno fino di lynel blu",
+    "ja": "青髪ライネルの刃角"
+  },
+  "totk/ingredients/white-maned-lynel-saber-horn": {
+    "fr": "Corne affilée de Lynel blanc",
+    "de": "Weißer-Leune-Säbelhorn",
+    "it": "Corno fino di lynel bianco",
+    "ja": "白髪ライネルの刃角"
+  },
+  "totk/ingredients/silver-lynel-saber-horn": {
+    "fr": "Corne affilée de Lynel d'argent",
+    "de": "Silberner-Leune-Säbelhorn",
+    "it": "Corno fino di lynel d'argento",
+    "ja": "白銀ライネルの刃角"
+  },
+  "totk/ingredients/soldier-construct-horn": {
+    "fr": "Corne de Golem soldat",
+    "de": "Alpha-Kriegerkonstrukt-Horn",
+    "it": "Corno di golem soldato",
+    "ja": "兵隊ゴーレムの角"
+  },
+  "totk/ingredients/soldier-construct-ii-horn": {
+    "fr": "Corne de Golem caporal",
+    "de": "Beta-Kriegerkonstrukt-Horn",
+    "it": "Corno di golem caporale",
+    "ja": "兵隊ゴーレムの角(中等)"
+  },
+  "totk/ingredients/soldier-construct-iii-horn": {
+    "fr": "Corne de Golem sergent",
+    "de": "Gamma-Kriegerkonstrukt-Horn",
+    "it": "Corno di golem sergente",
+    "ja": "兵隊ゴーレムの角(上等)"
+  },
+  "totk/ingredients/soldier-construct-iv-horn": {
+    "fr": "Corne de Golem major",
+    "de": "Delta-Kriegerkonstrukt-Horn",
+    "it": "Corno di golem maresciallo",
+    "ja": "兵隊ゴーレムの角(特等)"
+  },
+  "totk/ingredients/captain-construct-i-horn": {
+    "fr": "Corne de Golem lieutenant",
+    "de": "Alpha-Elitekonstrukt-Horn",
+    "it": "Corno di golem capitano",
+    "ja": "隊長ゴーレムの角"
+  },
+  "totk/ingredients/captain-construct-ii-horn": {
+    "fr": "Corne de Golem capitaine",
+    "de": "Beta-Elitekonstrukt-Horn",
+    "it": "Corno di golem maggiore",
+    "ja": "隊長ゴーレムの角(中等)"
+  },
+  "totk/ingredients/captain-construct-iii-horn": {
+    "fr": "Corne de Golem commandant",
+    "de": "Gamma-Elitekonstrukt-Horn",
+    "it": "Corno di golem colonnello",
+    "ja": "隊長ゴーレムの角(上等)"
+  },
+  "totk/ingredients/captain-construct-iv-horn": {
+    "fr": "Corne de Golem colonel",
+    "de": "Delta-Elitekonstrukt-Horn",
+    "it": "Corno di golem generale",
+    "ja": "隊長ゴーレムの角(特等)"
+  },
+  "totk/ingredients/hinox-toenail": {
+    "fr": "Ongle d'Hinox",
+    "de": "Hinox-Fußnagel",
+    "it": "Unghia di hinox",
+    "ja": "ヒノックスの爪"
+  },
+  "totk/ingredients/gleeok-flame-horn": {
+    "fr": "Corne de Griock des flammes",
+    "de": "Griock-Flammenhorn",
+    "it": "Corno igneo di griock",
+    "ja": "グリオークの火炎角"
+  },
+  "totk/ingredients/gleeok-frost-horn": {
+    "fr": "Corne de Griock des glaces",
+    "de": "Griock-Frosthorn",
+    "it": "Corno gelido di griock",
+    "ja": "グリオークの氷雪角"
+  },
+  "totk/ingredients/gleeok-thunder-horn": {
+    "fr": "Corne de Griock électrique",
+    "de": "Griock-Donnerhorn",
+    "it": "Corno elettrico di griock",
+    "ja": "グリオークの雷電角"
+  },
+  "totk/ingredients/dinraals-horn": {
+    "fr": "Corne d'Ordrac",
+    "de": "Eldra-Horn",
+    "it": "Corno di Oldra",
+    "ja": "オルドラの角"
+  },
+  "totk/ingredients/naydras-horn": {
+    "fr": "Corne de Nedrac",
+    "de": "Naydra-Horn",
+    "it": "Corno di Neldra",
+    "ja": "ネルドラの角"
+  },
+  "totk/ingredients/faroshs-horn": {
+    "fr": "Corne de Rordrac",
+    "de": "Farodra-Horn",
+    "it": "Corno di Firodra",
+    "ja": "フロドラの角"
+  },
+  "totk/ingredients/light-dragons-horn": {
+    "fr": "Corne du dragon blanc",
+    "de": "Weißdrachenhorn",
+    "it": "Corno di drago eburneo",
+    "ja": "白龍の角"
+  },
+  "totk/ingredients/like-like-stone": {
+    "fr": "Gastrolithe de Like like",
+    "de": "Raubschleim-Stein",
+    "it": "Gastrolite di like like",
+    "ja": "ライクライクの胃石"
+  },
+  "totk/ingredients/fire-like-stone": {
+    "fr": "Gastrolithe de Pyrolike",
+    "de": "Feuer-Raubschleim-Stein",
+    "it": "Gastrolite di like igneo",
+    "ja": "ファイアライクの胃石"
+  },
+  "totk/ingredients/ice-like-stone": {
+    "fr": "Gastrolithe de Cryolike",
+    "de": "Eis-Raubschleim-Stein",
+    "it": "Gastrolite di like glaciale",
+    "ja": "アイスライクの胃石"
+  },
+  "totk/ingredients/shock-like-stone": {
+    "fr": "Gastrolithe d'Électrolike",
+    "de": "Elektro-Raubschleim-Stein",
+    "it": "Gastrolite di like elettrico",
+    "ja": "エレキライクの胃石"
+  },
+  "totk/ingredients/moblin-horn": {
+    "fr": "Corne de Moblin",
+    "de": "Moblin-Horn",
+    "it": "Corno di grublin",
+    "ja": "モリブリンの角"
+  },
+  "totk/ingredients/blue-moblin-horn": {
+    "fr": "Corne de Moblin bleu",
+    "de": "Blauer-Moblin-Horn",
+    "it": "Corno di grublin blu",
+    "ja": "青モリブリンの角"
+  },
+  "totk/ingredients/black-moblin-horn": {
+    "fr": "Corne de Moblin noir",
+    "de": "Schwarzer-Moblin-Horn",
+    "it": "Corno di grublin nero",
+    "ja": "黒モリブリンの角"
+  },
+  "totk/ingredients/silver-moblin-horn": {
+    "fr": "Corne de Moblin d'argent",
+    "de": "Silberner-Moblin-Horn",
+    "it": "Corno di grublin d'argento",
+    "ja": "白銀モリブリンの角"
+  },
+  "totk/ingredients/horriblin-horn": {
+    "fr": "Corne de Trogloblin",
+    "de": "Horrorblin-Horn",
+    "it": "Corno di obbroblin",
+    "ja": "ホラブリンの角"
+  },
+  "totk/ingredients/blue-horriblin-horn": {
+    "fr": "Corne de Trogloblin bleu",
+    "de": "Blauer-Horrorblin-Horn",
+    "it": "Corno di obbroblin blu",
+    "ja": "青ホラブリンの角"
+  },
+  "totk/ingredients/black-horriblin-horn": {
+    "fr": "Corne de Trogloblin noir",
+    "de": "Schwarzer-Horrorblin-Horn",
+    "it": "Corno di obbroblin nero",
+    "ja": "黒ホラブリンの角"
+  },
+  "totk/ingredients/silver-horriblin-horn": {
+    "fr": "Corne de Trogloblin d'argent",
+    "de": "Silberner-Horrorblin-Horn",
+    "it": "Corno di obbroblin d'argento",
+    "ja": "白銀ホラブリンの角"
+  },
+  "totk/ingredients/lynel-hoof": {
+    "fr": "Sabot de Lynel",
+    "de": "Leunen-Huf",
+    "it": "Zoccolo di lynel",
+    "ja": "ライネルのひづめ"
+  },
+  "totk/ingredients/lynel-mace-horn": {
+    "fr": "Corne briseuse de Lynel",
+    "de": "Leunen-Massivhorn",
+    "it": "Corno tozzo di lynel",
+    "ja": "ライネルの砕角"
+  },
+  "totk/ingredients/blue-maned-lynel-mace-horn": {
+    "fr": "Corne briseuse de Lynel bleu",
+    "de": "Blauer-Leune-Massivhorn",
+    "it": "Corno tozzo di lynel blu",
+    "ja": "青髪ライネルの砕角"
+  },
+  "totk/ingredients/white-maned-lynel-mace-horn": {
+    "fr": "Corne briseuse de Lynel blanc",
+    "de": "Weißer-Leune-Massivhorn",
+    "it": "Corno tozzo di lynel bianco",
+    "ja": "白髪ライネルの砕角"
+  },
+  "totk/ingredients/silver-lynel-mace-horn": {
+    "fr": "Corne briseuse de Lynel d'argent",
+    "de": "Silberner-Leune-Massivhorn",
+    "it": "Corno tozzo di lynel d'argento",
+    "ja": "白銀ライネルの砕角"
+  },
+  "totk/ingredients/hinox-horn": {
+    "fr": "Corne d'Hinox",
+    "de": "Hinox-Horn",
+    "it": "Corno di hinox",
+    "ja": "ヒノックスの角"
+  },
+  "totk/ingredients/blue-hinox-horn": {
+    "fr": "Corne d'Hinox bleu",
+    "de": "Blauer-Hinox-Horn",
+    "it": "Corno di hinox blu",
+    "ja": "青ヒノックスの角"
+  },
+  "totk/ingredients/black-hinox-horn": {
+    "fr": "Corne d'Hinox noir",
+    "de": "Schwarzer-Hinox-Horn",
+    "it": "Corno di hinox nero",
+    "ja": "黒ヒノックスの角"
+  },
+  "totk/ingredients/stalnox-horn": {
+    "fr": "Corne de Stalhinox",
+    "de": "Stalhinox-Horn",
+    "it": "Corno di stalhinox",
+    "ja": "スタルヒノックスの角"
+  },
+  "totk/ingredients/molduga-jaw": {
+    "fr": "Mâchoire de Moldarquor",
+    "de": "Moldora-Kiefer",
+    "it": "Mandibola di moldenottera",
+    "ja": "モルドラジークのアゴ骨"
+  },
+  "totk/ingredients/frox-fang": {
+    "fr": "Dent de Gigatracien",
+    "de": "Gigama-Riesenzahn",
+    "it": "Zanna di granfibio",
+    "ja": "デグガーマの大牙"
+  },
+  "totk/ingredients/obsidian-frox-fang": {
+    "fr": "Dent de Gigatracien anthracite",
+    "de": "Obsidian-Gigama-Riesenzahn",
+    "it": "Zanna di granfibio scuro",
+    "ja": "黒曜デグガーマの大牙"
+  },
+  "totk/ingredients/blue-white-frox-fang": {
+    "fr": "Dent de Gigatracien opalin",
+    "de": "Kristall-Gigama-Riesenzahn",
+    "it": "Zanna di granfibio chiaro",
+    "ja": "白蒼デグガーマの大牙"
+  },
+  "totk/ingredients/shard-of-dinraals-spike": {
+    "fr": "Dracoroche d'Ordrac",
+    "de": "Eldra-Drachenstein",
+    "it": "Roccia draconica di Oldra",
+    "ja": "オルドラの龍岩石"
+  },
+  "totk/ingredients/shard-of-naydras-spike": {
+    "fr": "Dracoroche de Nedrac",
+    "de": "Naydra-Drachenstein",
+    "it": "Roccia draconica di Neldra",
+    "ja": "ネルドラの龍岩石"
+  },
+  "totk/ingredients/shard-of-faroshs-spike": {
+    "fr": "Dracoroche de Rordrac",
+    "de": "Farodra-Drachenstein",
+    "it": "Roccia draconica di Firodra",
+    "ja": "フロドラの龍岩石"
+  },
+  "totk/ingredients/shard-of-light-dragons-spike": {
+    "fr": "Dracoroche du dragon blanc",
+    "de": "Weißdrachenstein",
+    "it": "Roccia draconica del drago eburneo",
+    "ja": "白龍の龍岩石"
+  },
+  "totk/ingredients/lizalfos-tail": {
+    "fr": "Queue de Lézalfos",
+    "de": "Echsalfos-Schwanz",
+    "it": "Coda di lizalfos",
+    "ja": "リザルフォスのしっぽ"
+  },
+  "totk/ingredients/blue-lizalfos-tail": {
+    "fr": "Queue de Lézalfos bleu",
+    "de": "Blauer-Echsalfos-Schwanz",
+    "it": "Coda di lizalfos blu",
+    "ja": "青リザルフォスのしっぽ"
+  },
+  "totk/ingredients/black-lizalfos-tail": {
+    "fr": "Queue de Lézalfos noir",
+    "de": "Schwarzer-Echsalfos-Schwanz",
+    "it": "Coda di lizalfos nero",
+    "ja": "黒リザルフォスのしっぽ"
+  },
+  "totk/ingredients/silver-lizalfos-tail": {
+    "fr": "Queue de Lézalfos d'argent",
+    "de": "Silberner-Echsalfos-Schwanz",
+    "it": "Coda di lizalfos d'argento",
+    "ja": "白銀リザルフォスのしっぽ"
+  },
+  "totk/ingredients/fire-breath-lizalfos-tail": {
+    "fr": "Queue de Lézalfos de feu",
+    "de": "Feuer-Echsalfos-Schwanz",
+    "it": "Coda di lizalfos igneo",
+    "ja": "火吹きリザルフォスのしっぽ"
+  },
+  "totk/ingredients/ice-breath-lizalfos-tail": {
+    "fr": "Queue de Lézalfos de glace",
+    "de": "Eis-Echsalfos-Schwanz",
+    "it": "Coda di lizalfos glaciale",
+    "ja": "雹吐きリザルフォスのしっぽ"
+  },
+  "totk/ingredients/electric-lizalfos-tail": {
+    "fr": "Queue de Lézalfos électrique",
+    "de": "Elektro-Echsalfos-Schwanz",
+    "it": "Coda di lizalfos elettrico",
+    "ja": "シビレリザルフォスのしっぽ"
+  },
+  "totk/ingredients/gibdo-bone": {
+    "fr": "Côtes de Gibdo",
+    "de": "Gibdo-Knochen",
+    "it": "Costato di ghibdo",
+    "ja": "ギブドの骨"
+  },
+  "totk/ingredients/octorok-tentacle": {
+    "fr": "Tentacule octo",
+    "de": "Oktorok-Tentakel",
+    "it": "Tentacolo octo",
+    "ja": "オクタの足"
+  },
+  "totk/ingredients/bokoblin-fang": {
+    "fr": "Croc de Bokoblin",
+    "de": "Bokblin-Hauer",
+    "it": "Zanna di boblin",
+    "ja": "ボコブリンの牙"
+  },
+  "totk/ingredients/moblin-fang": {
+    "fr": "Croc de Moblin",
+    "de": "Moblin-Hauer",
+    "it": "Zanna di grublin",
+    "ja": "モリブリンの牙"
+  },
+  "totk/ingredients/boss-bokoblin-fang": {
+    "fr": "Croc de Chef boko",
+    "de": "Bossbok-Hauer",
+    "it": "Zanna di capo boblin",
+    "ja": "ボスボコブリンの牙"
+  },
+  "totk/ingredients/hinox-tooth": {
+    "fr": "Dent d'Hinox",
+    "de": "Hinox-Zahn",
+    "it": "Dente di hinox",
+    "ja": "ヒノックスの牙"
+  },
+  "totk/ingredients/horriblin-claw": {
+    "fr": "Griffe de Trogloblin",
+    "de": "Horrorblin-Kralle",
+    "it": "Artiglio di obbroblin",
+    "ja": "ホラブリンの爪"
+  },
+  "totk/ingredients/lizalfos-talon": {
+    "fr": "Griffe de Lézalfos",
+    "de": "Echsalfos-Sporn",
+    "it": "Artiglio di lizalfos",
+    "ja": "リザルフォスの爪"
+  },
+  "totk/ingredients/frox-fingernail": {
+    "fr": "Ongle de Gigatracien",
+    "de": "Gigama-Nagel",
+    "it": "Unghia di granfibio",
+    "ja": "デグガーマの爪"
+  },
+  "totk/ingredients/dinraals-scale": {
+    "fr": "Écaille d'Ordrac",
+    "de": "Eldra-Schuppe",
+    "it": "Squama di Oldra",
+    "ja": "オルドラのウロコ"
+  },
+  "totk/ingredients/naydras-scale": {
+    "fr": "Écaille de Nedrac",
+    "de": "Naydra-Schuppe",
+    "it": "Squama di Neldra",
+    "ja": "ネルドラのウロコ"
+  },
+  "totk/ingredients/faroshs-scale": {
+    "fr": "Écaille de Rordrac",
+    "de": "Farodra-Schuppe",
+    "it": "Squama di Firodra",
+    "ja": "フロドラのウロコ"
+  },
+  "totk/ingredients/light-dragons-scale": {
+    "fr": "Écaille du dragon blanc",
+    "de": "Weißdrachenschuppe",
+    "it": "Scaglia di drago eburneo",
+    "ja": "白龍のウロコ"
+  },
+  "totk/ingredients/dinraals-claw": {
+    "fr": "Griffe d'Ordrac",
+    "de": "Eldra-Klaue",
+    "it": "Artiglio di Oldra",
+    "ja": "オルドラの爪"
+  },
+  "totk/ingredients/naydras-claw": {
+    "fr": "Griffe de Nedrac",
+    "de": "Naydra-Klaue",
+    "it": "Artiglio di Neldra",
+    "ja": "ネルドラの爪"
+  },
+  "totk/ingredients/faroshs-claw": {
+    "fr": "Griffe de Rordrac",
+    "de": "Farodra-Klaue",
+    "it": "Artiglio di Firodra",
+    "ja": "フロドラの爪"
+  },
+  "totk/ingredients/light-dragons-talon": {
+    "fr": "Griffe du dragon blanc",
+    "de": "Weißdrachenklaue",
+    "it": "Artiglio di drago eburneo",
+    "ja": "白龍の爪"
+  },
+  "totk/ingredients/shard-of-dinraals-fang": {
+    "fr": "Éclat de croc d'Ordrac",
+    "de": "Eldra-Zahn",
+    "it": "Dente di Oldra",
+    "ja": "オルドラの牙のかけら"
+  },
+  "totk/ingredients/shard-of-naydras-fang": {
+    "fr": "Éclat de croc de Nedrac",
+    "de": "Naydra-Zahn",
+    "it": "Dente di Neldra",
+    "ja": "ネルドラの牙のかけら"
+  },
+  "totk/ingredients/shard-of-faroshs-fang": {
+    "fr": "Éclat de croc de Rordrac",
+    "de": "Farodra-Zahn",
+    "it": "Dente di Firodra",
+    "ja": "フロドラの牙のかけら"
+  },
+  "totk/ingredients/shard-of-light-dragons-fang": {
+    "fr": "Éclat de croc du dragon blanc",
+    "de": "Weißdrachenzahn",
+    "it": "Dente di drago eburneo",
+    "ja": "白龍の牙のかけら"
+  },
+  "totk/ingredients/ancient-blade": {
+    "fr": "Lame ancestrale",
+    "de": "Antiker Dolch",
+    "it": "Cuspide ancestrale",
+    "ja": "古代の刃"
+  },
+  "totk/ingredients/kings-scale": {
+    "fr": "Écaille royale",
+    "de": "Königsschuppe",
+    "it": "Squama del re",
+    "ja": "王のウロコ"
+  },
+  "totk/ingredients/brightbloom-seed": {
+    "fr": "Graine lumos",
+    "de": "Leuchtsamen",
+    "it": "Seme luminoso",
+    "ja": "アカリバナの種"
+  },
+  "totk/ingredients/giant-brightbloom-seed": {
+    "fr": "Graine lumos géante",
+    "de": "Riesenleuchtsamen",
+    "it": "Seme luminoso gigante",
+    "ja": "巨大なアカリバナの種"
+  },
+  "totk/ingredients/hylian-pine-cone": {
+    "fr": "Pomme de pin d'Hyrule",
+    "de": "Hyrule-Tannenzapfen",
+    "it": "Pigna di Hyrule",
+    "ja": "ハイラルボックリ"
+  },
+  "totk/ingredients/wood": {
+    "fr": "Fagot de bois",
+    "de": "Holzbündel",
+    "it": "Fascio di legna",
+    "ja": "薪の束"
+  },
+  "totk/ingredients/zonaite": {
+    "fr": "Sonium",
+    "de": "Sonanium",
+    "it": "Zonanio",
+    "ja": "ゾナニウム"
+  },
+  "totk/ingredients/large-zonaite": {
+    "fr": "Sonium supérieur",
+    "de": "Großes Sonanium",
+    "it": "Zonanio grande",
+    "ja": "大きなゾナニウム"
+  },
+  "totk/ingredients/zonai-charge": {
+    "fr": "Orbe d'énergie soneau",
+    "de": "Sonau-Energiesphäre",
+    "it": "Sfera di energia Zonau",
+    "ja": "ゾナウエネルギー"
+  },
+  "totk/ingredients/large-zonai-charge": {
+    "fr": "Grand orbe d'énergie soneau",
+    "de": "Große Sonau-Energiesphäre",
+    "it": "Sfera di energia Zonau XL",
+    "ja": "大きなゾナウエネルギー"
+  },
+  "totk/recipes/mushroom-skewer": {
+    "fr": "Brochette de champis",
+    "de": "Pilzspieß",
+    "it": "Spiedino di funghi",
+    "ja": "串焼きキノコ"
+  },
+  "totk/recipes/meat-and-mushroom-skewer": {
+    "fr": "Délice des bois à la viande",
+    "de": "Fleischspieß mit Pilzen",
+    "it": "Spiedino di carne e funghi",
+    "ja": "串焼き肉キノコ添え"
+  },
+  "totk/recipes/fish-and-mushroom-skewer": {
+    "fr": "Délice des bois au poisson",
+    "de": "Fischspieß mit Pilzen",
+    "it": "Spiedino di pesce e funghi",
+    "ja": "串焼き魚キノコ添え"
+  },
+  "totk/recipes/meat-skewer": {
+    "fr": "Brochette de viande",
+    "de": "Fleischspieß",
+    "it": "Spiedino di carne",
+    "ja": "串焼き肉"
+  },
+  "totk/recipes/fish-skewer": {
+    "fr": "Brochette de poisson",
+    "de": "Fischspieß",
+    "it": "Spiedino di pesce",
+    "ja": "串焼き魚"
+  },
+  "totk/recipes/seafood-skewer": {
+    "fr": "Brochette de la mer",
+    "de": "Meeresfrüchtespieß",
+    "it": "Spiedino di frutti di mare",
+    "ja": "魚貝串焼き"
+  },
+  "totk/recipes/copious-meat-skewers": {
+    "fr": "Brochettes de viande",
+    "de": "Riesenfleischspieße",
+    "it": "Doppio spiedino di carne",
+    "ja": "山盛串焼き肉"
+  },
+  "totk/recipes/copious-seafood-skewers": {
+    "fr": "Brochettes de poisson",
+    "de": "Riesenfischspieße",
+    "it": "Doppio spiedino di pesce",
+    "ja": "山盛串焼き魚"
+  },
+  "totk/recipes/steamed-fruit": {
+    "fr": "Fruits vapeur",
+    "de": "Dampfobst",
+    "it": "Frutta al cartoccio",
+    "ja": "蒸し焼き果実"
+  },
+  "totk/recipes/steamed-tomatoes": {
+    "fr": "Tomates vapeur",
+    "de": "Tomaten-Dampfgemüse",
+    "it": "Pomodorini al vapore",
+    "ja": "山菜トマト蒸し焼き"
+  },
+  "totk/recipes/steamed-mushrooms": {
+    "fr": "Champis vapeur",
+    "de": "Dampfpilze",
+    "it": "Funghi al cartoccio",
+    "ja": "包み焼きキノコ"
+  },
+  "totk/recipes/steamed-meat": {
+    "fr": "Viande vapeur",
+    "de": "Dampffleisch",
+    "it": "Carne al cartoccio",
+    "ja": "包み焼き肉"
+  },
+  "totk/recipes/steamed-fish": {
+    "fr": "Poisson vapeur",
+    "de": "Dampffisch",
+    "it": "Pesce al cartoccio",
+    "ja": "包み焼き魚"
+  },
+  "totk/recipes/saut-ed-peppers": {
+    "fr": "Piments sautés",
+    "de": "Bratchilis",
+    "it": "Caldoperoni saltati",
+    "ja": "炒めポカポカ"
+  },
+  "totk/recipes/saut-ed-nuts": {
+    "fr": "Sauté de fruits de la forêt",
+    "de": "Röstnüsse",
+    "it": "Frutta secca tostata",
+    "ja": "ナッツ炒め"
+  },
+  "totk/recipes/fried-wild-greens": {
+    "fr": "Poêlée végétale",
+    "de": "Wildgemüse",
+    "it": "Verdure rosolate",
+    "ja": "焼き山菜"
+  },
+  "totk/recipes/copious-fried-wild-greens": {
+    "fr": "Grande poêlée végétale",
+    "de": "Wildgemüse-Schmaus",
+    "it": "Verdure rosolate XL",
+    "ja": "山盛焼き山菜"
+  },
+  "totk/recipes/cooked-stambulb": {
+    "fr": "Cayeux rôtis",
+    "de": "Röstknolle",
+    "it": "Arrosto di erbe",
+    "ja": "丸ごと焼き"
+  },
+  "totk/recipes/buttered-stambulb": {
+    "fr": "Gousse sautée",
+    "de": "Butterknolle",
+    "it": "Verdure al burro",
+    "ja": "バター炒め"
+  },
+  "totk/recipes/copious-mushroom-skewers": {
+    "fr": "Brochettes de champis",
+    "de": "Pilzspießteller",
+    "it": "Doppio spiedino di funghi",
+    "ja": "山盛焼きキノコ"
+  },
+  "totk/recipes/spiced-meat-skewer": {
+    "fr": "Steak de venaison",
+    "de": "Wild-Schaschlik",
+    "it": "Arrosticione",
+    "ja": "ケモノステーキ"
+  },
+  "totk/recipes/prime-spiced-meat-skewer": {
+    "fr": "Steak de venaison fine",
+    "de": "Edelwild-Schaschlik",
+    "it": "Doppio arrosticione",
+    "ja": "上ケモノステーキ"
+  },
+  "totk/recipes/gourmet-spiced-meat-skewer": {
+    "fr": "Steak de venaison divine",
+    "de": "Luxuswild-Schaschlik",
+    "it": "Triplo arrosticione",
+    "ja": "極上ケモノステーキ"
+  },
+  "totk/recipes/crab-stir-fry": {
+    "fr": "Crabe sauté",
+    "de": "Krabbenpfanne",
+    "it": "Granchio rosolato",
+    "ja": "炒めガニ"
+  },
+  "totk/recipes/meat-and-seafood-fry": {
+    "fr": "Grillade terre-mer",
+    "de": "Grillteller",
+    "it": "Grigliata mista",
+    "ja": "山海焼き"
+  },
+  "totk/recipes/prime-meat-and-seafood-fry": {
+    "fr": "Grillade terre-mer fine",
+    "de": "Edelgrillteller",
+    "it": "Grigliata mista XL",
+    "ja": "上山海焼き"
+  },
+  "totk/recipes/gourmet-meat-and-seafood-fry": {
+    "fr": "Grillade terre-mer divine",
+    "de": "Luxusgrillteller",
+    "it": "Grigliata mista XXL",
+    "ja": "極上山海焼き"
+  },
+  "totk/recipes/salt-grilled-greens": {
+    "fr": "Légumes salés",
+    "de": "Schmorgemüse",
+    "it": "Verdure al sale",
+    "ja": "塩焼き山菜"
+  },
+  "totk/recipes/salt-grilled-mushrooms": {
+    "fr": "Champis salés",
+    "de": "Schmorpilze",
+    "it": "Funghi al sale",
+    "ja": "塩焼きキノコ"
+  },
+  "totk/recipes/salt-grilled-meat": {
+    "fr": "Viande salée",
+    "de": "Schmorbraten",
+    "it": "Carne al sale",
+    "ja": "岩塩焼き肉"
+  },
+  "totk/recipes/salt-grilled-prime-meat": {
+    "fr": "Viande fine salée",
+    "de": "Edelschmorbraten",
+    "it": "Carne al sale XL",
+    "ja": "上岩塩焼き肉"
+  },
+  "totk/recipes/salt-grilled-gourmet-meat": {
+    "fr": "Viande divine salée",
+    "de": "Luxusschmorbraten",
+    "it": "Carne al sale XXL",
+    "ja": "極上岩塩焼き肉"
+  },
+  "totk/recipes/salt-grilled-fish": {
+    "fr": "Poisson salé",
+    "de": "Schmorfisch",
+    "it": "Pesce al sale",
+    "ja": "塩焼き魚"
+  },
+  "totk/recipes/salt-grilled-crab": {
+    "fr": "Crabe salé",
+    "de": "Schmorkrabbe",
+    "it": "Granchio al sale",
+    "ja": "岩塩焼きガニ"
+  },
+  "totk/recipes/herb-saut": {
+    "fr": "Sauté aux herbes",
+    "de": "Kräuterpfanne",
+    "it": "Erbe saltate",
+    "ja": "香草炒め"
+  },
+  "totk/recipes/fragrant-mushroom-saut": {
+    "fr": "Sauté de champis odorant",
+    "de": "Duftpilzpfanne",
+    "it": "Funghi saltati",
+    "ja": "香りキノコ炒め"
+  },
+  "totk/recipes/pepper-steak": {
+    "fr": "Viande épicée",
+    "de": "Chili-Fleisch",
+    "it": "Bistecca al caldoperone",
+    "ja": "スパイシー焼き肉"
+  },
+  "totk/recipes/pepper-seafood": {
+    "fr": "Poisson grillé relevé",
+    "de": "Chili-Fisch",
+    "it": "Pesce al caldoperone",
+    "ja": "スパイシー焼き魚"
+  },
+  "totk/recipes/fragrant-seafood-stew": {
+    "fr": "Ragoût de la mer",
+    "de": "Meeresfrüchteeintopf",
+    "it": "Stufato di pesce all'olio",
+    "ja": "魚貝オイル煮込み"
+  },
+  "totk/recipes/deep-fried-drumstick": {
+    "fr": "Pilons de volaille frits",
+    "de": "Frittier-Geflügel",
+    "it": "Pollame fritto",
+    "ja": "トリ肉オイル揚げ"
+  },
+  "totk/recipes/deep-fried-thigh": {
+    "fr": "Cuisses de volaille frites",
+    "de": "Frittier-Edelgeflügel",
+    "it": "Pollame XL fritto",
+    "ja": "上トリ肉オイル揚げ"
+  },
+  "totk/recipes/deep-fried-bird-roast": {
+    "fr": "Volaille frite",
+    "de": "Frittier-Luxusgeflügel",
+    "it": "Pollame XXL fritto",
+    "ja": "極上トリ肉オイル揚げ"
+  },
+  "totk/recipes/seafood-meuni-re": {
+    "fr": "Poisson meunière",
+    "de": "Knusperfisch",
+    "it": "Pesce alla mugnaia",
+    "ja": "魚ムニエル"
+  },
+  "totk/recipes/porgy-meuni-re": {
+    "fr": "Daurade meunière",
+    "de": "Knusperschnapper",
+    "it": "Orata alla mugnaia",
+    "ja": "鯛ムニエル"
+  },
+  "totk/recipes/salmon-meuni-re": {
+    "fr": "Saumon meunière",
+    "de": "Knusperlachs",
+    "it": "Salmone alla mugnaia",
+    "ja": "サーモンムニエル"
+  },
+  "totk/recipes/fruit-and-mushroom-mix": {
+    "fr": "Assiette fruits et champis",
+    "de": "Obst mit Pilzen",
+    "it": "Insalata di frutta e funghi",
+    "ja": "果実のキノコあえ"
+  },
+  "totk/recipes/simmered-fruit": {
+    "fr": "Chutney de fruits",
+    "de": "Kochobst",
+    "it": "Frutta cotta",
+    "ja": "煮込み果実"
+  },
+  "totk/recipes/copious-simmered-fruit": {
+    "fr": "Grand chutney de fruits",
+    "de": "Kochobst-Schmaus",
+    "it": "Frutta cotta XL",
+    "ja": "山盛煮込み果実"
+  },
+  "totk/recipes/simmered-tomato": {
+    "fr": "Ragoût de tomates",
+    "de": "Kochtomaten",
+    "it": "Pomodorini stufati",
+    "ja": "煮込みトマト"
+  },
+  "totk/recipes/fruity-tomato-stew": {
+    "fr": "Soupe à la tomate",
+    "de": "Tomatensuppe",
+    "it": "Zuppa di pomodorini",
+    "ja": "トマトスープ"
+  },
+  "totk/recipes/tomato-mushroom-stew": {
+    "fr": "Ragoût tomate-champi",
+    "de": "Pilz-Tomateneintopf",
+    "it": "Stufato rosso di funghi",
+    "ja": "キノコのトマト煮込み"
+  },
+  "totk/recipes/tomato-seafood-soup": {
+    "fr": "Bouillabaisse",
+    "de": "Tomatenbouillabaisse",
+    "it": "Zuppa rossa di pesce",
+    "ja": "魚貝トマトスープ"
+  },
+  "totk/recipes/cream-of-vegetable-soup": {
+    "fr": "Bouillon de légumes",
+    "de": "Gemüsesuppe",
+    "it": "Zuppa di verdure",
+    "ja": "野菜ミルクスープ"
+  },
+  "totk/recipes/veggie-cream-soup": {
+    "fr": "Velouté de légumes",
+    "de": "Gemüsecremesuppe",
+    "it": "Vellutata di verdure",
+    "ja": "野菜クリームスープ"
+  },
+  "totk/recipes/cream-of-mushroom-soup": {
+    "fr": "Velouté de champis",
+    "de": "Pilzcremesuppe",
+    "it": "Zuppa di funghi",
+    "ja": "キノコミルクスープ"
+  },
+  "totk/recipes/creamy-meat-soup": {
+    "fr": "Velouté de viande",
+    "de": "Fleischsuppe",
+    "it": "Vellutata di carne",
+    "ja": "肉入りミルクスープ"
+  },
+  "totk/recipes/creamy-seafood-soup": {
+    "fr": "Velouté de poisson",
+    "de": "Fischsuppe",
+    "it": "Vellutata di pesce",
+    "ja": "魚入りミルクスープ"
+  },
+  "totk/recipes/snail-chowder": {
+    "fr": "Soupe de coquillages",
+    "de": "Schneckensuppe",
+    "it": "Zuppa di lumache",
+    "ja": "貝のチャウダー"
+  },
+  "totk/recipes/creamy-heart-soup": {
+    "fr": "Velouté de cœur",
+    "de": "Herzchensuppe",
+    "it": "Zuppa dell'amore",
+    "ja": "ハートミルクスープ"
+  },
+  "totk/recipes/glazed-veggies": {
+    "fr": "Légumes marinés",
+    "de": "Festtagsgemüse",
+    "it": "Verdure glassate",
+    "ja": "甘露煮野菜"
+  },
+  "totk/recipes/glazed-mushrooms": {
+    "fr": "Champis marinés",
+    "de": "Festtagspilze",
+    "it": "Funghi glassati",
+    "ja": "甘露煮キノコ"
+  },
+  "totk/recipes/glazed-meat": {
+    "fr": "Viande marinée",
+    "de": "Festtagsgulasch",
+    "it": "Carne glassata",
+    "ja": "甘露煮肉"
+  },
+  "totk/recipes/glazed-seafood": {
+    "fr": "Poisson mariné",
+    "de": "Festtagsfisch",
+    "it": "Pesce glassato",
+    "ja": "甘露煮魚"
+  },
+  "totk/recipes/curry-rice": {
+    "fr": "Curry",
+    "de": "Curryreis",
+    "it": "Riso con curry",
+    "ja": "カレーライス"
+  },
+  "totk/recipes/vegetable-curry": {
+    "fr": "Curry végétarien",
+    "de": "Gemüsecurry",
+    "it": "Curry di verdure",
+    "ja": "野菜カレー"
+  },
+  "totk/recipes/meat-curry": {
+    "fr": "Curry de venaison",
+    "de": "Wildcurry",
+    "it": "Curry di selvaggina",
+    "ja": "ケモノ肉カレー"
+  },
+  "totk/recipes/prime-meat-curry": {
+    "fr": "Curry de venaison fine",
+    "de": "Edelwildcurry",
+    "it": "Curry di selvaggina XL",
+    "ja": "上肉カレー"
+  },
+  "totk/recipes/gourmet-meat-curry": {
+    "fr": "Curry de venaison divine",
+    "de": "Luxuswildcurry",
+    "it": "Curry di selvaggina XXL",
+    "ja": "極上肉カレー"
+  },
+  "totk/recipes/poultry-curry": {
+    "fr": "Curry de volaille",
+    "de": "Geflügelcurry",
+    "it": "Curry di pollame",
+    "ja": "チキンカレー"
+  },
+  "totk/recipes/prime-poultry-curry": {
+    "fr": "Curry de volaille fine",
+    "de": "Edelgeflügelcurry",
+    "it": "Curry di pollame XL",
+    "ja": "上チキンカレー"
+  },
+  "totk/recipes/gourmet-poultry-curry": {
+    "fr": "Curry de volaille divine",
+    "de": "Luxusgeflügelcurry",
+    "it": "Curry di pollame XXL",
+    "ja": "極上チキンカレー"
+  },
+  "totk/recipes/seafood-curry": {
+    "fr": "Curry de fruits de mer",
+    "de": "Fischcurry",
+    "it": "Curry di pesce",
+    "ja": "海の幸カレー"
+  },
+  "totk/recipes/cheesy-curry": {
+    "fr": "Curry au fromage",
+    "de": "Käsecurry",
+    "it": "Curry e formaggio",
+    "ja": "チーズカレー"
+  },
+  "totk/recipes/carrot-stew": {
+    "fr": "Ragoût de carotte",
+    "de": "Karotteneintopf",
+    "it": "Stufato di carote",
+    "ja": "ニンジンシチュー"
+  },
+  "totk/recipes/pumpkin-stew": {
+    "fr": "Ragoût de citrouille",
+    "de": "Kürbiseintopf",
+    "it": "Stufato di zucca",
+    "ja": "カボチャシチュー"
+  },
+  "totk/recipes/meat-stew": {
+    "fr": "Ragoût de viande",
+    "de": "Fleischeintopf",
+    "it": "Spezzatino di carne",
+    "ja": "肉シチュー"
+  },
+  "totk/recipes/prime-meat-stew": {
+    "fr": "Ragoût de viande fine",
+    "de": "Edeleintopf",
+    "it": "Spezzatino di carne XL",
+    "ja": "上肉シチュー"
+  },
+  "totk/recipes/gourmet-meat-stew": {
+    "fr": "Ragoût de viande divine",
+    "de": "Luxuseintopf",
+    "it": "Spezzatino di carne XXL",
+    "ja": "極上肉シチュー"
+  },
+  "totk/recipes/meat-stuffed-pumpkin": {
+    "fr": "Citrouille farcie",
+    "de": "Fleischkürbis",
+    "it": "Carne in zucca",
+    "ja": "肉詰めカボチャ"
+  },
+  "totk/recipes/vegetable-risotto": {
+    "fr": "Risotto aux légumes",
+    "de": "Gemüserisotto",
+    "it": "Risotto alle verdure",
+    "ja": "野菜リゾット"
+  },
+  "totk/recipes/mushroom-risotto": {
+    "fr": "Risotto aux champis",
+    "de": "Pilzrisotto",
+    "it": "Risotto ai funghi",
+    "ja": "キノコリゾット"
+  },
+  "totk/recipes/salmon-risotto": {
+    "fr": "Risotto au saumon",
+    "de": "Lachsrisotto",
+    "it": "Risotto al salmone",
+    "ja": "サーモンリゾット"
+  },
+  "totk/recipes/crab-risotto": {
+    "fr": "Risotto au crabe",
+    "de": "Krabbenrisotto",
+    "it": "Risotto al granchio",
+    "ja": "カニリゾット"
+  },
+  "totk/recipes/cheesy-risotto": {
+    "fr": "Risotto crémeux",
+    "de": "Käserisotto",
+    "it": "Risotto al formaggio",
+    "ja": "チーズリゾット"
+  },
+  "totk/recipes/poultry-pilaf": {
+    "fr": "Pilaf de volaille",
+    "de": "Geflügel-Pilaw",
+    "it": "Riso con pollame",
+    "ja": "チキンピラフ"
+  },
+  "totk/recipes/prime-poultry-pilaf": {
+    "fr": "Pilaf de volaille fine",
+    "de": "Edelgeflügel-Pilaw",
+    "it": "Riso con pollame XL",
+    "ja": "上チキンピラフ"
+  },
+  "totk/recipes/gourmet-poultry-pilaf": {
+    "fr": "Pilaf de volaille divine",
+    "de": "Luxusgeflügel-Pilaw",
+    "it": "Riso con pollame XXL",
+    "ja": "極上チキンピラフ"
+  },
+  "totk/recipes/seafood-paella": {
+    "fr": "Paella de la mer",
+    "de": "Paella",
+    "it": "Paella ai frutti di mare",
+    "ja": "海鮮パエリア"
+  },
+  "totk/recipes/curry-pilaf": {
+    "fr": "Riz au curry",
+    "de": "Curry-Pilaw",
+    "it": "Risotto al curry",
+    "ja": "カレーピラフ"
+  },
+  "totk/recipes/fried-egg-and-rice": {
+    "fr": "Œuf au plat au riz",
+    "de": "Spiegelei mit Reis",
+    "it": "Riso con uovo",
+    "ja": "目玉焼きライス"
+  },
+  "totk/recipes/crunchy-fried-rice": {
+    "fr": "Riz frit",
+    "de": "Bratreis",
+    "it": "Riso fritto",
+    "ja": "パラパラチャーハン"
+  },
+  "totk/recipes/seafood-fried-rice": {
+    "fr": "Riz frit de la mer",
+    "de": "Meeresfrüchtereis",
+    "it": "Riso ai frutti di mare",
+    "ja": "海鮮チャーハン"
+  },
+  "totk/recipes/crab-omelet-with-rice": {
+    "fr": "Riz frit œuf-crabe",
+    "de": "Krabbenreis",
+    "it": "Riso con uova e granchio",
+    "ja": "カニ玉チャーハン"
+  },
+  "totk/recipes/meat-and-rice-bowl": {
+    "fr": "Riz à la venaison",
+    "de": "Wild-Reis",
+    "it": "Riso con selvaggina",
+    "ja": "ケモノ肉丼"
+  },
+  "totk/recipes/prime-meat-and-rice-bowl": {
+    "fr": "Riz à la venaison fine",
+    "de": "Edelwild-Reis",
+    "it": "Riso con selvaggina XL",
+    "ja": "上ケモノ肉丼"
+  },
+  "totk/recipes/gourmet-meat-and-rice-bowl": {
+    "fr": "Riz à la venaison divine",
+    "de": "Luxuswild-Reis",
+    "it": "Riso con selvaggina XXL",
+    "ja": "極上ケモノ肉丼"
+  },
+  "totk/recipes/cheesy-meat-bowl": {
+    "fr": "Riz à la venaison gratiné",
+    "de": "Fleisch mit Käse",
+    "it": "Carne con formaggio",
+    "ja": "チーズケモノ肉丼"
+  },
+  "totk/recipes/prime-cheesy-meat-bowl": {
+    "fr": "Riz viande fine gratiné",
+    "de": "Edelfleisch mit Käse",
+    "it": "Carne con formaggio XL",
+    "ja": "上チーズケモノ肉丼"
+  },
+  "totk/recipes/gourmet-cheesy-meat-bowl": {
+    "fr": "Riz viande divine gratiné",
+    "de": "Luxusfleisch mit Käse",
+    "it": "Carne con formaggio XXL",
+    "ja": "極上チーズケモノ肉丼"
+  },
+  "totk/recipes/veggie-rice-balls": {
+    "fr": "Boulettes aux herbes",
+    "de": "Kräuter-Reisbällchen",
+    "it": "Onigiri alle erbe",
+    "ja": "山菜おにぎり"
+  },
+  "totk/recipes/mushroom-rice-balls": {
+    "fr": "Boulettes aux champis",
+    "de": "Pilz-Reisbällchen",
+    "it": "Onigiri ai funghi",
+    "ja": "キノコおにぎり"
+  },
+  "totk/recipes/meaty-rice-balls": {
+    "fr": "Boulettes à la viande",
+    "de": "Fleisch-Reisbällchen",
+    "it": "Onigiri con carne",
+    "ja": "肉おにぎり"
+  },
+  "totk/recipes/seafood-rice-balls": {
+    "fr": "Boulettes au poisson",
+    "de": "Fischreisbällchen",
+    "it": "Onigiri di pesce",
+    "ja": "海鮮おにぎり"
+  },
+  "totk/recipes/veggie-porridge": {
+    "fr": "Gruau aux légumes",
+    "de": "Milch-Gemüserisotto",
+    "it": "Riso al latte con verdure",
+    "ja": "山菜ミルクがゆ"
+  },
+  "totk/recipes/wheat-bread": {
+    "fr": "Pain au froment",
+    "de": "Weizenbrot",
+    "it": "Pagnotta",
+    "ja": "小麦パン"
+  },
+  "totk/recipes/melty-cheesy-bread": {
+    "fr": "Tartine gratinée",
+    "de": "Schmelzkäsebrot",
+    "it": "Pane gratinato",
+    "ja": "とろとろチーズパン"
+  },
+  "totk/recipes/hylian-tomato-pizza": {
+    "fr": "Pizza à la tomate",
+    "de": "Tomatenpizza",
+    "it": "Pizza ai pomodorini",
+    "ja": "トマトピザ"
+  },
+  "totk/recipes/meat-pie": {
+    "fr": "Tourte à la viande",
+    "de": "Fleischpastete",
+    "it": "Sformato di carne",
+    "ja": "ミートパイ"
+  },
+  "totk/recipes/fish-pie": {
+    "fr": "Tourte au poisson",
+    "de": "Fischpastete",
+    "it": "Sformato di pesce",
+    "ja": "フィッシュパイ"
+  },
+  "totk/recipes/cheesy-tomato": {
+    "fr": "Tomates au fromage",
+    "de": "Tomate mit Käse",
+    "it": "Pomodorini al formaggio",
+    "ja": "チーズトマト"
+  },
+  "totk/recipes/cheesy-baked-fish": {
+    "fr": "Gratin de la mer",
+    "de": "Käsebackfisch",
+    "it": "Pesce gratinato",
+    "ja": "鮮魚のチーズ焼き"
+  },
+  "totk/recipes/omelet": {
+    "fr": "Omelette nature",
+    "de": "Omelett",
+    "it": "Omelette",
+    "ja": "たまご焼き"
+  },
+  "totk/recipes/vegetable-omelet": {
+    "fr": "Omelette aux herbes",
+    "de": "Gemüseomelett",
+    "it": "Omelette di verdure",
+    "ja": "野菜オムレツ"
+  },
+  "totk/recipes/mushroom-omelet": {
+    "fr": "Omelette aux champis",
+    "de": "Pilzomelett",
+    "it": "Omelette di funghi",
+    "ja": "キノコオムレツ"
+  },
+  "totk/recipes/cheesy-omelet": {
+    "fr": "Omelette au fromage",
+    "de": "Käseomelett",
+    "it": "Omelette al formaggio",
+    "ja": "チーズオムレツ"
+  },
+  "totk/recipes/hot-buttered-apple": {
+    "fr": "Pommes au four",
+    "de": "Butterapfel",
+    "it": "Mela al burro",
+    "ja": "リンゴバター"
+  },
+  "totk/recipes/honeyed-fruits": {
+    "fr": "Fruits au miel",
+    "de": "Honigobst",
+    "it": "Frutta al miele",
+    "ja": "ハチミツ果実"
+  },
+  "totk/recipes/honeyed-apple": {
+    "fr": "Pommes au miel",
+    "de": "Honigapfel",
+    "it": "Mela al miele",
+    "ja": "ハチミツリンゴ"
+  },
+  "totk/recipes/honey-candy": {
+    "fr": "Bonbon au miel",
+    "de": "Honigbonbon",
+    "it": "Caramella al miele",
+    "ja": "ハチミツアメ"
+  },
+  "totk/recipes/fried-bananas": {
+    "fr": "Bananes frites",
+    "de": "Bratbanane",
+    "it": "Banane fritte",
+    "ja": "あげバナナ"
+  },
+  "totk/recipes/egg-pudding": {
+    "fr": "Flan",
+    "de": "Eierpudding",
+    "it": "Budino",
+    "ja": "たまごプリン"
+  },
+  "totk/recipes/plain-crepe": {
+    "fr": "Crêpe",
+    "de": "Crêpe",
+    "it": "Crespella",
+    "ja": "プレーンクレープ"
+  },
+  "totk/recipes/wildberry-crepe": {
+    "fr": "Crêpe aux baies",
+    "de": "Wildbeeren-Crêpe",
+    "it": "Crespella al lampone",
+    "ja": "イチゴクレープ"
+  },
+  "totk/recipes/honey-crepe": {
+    "fr": "Crêpe au miel",
+    "de": "Honig-Crêpe",
+    "it": "Crespella al miele",
+    "ja": "ハチミツクレープ"
+  },
+  "totk/recipes/nutcake": {
+    "fr": "Gâteau aux graines",
+    "de": "Nusskuchen",
+    "it": "Dolce di frutta secca",
+    "ja": "ナッツケーキ"
+  },
+  "totk/recipes/fruitcake": {
+    "fr": "Gâteau aux fruits",
+    "de": "Obsttorte",
+    "it": "Torta alla frutta",
+    "ja": "フルーツケーキ"
+  },
+  "totk/recipes/carrot-cake": {
+    "fr": "Gâteau à la carotte",
+    "de": "Karottenkuchen",
+    "it": "Torta di carote",
+    "ja": "ニンジンケーキ"
+  },
+  "totk/recipes/pumpkin-pie": {
+    "fr": "Gâteau à la citrouille",
+    "de": "Kürbiskuchen",
+    "it": "Torta di zucca",
+    "ja": "カボチャケーキ"
+  },
+  "totk/recipes/cheesecake": {
+    "fr": "Cheesecake",
+    "de": "Käsekuchen",
+    "it": "Torta al formaggio",
+    "ja": "チーズケーキ"
+  },
+  "totk/recipes/fruit-pie": {
+    "fr": "Tarte aux fruits",
+    "de": "Obstkuchen",
+    "it": "Crostata di frutta",
+    "ja": "フルーツパイ"
+  },
+  "totk/recipes/apple-pie": {
+    "fr": "Tarte aux pommes",
+    "de": "Apfelkuchen",
+    "it": "Torta di mele",
+    "ja": "アップルパイ"
+  },
+  "totk/recipes/egg-tart": {
+    "fr": "Tarte aux œufs",
+    "de": "Eiertorte",
+    "it": "Crostata alle uova",
+    "ja": "エッグタルト"
+  },
+  "totk/recipes/milk": {
+    "fr": "Lait chaud",
+    "de": "Warme Milch",
+    "it": "Latte caldo",
+    "ja": "ホットミルク"
+  },
+  "totk/recipes/noble-pursuit": {
+    "fr": "Vaï Meets Voï",
+    "de": "„Vaai will Vooi“",
+    "it": "Vay meets voy",
+    "ja": "ヴァーイミーツヴォーイ"
+  },
+  "totk/recipes/monster-stew": {
+    "fr": "Ragoût de monstre",
+    "de": "Monstereintopf",
+    "it": "Mostro sobbollito",
+    "ja": "マモノ煮込み"
+  },
+  "totk/recipes/monster-soup": {
+    "fr": "Soupe de monstre",
+    "de": "Monstersuppe",
+    "it": "Zuppa di mostro",
+    "ja": "マモノスープ"
+  },
+  "totk/recipes/monster-curry": {
+    "fr": "Curry de monstre",
+    "de": "Monstercurry",
+    "it": "Curry di mostro",
+    "ja": "マモノカレー"
+  },
+  "totk/recipes/monster-rice-balls": {
+    "fr": "Boulettes au monstre",
+    "de": "Monster-Reisbällchen",
+    "it": "Onigiri di mostro",
+    "ja": "マモノにぎり"
+  },
+  "totk/recipes/monster-cake": {
+    "fr": "Gâteau au monstre",
+    "de": "Monsterkuchen",
+    "it": "Torta di mostro",
+    "ja": "マモノケーキ"
+  },
+  "totk/recipes/dark-stew": {
+    "fr": "Ragoût de génie",
+    "de": "Magiereintopf",
+    "it": "Stufato stregonesco",
+    "ja": "マジン煮込み"
+  },
+  "totk/recipes/dark-soup": {
+    "fr": "Soupe de génie",
+    "de": "Magiersuppe",
+    "it": "Zuppa stregonesca",
+    "ja": "マジンスープ"
+  },
+  "totk/recipes/dark-curry": {
+    "fr": "Curry de génie",
+    "de": "Magier-Curry",
+    "it": "Curry stregonesco",
+    "ja": "マジンカレー"
+  },
+  "totk/recipes/dark-rice-ball": {
+    "fr": "Boulettes de génie",
+    "de": "Magierreisbällchen",
+    "it": "Onigiri stregoneschi",
+    "ja": "マジンにぎり"
+  },
+  "totk/recipes/dark-cake": {
+    "fr": "Gâteau de génie",
+    "de": "Magierkuchen",
+    "it": "Torta stregonesca",
+    "ja": "マジンケーキ"
+  },
+  "totk/recipes/dubious-food": {
+    "fr": "Plat douteux",
+    "de": "Dubiose Matsche",
+    "it": "Poltiglia",
+    "ja": "微妙な料理"
+  },
+  "totk/recipes/rock-hard-food": {
+    "fr": "Plat brise-dents",
+    "de": "Harter Brocken",
+    "it": "Cibo durissimo",
+    "ja": "硬すぎ料理"
+  },
+  "totk/recipes/baked-apple": {
+    "fr": "Pomme grillée",
+    "de": "Röstapfel",
+    "it": "Mela cotta",
+    "ja": "焼きリンゴ"
+  },
+  "totk/recipes/baked-golden-apple": {
+    "fr": "Pomme dorée grillée",
+    "de": "Röst-Goldapfel",
+    "it": "Mela dorata cotta",
+    "ja": "金の焼きリンゴ"
+  },
+  "totk/recipes/charred-pepper": {
+    "fr": "Piment grillé",
+    "de": "Röst-Chili",
+    "it": "Caldoperone cotto",
+    "ja": "焼きポカポカ草の実"
+  },
+  "totk/recipes/roasted-hylian-tomato": {
+    "fr": "Grappe de tomates grillées",
+    "de": "Röst-Hyrule-Tomate",
+    "it": "Pomodorini di Hyrule cotti",
+    "ja": "焼きハイラルトマト"
+  },
+  "totk/recipes/roasted-wildberry": {
+    "fr": "Baie grillée",
+    "de": "Röst-Wildbeere",
+    "it": "Lampone cotto",
+    "ja": "焼きイチゴ"
+  },
+  "totk/recipes/roasted-voltfruit": {
+    "fr": "Fruit volt grillé",
+    "de": "Röst-Zitterfrucht",
+    "it": "Frutto shock cotto",
+    "ja": "焼きビリビリフルーツ"
+  },
+  "totk/recipes/roasted-hydromelon": {
+    "fr": "Melon glagla grillé",
+    "de": "Röst-Frostmelone",
+    "it": "Melone fresco cotto",
+    "ja": "焼きヒンヤリメロン"
+  },
+  "totk/recipes/baked-palm-fruit": {
+    "fr": "Noix de coco grillée",
+    "de": "Röst-Palmfrucht",
+    "it": "Noce di palma cotta",
+    "ja": "焼きヤシの実"
+  },
+  "totk/recipes/roasted-mighty-bananas": {
+    "fr": "Bananes lame grillées",
+    "de": "Röst-Schwertbanane",
+    "it": "Bananalame cotte",
+    "ja": "焼きツルギバナナ"
+  },
+  "totk/recipes/roasted-lotus-seeds": {
+    "fr": "Fruit de lotus tempo grillé",
+    "de": "Röst-Spurtlotos",
+    "it": "Slancioloto cotto",
+    "ja": "焼きゴーゴーハスの実"
+  },
+  "totk/recipes/roasted-mighty-thistle": {
+    "fr": "Fleur lame grillée",
+    "de": "Röst-Schwertgras",
+    "it": "Spadacciofo cotto",
+    "ja": "焼きツルギソウ"
+  },
+  "totk/recipes/roasted-armoranth": {
+    "fr": "Fleur armo grillée",
+    "de": "Röst-Rüstgras",
+    "it": "Carapacciofo cotto",
+    "ja": "焼きヨロイソウ"
+  },
+  "totk/recipes/roasted-swift-carrot": {
+    "fr": "Carotte tempo grillée",
+    "de": "Röst-Spurtkarotte",
+    "it": "Carota sprint cotta",
+    "ja": "焼きゴーゴーニンジン"
+  },
+  "totk/recipes/roasted-endura-carrot": {
+    "fr": "Carotte vigueur grillée",
+    "de": "Röst-Fitkarotte",
+    "it": "Briocarota cotta",
+    "ja": "焼きガッツニンジン"
+  },
+  "totk/recipes/baked-fortified-pumpkin": {
+    "fr": "Citrouille armo grillée",
+    "de": "Röst-Rüstungskürbis",
+    "it": "Corazzucca cotta",
+    "ja": "焼きヨロイカボチャ"
+  },
+  "totk/recipes/baked-sun-pumpkin": {
+    "fr": "Citrouille radieuse grillée",
+    "de": "Röst-Sonnenkürbis",
+    "it": "Eliozucca cotta",
+    "ja": "焼きヒダマリカボチャ"
+  },
+  "totk/recipes/roasted-radish": {
+    "fr": "Radis max grillé",
+    "de": "Röstrübe",
+    "it": "Cuoranello cotto",
+    "ja": "焼きラディッシュ"
+  },
+  "totk/recipes/roasted-big-radish": {
+    "fr": "Gros radis max grillé",
+    "de": "Große Röstrübe",
+    "it": "Cuoranello grande cotto",
+    "ja": "焼き大ラディッシュ"
+  },
+  "totk/recipes/toasty-skyshroom": {
+    "fr": "Champi céleste grillé",
+    "de": "Röst-Himmelspilz",
+    "it": "Celestiolo cotto",
+    "ja": "焼きソラダケ"
+  },
+  "totk/recipes/toasty-hylian-shroom": {
+    "fr": "Champi d'Hyrule grillé",
+    "de": "Röst-Hyrule-Pilz",
+    "it": "Hyrulino cotto",
+    "ja": "焼きハイラルダケ"
+  },
+  "totk/recipes/toasty-stamella-shroom": {
+    "fr": "Champi enduro grillé",
+    "de": "Röstausdauerling",
+    "it": "Vigorino cotto",
+    "ja": "焼きガンバリダケ"
+  },
+  "totk/recipes/toasty-rushroom": {
+    "fr": "Champi tempo grillé",
+    "de": "Röstspurtling",
+    "it": "Scattola cotta",
+    "ja": "焼きゴーゴーダケ"
+  },
+  "totk/recipes/toasty-sunshroom": {
+    "fr": "Champi piment grillé",
+    "de": "Röstglutling",
+    "it": "Caldoncello cotto",
+    "ja": "焼きポカポカダケ"
+  },
+  "totk/recipes/toasty-chillshroom": {
+    "fr": "Champi glagla grillé",
+    "de": "Röstfrostling",
+    "it": "Ghiaccino cotto",
+    "ja": "焼きヒンヤリダケ"
+  },
+  "totk/recipes/toasty-zapshroom": {
+    "fr": "Champi volt grillé",
+    "de": "Röstzitterling",
+    "it": "Fulminaccio cotto",
+    "ja": "焼きビリビリダケ"
+  },
+  "totk/recipes/toasty-razorshroom": {
+    "fr": "Champi lame grillé",
+    "de": "Röstschwertling",
+    "it": "Spadarolo cotto",
+    "ja": "焼きツルギダケ"
+  },
+  "totk/recipes/toasty-ironshroom": {
+    "fr": "Champi armo grillé",
+    "de": "Röstrüstling",
+    "it": "Chiodone cotto",
+    "ja": "焼きヨロイダケ"
+  },
+  "totk/recipes/toasty-silent-shroom": {
+    "fr": "Champi silencio grillé",
+    "de": "Röstschleichling",
+    "it": "Furtivolo cotto",
+    "ja": "焼きシノビダケ"
+  },
+  "totk/recipes/toasty-brightcap": {
+    "fr": "Champi lumos grillé",
+    "de": "Röst-Leuchtpilz",
+    "it": "Lucentino cotto",
+    "ja": "焼きアカリダケ"
+  },
+  "totk/recipes/toasty-endura-shroom": {
+    "fr": "Champi vigueur grillé",
+    "de": "Röstfittling",
+    "it": "Gagliardello cotto",
+    "ja": "焼きガッツダケ"
+  },
+  "totk/recipes/toasted-hearty-truffle": {
+    "fr": "Truffe max grillée",
+    "de": "Röst-Trüffel",
+    "it": "Cuortufo nero cotto",
+    "ja": "焼きマックストリュフ"
+  },
+  "totk/recipes/toasted-big-hearty-truffle": {
+    "fr": "Grosse truffe max grillée",
+    "de": "Röst-Edeltrüffel",
+    "it": "Cuortufo bianco cotto",
+    "ja": "焼き大マックストリュフ"
+  },
+  "totk/recipes/seared-steak": {
+    "fr": "Viande grillée",
+    "de": "Grill-Wild",
+    "it": "Carne cotta",
+    "ja": "焼きケモノ肉"
+  },
+  "totk/recipes/seared-prime-steak": {
+    "fr": "Viande fine grillée",
+    "de": "Grill-Edelwild",
+    "it": "Carne cotta XL",
+    "ja": "焼き上ケモノ肉"
+  },
+  "totk/recipes/seared-gourmet-steak": {
+    "fr": "Viande divine grillée",
+    "de": "Grill-Luxuswild",
+    "it": "Carne cotta XXL",
+    "ja": "焼き極上ケモノ肉"
+  },
+  "totk/recipes/roasted-bird-drumstick": {
+    "fr": "Volaille grillée",
+    "de": "Grill-Geflügel",
+    "it": "Pollame cotto",
+    "ja": "焼きトリ肉"
+  },
+  "totk/recipes/roasted-bird-thigh": {
+    "fr": "Volaille fine grillée",
+    "de": "Grill-Edelgeflügel",
+    "it": "Pollame cotto XL",
+    "ja": "焼き上トリ肉"
+  },
+  "totk/recipes/roasted-whole-bird": {
+    "fr": "Volaille divine grillée",
+    "de": "Grill-Luxusgeflügel",
+    "it": "Pollame cotto XXL",
+    "ja": "焼き極上トリ肉"
+  },
+  "totk/recipes/roasted-arowana": {
+    "fr": "Arowana grillé",
+    "de": "Röst-Arowana",
+    "it": "Arowana cotto",
+    "ja": "焼きアロワナ"
+  },
+  "totk/recipes/roasted-bass": {
+    "fr": "Perche grillée",
+    "de": "Röstbarsch",
+    "it": "Aspio cotto",
+    "ja": "焼きバス"
+  },
+  "totk/recipes/roasted-trout": {
+    "fr": "Truite grillée",
+    "de": "Röstforelle",
+    "it": "Trota cotta",
+    "ja": "焼きマス"
+  },
+  "totk/recipes/roasted-carp": {
+    "fr": "Carpe grillée",
+    "de": "Röstkarpfen",
+    "it": "Carpa cotta",
+    "ja": "焼きゴイ"
+  },
+  "totk/recipes/roasted-porgy": {
+    "fr": "Daurade grillée",
+    "de": "Röstschnapper",
+    "it": "Orata cotta",
+    "ja": "焼きダイ"
+  },
+  "totk/recipes/roasted-cave-fish": {
+    "fr": "Troglodus grillé",
+    "de": "Röst-Höhlenfisch",
+    "it": "Cavernario cotto",
+    "ja": "焼きホラウオ"
+  },
+  "totk/recipes/roasted-hearty-bass": {
+    "fr": "Perche max grillée",
+    "de": "Röst-Maxi-Barsch",
+    "it": "Aspio vivax cotto",
+    "ja": "焼きマックスバス"
+  },
+  "totk/recipes/roasted-hearty-salmon": {
+    "fr": "Saumon max grillé",
+    "de": "Röst-Maxi-Lachs",
+    "it": "Salmone vivax cotto",
+    "ja": "焼きマックスサーモン"
+  },
+  "totk/recipes/blackened-crab": {
+    "fr": "Crabe grillé",
+    "de": "Röstkrabbe",
+    "it": "Granchio cotto",
+    "ja": "焼きガニ"
+  },
+  "totk/recipes/sneaky-river-escargot": {
+    "fr": "Escargot silencio grillé",
+    "de": "Röst-Schleichschnecke",
+    "it": "Lumaca silente cotta",
+    "ja": "焼きシノビタニシ"
+  },
+  "totk/recipes/roasted-tree-nut": {
+    "fr": "Fruit grillé",
+    "de": "Röstkastanie",
+    "it": "Nocciola cotta",
+    "ja": "焼き木の実"
+  },
+  "totk/recipes/roasted-acorn": {
+    "fr": "Gland grillé",
+    "de": "Rösteichel",
+    "it": "Ghianda cotta",
+    "ja": "焼きどんぐり"
+  },
+  "totk/recipes/campfire-egg": {
+    "fr": "Œuf grillé",
+    "de": "Röst-Ei",
+    "it": "Uovo cotto",
+    "ja": "焼きタマゴ"
+  },
+  "totk/recipes/hard-boiled-egg": {
+    "fr": "Œuf dur",
+    "de": "Gekochtes Ei",
+    "it": "Uovo bollito",
+    "ja": "ゆでタマゴ"
+  },
+  "totk/recipes/icy-meat": {
+    "fr": "Viande congelée",
+    "de": "Gefrorenes Wild",
+    "it": "Carne congelata",
+    "ja": "凍結ケモノ肉"
+  },
+  "totk/recipes/icy-prime-meat": {
+    "fr": "Viande fine congelée",
+    "de": "Gefrorenes Edelwild",
+    "it": "Carne congelata XL",
+    "ja": "凍結上ケモノ肉"
+  },
+  "totk/recipes/icy-gourmet-meat": {
+    "fr": "Viande divine congelée",
+    "de": "Gefrorenes Luxuswild",
+    "it": "Carne congelata XXL",
+    "ja": "凍結極上ケモノ肉"
+  },
+  "totk/recipes/frozen-bird-drumstick": {
+    "fr": "Volaille congelée",
+    "de": "Gefrorenes Geflügel",
+    "it": "Pollame congelato",
+    "ja": "凍結トリ肉"
+  },
+  "totk/recipes/frozen-bird-thigh": {
+    "fr": "Volaille fine congelée",
+    "de": "Gefrorenes Edelgeflügel",
+    "it": "Pollame congelato XL",
+    "ja": "凍結上トリ肉"
+  },
+  "totk/recipes/frozen-whole-bird": {
+    "fr": "Volaille divine congelée",
+    "de": "Gefrorenes Luxusgeflügel",
+    "it": "Pollame congelato XXL",
+    "ja": "凍結極上トリ肉"
+  },
+  "totk/recipes/frozen-arowana": {
+    "fr": "Arowana congelé",
+    "de": "Gefrorener Arowana",
+    "it": "Arowana congelato",
+    "ja": "凍結アロワナ"
+  },
+  "totk/recipes/frozen-bass": {
+    "fr": "Perche congelée",
+    "de": "Gefrorener Barsch",
+    "it": "Aspio congelato",
+    "ja": "凍結バス"
+  },
+  "totk/recipes/frozen-trout": {
+    "fr": "Truite congelée",
+    "de": "Gefrorene Forelle",
+    "it": "Trota congelata",
+    "ja": "凍結マス"
+  },
+  "totk/recipes/frozen-carp": {
+    "fr": "Carpe congelée",
+    "de": "Gefrorener Karpfen",
+    "it": "Carpa congelata",
+    "ja": "凍結ゴイ"
+  },
+  "totk/recipes/frozen-porgy": {
+    "fr": "Daurade congelée",
+    "de": "Gefrorener Schnapper",
+    "it": "Orata congelata",
+    "ja": "凍結ダイ"
+  },
+  "totk/recipes/frozen-cave-fish": {
+    "fr": "Troglodus congelé",
+    "de": "Gefrorener Höhlenfisch",
+    "it": "Cavernario congelato",
+    "ja": "凍結ホラウオ"
+  },
+  "totk/recipes/frozen-hearty-bass": {
+    "fr": "Perche max congelée",
+    "de": "Gefrorener Maxi-Barsch",
+    "it": "Aspio vivax congelato",
+    "ja": "凍結マックスバス"
+  },
+  "totk/recipes/frozen-hearty-salmon": {
+    "fr": "Saumon max congelé",
+    "de": "Gefrorener Maxi-Lachs",
+    "it": "Salmone vivax congelato",
+    "ja": "凍結マックスサーモン"
+  },
+  "totk/recipes/frozen-crab": {
+    "fr": "Crabe congelé",
+    "de": "Gefrorene Krabbe",
+    "it": "Granchio congelato",
+    "ja": "凍結ガニ"
+  },
+  "totk/recipes/frozen-river-snail": {
+    "fr": "Escargot congelé",
+    "de": "Gefrorene Schnecke",
+    "it": "Lumaca silente congelata",
+    "ja": "凍結タニシ"
+  },
+  "totk/recipes/energizing-elixir": {
+    "fr": "Remède enduro",
+    "de": "Ausdauer-Medizin",
+    "it": "Pozione levafatica",
+    "ja": "がんばり薬"
+  },
+  "totk/recipes/hasty-elixir": {
+    "fr": "Remède tempo",
+    "de": "Spurt-Medizin",
+    "it": "Pozione sprint",
+    "ja": "ゴーゴー薬"
+  },
+  "totk/recipes/spicy-elixir": {
+    "fr": "Remède pikpik",
+    "de": "Scharfe Medizin",
+    "it": "Pozione piccapicca",
+    "ja": "ピリ辛薬"
+  },
+  "totk/recipes/chilly-elixir": {
+    "fr": "Remède glagla",
+    "de": "Kühlungs-Medizin",
+    "it": "Pozione semifredda",
+    "ja": "ひんやり薬"
+  },
+  "totk/recipes/electro-elixir": {
+    "fr": "Remède électro",
+    "de": "Elektro-Medizin",
+    "it": "Pozione isolante",
+    "ja": "エレキ薬"
+  },
+  "totk/recipes/fireproof-elixir": {
+    "fr": "Remède ignifus",
+    "de": "Brandschutz-Medizin",
+    "it": "Pozione ignifuga",
+    "ja": "燃えず薬"
+  },
+  "totk/recipes/mighty-elixir": {
+    "fr": "Remède robusto",
+    "de": "Kraft-Medizin",
+    "it": "Pozione rinforzante",
+    "ja": "チカラ薬"
+  },
+  "totk/recipes/tough-elixir": {
+    "fr": "Remède protecto",
+    "de": "Abwehr-Medizin",
+    "it": "Pozione scorzadura",
+    "ja": "カチコチ薬"
+  },
+  "totk/recipes/sneaky-elixir": {
+    "fr": "Remède silencio",
+    "de": "Scheich-Medizin",
+    "it": "Pozione furtiva",
+    "ja": "しのび薬"
+  },
+  "totk/recipes/enduring-elixir": {
+    "fr": "Remède vitalis",
+    "de": "Fitness-Medizin",
+    "it": "Pozione prendifiato",
+    "ja": "スタミナ薬"
+  },
+  "totk/recipes/hearty-elixir": {
+    "fr": "Remède max",
+    "de": "Maxi-Medizin",
+    "it": "Pozione vivax",
+    "ja": "マックス薬"
+  },
+  "totk/recipes/fairy-tonic": {
+    "fr": "Élixir féérique",
+    "de": "Feenwasser",
+    "it": "Tonico fatato",
+    "ja": "妖精の力水"
+  },
+  "botw/ingredients/bladed-rhino-beetle": {
+    "fr": "Scarebée lame",
+    "de": "Schwertkäfer",
+    "it": "Scarabeo spadaccino",
+    "ja": "ツルギカブト",
+    "pt": "Escaravelho brigão"
+  },
+  "botw/ingredients/cold-darner": {
+    "fr": "Libellule glagla",
+    "de": "Frostlibelle",
+    "it": "Libellula del gelo",
+    "ja": "ヒンヤリヤンマ",
+    "pt": "Libélula gélida"
+  },
+  "botw/ingredients/electric-darner": {
+    "fr": "Libellule volt",
+    "de": "Zitterlibelle",
+    "it": "Libellula saetta",
+    "ja": "ビリビリヤンマ",
+    "pt": "Libélula do relâmpago"
+  },
+  "botw/ingredients/energetic-rhino-beetle": {
+    "fr": "Scarebée enduro",
+    "de": "Ausdauerkäfer",
+    "it": "Scarabeo atlante",
+    "ja": "ガンバリカブト",
+    "pt": "Escaravelho vibrante"
+  },
+  "botw/ingredients/fairy": {
+    "fr": "Fée",
+    "de": "Fee",
+    "it": "Fata",
+    "ja": "妖精",
+    "pt": "Fada"
+  },
+  "botw/ingredients/fireproof-lizard": {
+    "fr": "Lézard ignifus",
+    "de": "Löschechse",
+    "it": "Lucertola focus",
+    "ja": "ヒケシトカゲ",
+    "pt": "Lagarto corta-fogo"
+  },
+  "botw/ingredients/hearty-lizard": {
+    "fr": "Lézard max",
+    "de": "Maxi-Echse",
+    "it": "Lucertola vivax",
+    "ja": "マックストカゲ",
+    "pt": "Lagarto nutritivo"
+  },
+  "botw/ingredients/hightail-lizard": {
+    "fr": "Lézard tempo",
+    "de": "Spurtechse",
+    "it": "Lucertola velox",
+    "ja": "ゴーゴートカゲ",
+    "pt": "Lagarto fujão"
+  },
+  "botw/ingredients/hot-footed-frog": {
+    "fr": "Grenouille tempo",
+    "de": "Spurtkröte",
+    "it": "Rana lesta",
+    "ja": "ゴーゴーガエル",
+    "pt": "Sapo apressado"
+  },
+  "botw/ingredients/restless-cricket": {
+    "fr": "Sauterelle enduro",
+    "de": "Aysdauerschrecke",
+    "it": "Cavalletta vigor",
+    "ja": "ガンバリバッタ",
+    "pt": "Gafanhoto agitado"
+  },
+  "botw/ingredients/rugged-rhino-beetle": {
+    "fr": "Scarebée armo",
+    "de": "Rüstungskäfer",
+    "it": "Scarabeo corazzato",
+    "ja": "ヨロイカブト",
+    "pt": "Escaravelho resguardado"
+  },
+  "botw/ingredients/smotherwing-butterfly": {
+    "fr": "Papillon ignifus",
+    "de": "Löschflügler",
+    "it": "Farfalla ignifuga",
+    "ja": "ヒケシアゲハ",
+    "pt": "Borboleta abrasadora"
+  },
+  "botw/ingredients/summerwing-butterfly": {
+    "fr": "Palillon piment",
+    "de": "Glutflügler",
+    "it": "Farfalla del sole",
+    "ja": "ポカポカアゲハ",
+    "pt": "Borboleta estival"
+  },
+  "botw/ingredients/sunset-firefly": {
+    "fr": "Luciole de la sérénité",
+    "de": "Schleichwürmchen",
+    "it": "Lucciola silente",
+    "ja": "シズカホタル",
+    "pt": "Vaga-lume do poente"
+  },
+  "botw/ingredients/thunderwing-butterfly": {
+    "fr": "Papillon volt",
+    "de": "Zitterflügler",
+    "it": "Farfalla saetta",
+    "ja": "ビリビリアゲハ",
+    "pt": "Borboleta trovejante"
+  },
+  "botw/ingredients/tireless-frog": {
+    "fr": "Grenouille vigeur",
+    "de": "Fitkröte",
+    "it": "Rana tosta",
+    "ja": "ガッツガエル",
+    "pt": "Sapo obstinado"
+  },
+  "botw/ingredients/warm-darner": {
+    "fr": "Libellule piment",
+    "de": "Glutlibelle",
+    "it": "Libellula del sole",
+    "ja": "ポカポカヤンマ",
+    "pt": "Libélula cálida"
+  },
+  "botw/ingredients/winterwing-butterfly": {
+    "fr": "Papillon glagla",
+    "de": "Frostflügler",
+    "it": "Farfalla del gelo",
+    "ja": "ヒンヤリアゲハ",
+    "pt": "Borboleta invernal"
+  },
+  "botw/ingredients/bird-egg": {
+    "fr": "Œuf de volatile",
+    "de": "Ei",
+    "it": "Uovo",
+    "ja": "トリのタマゴ"
+  },
+  "botw/ingredients/fresh-milk": {
+    "fr": "Bouteille de lait frais",
+    "de": "Milch",
+    "it": "Latte fresco",
+    "ja": "フレッシュミルク"
+  },
+  "botw/ingredients/goat-butter": {
+    "fr": "Motte de beurre",
+    "de": "Ziegenbutter",
+    "it": "Burro di capra",
+    "ja": "ヤギのバター"
+  },
+  "botw/ingredients/armored-carp": {
+    "fr": "Carpe armo",
+    "de": "Rüstungskarpfen",
+    "it": "Carpa corazzata",
+    "ja": "ヨロイゴイ",
+    "pt": "Carpa blindada"
+  },
+  "botw/ingredients/armored-porgy": {
+    "fr": "Daurade armo",
+    "de": "Rüstungsschnapper",
+    "it": "Orata corazzata",
+    "ja": "ヨロイダイ",
+    "pt": "Pargo blindado"
+  },
+  "botw/ingredients/bright-eyed-crab": {
+    "fr": "Crabe enduro",
+    "de": "Ausdauerkrabbe",
+    "it": "Granchio podista",
+    "ja": "ガンバリガニ",
+    "pt": "Caranguejo esperto"
+  },
+  "botw/ingredients/chillfin-trout": {
+    "fr": "Truite glagla",
+    "de": "Fortforelle",
+    "it": "Trota gelida",
+    "ja": "ヒンヤリマス",
+    "pt": "Truta glacial"
+  },
+  "botw/ingredients/hearty-bass": {
+    "fr": "Perche max",
+    "de": "Maxi-Barsch",
+    "it": "Aspio vivax",
+    "ja": "マックスバス",
+    "pt": "Robalo nutritivo"
+  },
+  "botw/ingredients/hearty-blueshell-snail": {
+    "fr": "Turbo max",
+    "de": "Maxi-Muschel",
+    "it": "Lumaca vivax",
+    "ja": "マックスサザエ",
+    "pt": "Caramujo nutritivo"
+  },
+  "botw/ingredients/hearty-salmon": {
+    "fr": "Saumon max",
+    "de": "Maxi-Lachs",
+    "it": "Salmone vivax",
+    "ja": "マックスサーモン",
+    "pt": "Salmão nutritivo"
+  },
+  "botw/ingredients/hyrule-bass": {
+    "fr": "Perche d'Hyrule",
+    "de": "Hyrulebarsch",
+    "it": "Aspio Hyrule",
+    "ja": "ハイラルバス",
+    "pt": "Robalo hyruliano"
+  },
+  "botw/ingredients/ironshell-crab": {
+    "fr": "Crabe armo",
+    "de": "Rüstungskrabbe",
+    "it": "Granchio corazzato",
+    "ja": "ヨロイガニ",
+    "pt": "Caranguejo couraçado"
+  },
+  "botw/ingredients/mighty-carp": {
+    "fr": "Carpe lame",
+    "de": "Schwertschnapper",
+    "it": "Carpa spada",
+    "ja": "ツルギゴイ",
+    "pt": "Carpa valente"
+  },
+  "botw/ingredients/mighty-porgy": {
+    "fr": "Daurade lame",
+    "de": "Schwertschnapper",
+    "it": "Orata spada",
+    "ja": "ツルギダイ",
+    "pt": "Pargo valente"
+  },
+  "botw/ingredients/razorclaw-crab": {
+    "fr": "Crabe lame",
+    "de": "Schwertkrabbe",
+    "it": "Granchio spadaccino",
+    "ja": "ツルギガニ",
+    "pt": "Caranguejo espadachim"
+  },
+  "botw/ingredients/sanke-carp": {
+    "fr": "Carpe tricolore",
+    "de": "Dreifarb-Karpfen",
+    "it": "Carpa tricolore",
+    "ja": "サンケゴイ",
+    "pt": "Carpa tricolor"
+  },
+  "botw/ingredients/sizzlefin-trout": {
+    "fr": "Truite piment",
+    "de": "Glutforelle",
+    "it": "Trota ignea",
+    "ja": "ポカポカマス",
+    "pt": "Truta rescaldada"
+  },
+  "botw/ingredients/sneaky-river-snail": {
+    "fr": "Escargot silencio",
+    "de": "Schleichschnecke",
+    "it": "Lumaca silente",
+    "ja": "シノビタニシ",
+    "pt": "Caramujo discreto"
+  },
+  "botw/ingredients/staminoka-bass": {
+    "fr": "Perche enduro",
+    "de": "Ausdauerbarsch",
+    "it": "Aspio vigor",
+    "ja": "ガンバリバス",
+    "pt": "Robalo enérgico"
+  },
+  "botw/ingredients/stealthfin-trout": {
+    "fr": "Truite silencio",
+    "de": "Schleichforelle",
+    "it": "Trota fugace",
+    "ja": "シノビマス",
+    "pt": "Truta discreta"
+  },
+  "botw/ingredients/voltfin-trout": {
+    "fr": "Truite volt",
+    "de": "Zitterforelle",
+    "it": "Trota scossa",
+    "ja": "ビリビリマス",
+    "pt": "Truta voltaica"
+  },
+  "botw/ingredients/apple": {
+    "fr": "Pomme",
+    "de": "Apfel",
+    "it": "Mela",
+    "ja": "リンゴ"
+  },
+  "botw/ingredients/fleet-lotus-seeds": {
+    "fr": "Fruit de lotus tempo",
+    "de": "Spurtlotos",
+    "it": "Slancioloto",
+    "ja": "ゴーゴーハスの実"
+  },
+  "botw/ingredients/hearty-durian": {
+    "fr": "Durian max",
+    "de": "Maxi-Durian",
+    "it": "Durian vivax",
+    "ja": "マックスドリアン"
+  },
+  "botw/ingredients/hydromelon": {
+    "fr": "Melon glagla",
+    "de": "Frostmelone",
+    "it": "Melone fresco",
+    "ja": "ヒンヤリメロン"
+  },
+  "botw/ingredients/mighty-bananas": {
+    "fr": "Bananes lame",
+    "de": "Schwertbanane",
+    "it": "Bananalame",
+    "ja": "ツルギバナナ"
+  },
+  "botw/ingredients/palm-fruit": {
+    "fr": "Noix de coco",
+    "de": "Palmfrucht",
+    "it": "Noce di palma",
+    "ja": "ヤシの実"
+  },
+  "botw/ingredients/spicy-pepper": {
+    "fr": "Piment",
+    "de": "Chili",
+    "it": "Caldoperone",
+    "ja": "ポカポカ草の実"
+  },
+  "botw/ingredients/voltfruit": {
+    "fr": "Fruit volt",
+    "de": "Zitterfrucht",
+    "it": "Frutto shock",
+    "ja": "ビリビリフルーツ"
+  },
+  "botw/ingredients/wildberry": {
+    "fr": "Baie",
+    "de": "Wildbeere",
+    "it": "Fragola",
+    "ja": "イチゴ"
+  },
+  "botw/ingredients/raw-bird-drumstick": {
+    "fr": "Viande de volaille",
+    "de": "Geflugel",
+    "it": "Pollame",
+    "ja": "トリ肉"
+  },
+  "botw/ingredients/raw-bird-thigh": {
+    "fr": "Viande de volaille fine",
+    "de": "Edelgeflügel",
+    "it": "Pollame XL",
+    "ja": "上トリ肉"
+  },
+  "botw/ingredients/raw-gourmet-meat": {
+    "fr": "Venaison divine",
+    "de": "Luxuswild",
+    "it": "Carne XXL",
+    "ja": "極上ケモノ肉"
+  },
+  "botw/ingredients/raw-meat": {
+    "fr": "Venaison",
+    "de": "Wild",
+    "it": "Carne",
+    "ja": "ケモノ肉"
+  },
+  "botw/ingredients/raw-prime-meat": {
+    "fr": "Venaison fine",
+    "de": "Edelwild",
+    "it": "Carne XL",
+    "ja": "上ケモノ肉"
+  },
+  "botw/ingredients/raw-whole-bird": {
+    "fr": "Volaille divine",
+    "de": "Luxusgeflügel",
+    "it": "Pollame XXL",
+    "ja": "極上トリ肉"
+  },
+  "botw/ingredients/ancient-core": {
+    "fr": "Cœur antique",
+    "de": "Antiker Reaktorkern",
+    "it": "Nucleo ancestrale",
+    "ja": "古代のコア"
+  },
+  "botw/ingredients/ancient-gear": {
+    "fr": "Rouage antique",
+    "de": "Antikes Zahnrad",
+    "it": "Ingranaggio ancestrale",
+    "ja": "古代の歯車"
+  },
+  "botw/ingredients/ancient-screw": {
+    "fr": "Vis antique",
+    "de": "Antike Schraube",
+    "it": "Vite ancestrale",
+    "ja": "古代のネジ"
+  },
+  "botw/ingredients/ancient-shaft": {
+    "fr": "Arbre antique",
+    "de": "Antike Achse",
+    "it": "Asse ancestrale",
+    "ja": "古代のシャフト"
+  },
+  "botw/ingredients/ancient-spring": {
+    "fr": "Ressort antique",
+    "de": "Antike Feder",
+    "it": "Molla ancestale",
+    "ja": "古代のバネ"
+  },
+  "botw/ingredients/bokoblin-fang": {
+    "fr": "Croc de Bokoblin",
+    "de": "Bokblin-Hauer",
+    "it": "Zanna di boblin",
+    "ja": "ボコブリンの牙"
+  },
+  "botw/ingredients/bokoblin-guts": {
+    "fr": "Viscère de Bokoblin",
+    "de": "Bokblin-Herz",
+    "it": "Cuore di boblin",
+    "ja": "ボコブリンの肝"
+  },
+  "botw/ingredients/bokoblin-horn": {
+    "fr": "Corne de Bokoblin",
+    "de": "Bokblin-Horn",
+    "it": "Corno di boblin",
+    "ja": "ボコブリンの角"
+  },
+  "botw/ingredients/chuchu-jelly": {
+    "fr": "Gelée chuchu",
+    "de": "Schleim-Gelee",
+    "it": "Gelatina chuchu",
+    "ja": "チュチュゼリー"
+  },
+  "botw/ingredients/electric-keese-wing": {
+    "fr": "Aile électrique",
+    "de": "Elektro-Flederbeißerflügel",
+    "it": "Ala di pipistrello elettrico",
+    "ja": "エレキースの羽"
+  },
+  "botw/ingredients/fire-keese-wing": {
+    "fr": "Aile de feu",
+    "de": "Feuer-Flederbeißerflügel",
+    "it": "Ala di pipistrello igneo",
+    "ja": "ファイアキースの羽"
+  },
+  "botw/ingredients/giant-ancient-core": {
+    "fr": "Cœur antique géant",
+    "de": "Antiker Riesenkern",
+    "it": "Gran nucleo ancestrale",
+    "ja": "古代の巨大なコア"
+  },
+  "botw/ingredients/hinox-guts": {
+    "fr": "Viscère d'Hinox",
+    "de": "Hinox-Herz",
+    "it": "Cuore di hinox",
+    "ja": "ヒノックスの肝"
+  },
+  "botw/ingredients/hinox-toenail": {
+    "fr": "Ongle d'Hinox",
+    "de": "Hinox-Fußnagel",
+    "it": "Unghia di hinox",
+    "ja": "ヒノックスの爪"
+  },
+  "botw/ingredients/hinox-tooth": {
+    "fr": "Dent d'Hinox",
+    "de": "Hinox-Zahn",
+    "it": "Dente di hinox",
+    "ja": "ヒノックスの牙"
+  },
+  "botw/ingredients/ice-keese-wing": {
+    "fr": "Aile de glace",
+    "de": "Eis-Flederbeißerflügel",
+    "it": "Ala di pipistrello glaciale",
+    "ja": "アイスキースの羽"
+  },
+  "botw/ingredients/icy-lizalfos-tail": {
+    "fr": "Queue bleue de Lézalfos",
+    "de": "Echsalfos-Schwanz (blau)",
+    "it": "Coda di lizalfos glaciale",
+    "ja": "リザルフォスの青しっぽ"
+  },
+  "botw/ingredients/keese-eyeball": {
+    "fr": "Œil de Chause-souris",
+    "de": "Flederbeißerauge",
+    "it": "Occhio di pipistrello",
+    "ja": "キースの目玉"
+  },
+  "botw/ingredients/keese-wing": {
+    "fr": "Aile griffue",
+    "de": "Flederbeißerflügel",
+    "it": "Ala di pipistrello",
+    "ja": "キースの羽"
+  },
+  "botw/ingredients/lizalfos-horn": {
+    "fr": "Corne de Lézalfos",
+    "de": "Echsalfos-Horn",
+    "it": "Corno di lizalfos",
+    "ja": "リザルフォスの角"
+  },
+  "botw/ingredients/lizalfos-tail": {
+    "fr": "Queue de Lézalfos",
+    "de": "Echsalfos-Schwanz",
+    "it": "Coda di lizalfos",
+    "ja": "リザルフォスのしっぽ"
+  },
+  "botw/ingredients/lizalfos-talon": {
+    "fr": "Griffe de Lézalfos",
+    "de": "Echsalfos-Sporn",
+    "it": "Artiglio di lizalfos",
+    "ja": "リザルフォスの爪"
+  },
+  "botw/ingredients/lynel-guts": {
+    "fr": "Viscère de Lynel",
+    "de": "Leunen-Herz",
+    "it": "Cuore di lynel",
+    "ja": "ライネルの肝"
+  },
+  "botw/ingredients/lynel-hoof": {
+    "fr": "Sabot de Lynel",
+    "de": "Leunen-Huf",
+    "it": "Zoccolo di lynel",
+    "ja": "ライネルのひづめ"
+  },
+  "botw/ingredients/lynel-horn": {
+    "fr": "Corne de Lynel",
+    "de": "Leunen-Horn",
+    "it": "Corno di lynel",
+    "ja": "ライネルの角"
+  },
+  "botw/ingredients/moblin-fang": {
+    "fr": "Croc de Moblin",
+    "de": "Moblin-Hauer",
+    "it": "Zanna di grublin",
+    "ja": "モリブリンの牙"
+  },
+  "botw/ingredients/moblin-guts": {
+    "fr": "Viscère de Moblin",
+    "de": "Moblin-Herz",
+    "it": "Cuore di grublin",
+    "ja": "モリブリンの肝"
+  },
+  "botw/ingredients/moblin-horn": {
+    "fr": "Corne de Moblin",
+    "de": "Moblin-Horn",
+    "it": "Corno di grublin",
+    "ja": "モリブリンの角"
+  },
+  "botw/ingredients/molduga-fin": {
+    "fr": "Aileron de Moldarquor",
+    "de": "Moldora-Flosse",
+    "it": "Pinna di moldenottera",
+    "ja": "モルドラジークの背びれ"
+  },
+  "botw/ingredients/molduga-guts": {
+    "fr": "Viscère de Moldarquor",
+    "de": "Moldora-Herz",
+    "it": "Cuore di moldenottera",
+    "ja": "モルドラジークの肝"
+  },
+  "botw/ingredients/octo-balloon": {
+    "fr": "Baudruche octo",
+    "de": "Oktorok-Ballon",
+    "it": "Octopallone",
+    "ja": "オクタ風船"
+  },
+  "botw/ingredients/octorok-eyeball": {
+    "fr": "Œil octo",
+    "de": "Oktorok-Auge",
+    "it": "Occhio octo",
+    "ja": "オクタの目玉"
+  },
+  "botw/ingredients/octorok-tentacle": {
+    "fr": "Tentacule octo",
+    "de": "Oktorok-Tentakel",
+    "it": "Tentacolo octo",
+    "ja": "オクタの足"
+  },
+  "botw/ingredients/red-chuchu-jelly": {
+    "fr": "Gelée chuchu rouge",
+    "de": "Rotes Schleim-Gelee",
+    "it": "Gelatina chuchu rossa",
+    "ja": "赤チュチュゼリー"
+  },
+  "botw/ingredients/red-lizalfos-tail": {
+    "fr": "Queue rouge de Lézalfos",
+    "de": "Echsalfos-Schwanz (rot)",
+    "it": "Coda di lizalfos igneo",
+    "ja": "リザルフォスの赤しっぽ"
+  },
+  "botw/ingredients/white-chuchu-jelly": {
+    "fr": "Gelée chuchu blanche",
+    "de": "Weißes Schleim-Gelee",
+    "it": "Gelatina chuchu bianca",
+    "ja": "白チュチュゼリー"
+  },
+  "botw/ingredients/yellow-chuchu-jelly": {
+    "fr": "Gelée chuchu jaune",
+    "de": "Gelbes Schleim-Gelee",
+    "it": "Gelatina chuchu gialla",
+    "ja": "黄チュチュゼリー"
+  },
+  "botw/ingredients/yellow-lizalfos-tail": {
+    "fr": "Queue jaune de Lézalfos",
+    "de": "Echsalfos-Schwanz (gelb)",
+    "it": "Coda di lizalfos elettrico",
+    "ja": "リザルフォスの黄しっぽ"
+  },
+  "botw/ingredients/big-hearty-truffle": {
+    "fr": "Grosse truffe max",
+    "de": "Maxi-Edeltrüffel",
+    "it": "Cuortufo bianco",
+    "ja": "大マックストリュフ"
+  },
+  "botw/ingredients/chillshroom": {
+    "fr": "Champi glagla",
+    "de": "Frostling",
+    "it": "Ghiaccino",
+    "ja": "ヒンヤリダケ"
+  },
+  "botw/ingredients/endura-shroom": {
+    "fr": "Champi vigueur",
+    "de": "Fittling",
+    "it": "Gagliardello",
+    "ja": "ガンバリダケ"
+  },
+  "botw/ingredients/hearty-truffle": {
+    "fr": "Truffe max",
+    "de": "Maxi-Trüffel",
+    "it": "Cuortufo nero",
+    "ja": "マックストリュフ"
+  },
+  "botw/ingredients/hylian-shroom": {
+    "fr": "Champi d'Hyrule",
+    "de": "Hyrule-Pilz",
+    "it": "Hyrulino",
+    "ja": "ハイラルダケ"
+  },
+  "botw/ingredients/ironshroom": {
+    "fr": "Champi armo",
+    "de": "Rüstling",
+    "it": "Chiodone",
+    "ja": "ヨロイダケ"
+  },
+  "botw/ingredients/razorshroom": {
+    "fr": "Champi lame",
+    "de": "Schwertling",
+    "it": "Spadarolo",
+    "ja": "ツルギダケ"
+  },
+  "botw/ingredients/rushroom": {
+    "fr": "Champi tempo",
+    "de": "Spurtling",
+    "it": "Scattola",
+    "ja": "ゴーゴーダケ"
+  },
+  "botw/ingredients/silent-shroom": {
+    "fr": "Champi silencio",
+    "de": "Schleichling",
+    "it": "Furtivolo",
+    "ja": "シノビダケ"
+  },
+  "botw/ingredients/stamella-shroom": {
+    "fr": "Champi enduro",
+    "de": "Ausdauerling",
+    "it": "Gagliardello",
+    "ja": "ガンバリダケ"
+  },
+  "botw/ingredients/sunshroom": {
+    "fr": "Champi piment",
+    "de": "Glutling",
+    "it": "Caldoncello",
+    "ja": "ポカポカダケ"
+  },
+  "botw/ingredients/zapshroom": {
+    "fr": "Champi volt",
+    "de": "Zitterling",
+    "it": "Fulminaccio",
+    "ja": "ビリビリダケ"
+  },
+  "botw/ingredients/amber": {
+    "fr": "Ambre brut",
+    "de": "Bernstein",
+    "it": "Ambra",
+    "ja": "コハク"
+  },
+  "botw/ingredients/diamond": {
+    "fr": "Diamant brut",
+    "de": "Diamant",
+    "it": "Diamante",
+    "ja": "ダイヤモンド"
+  },
+  "botw/ingredients/flint": {
+    "fr": "Silex",
+    "de": "Feuerstein",
+    "it": "Pietra focaia",
+    "ja": "火打ち石"
+  },
+  "botw/ingredients/luminous-stone": {
+    "fr": "Gemme nox",
+    "de": "Leuchtstein",
+    "it": "Lumiserite",
+    "ja": "夜光石"
+  },
+  "botw/ingredients/opal": {
+    "fr": "Opale brute",
+    "de": "Opal",
+    "it": "Opale",
+    "ja": "オパール"
+  },
+  "botw/ingredients/ruby": {
+    "fr": "Rubis brut",
+    "de": "Rhodonit",
+    "it": "Rubino",
+    "ja": "ルビー"
+  },
+  "botw/ingredients/sapphire": {
+    "fr": "Saphir brut",
+    "de": "Saphir",
+    "it": "Zaffiro",
+    "ja": "サファイア"
+  },
+  "botw/ingredients/topaz": {
+    "fr": "Topaze brute",
+    "de": "Topas",
+    "it": "Topazio",
+    "ja": "トパーズ"
+  },
+  "botw/ingredients/acorn": {
+    "fr": "Gland",
+    "de": "Eichel",
+    "it": "Ghianda",
+    "ja": "どんくり"
+  },
+  "botw/ingredients/chickaloo-tree-nut": {
+    "fr": "Fruit d'oiseau",
+    "de": "Vogelnuss",
+    "it": "Nocciola degli uccellini",
+    "ja": "小鳥の木の実"
+  },
+  "botw/ingredients/dinraals-claw": {
+    "fr": "Griffe d'Ordrac",
+    "de": "Eldra-Klaue",
+    "it": "Artiglio di Oldra",
+    "ja": "オルドラの爪"
+  },
+  "botw/ingredients/dinraals-scale": {
+    "fr": "Écaille d'Ordrac",
+    "de": "Eldra-Schuppe",
+    "it": "Squama di Oldra",
+    "ja": "オルドラのウロコ"
+  },
+  "botw/ingredients/faroshs-claw": {
+    "fr": "Griffe de Rordrac",
+    "de": "Farodra-Klaue",
+    "it": "Artiglio di Firodra",
+    "ja": "フロドラの爪"
+  },
+  "botw/ingredients/faroshs-scale": {
+    "fr": "Écaille de Rordrac",
+    "de": "Farodra-Schuppe",
+    "it": "Squama di Firodra",
+    "ja": "フロドラのウロコ"
+  },
+  "botw/ingredients/monster-extract": {
+    "fr": "Extrait de monstre",
+    "de": "Monster-Essenz",
+    "it": "Essenza di mostro",
+    "ja": "ケモノエキス"
+  },
+  "botw/ingredients/naydras-claw": {
+    "fr": "Griffe de Nedrac",
+    "de": "Naydra-Klaue",
+    "it": "Artiglio di Neldra",
+    "ja": "ネルドラの爪"
+  },
+  "botw/ingredients/naydras-scale": {
+    "fr": "Écaille de Nedrac",
+    "de": "Naydra-Schuppe",
+    "it": "Squama di Neldra",
+    "ja": "ネルドラのウロコ"
+  },
+  "botw/ingredients/shard-of-dinraals-fang": {
+    "fr": "Éclat de croc d'Ordrac",
+    "de": "Eldra-Zahn",
+    "it": "Dente di Oldra",
+    "ja": "オルドラの牙のかけら"
+  },
+  "botw/ingredients/shard-of-dinraals-horn": {
+    "fr": "Éclat de corne d'Ordrac",
+    "de": "Eldra-Hornsplitter",
+    "it": "Pezzo di corno di Oldra",
+    "ja": "オルドラの角のかけら"
+  },
+  "botw/ingredients/shard-of-faroshs-fang": {
+    "fr": "Éclat de croc de Rordrac",
+    "de": "Farodra-Zahn",
+    "it": "Dente di Firodra",
+    "ja": "フロドラの牙のかけら"
+  },
+  "botw/ingredients/shard-of-faroshs-horn": {
+    "fr": "Éclat de corne de Rordrac",
+    "de": "Farodra-Hornsplitter",
+    "it": "Pezzo di corno di Firodra",
+    "ja": "フロドラの角のかけら"
+  },
+  "botw/ingredients/shard-of-naydras-fang": {
+    "fr": "Éclat de croc de Nedrac",
+    "de": "Naydra-Zahn",
+    "it": "Dente di Neldra",
+    "ja": "ネルドラの牙のかけら"
+  },
+  "botw/ingredients/shard-of-naydras-horn": {
+    "fr": "Éclat de corne de Nedrac",
+    "de": "Naydra-Hornsplitter",
+    "it": "Pezzo di corno di Neldra",
+    "ja": "ネルドラの角のかけら"
+  },
+  "botw/ingredients/star-fragment": {
+    "fr": "Fragment d'étoile",
+    "de": "Sternsplitter",
+    "it": "Scheggia di stella",
+    "ja": "星のかけら"
+  },
+  "botw/ingredients/wood": {
+    "fr": "Fagot de bois",
+    "de": "Holzbündel",
+    "it": "Fascio di legna",
+    "ja": "薪の束"
+  },
+  "botw/ingredients/cane-sugar": {
+    "fr": "Canne à sucre",
+    "de": "Rohrzucker",
+    "it": "Canna da zucchero",
+    "ja": "きび砂糖"
+  },
+  "botw/ingredients/courser-bee-honey": {
+    "fr": "Rayon de miel enduro",
+    "de": "Ausdauerhonig",
+    "it": "Miele di ape briosa",
+    "ja": "ガンバリバチのハチミツ"
+  },
+  "botw/ingredients/goron-spice": {
+    "fr": "Flacon d'épices gorons",
+    "de": "Goronengewürz",
+    "it": "Spezie Goron",
+    "ja": "ゴロンの香辛粉"
+  },
+  "botw/ingredients/hylian-rice": {
+    "fr": "Boisseau de riz",
+    "de": "Hyrule-Reis",
+    "it": "Riso di Hyrule",
+    "ja": "ハイラル米"
+  },
+  "botw/ingredients/rock-salt": {
+    "fr": "Cristal de sel",
+    "de": "Steinsalz",
+    "it": "Salgemma",
+    "ja": "岩塩"
+  },
+  "botw/ingredients/tabantha-wheat": {
+    "fr": "Boisseau de blé",
+    "de": "Tabanta-Weizen",
+    "it": "Grano di Colbacco",
+    "ja": "タバンタ小麦"
+  },
+  "botw/ingredients/armoranth": {
+    "fr": "Fleur armo",
+    "de": "Rüstgras",
+    "it": "Carapacciofo",
+    "ja": "ヨロイソウ"
+  },
+  "botw/ingredients/big-hearty-radish": {
+    "fr": "Gros radis max",
+    "de": "Große Maxi-Rübe",
+    "it": "Cuoranello grande",
+    "ja": "大マックスラディッシュ"
+  },
+  "botw/ingredients/blue-nightshade": {
+    "fr": "Fleur silencio",
+    "de": "Schleichglöckchen",
+    "it": "Silentella",
+    "ja": "しのび草"
+  },
+  "botw/ingredients/cool-safflina": {
+    "fr": "Herbes glagla",
+    "de": "Frostkraut",
+    "it": "Erba del gelo",
+    "ja": "ヒンヤリハーブ"
+  },
+  "botw/ingredients/electric-safflina": {
+    "fr": "Herbes volt",
+    "de": "Zitterkraut",
+    "it": "Erba shock",
+    "ja": "ビリビリハーブ"
+  },
+  "botw/ingredients/endura-carrot": {
+    "fr": "Carotte vigueur",
+    "de": "Fitkarotte",
+    "it": "Briocarota",
+    "ja": "ガッツニンジン"
+  },
+  "botw/ingredients/fortified-pumpkin": {
+    "fr": "Citrouille armo",
+    "de": "Rüstungskürbis",
+    "it": "Corazzucca",
+    "ja": "ヨロイカボチャ"
+  },
+  "botw/ingredients/hearty-radish": {
+    "fr": "Radis max",
+    "de": "Maxi-Rübe",
+    "it": "Cuoranello",
+    "ja": "マックスラディッシュ"
+  },
+  "botw/ingredients/hyrule-herb": {
+    "fr": "Herbes d'Hyrule",
+    "de": "Hyrule-Gras",
+    "it": "Erba di Hyrule",
+    "ja": "ハイラル草"
+  },
+  "botw/ingredients/mighty-thistle": {
+    "fr": "Fleur lame",
+    "de": "Schwertgras",
+    "it": "Spadacciofo",
+    "ja": "ツルギソウ"
+  },
+  "botw/ingredients/silent-princess": {
+    "fr": "Princesse de la sérénité",
+    "de": "Prinzessinnen-Enzian",
+    "it": "Principessa serena",
+    "ja": "姫しずか"
+  },
+  "botw/ingredients/swift-carrot": {
+    "fr": "Carotte tempo",
+    "de": "Spurtkraut",
+    "it": "Carota sprint",
+    "ja": "ゴーゴーニンジン"
+  },
+  "botw/ingredients/swift-violet": {
+    "fr": "Violettes tempo",
+    "de": "Spurtveilchen",
+    "it": "Viola sprint",
+    "ja": "ゴーゴースミレ"
+  },
+  "botw/ingredients/warm-safflina": {
+    "fr": "Herbes piment",
+    "de": "Glutkraut",
+    "it": "Erba del sole",
+    "ja": "ポカポカハーブ"
+  },
+  "botw/recipes/fairy-tonic": {
+    "fr": "Élixir féérique",
+    "de": "Feenwasser",
+    "it": "Tonico fatato",
+    "ja": "妖精の力水"
+  },
+  "botw/recipes/fairy-tonic-2": {
+    "fr": "Élixir féérique",
+    "de": "Feenwasser",
+    "it": "Tonico fatato",
+    "ja": "妖精の力水"
+  },
+  "botw/recipes/fairy-tonic-3": {
+    "fr": "Élixir féérique",
+    "de": "Feenwasser",
+    "it": "Tonico fatato",
+    "ja": "妖精の力水"
+  },
+  "botw/recipes/fairy-tonic-4": {
+    "fr": "Élixir féérique",
+    "de": "Feenwasser",
+    "it": "Tonico fatato",
+    "ja": "妖精の力水"
+  },
+  "botw/recipes/rock-hard-food": {
+    "fr": "Plat brise-dents",
+    "de": "Harter Brocken",
+    "it": "Cibo durissimo",
+    "ja": "硬すぎ料理"
+  },
+  "botw/recipes/elixir": {
+    "fr": "Remède",
+    "de": "Medizin",
+    "it": "Pozione",
+    "ja": "薬"
+  },
+  "botw/recipes/dubious-food": {
+    "fr": "Plat douteux",
+    "de": "Dubiose Matsche",
+    "it": "Poltiglia",
+    "ja": "微妙な料理"
+  },
+  "botw/recipes/fruitcake": {
+    "fr": "Gâteau aux fruits",
+    "de": "Obsttorte",
+    "it": "Torta alla frutta",
+    "ja": "フルーツケーキ"
+  },
+  "botw/recipes/seafood-paella": {
+    "fr": "Paella de la mer",
+    "de": "Paella",
+    "it": "Paella ai frutti di mare",
+    "ja": "海鮮パエリア"
+  },
+  "botw/recipes/monster-curry": {
+    "fr": "Curry de monstre",
+    "de": "Monstercurry",
+    "it": "Curry di mostro",
+    "ja": "マモノカレー"
+  },
+  "botw/recipes/monster-rice-balls": {
+    "fr": "Boulettes au monstre",
+    "de": "Monster-Reisbällchen",
+    "it": "Onigiri di mostro",
+    "ja": "マモノおにぎり"
+  },
+  "botw/recipes/monster-cake": {
+    "fr": "Gâteau au monstre",
+    "de": "Monsterkuchen",
+    "it": "Torta di mostro",
+    "ja": "マモノケーキ"
+  },
+  "botw/recipes/monster-soup": {
+    "fr": "Soupe de monstre",
+    "de": "Monstersuppe",
+    "it": "Zuppa di mostro",
+    "ja": "マモノスープ"
+  },
+  "botw/recipes/monster-stew": {
+    "fr": "Ragoût de monstre",
+    "de": "Monstereintopf",
+    "it": "Mostro sobbollito",
+    "ja": "マモノ煮込み"
+  },
+  "botw/recipes/creamy-heart-soup": {
+    "fr": "Velouté de cœur",
+    "de": "Herzchensuppe",
+    "it": "Zuppa dell'amore",
+    "ja": "ハートミルクスープ"
+  },
+  "botw/recipes/pumpkin-stew": {
+    "fr": "Ragoût de citrouille",
+    "de": "Kürbiseintopf",
+    "it": "Stufato di zucca",
+    "ja": "カボチャシチュー"
+  },
+  "botw/recipes/gourmet-meat-stew": {
+    "fr": "Ragoût de viande divine",
+    "de": "Luxuseintopf",
+    "it": "Spezzatino di carne XXL",
+    "ja": "極上肉シチュー"
+  },
+  "botw/recipes/prime-meat-stew": {
+    "fr": "Ragoût de viande fine",
+    "de": "Edeleintopf",
+    "it": "Spezzatino di carne XL",
+    "ja": "上肉シチュー"
+  },
+  "botw/recipes/meat-stew": {
+    "fr": "Ragoût de viande",
+    "de": "Fleischeintopf",
+    "it": "Spezzatino di carne",
+    "ja": "肉シチュー"
+  },
+  "botw/recipes/gourmet-meat-curry": {
+    "fr": "Curry de venaison divine",
+    "de": "Luxuswildcurry",
+    "it": "Curry di selvaggina XXL",
+    "ja": "極上肉カレー"
+  },
+  "botw/recipes/gourmet-poultry-curry": {
+    "fr": "Curry de volaille divine",
+    "de": "Luxusgeflügelcurry",
+    "it": "Curry di pollo XXL",
+    "ja": "極上チキンカレー"
+  },
+  "botw/recipes/prime-meat-curry": {
+    "fr": "Curry de venaison fine",
+    "de": "Edelwildcurry",
+    "it": "Curry di selvaggina XL",
+    "ja": "上肉カレー"
+  },
+  "botw/recipes/prime-poultry-curry": {
+    "fr": "Curry de volaille fine",
+    "de": "Edelgeflügelcurry",
+    "it": "Curry di pollo XL",
+    "ja": "上チキンカレー"
+  },
+  "botw/recipes/meat-curry": {
+    "fr": "Curry de venaison",
+    "de": "Wildcurry",
+    "it": "Curry di selvaggina",
+    "ja": "ケモノ肉カレー"
+  },
+  "botw/recipes/poultry-curry": {
+    "fr": "Curry de volaille",
+    "de": "Geflügelcurry",
+    "it": "Curry di pollo",
+    "ja": "チキンカレー"
+  },
+  "botw/recipes/seafood-curry": {
+    "fr": "Curry de fruits de mer",
+    "de": "Fischcurry",
+    "it": "Curry di pesce",
+    "ja": "海の幸カレー"
+  },
+  "botw/recipes/vegetable-curry": {
+    "fr": "Curry végétarien",
+    "de": "Gemüsecurry",
+    "it": "Curry di verdure",
+    "ja": "野菜カレー"
+  },
+  "botw/recipes/pumpkin-pie": {
+    "fr": "Gâteau à la citrouille",
+    "de": "Kürbiskuchen",
+    "it": "Torta di zucca",
+    "ja": "カボチャケーキ"
+  },
+  "botw/recipes/carrot-cake": {
+    "fr": "Gâteau à la carotte",
+    "de": "Karottenkuchen",
+    "it": "Torta di carote",
+    "ja": "ニンジンケーキ"
+  },
+  "botw/recipes/wildberry-crepe": {
+    "fr": "Crêpe aux baies",
+    "de": "Wildbeeren-Crêpe",
+    "it": "Crespella alla fragola",
+    "ja": "イチゴクレープ"
+  },
+  "botw/recipes/honey-crepe": {
+    "fr": "Crêpe au miel",
+    "de": "Honig-Crêpe",
+    "it": "Crespella al miele",
+    "ja": "ハチミツクレープ"
+  },
+  "botw/recipes/plain-crepe": {
+    "fr": "Crêpe",
+    "de": "Crêpe",
+    "it": "Crespella",
+    "ja": "プレーンクレープ"
+  },
+  "botw/recipes/apple-pie": {
+    "fr": "Tarte aux pommes",
+    "de": "Apfelkuchen",
+    "it": "Torta di mele",
+    "ja": "アップルパイ"
+  },
+  "botw/recipes/nutcake": {
+    "fr": "Gâteau aux graines",
+    "de": "Nusskuchen",
+    "it": "Dolce di frutta secca",
+    "ja": "ナッツケーキ"
+  },
+  "botw/recipes/egg-tart": {
+    "fr": "Tarte aux œufs",
+    "de": "Eiertorte",
+    "it": "Crostata alle uova",
+    "ja": "エッグタルト"
+  },
+  "botw/recipes/egg-pudding": {
+    "fr": "Flan",
+    "de": "Eierpudding",
+    "it": "Budino",
+    "ja": "たまごプリン"
+  },
+  "botw/recipes/fried-bananas": {
+    "fr": "Bananes frites",
+    "de": "Bratbanane",
+    "it": "Banane fritte",
+    "ja": "あげバナナ"
+  },
+  "botw/recipes/fruit-pie": {
+    "fr": "Tarte aux fruits",
+    "de": "Obstkuchen",
+    "it": "Crostata di frutta",
+    "ja": "フルーツパイ"
+  },
+  "botw/recipes/meat-pie": {
+    "fr": "Tourte à la viande",
+    "de": "Fleischpastete",
+    "it": "Sformato di carne",
+    "ja": "ミートパイ"
+  },
+  "botw/recipes/fish-pie": {
+    "fr": "Tourte au poisson",
+    "de": "Fischpastete",
+    "it": "Sformato di pesce",
+    "ja": "フィッシュパイ"
+  },
+  "botw/recipes/salmon-meuniere": {
+    "fr": "Saumon meunière",
+    "de": "Knusperlachs",
+    "it": "Salmone alla mugnaia",
+    "ja": "サーモンムニエル"
+  },
+  "botw/recipes/salmon-risotto": {
+    "fr": "Risotto au saumon",
+    "de": "Lachsrisotto",
+    "it": "Risotto al salmone",
+    "ja": "サーモンリゾット"
+  },
+  "botw/recipes/crab-risotto": {
+    "fr": "Risotto au crabe",
+    "de": "Krabbenrisotto",
+    "it": "Risotto al granchio",
+    "ja": "カニリゾート"
+  },
+  "botw/recipes/vegetable-risotto": {
+    "fr": "Risotto aux légumes",
+    "de": "Gemüserisotto",
+    "it": "Risotto alle verdure",
+    "ja": "野菜リゾット"
+  },
+  "botw/recipes/mushroom-risotto": {
+    "fr": "Risotto aux champis",
+    "de": "Pilzrisotto",
+    "it": "Risotto ai funghi",
+    "ja": "キノコリゾット"
+  },
+  "botw/recipes/cream-of-mushroom-soup": {
+    "fr": "Velouté de champis",
+    "de": "Pilzcremesuppe",
+    "it": "Zuppa di funghi",
+    "ja": "キノコミルクスープ"
+  },
+  "botw/recipes/veggie-cream-soup": {
+    "fr": "Velouté de légumes",
+    "de": "Gemüsecremesuppe",
+    "it": "Vellutata di verdure",
+    "ja": "野菜クリームスープ"
+  },
+  "botw/recipes/creamy-meat-soup": {
+    "fr": "Velouté de viande",
+    "de": "Fleischsuppe",
+    "it": "Vellutata di carne",
+    "ja": "肉入りミルクスープ"
+  },
+  "botw/recipes/creamy-seafood-soup": {
+    "fr": "Velouté de poisson",
+    "de": "Fischsuppe",
+    "it": "Vellutata di pesce",
+    "ja": "魚入りミルクスープ"
+  },
+  "botw/recipes/cream-of-vegetable-soup": {
+    "fr": "Bouillon de légumes",
+    "de": "Gemüsesuppe",
+    "it": "Zuppa di verdure",
+    "ja": "野菜ミルクスープ"
+  },
+  "botw/recipes/carrot-stew": {
+    "fr": "Ragoût de carotte",
+    "de": "Karotteneintopf",
+    "it": "Ftufato di carote",
+    "ja": "ニンジンシチュー"
+  },
+  "botw/recipes/mushroom-omelet": {
+    "fr": "Omelette aux champis",
+    "de": "Pilzomelett",
+    "it": "Omelette di funghi",
+    "ja": "キノコオムレツ"
+  },
+  "botw/recipes/crab-omelet-with-rice": {
+    "fr": "Riz frit œuf-crabe",
+    "de": "Krabbenreis",
+    "it": "Riso con uova e granchio",
+    "ja": "カニ玉チャーハン"
+  },
+  "botw/recipes/gourmet-poultry-pilaf": {
+    "fr": "Pilaf de volaille divine",
+    "de": "Luxusgeflügel-Pilaw",
+    "it": "Riso con pollo XXL",
+    "ja": "極上チキンピラフ"
+  },
+  "botw/recipes/prime-poultry-pilaf": {
+    "fr": "Pilaf de volaille fine",
+    "de": "Edelgeflügel-Pilaw",
+    "it": "Riso con pollo XL",
+    "ja": "上チキンピラフ"
+  },
+  "botw/recipes/poultry-pilaf": {
+    "fr": "Pilaf de volaille",
+    "de": "Geflügel-Pilaw",
+    "it": "Riso con pollo",
+    "ja": "チキンピラフ"
+  },
+  "botw/recipes/vegetable-omelet": {
+    "fr": "Omelette aux herbes",
+    "de": "Gemüseomelett",
+    "it": "Omelette di verdure",
+    "ja": "野菜オムレツ"
+  },
+  "botw/recipes/porgy-meuniere": {
+    "fr": "Daurade meunière",
+    "de": "Knusperschnapper",
+    "it": "Orata alla mugnaia",
+    "ja": "鯛ムニエル"
+  },
+  "botw/recipes/seafood-meuniere": {
+    "fr": "Poisson meunière",
+    "de": "Knusperfisch",
+    "it": "Pesce alla mugnaia",
+    "ja": "魚ムニエル"
+  },
+  "botw/recipes/seafood-fried-rice": {
+    "fr": "Riz frit de la mer",
+    "de": "Meeresfrüchtereis",
+    "it": "Riso ai frutti di mare",
+    "ja": "海鮮チャーハン"
+  },
+  "botw/recipes/curry-pilaf": {
+    "fr": "Riz au curry",
+    "de": "Curry-Pilaw",
+    "it": "Risotto al curry",
+    "ja": "カレーピラフ"
+  },
+  "botw/recipes/gourmet-meat-and-rice-bowl": {
+    "fr": "Riz à la venaison divine",
+    "de": "Luxuswild-Reis",
+    "it": "Riso con selvaggina XXL",
+    "ja": "極上ケモノ肉丼"
+  },
+  "botw/recipes/prime-meat-and-rice-bowl": {
+    "fr": "Riz à la venaison fine",
+    "de": "Edelwild-Reis",
+    "it": "Riso con selvaggina XL",
+    "ja": "上ケモノ肉丼"
+  },
+  "botw/recipes/meat-and-rice-bowl": {
+    "fr": "Riz à la venaison",
+    "de": "Wild-Reis",
+    "it": "Riso con selvaggina",
+    "ja": "ケモノ肉丼"
+  },
+  "botw/recipes/fried-egg-and-rice": {
+    "fr": "Œuf au plat au riz",
+    "de": "Spiegelei mit Reis",
+    "it": "Riso con uovo",
+    "ja": "目玉焼きライス"
+  },
+  "botw/recipes/meaty-rice-balls": {
+    "fr": "Boulettes à la viande",
+    "de": "Fleisch-Reisbällchen",
+    "it": "Onigiri con carne",
+    "ja": "肉おにぎり"
+  },
+  "botw/recipes/seafood-rice-balls": {
+    "fr": "Boulettes au poisson",
+    "de": "Fischreisbällchen",
+    "it": "Onigiri ai frutti di mare",
+    "ja": "海鮮おにぎり"
+  },
+  "botw/recipes/mushroom-rice-balls": {
+    "fr": "Boulettes aux champis",
+    "de": "Pilz-Reisbällchen",
+    "it": "Onigiri ai funghi",
+    "ja": "キノコおにぎり"
+  },
+  "botw/recipes/veggie-rice-balls": {
+    "fr": "Boulettes aux herbes",
+    "de": "Kräuter-Reisbällchen",
+    "it": "Onigiri alle erbe",
+    "ja": "山菜おにぎり"
+  },
+  "botw/recipes/hot-buttered-apple": {
+    "fr": "Pommes au four",
+    "de": "Butterapfel",
+    "it": "Mela al burro",
+    "ja": "リンゴバター"
+  },
+  "botw/recipes/meat-stuffed-pumpkin": {
+    "fr": "Citrouille farcie",
+    "de": "Fleischkürbis",
+    "it": "Carne in zucca",
+    "ja": "肉詰めカボチャ"
+  },
+  "botw/recipes/glazed-meat": {
+    "fr": "Viande marinée",
+    "de": "Festtagsgulasch",
+    "it": "Carne glassata",
+    "ja": "甘露煮肉"
+  },
+  "botw/recipes/glazed-seafood": {
+    "fr": "Poisson mariné",
+    "de": "Festtagsfisch",
+    "it": "Pesce glassato",
+    "ja": "甘露煮魚"
+  },
+  "botw/recipes/glazed-mushrooms": {
+    "fr": "Champis marinés",
+    "de": "Festtagspilze",
+    "it": "Funghi glassati",
+    "ja": "甘露煮キノコ"
+  },
+  "botw/recipes/glazed-veggies": {
+    "fr": "Légumes marinés",
+    "de": "Festtagsgemüse",
+    "it": "Verdure glassate",
+    "ja": "甘露煮野菜"
+  },
+  "botw/recipes/curry-rice": {
+    "fr": "Curry",
+    "de": "Curryreis",
+    "it": "Riso con curry",
+    "ja": "カレーライス"
+  },
+  "botw/recipes/honeyed-apple": {
+    "fr": "Pommes au miel",
+    "de": "Honigapfel",
+    "it": "Mela al miele",
+    "ja": "ハチミツリンゴ"
+  },
+  "botw/recipes/honeyed-fruits": {
+    "fr": "Fruits au miel",
+    "de": "Honigobst",
+    "it": "Frutta al miele",
+    "ja": "ハチミツ果実"
+  },
+  "botw/recipes/gourmet-spiced-meat-skewer": {
+    "fr": "Steak de venaison divine",
+    "de": "Luxuswild-Schaschlik",
+    "it": "Triplo arrosticione",
+    "ja": "極上ケモノステーキ"
+  },
+  "botw/recipes/prime-spiced-meat-skewer": {
+    "fr": "Steak de venaison fine",
+    "de": "Edelwild-Schaschlik",
+    "it": "Doppio arrosticione",
+    "ja": "上ケモノステーキ"
+  },
+  "botw/recipes/spiced-meat-skewer": {
+    "fr": "Steak de venaison",
+    "de": "Wild-Schaschlik",
+    "it": "Arrosticione",
+    "ja": "ケモノステーキ"
+  },
+  "botw/recipes/fragrant-mushroom-saute": {
+    "fr": "Sauté de champis odorant",
+    "de": "Duftpilzpfanne",
+    "it": "Funghi saltati",
+    "ja": "香りキノコ炒め"
+  },
+  "botw/recipes/herb-saute": {
+    "fr": "Sauté aux herbes",
+    "de": "Kräuterpfanne",
+    "it": "Erbe saltate",
+    "ja": "香草炒め"
+  },
+  "botw/recipes/salt-grilled-gourmet-meat": {
+    "fr": "Viande divine salée",
+    "de": "Luxusschmorbraten",
+    "it": "Carne al sale XXL",
+    "ja": "極上岩塩焼き肉"
+  },
+  "botw/recipes/salt-grilled-prime-meat": {
+    "fr": "Viande fine salée",
+    "de": "Edelschmorbraten",
+    "it": "Carne al sale XL",
+    "ja": "上岩塩焼き肉"
+  },
+  "botw/recipes/salt-grilled-meat": {
+    "fr": "Viane salée",
+    "de": "Schmorbraten",
+    "it": "Carne al sale",
+    "ja": "岩塩焼き肉"
+  },
+  "botw/recipes/crab-stir-fry": {
+    "fr": "Crabe sauté",
+    "de": "Krabbenpfanne",
+    "it": "Granchio rosolato",
+    "ja": "炒めガニ"
+  },
+  "botw/recipes/salt-grilled-crab": {
+    "fr": "Crabe salé",
+    "de": "Schmorkrabbe",
+    "it": "Granchio al sale",
+    "ja": "岩塩焼きガニ"
+  },
+  "botw/recipes/salt-grilled-fish": {
+    "fr": "Poisson salé",
+    "de": "Schmorfisch",
+    "it": "Pesce al sale",
+    "ja": "塩焼き魚"
+  },
+  "botw/recipes/wheat-bread": {
+    "fr": "Pain au froment",
+    "de": "Weizenbrot",
+    "it": "Pagnotta",
+    "ja": "小麦パン"
+  },
+  "botw/recipes/salt-grilled-greens": {
+    "fr": "Légumes salés",
+    "de": "Schmorgemüse",
+    "it": "Verdure al sale",
+    "ja": "塩焼き山菜"
+  },
+  "botw/recipes/salt-grilled-mushrooms": {
+    "fr": "Champis salés",
+    "de": "Schmorpilze",
+    "it": "Funghi al sale",
+    "ja": "塩焼きキノコ"
+  },
+  "botw/recipes/copious-meat-skewers": {
+    "fr": "Brochettes de viande",
+    "de": "Riesenfleischspieße",
+    "it": "Doppio spiedino di carne",
+    "ja": "山盛串焼き肉"
+  },
+  "botw/recipes/copious-fried-wild-greens": {
+    "fr": "Grande poêlée végétale",
+    "de": "Wildgemüse-Schmaus",
+    "it": "Verdure rosolate XL",
+    "ja": "山盛焼き山菜"
+  },
+  "botw/recipes/copious-simmered-fruit": {
+    "fr": "Grand chutney de fruits",
+    "de": "Kochobst-Schmaus",
+    "it": "Frutta cotta XL",
+    "ja": "山盛煮込み果実"
+  },
+  "botw/recipes/copious-mushroom-skewers": {
+    "fr": "Brochettes de champis",
+    "de": "Pilzspießteller",
+    "it": "Doppio spiedino di funghi",
+    "ja": "山盛焼きキノコ"
+  },
+  "botw/recipes/copious-seafood-skewers": {
+    "fr": "Brochettes de poisson",
+    "de": "Riesenfischspieße",
+    "it": "Doppio spiedino di pesce",
+    "ja": "山盛串焼き魚"
+  },
+  "botw/recipes/meat-skewer": {
+    "fr": "Brochette de viande",
+    "de": "Fleischspieß",
+    "it": "Spiedino di carne",
+    "ja": "串焼き肉"
+  },
+  "botw/recipes/meat-skewer-2": {
+    "fr": "Brochette de viande",
+    "de": "Fleischspieß",
+    "it": "Spiedino di carne",
+    "ja": "串焼き肉"
+  },
+  "botw/recipes/simmered-fruit": {
+    "fr": "Chutney de fruits",
+    "de": "Kochobst",
+    "it": "Frutta cotta",
+    "ja": "煮込み果実"
+  },
+  "botw/recipes/simmered-fruit-2": {
+    "fr": "Chutney de fruits",
+    "de": "Kochobst",
+    "it": "Frutta cotta",
+    "ja": "煮込み果実"
+  },
+  "botw/recipes/mushroom-skewer": {
+    "fr": "Brochette de champis",
+    "de": "Pilzspieß",
+    "it": "Spiedino di funghi",
+    "ja": "串焼きキノコ"
+  },
+  "botw/recipes/mushroom-skewer-2": {
+    "fr": "Brochette de champis",
+    "de": "Pilzspieß",
+    "it": "Spiedino di funghi",
+    "ja": "串焼きキノコ"
+  },
+  "botw/recipes/fried-wild-greens": {
+    "fr": "Poêlée végétale",
+    "de": "Wildgemüse",
+    "it": "Verdure rosolate",
+    "ja": "焼き山菜"
+  },
+  "botw/recipes/fried-wild-greens-2": {
+    "fr": "Poêlée végétale",
+    "de": "Wildgemüse",
+    "it": "Verdure rosolate",
+    "ja": "焼き山菜"
+  },
+  "botw/recipes/gourmet-meat-and-seafood-fry": {
+    "fr": "Grillade terre-mer divine",
+    "de": "Luxusgrillteller",
+    "it": "Grigliata mista XXL",
+    "ja": "極上山海焼き"
+  },
+  "botw/recipes/prime-meat-and-seafood-fry": {
+    "fr": "Grillade terre-mer fine",
+    "de": "Edelgrillteller",
+    "it": "Grigliata mista XL",
+    "ja": "上山海焼き"
+  },
+  "botw/recipes/meat-and-seafood-fry": {
+    "fr": "Grillade terre-mer",
+    "de": "Grillteller",
+    "it": "Grigliata mista",
+    "ja": "山海焼き"
+  },
+  "botw/recipes/pepper-steak": {
+    "fr": "Viande épicée",
+    "de": "Chili-Fleisch",
+    "it": "Bistecca al caldoperone",
+    "ja": "スパイシー焼き肉"
+  },
+  "botw/recipes/pepper-seafood": {
+    "fr": "Poisson grillé relevé",
+    "de": "Chili-Fisch",
+    "it": "Pesce al caldoperone",
+    "ja": "スパイシー焼き魚"
+  },
+  "botw/recipes/seafood-skewer": {
+    "fr": "Brochette de la mer",
+    "de": "Meeresfrüchtespieß",
+    "it": "Spiedino di frutti di mare",
+    "ja": "魚貝串焼き"
+  },
+  "botw/recipes/seafood-skewer-2": {
+    "fr": "Brochette de la mer",
+    "de": "Meeresfrüchtespieß",
+    "it": "Spiedino di frutti di mare",
+    "ja": "魚貝串焼き"
+  },
+  "botw/recipes/fish-skewer": {
+    "fr": "Brochette de poisson",
+    "de": "Fischspieß",
+    "it": "Spiedino di pesce",
+    "ja": "串焼き魚"
+  },
+  "botw/recipes/fish-skewer-2": {
+    "fr": "Brochette de poisson",
+    "de": "Fischspieß",
+    "it": "Spiedino di pesce",
+    "ja": "串焼き魚"
+  },
+  "botw/recipes/steamed-meat": {
+    "fr": "Viande vapeur",
+    "de": "Dampffleisch",
+    "it": "Carne al cartoccio",
+    "ja": "包み焼き肉"
+  },
+  "botw/recipes/steamed-fish": {
+    "fr": "Poisson vapeur",
+    "de": "Dampffisch",
+    "it": "Pesce al cartoccio",
+    "ja": "包み焼き魚"
+  },
+  "botw/recipes/steamed-mushrooms": {
+    "fr": "Champis vapeur",
+    "de": "Dampfpilze",
+    "it": "Funghi al cartoccio",
+    "ja": "包み焼きキノコ"
+  },
+  "botw/recipes/steamed-fruit": {
+    "fr": "Fruits vapeur",
+    "de": "Dampfobst",
+    "it": "Frutta al cartoccio",
+    "ja": "蒸し焼き果実"
+  },
+  "botw/recipes/fish-and-mushroom-skewer": {
+    "fr": "Délice des bois au poisson",
+    "de": "Fischspieß mit Pilzen",
+    "it": "Spiedino di pesce e funghi",
+    "ja": "串焼き魚キノコ添え"
+  },
+  "botw/recipes/meat-and-mushroom-skewer": {
+    "fr": "Délice des bois à la viande",
+    "de": "Fleischspieß mit Pilzen",
+    "it": "Spiedino di carne e funghi",
+    "ja": "串焼き肉キノコ添え"
+  },
+  "botw/recipes/fruit-and-mushroom-mix": {
+    "fr": "Assiette fruits et champis",
+    "de": "Obst mit Pilzen",
+    "it": "Insalata di frutti e funghi",
+    "ja": "果実のキノコあえ"
+  },
+  "botw/recipes/omelet": {
+    "fr": "Omelette nature",
+    "de": "Omelett",
+    "it": "Omelette",
+    "ja": "たまご焼き"
+  },
+  "botw/recipes/milk": {
+    "fr": "Lait chaud",
+    "de": "Warme Milch",
+    "it": "Latte caldo",
+    "ja": "ホットミルク"
+  },
+  "botw/recipes/sauteed-nuts": {
+    "fr": "Sauté de fruits de la forêt",
+    "de": "Röstnüsse",
+    "it": "Frutta secca tostata",
+    "ja": "ナッツ炒め"
+  },
+  "botw/recipes/sauteed-nuts-2": {
+    "fr": "Sauté de fruits de la forêt",
+    "de": "Röstnüsse",
+    "it": "Frutta secca tostata",
+    "ja": "ナッツ炒め"
+  },
+  "botw/recipes/sauteed-peppers": {
+    "fr": "Piments sautés",
+    "de": "Bratchilis",
+    "it": "Caldoperoni saltati",
+    "ja": "炒めポカポカ"
+  },
+  "botw/recipes/honey-candy": {
+    "fr": "Bonbon au miel",
+    "de": "Honigbonbon",
+    "it": "Caramella al miele",
+    "ja": "ハチミツアメ"
+  },
+  "botw/recipes/chilly-elixir": {
+    "fr": "Remède glagla",
+    "de": "Kühlungs-Medizin",
+    "it": "Pozione semifredda",
+    "ja": "ひんやり薬"
+  },
+  "botw/recipes/electro-elixir": {
+    "fr": "Remède électro",
+    "de": "Elektro-Medizin",
+    "it": "Pozione isolante",
+    "ja": "エレキ薬"
+  },
+  "botw/recipes/energizing-elixir": {
+    "fr": "Remède enduro",
+    "de": "Ausdauer-Medizin",
+    "it": "Pozione levafatica",
+    "ja": "がんばり薬"
+  },
+  "botw/recipes/enduring-elixir": {
+    "fr": "Remède vitalis",
+    "de": "Fitness-Medizin",
+    "it": "Pozione prendifiato",
+    "ja": "スタミナ薬"
+  },
+  "botw/recipes/fireproof-elixir": {
+    "fr": "Remède ignifus",
+    "de": "Brandschutz-Medizin",
+    "it": "Pozione ignifuga",
+    "ja": "燃えず薬"
+  },
+  "botw/recipes/hasty-elixir": {
+    "fr": "Remède tempo",
+    "de": "Spurt-Medizin",
+    "it": "Pozione sprint",
+    "ja": "ゴーゴー薬"
+  },
+  "botw/recipes/hearty-elixir": {
+    "fr": "Remède max",
+    "de": "Maxi-Medizin",
+    "it": "Pozione vivax",
+    "ja": "マックス薬"
+  },
+  "botw/recipes/mighty-elixir": {
+    "fr": "Remède robusto",
+    "de": "Kraft-Medizin",
+    "it": "Pozione rinforzante",
+    "ja": "チカラ薬"
+  },
+  "botw/recipes/sneaky-elixir": {
+    "fr": "Remède silencio",
+    "de": "Scheich-Medizin",
+    "it": "Pozione furtiva",
+    "ja": "しのび薬"
+  },
+  "botw/recipes/spicy-elixir": {
+    "fr": "Remède pikpik",
+    "de": "Scharfe Medizin",
+    "it": "Pozione piccapicca",
+    "ja": "ピリ辛薬"
+  },
+  "botw/recipes/tough-elixir": {
+    "fr": "Remède protecto",
+    "de": "Abwehr-Medizin",
+    "it": "Pozione scorzadura",
+    "ja": "カチコチ薬"
+  },
+  "botw/recipes/roasted-carp": {
+    "fr": "Carpe grillée",
+    "de": "Röstkarpfen",
+    "it": "Carpa cotta",
+    "ja": "焼きゴイ"
+  },
+  "botw/recipes/frozen-carp": {
+    "fr": "Carpe congelée",
+    "de": "Gefrorener Karpen",
+    "it": "Carpa congelata",
+    "ja": "凍結ゴイ"
+  },
+  "botw/recipes/roasted-porgy": {
+    "fr": "Daurade grillée",
+    "de": "Röstschnapper",
+    "it": "Orata cotta",
+    "ja": "焼きダイ"
+  },
+  "botw/recipes/frozen-porgy": {
+    "fr": "Daurade congelée",
+    "de": "Gefrorener Schnapper",
+    "it": "Orata congelata",
+    "ja": "凍結ダイ"
+  },
+  "botw/recipes/blackened-crab": {
+    "fr": "Crabe grillé",
+    "de": "Röstkrabbe",
+    "it": "Granchio cotto",
+    "ja": "焼きガニ"
+  },
+  "botw/recipes/frozen-crab": {
+    "fr": "Crabe congelé",
+    "de": "Gefrorene Krabbe",
+    "it": "Granchio congelato",
+    "ja": "凍結ガニ"
+  },
+  "botw/recipes/roasted-trout": {
+    "fr": "Truite grillée",
+    "de": "Röstforelle",
+    "it": "Trota cotto",
+    "ja": "焼きマス"
+  },
+  "botw/recipes/frozen-trout": {
+    "fr": "Truite congelée",
+    "de": "Gefrorene Forelle",
+    "it": "Trota congelata",
+    "ja": "凍結マス"
+  },
+  "botw/recipes/roasted-hearty-bass": {
+    "fr": "Perche max grillée",
+    "de": "Röst-Maxi-Barsch",
+    "it": "Aspio vivax cotto",
+    "ja": "焼きマックスバス"
+  },
+  "botw/recipes/frozen-hearty-bass": {
+    "fr": "Perche max congelée",
+    "de": "Gefrorener Maxi-Barsch",
+    "it": "Aspio vivax congelato",
+    "ja": "凍結マックスバス"
+  },
+  "botw/recipes/blueshell-escargot": {
+    "fr": "Turbo max grillé",
+    "de": "Röst-Maxi-Muschel",
+    "it": "Lumaca vivax cotta",
+    "ja": "焼きマックスサザエ"
+  },
+  "botw/recipes/icy-hearty-blueshell-snail": {
+    "fr": "Turbo max congelé",
+    "de": "Gefrorene Maxi-Muschel",
+    "it": "Lumaca vivax congelata",
+    "ja": "凍結マックスサザエ"
+  },
+  "botw/recipes/roasted-hearty-salmon": {
+    "fr": "Saumon max grillé",
+    "de": "Röst-Maxi-Lachs",
+    "it": "Salmone vivax cotto",
+    "ja": "焼きマックス サーモン"
+  },
+  "botw/recipes/frozen-hearty-salmon": {
+    "fr": "Saumon max congelé",
+    "de": "Gefrorener Maxi-Lachs",
+    "it": "Salmone vivax congelato",
+    "ja": "凍結マックスサーモン"
+  },
+  "botw/recipes/roasted-bass": {
+    "fr": "Perche grillée",
+    "de": "Röstbarsch",
+    "it": "Aspio cotto",
+    "ja": "焼きバス"
+  },
+  "botw/recipes/frozen-bass": {
+    "fr": "Perche congelée",
+    "de": "Gefrorener Barsch",
+    "it": "Aspio congelato",
+    "ja": "凍結バス"
+  },
+  "botw/recipes/blackened-crab-2": {
+    "fr": "Crabe grillé",
+    "de": "Röstkrabbe",
+    "it": "Granchio cotto",
+    "ja": "焼きガニ"
+  },
+  "botw/recipes/frozen-crab-2": {
+    "fr": "Crabe congelé",
+    "de": "Gefrorene Krabbe",
+    "it": "Granchio congelato",
+    "ja": "凍結ガニ"
+  },
+  "botw/recipes/roasted-carp-2": {
+    "fr": "Carpe grillée",
+    "de": "Röstkarpfen",
+    "it": "Carpa cotta",
+    "ja": "焼きゴイ"
+  },
+  "botw/recipes/frozen-carp-2": {
+    "fr": "Carpe congelée",
+    "de": "Gefrorener Karpen",
+    "it": "Carpa congelata",
+    "ja": "凍結ゴイ"
+  },
+  "botw/recipes/roasted-porgy-2": {
+    "fr": "Daurade grillée",
+    "de": "Röstschnapper",
+    "it": "Orata cotta",
+    "ja": "焼きダイ"
+  },
+  "botw/recipes/frozen-porgy-2": {
+    "fr": "Daurade congelée",
+    "de": "Gefrorener Schnapper",
+    "it": "Orata congelata",
+    "ja": "凍結ダイ"
+  },
+  "botw/recipes/roasted-bird-drumstick": {
+    "fr": "Viande de volaille",
+    "de": "Grill-Geflügel",
+    "it": "Pollame cotto",
+    "ja": "焼きトリ肉"
+  },
+  "botw/recipes/frozen-bird-drumstick": {
+    "fr": "Volaille congelée",
+    "de": "Gefrorenes Geflügel",
+    "it": "Pollame congelato",
+    "ja": "凍結トリ肉"
+  },
+  "botw/recipes/roasted-bird-thigh": {
+    "fr": "Volaille fine grillée",
+    "de": "Grill-Edelgeflügel",
+    "it": "Collame cotto XL",
+    "ja": "焼き上トリ肉"
+  },
+  "botw/recipes/frozen-bird-thigh": {
+    "fr": "Volaille fine congelée",
+    "de": "Gefrorenes Edelgeflügel",
+    "it": "Pollame congelato XL",
+    "ja": "凍結上トリ肉"
+  },
+  "botw/recipes/seared-gourmet-steak": {
+    "fr": "Viande divine grillée",
+    "de": "Grill-Luxuswild",
+    "it": "Carne cotta XXL",
+    "ja": "焼き極上ケモノ肉"
+  },
+  "botw/recipes/icy-gourmet-meat": {
+    "fr": "Viande divine congelée",
+    "de": "Gefrorenes Luxuswild",
+    "it": "Carne congelata XXL",
+    "ja": "凍結極上ケモノ肉"
+  },
+  "botw/recipes/seared-steak": {
+    "fr": "Viande grillée",
+    "de": "Grill-Wild",
+    "it": "Carne cotta",
+    "ja": "焼きケモノ肉"
+  },
+  "botw/recipes/icy-meat": {
+    "fr": "Viande congelée",
+    "de": "Gefrorenes Wild",
+    "it": "Carne congelata",
+    "ja": "凍結ケモノ肉"
+  },
+  "botw/recipes/seared-prime-steak": {
+    "fr": "Viande fine grillée",
+    "de": "Grill-Edelwild",
+    "it": "Carne cotta XL",
+    "ja": "焼き上ケモノ肉"
+  },
+  "botw/recipes/icy-prime-meat": {
+    "fr": "Viande fine congelée",
+    "de": "Gefrorenes Edelwild",
+    "it": "Carne congelata XL",
+    "ja": "凍結上ケモノ肉"
+  },
+  "botw/recipes/roasted-whole-bird": {
+    "fr": "Volaille divine grillée",
+    "de": "Grill-Luxusgeflügel",
+    "it": "Pollame cotto XXL",
+    "ja": "焼き極上トリ肉"
+  },
+  "botw/recipes/frozen-whole-bird": {
+    "fr": "Volaille divine congelée",
+    "de": "Gefrorenes Luxusgeflügel",
+    "it": "Pollame congelato XXL",
+    "ja": "凍結極上トリ肉"
+  },
+  "botw/recipes/blackened-crab-3": {
+    "fr": "Crabe grillé",
+    "de": "Röstkrabbe",
+    "it": "Granchio cotto",
+    "ja": "焼きガニ"
+  },
+  "botw/recipes/frozen-crab-3": {
+    "fr": "Crabe congelé",
+    "de": "Gefrorene Krabbe",
+    "it": "Granchio congelato",
+    "ja": "凍結ガニ"
+  },
+  "botw/recipes/roasted-carp-3": {
+    "fr": "Carpe grillée",
+    "de": "Röstkarpfen",
+    "it": "Carpa cotta",
+    "ja": "焼きゴイ"
+  },
+  "botw/recipes/frozen-carp-3": {
+    "fr": "Carpe congelée",
+    "de": "Gefrorener Karpen",
+    "it": "Carpa congelata",
+    "ja": "凍結ゴイ"
+  },
+  "botw/recipes/roasted-trout-2": {
+    "fr": "Truite grillée",
+    "de": "Röstforelle",
+    "it": "Trota cotto",
+    "ja": "焼きマス"
+  },
+  "botw/recipes/frozen-trout-2": {
+    "fr": "Truite congelée",
+    "de": "Gefrorene Forelle",
+    "it": "Trota congelata",
+    "ja": "凍結マス"
+  },
+  "botw/recipes/sneaky-river-escargot": {
+    "fr": "Escargot silencio grillé",
+    "de": "Röst-Schleichschnecke",
+    "it": "Lumaca silente cotta",
+    "ja": "焼きシノビタニシ"
+  },
+  "botw/recipes/frozen-river-snail": {
+    "fr": "Escargot congelé",
+    "de": "Gefrorene Schnecke",
+    "it": "Lumaca silente congelata",
+    "ja": "凍結タニシ"
+  },
+  "botw/recipes/roasted-bass-2": {
+    "fr": "Perche grillée",
+    "de": "Röstbarsch",
+    "it": "Aspio cotto",
+    "ja": "焼きバス"
+  },
+  "botw/recipes/frozen-bass-2": {
+    "fr": "Perche congelée",
+    "de": "Gefrorener Barsch",
+    "it": "Aspio congelato",
+    "ja": "凍結バス"
+  },
+  "botw/recipes/roasted-trout-3": {
+    "fr": "Truite grillée",
+    "de": "Röstforelle",
+    "it": "Trota cotto",
+    "ja": "焼きマス"
+  },
+  "botw/recipes/frozen-trout-3": {
+    "fr": "Truite congelée",
+    "de": "Gefrorene Forelle",
+    "it": "Trota congelata",
+    "ja": "凍結マス"
+  },
+  "botw/recipes/roasted-trout-4": {
+    "fr": "Truite grillée",
+    "de": "Röstforelle",
+    "it": "Trota cotto",
+    "ja": "焼きマス"
+  },
+  "botw/recipes/frozen-trout-4": {
+    "fr": "Truite congelée",
+    "de": "Gefrorene Forelle",
+    "it": "Trota congelata",
+    "ja": "凍結マス"
+  },
+  "botw/recipes/roasted-acorn": {
+    "fr": "Gland grillé",
+    "de": "Rösteichel",
+    "it": "Ghianda cotta",
+    "ja": "焼きどんぐり"
+  },
+  "botw/recipes/baked-apple": {
+    "fr": "Pomme grillée",
+    "de": "Röstapfel",
+    "it": "Mela cotta",
+    "ja": "焼きリンゴ"
+  },
+  "botw/recipes/roasted-armoranth": {
+    "fr": "Fleur armo grillée",
+    "de": "Röst-Rüstgras",
+    "it": "Carapacciofo cotto",
+    "ja": "焼きヨロイソウ"
+  },
+  "botw/recipes/roasted-big-radish": {
+    "fr": "Gros radis max grillé",
+    "de": "Große Rösterübe",
+    "it": "Cuoranello grande cotto",
+    "ja": "焼き大ラディッシュ"
+  },
+  "botw/recipes/toasted-big-hearty-truffle": {
+    "fr": "Grosse truffe max grillée",
+    "de": "Röst-Edeltrüffel",
+    "it": "Cuortufo bianco cotto",
+    "ja": "焼き大マックストリュフ"
+  },
+  "botw/recipes/roasted-tree-nut": {
+    "fr": "Fruit grillé",
+    "de": "Röstkastanie",
+    "it": "Nocciola cotta",
+    "ja": "焼き木の実"
+  },
+  "botw/recipes/toasty-chillshroom": {
+    "fr": "Champi glagla grillé",
+    "de": "Röstfrostling",
+    "it": "Ghiaccino cotto",
+    "ja": "焼きヒンヤリダケ"
+  },
+  "botw/recipes/roasted-endura-carrot": {
+    "fr": "Carotte vigeur grillée",
+    "de": "Röst-Fitkarotte",
+    "it": "Briocarota cotta",
+    "ja": "焼きガッツニンジン"
+  },
+  "botw/recipes/toasty-endura-shroom": {
+    "fr": "Champi vigeur grillé",
+    "de": "Röstfittling",
+    "it": "Gagliardello cotto",
+    "ja": "焼きガッツダケ"
+  },
+  "botw/recipes/roasted-lotus-seeds": {
+    "fr": "Fruit de lotus tempo grillé",
+    "de": "Röst-Spurtlotos",
+    "it": "Slancioloto cotto",
+    "ja": "焼きゴーゴーハスの実"
+  },
+  "botw/recipes/baked-fortified-pumpkin": {
+    "fr": "Citrouille armo grillée",
+    "de": "Röst-Rüstungskürbis",
+    "it": "Corazzucca cotta",
+    "ja": "焼きヨロイカボチャ"
+  },
+  "botw/recipes/roasted-hearty-durian": {
+    "fr": "Durian max grillé",
+    "de": "Röst-Maxi-Durian",
+    "it": "Durian vivax cotto",
+    "ja": "焼きマックスドリアン"
+  },
+  "botw/recipes/roasted-radish": {
+    "fr": "Radis max grillé",
+    "de": "Rösttübe",
+    "it": "Cuoranello cotto",
+    "ja": "焼きラディッシュ"
+  },
+  "botw/recipes/toasted-hearty-truffle": {
+    "fr": "Truffe max grillée",
+    "de": "Röst-Trüffel",
+    "it": "Cuortufo nero cott",
+    "ja": "焼きマックストリュフ"
+  },
+  "botw/recipes/roasted-hydromelon": {
+    "fr": "Melon glagla grillé",
+    "de": "Röst-Frostmelone",
+    "it": "Melone fresco cotto",
+    "ja": "焼きヒンヤリメロン"
+  },
+  "botw/recipes/toasty-hylian-shroom": {
+    "fr": "Champi d'Hyrule grillé",
+    "de": "Röst-Hyrule-Pilz",
+    "it": "Hyrulino cotto",
+    "ja": "焼きハイラルダケ"
+  },
+  "botw/recipes/toasty-ironshroom": {
+    "fr": "Champi armo grillé",
+    "de": "Röstrüstling",
+    "it": "Chiodone cotto",
+    "ja": "焼きヨロイダケ"
+  },
+  "botw/recipes/roasted-mighty-bananas": {
+    "fr": "Bananes lame grillées",
+    "de": "Röst-Schwertbanane",
+    "it": "Bananalame cotte",
+    "ja": "焼きツルギバナナ"
+  },
+  "botw/recipes/roasted-mighty-thistle": {
+    "fr": "Fleur lame grillée",
+    "de": "Röst-Schwertgras",
+    "it": "Spadacciofo cotto",
+    "ja": "焼きツルギソウ"
+  },
+  "botw/recipes/baked-palm-fruit": {
+    "fr": "Noix de coco grillée",
+    "de": "Röst-Palmfrucht",
+    "it": "Noce di palma cotta",
+    "ja": "焼きヤシの実"
+  },
+  "botw/recipes/toasty-razorshroom": {
+    "fr": "Champi lame grillé",
+    "de": "Röstschwertling",
+    "it": "Spadarolo cotto",
+    "ja": "焼きツルギダケ"
+  },
+  "botw/recipes/toasty-rushroom": {
+    "fr": "Champi tempo grillé",
+    "de": "Röstspurtling",
+    "it": "Scattola cotta",
+    "ja": "焼きゴーゴーダケ"
+  },
+  "botw/recipes/toasty-silent-shroom": {
+    "fr": "Champi silencio grillé",
+    "de": "Röstschleichling",
+    "it": "Furtivolo cotto",
+    "ja": "焼きシノビダケ"
+  },
+  "botw/recipes/charred-pepper": {
+    "fr": "Piment grillé",
+    "de": "Röst-Chili",
+    "it": "Caldoperone cotto",
+    "ja": "焼きポカポカ草の実"
+  },
+  "botw/recipes/toasty-stamella-shroom": {
+    "fr": "Champi enduro grillé",
+    "de": "Röstausdauerling",
+    "it": "Vigorino",
+    "ja": "焼きガンバリダケ"
+  },
+  "botw/recipes/toasty-sunshroom": {
+    "fr": "Champi piment grillé",
+    "de": "Röstglutling",
+    "it": "Caldoncello",
+    "ja": "焼きポカポカダケ"
+  },
+  "botw/recipes/roasted-swift-carrot": {
+    "fr": "Carotte tempo grillée",
+    "de": "Röst-Spurtkarotte",
+    "it": "Carota sprint cotta",
+    "ja": "焼きゴーゴーニンジン"
+  },
+  "botw/recipes/roasted-voltfruit": {
+    "fr": "Fruit volt grillé",
+    "de": "Röst-Zitterfrucht",
+    "it": "Frutto shock cotto",
+    "ja": "焼きビリビリフルーツ"
+  },
+  "botw/recipes/roasted-wildberry": {
+    "fr": "Baie grillée",
+    "de": "Röst-Wildbeere",
+    "it": "Fragola",
+    "ja": "焼きイチゴ"
+  },
+  "botw/recipes/toasty-zapshroom": {
+    "fr": "Champi volt grillé",
+    "de": "Röstzitterling",
+    "it": "Fulminaccio",
+    "ja": "焼きビリビリダケ"
+  },
+  "botw/recipes/campfire-egg": {
+    "fr": "Œuf grillé",
+    "de": "Röstei",
+    "it": "Uovo cotto",
+    "ja": "焼きタマゴ"
+  },
+  "botw/recipes/hard-boiled-egg": {
+    "fr": "Œuf dur",
+    "de": "Gekochtes Ei",
+    "it": "Uovo bollito",
+    "ja": "ゆでタマゴ"
+  }
+}

@@ -1,4 +1,10 @@
-import type { EffectId, GameData, Ingredient, Recipe } from "../types";
+import type {
+  EffectId,
+  GameData,
+  Ingredient,
+  LocalizedText,
+  Recipe,
+} from "../types";
 
 /** Inventory = ingredient id -> quantity owned */
 export type Inventory = Record<string, number>;
@@ -20,7 +26,7 @@ export interface CookedResult {
   used: { ingredient: Ingredient; qty: number }[];
 }
 
-type LocalizedName = { en: string; es?: string };
+type LocalizedName = LocalizedText;
 
 type TimedEffectRule = {
   tier2: number;
@@ -456,6 +462,9 @@ function effectfulMealName(
   if (base.en.toLowerCase().startsWith(prefix.en.toLowerCase() + " "))
     return base;
   return {
+    // Languages without a compositional prefix rule keep their localized base
+    // name (effect badge still conveys the effect in the UI).
+    ...base,
     en: `${prefix.en} ${base.en}`,
     es: base.es ? `${base.es} ${prefix.es}` : undefined,
   };
@@ -611,9 +620,23 @@ export function simulateCook(
     kind === "elixir"
       ? elixirName(effect)
       : kind === "dubious"
-        ? { en: "Dubious Food", es: "Comida dudosa" }
+        ? {
+            en: "Dubious Food",
+            es: "Comida dudosa",
+            fr: "Plat douteux",
+            de: "Dubiose Matsche",
+            it: "Poltiglia",
+            ja: "微妙な料理",
+          }
         : kind === "rock-hard"
-          ? { en: "Rock-Hard Food", es: "Comida pétrea" }
+          ? {
+              en: "Rock-Hard Food",
+              es: "Comida pétrea",
+              fr: "Plat brise-dents",
+              de: "Harter Brocken",
+              it: "Cibo durissimo",
+              ja: "硬すぎ料理",
+            }
           : (match?.name ?? genericMealName(flat));
 
   return {
@@ -630,39 +653,158 @@ export function simulateCook(
 }
 
 function elixirName(effect: EffectId | null): LocalizedName {
-  const map: Record<string, [string, string]> = {
-    hearty: ["Hearty Elixir", "Elixir vivaz"],
-    energizing: ["Energizing Elixir", "Elixir vigorizante"],
-    enduring: ["Enduring Elixir", "Elixir fortalecedor"],
-    hasty: ["Hasty Elixir", "Elixir de la prisa"],
-    spicy: ["Spicy Elixir", "Elixir picante"],
-    chilly: ["Chilly Elixir", "Elixir refrescante"],
-    electro: ["Electro Elixir", "Elixir electrorresistente"],
-    fireproof: ["Fireproof Elixir", "Elixir ignífugo"],
-    tough: ["Tough Elixir", "Elixir robusto"],
-    sneaky: ["Sneaky Elixir", "Elixir sigiloso"],
-    mighty: ["Mighty Elixir", "Elixir de fuerza"],
-    sticky: ["Sticky Elixir", "Elixir adherente"],
-    bright: ["Bright Elixir", "Elixir luminoso"],
-    warding: ["Warding Elixir", "Elixir antiespectral"],
+  const map: Record<string, LocalizedName> = {
+    hearty: {
+      en: "Hearty Elixir",
+      es: "Elixir vivaz",
+      fr: "Remède max",
+      de: "Maxi-Medizin",
+      it: "Pozione vivax",
+      ja: "マックス薬",
+    },
+    energizing: {
+      en: "Energizing Elixir",
+      es: "Elixir vigorizante",
+      fr: "Remède enduro",
+      de: "Ausdauer-Medizin",
+      it: "Pozione levafatica",
+      ja: "がんばり薬",
+    },
+    enduring: {
+      en: "Enduring Elixir",
+      es: "Elixir fortalecedor",
+      fr: "Remède vitalis",
+      de: "Fitness-Medizin",
+      it: "Pozione prendifiato",
+      ja: "スタミナ薬",
+    },
+    hasty: {
+      en: "Hasty Elixir",
+      es: "Elixir de la prisa",
+      fr: "Remède tempo",
+      de: "Spurt-Medizin",
+      it: "Pozione sprint",
+      ja: "ゴーゴー薬",
+    },
+    spicy: {
+      en: "Spicy Elixir",
+      es: "Elixir picante",
+      fr: "Remède pikpik",
+      de: "Scharfe Medizin",
+      it: "Pozione piccapicca",
+      ja: "ピリ辛薬",
+    },
+    chilly: {
+      en: "Chilly Elixir",
+      es: "Elixir refrescante",
+      fr: "Remède glagla",
+      de: "Kühlungs-Medizin",
+      it: "Pozione semifredda",
+      ja: "ひんやり薬",
+    },
+    electro: {
+      en: "Electro Elixir",
+      es: "Elixir electrorresistente",
+      fr: "Remède électro",
+      de: "Elektro-Medizin",
+      it: "Pozione isolante",
+      ja: "エレキ薬",
+    },
+    fireproof: {
+      en: "Fireproof Elixir",
+      es: "Elixir ignífugo",
+      fr: "Remède ignifus",
+      de: "Brandschutz-Medizin",
+      it: "Pozione ignifuga",
+      ja: "燃えず薬",
+    },
+    tough: {
+      en: "Tough Elixir",
+      es: "Elixir robusto",
+      fr: "Remède protecto",
+      de: "Abwehr-Medizin",
+      it: "Pozione scorzadura",
+      ja: "カチコチ薬",
+    },
+    sneaky: {
+      en: "Sneaky Elixir",
+      es: "Elixir sigiloso",
+      fr: "Remède silencio",
+      de: "Scheich-Medizin",
+      it: "Pozione furtiva",
+      ja: "しのび薬",
+    },
+    mighty: {
+      en: "Mighty Elixir",
+      es: "Elixir de fuerza",
+      fr: "Remède robusto",
+      de: "Kraft-Medizin",
+      it: "Pozione rinforzante",
+      ja: "チカラ薬",
+    },
+    sticky: { en: "Sticky Elixir", es: "Elixir adherente" },
+    bright: { en: "Bright Elixir", es: "Elixir luminoso" },
+    warding: { en: "Warding Elixir", es: "Elixir antiespectral" },
   };
-  const [en, es] = effect
-    ? (map[effect] ?? ["Elixir", "Elixir"])
-    : ["Elixir", "Elixir"];
-  return { en, es };
+  return (
+    (effect && map[effect]) ?? {
+      en: "Elixir",
+      es: "Elixir",
+      fr: "Remède",
+      de: "Medizin",
+      it: "Pozione",
+      ja: "薬",
+    }
+  );
 }
 
 function genericMealName(flat: Ingredient[]): LocalizedName {
   const cats = new Set(flat.map((i) => i.category));
   const has = (c: string) => cats.has(c as Ingredient["category"]);
   if (has("meat") || has("fish"))
-    return { en: "Meat and Seafood Fry", es: "Salteado de carne y pescado" };
+    return {
+      en: "Meat and Seafood Fry",
+      es: "Salteado de carne y pescado",
+      fr: "Grillade terre-mer",
+      de: "Grillteller",
+      it: "Grigliata mista",
+      ja: "山海焼き",
+    };
   if (has("fruit") && cats.size === 1)
-    return { en: "Simmered Fruit", es: "Fruta hervida" };
+    return {
+      en: "Simmered Fruit",
+      es: "Fruta hervida",
+      fr: "Chutney de fruits",
+      de: "Kochobst",
+      it: "Frutta cotta",
+      ja: "煮込み果実",
+    };
   if (has("mushroom") && cats.size === 1)
-    return { en: "Steamed Mushrooms", es: "Champiñones al vapor" };
-  if (has("vegetable")) return { en: "Veggie Mix", es: "Surtido de verduras" };
-  return { en: "Mixed Dish", es: "Plato mixto" };
+    return {
+      en: "Steamed Mushrooms",
+      es: "Champiñones al vapor",
+      fr: "Champis vapeur",
+      de: "Dampfpilze",
+      it: "Funghi al cartoccio",
+      ja: "包み焼きキノコ",
+    };
+  if (has("vegetable"))
+    return {
+      en: "Veggie Mix",
+      es: "Surtido de verduras",
+      fr: "Assortiment de légumes",
+      de: "Gemüsemix",
+      it: "Mix di verdure",
+      ja: "野菜ミックス",
+    };
+  return {
+    en: "Mixed Dish",
+    es: "Plato mixto",
+    fr: "Plat mixte",
+    de: "Gemischtes Gericht",
+    it: "Piatto misto",
+    ja: "ミックス料理",
+  };
 }
 
 function picksKey(picks: { id: string; qty: number }[]): string {
