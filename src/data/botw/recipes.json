@@ -2,7 +2,8 @@
   {
     "id": "fairy-tonic",
     "name": {
-      "en": "Fairy Tonic"
+      "en": "Fairy Tonic",
+      "es": "Tónico feérico"
     },
     "method": "pot",
     "requirements": [
@@ -21,7 +22,8 @@
   {
     "id": "fairy-tonic-2",
     "name": {
-      "en": "Fairy Tonic"
+      "en": "Fairy Tonic",
+      "es": "Tónico feérico"
     },
     "method": "pot",
     "requirements": [
@@ -109,7 +111,8 @@
   {
     "id": "fairy-tonic-3",
     "name": {
-      "en": "Fairy Tonic"
+      "en": "Fairy Tonic",
+      "es": "Tónico feérico"
     },
     "method": "pot",
     "requirements": [
@@ -136,7 +139,8 @@
   {
     "id": "fairy-tonic-4",
     "name": {
-      "en": "Fairy Tonic"
+      "en": "Fairy Tonic",
+      "es": "Tónico feérico"
     },
     "method": "pot",
     "requirements": [
@@ -177,7 +181,8 @@
   {
     "id": "rock-hard-food",
     "name": {
-      "en": "Rock-Hard Food"
+      "en": "Rock-Hard Food",
+      "es": "Comida pesada"
     },
     "method": "pot",
     "requirements": [
@@ -205,7 +210,8 @@
   {
     "id": "elixir",
     "name": {
-      "en": "Elixir"
+      "en": "Elixir",
+      "es": "Elixir"
     },
     "method": "pot",
     "requirements": [
@@ -224,7 +230,8 @@
   {
     "id": "dubious-food",
     "name": {
-      "en": "Dubious Food"
+      "en": "Dubious Food",
+      "es": "Comida sospechosa"
     },
     "method": "pot",
     "requirements": [
@@ -299,7 +306,8 @@
   {
     "id": "fruitcake",
     "name": {
-      "en": "Fruitcake"
+      "en": "Fruitcake",
+      "es": "Pastel de frutas"
     },
     "method": "pot",
     "requirements": [
@@ -342,7 +350,8 @@
   {
     "id": "seafood-paella",
     "name": {
-      "en": "Seafood Paella"
+      "en": "Seafood Paella",
+      "es": "Arroz con marisco"
     },
     "method": "pot",
     "requirements": [
@@ -377,7 +386,8 @@
   {
     "id": "monster-curry",
     "name": {
-      "en": "Monster Curry"
+      "en": "Monster Curry",
+      "es": "Arroz especiado de monstruo"
     },
     "method": "pot",
     "requirements": [
@@ -404,7 +414,8 @@
   {
     "id": "monster-rice-balls",
     "name": {
-      "en": "Monster Rice Balls"
+      "en": "Monster Rice Balls",
+      "es": "Bolas de arroz de monstruo"
     },
     "method": "pot",
     "requirements": [
@@ -430,7 +441,8 @@
   {
     "id": "monster-cake",
     "name": {
-      "en": "Monster Cake"
+      "en": "Monster Cake",
+      "es": "Pastelito de monstruo"
     },
     "method": "pot",
     "requirements": [
@@ -460,7 +472,8 @@
   {
     "id": "monster-soup",
     "name": {
-      "en": "Monster Soup"
+      "en": "Monster Soup",
+      "es": "Sopa de monstruo"
     },
     "method": "pot",
     "requirements": [
@@ -491,7 +504,8 @@
   {
     "id": "monster-stew",
     "name": {
-      "en": "Monster Stew"
+      "en": "Monster Stew",
+      "es": "Estofado de monstruo"
     },
     "method": "pot",
     "requirements": [
@@ -517,7 +531,8 @@
   {
     "id": "creamy-heart-soup",
     "name": {
-      "en": "Creamy Heart Soup"
+      "en": "Creamy Heart Soup",
+      "es": "Crema de la pasión"
     },
     "method": "pot",
     "requirements": [
@@ -548,7 +563,8 @@
   {
     "id": "clam-chowder",
     "name": {
-      "en": "Clam Chowder"
+      "en": "Clam Chowder",
+      "es": "Sopa de caracol"
     },
     "method": "pot",
     "requirements": [
@@ -578,7 +594,8 @@
   {
     "id": "pumpkin-stew",
     "name": {
-      "en": "Pumpkin Stew"
+      "en": "Pumpkin Stew",
+      "es": "Guiso de calabaza"
     },
     "method": "pot",
     "requirements": [
@@ -609,7 +626,8 @@
   {
     "id": "gourmet-meat-stew",
     "name": {
-      "en": "Gourmet Meat Stew"
+      "en": "Gourmet Meat Stew",
+      "es": "Guiso de carne XXL"
     },
     "method": "pot",
     "requirements": [
@@ -640,7 +658,8 @@
   {
     "id": "prime-meat-stew",
     "name": {
-      "en": "Prime Meat Stew"
+      "en": "Prime Meat Stew",
+      "es": "Guiso de carne XL"
     },
     "method": "pot",
     "requirements": [
@@ -671,7 +690,8 @@
   {
     "id": "meat-stew",
     "name": {
-      "en": "Meat Stew"
+      "en": "Meat Stew",
+      "es": "Guiso de carne"
     },
     "method": "pot",
     "requirements": [
@@ -702,7 +722,8 @@
   {
     "id": "gourmet-meat-curry",
     "name": {
-      "en": "Gourmet Meat Curry"
+      "en": "Gourmet Meat Curry",
+      "es": "Arroz especiado con carne XXL"
     },
     "method": "pot",
     "requirements": [
@@ -729,7 +750,8 @@
   {
     "id": "gourmet-poultry-curry",
     "name": {
-      "en": "Gourmet Poultry Curry"
+      "en": "Gourmet Poultry Curry",
+      "es": "Arroz especiado con ave XXL"
     },
     "method": "pot",
     "requirements": [
@@ -756,7 +778,8 @@
   {
     "id": "prime-meat-curry",
     "name": {
-      "en": "Prime Meat Curry"
+      "en": "Prime Meat Curry",
+      "es": "Arroz especiado con carne XL"
     },
     "method": "pot",
     "requirements": [
@@ -783,7 +806,8 @@
   {
     "id": "prime-poultry-curry",
     "name": {
-      "en": "Prime Poultry Curry"
+      "en": "Prime Poultry Curry",
+      "es": "Arroz especiado con ave XL"
     },
     "method": "pot",
     "requirements": [
@@ -810,7 +834,8 @@
   {
     "id": "meat-curry",
     "name": {
-      "en": "Meat Curry"
+      "en": "Meat Curry",
+      "es": "Arroz especiado con carne"
     },
     "method": "pot",
     "requirements": [
@@ -837,7 +862,8 @@
   {
     "id": "poultry-curry",
     "name": {
-      "en": "Poultry Curry"
+      "en": "Poultry Curry",
+      "es": "Arroz especiado con ave"
     },
     "method": "pot",
     "requirements": [
@@ -864,7 +890,8 @@
   {
     "id": "seafood-curry",
     "name": {
-      "en": "Seafood Curry"
+      "en": "Seafood Curry",
+      "es": "Arroz especiado con marisco"
     },
     "method": "pot",
     "requirements": [
@@ -891,7 +918,8 @@
   {
     "id": "vegetable-curry",
     "name": {
-      "en": "Vegetable Curry"
+      "en": "Vegetable Curry",
+      "es": "Arroz especiado con verduras"
     },
     "method": "pot",
     "requirements": [
@@ -918,7 +946,8 @@
   {
     "id": "pumpkin-pie",
     "name": {
-      "en": "Pumpkin Pie"
+      "en": "Pumpkin Pie",
+      "es": "Pastel de calabaza"
     },
     "method": "pot",
     "requirements": [
@@ -949,7 +978,8 @@
   {
     "id": "carrot-cake",
     "name": {
-      "en": "Carrot Cake"
+      "en": "Carrot Cake",
+      "es": "Pastel de zanahoria"
     },
     "method": "pot",
     "requirements": [
@@ -980,7 +1010,8 @@
   {
     "id": "wildberry-crepe",
     "name": {
-      "en": "Wildberry Crepe"
+      "en": "Wildberry Crepe",
+      "es": "Torta con frambuesas"
     },
     "method": "pot",
     "requirements": [
@@ -1015,7 +1046,8 @@
   {
     "id": "honey-crepe",
     "name": {
-      "en": "Honey Crepe"
+      "en": "Honey Crepe",
+      "es": "Torta con miel"
     },
     "method": "pot",
     "requirements": [
@@ -1050,7 +1082,8 @@
   {
     "id": "plain-crepe",
     "name": {
-      "en": "Plain Crepe"
+      "en": "Plain Crepe",
+      "es": "Torta con mantequilla"
     },
     "method": "pot",
     "requirements": [
@@ -1081,7 +1114,8 @@
   {
     "id": "apple-pie",
     "name": {
-      "en": "Apple Pie"
+      "en": "Apple Pie",
+      "es": "Tarta de manzana"
     },
     "method": "pot",
     "requirements": [
@@ -1112,7 +1146,8 @@
   {
     "id": "nutcake",
     "name": {
-      "en": "Nutcake"
+      "en": "Nutcake",
+      "es": "Bizcocho de semillas"
     },
     "method": "pot",
     "requirements": [
@@ -1143,7 +1178,8 @@
   {
     "id": "egg-tart",
     "name": {
-      "en": "Egg Tart"
+      "en": "Egg Tart",
+      "es": "Tartaleta de huevo"
     },
     "method": "pot",
     "requirements": [
@@ -1174,7 +1210,8 @@
   {
     "id": "egg-pudding",
     "name": {
-      "en": "Egg Pudding"
+      "en": "Egg Pudding",
+      "es": "Flan de huevo"
     },
     "method": "pot",
     "requirements": [
@@ -1201,7 +1238,8 @@
   {
     "id": "fried-bananas",
     "name": {
-      "en": "Fried Bananas"
+      "en": "Fried Bananas",
+      "es": "Plátanos fritos"
     },
     "method": "pot",
     "requirements": [
@@ -1228,7 +1266,8 @@
   {
     "id": "fruit-pie",
     "name": {
-      "en": "Fruit Pie"
+      "en": "Fruit Pie",
+      "es": "Pastelito de frutas"
     },
     "method": "pot",
     "requirements": [
@@ -1259,7 +1298,8 @@
   {
     "id": "meat-pie",
     "name": {
-      "en": "Meat Pie"
+      "en": "Meat Pie",
+      "es": "Hojaldre de carne"
     },
     "method": "pot",
     "requirements": [
@@ -1290,7 +1330,8 @@
   {
     "id": "fish-pie",
     "name": {
-      "en": "Fish Pie"
+      "en": "Fish Pie",
+      "es": "Pescado de hojaldre"
     },
     "method": "pot",
     "requirements": [
@@ -1321,7 +1362,8 @@
   {
     "id": "salmon-meuniere",
     "name": {
-      "en": "Salmon Meunière"
+      "en": "Salmon Meunière",
+      "es": "Salmón a la meunière"
     },
     "method": "pot",
     "requirements": [
@@ -1347,7 +1389,8 @@
   {
     "id": "salmon-risotto",
     "name": {
-      "en": "Salmon Risotto"
+      "en": "Salmon Risotto",
+      "es": "Arroz con salmón"
     },
     "method": "pot",
     "requirements": [
@@ -1377,7 +1420,8 @@
   {
     "id": "crab-risotto",
     "name": {
-      "en": "Crab Risotto"
+      "en": "Crab Risotto",
+      "es": "Arroz con cangrejo"
     },
     "method": "pot",
     "requirements": [
@@ -1408,7 +1452,8 @@
   {
     "id": "vegetable-risotto",
     "name": {
-      "en": "Vegetable Risotto"
+      "en": "Vegetable Risotto",
+      "es": "Arroz con verduras"
     },
     "method": "pot",
     "requirements": [
@@ -1439,7 +1484,8 @@
   {
     "id": "mushroom-risotto",
     "name": {
-      "en": "Mushroom Risotto"
+      "en": "Mushroom Risotto",
+      "es": "Arroz con setas"
     },
     "method": "pot",
     "requirements": [
@@ -1470,7 +1516,8 @@
   {
     "id": "cream-of-mushroom-soup",
     "name": {
-      "en": "Cream of Mushroom Soup"
+      "en": "Cream of Mushroom Soup",
+      "es": "Sopa de setas"
     },
     "method": "pot",
     "requirements": [
@@ -1501,7 +1548,8 @@
   {
     "id": "veggie-cream-soup",
     "name": {
-      "en": "Veggie Cream Soup"
+      "en": "Veggie Cream Soup",
+      "es": "Sopa de verduras"
     },
     "method": "pot",
     "requirements": [
@@ -1528,7 +1576,8 @@
   {
     "id": "creamy-meat-soup",
     "name": {
-      "en": "Creamy Meat Soup"
+      "en": "Creamy Meat Soup",
+      "es": "Sopa de carne"
     },
     "method": "pot",
     "requirements": [
@@ -1559,7 +1608,8 @@
   {
     "id": "creamy-seafood-soup",
     "name": {
-      "en": "Creamy Seafood Soup"
+      "en": "Creamy Seafood Soup",
+      "es": "Sopa de pescado"
     },
     "method": "pot",
     "requirements": [
@@ -1590,7 +1640,8 @@
   {
     "id": "cream-of-vegetable-soup",
     "name": {
-      "en": "Cream of Vegetable Soup"
+      "en": "Cream of Vegetable Soup",
+      "es": "Crema de verduras"
     },
     "method": "pot",
     "requirements": [
@@ -1617,7 +1668,8 @@
   {
     "id": "carrot-stew",
     "name": {
-      "en": "Carrot Stew"
+      "en": "Carrot Stew",
+      "es": "Guiso de zanahoria"
     },
     "method": "pot",
     "requirements": [
@@ -1648,7 +1700,8 @@
   {
     "id": "mushroom-omelet",
     "name": {
-      "en": "Mushroom Omelet"
+      "en": "Mushroom Omelet",
+      "es": "Tortilla de setas"
     },
     "method": "pot",
     "requirements": [
@@ -1679,7 +1732,8 @@
   {
     "id": "crab-omelet-with-rice",
     "name": {
-      "en": "Crab Omelet with Rice"
+      "en": "Crab Omelet with Rice",
+      "es": "Arroz frito con cangrejo"
     },
     "method": "pot",
     "requirements": [
@@ -1710,7 +1764,8 @@
   {
     "id": "gourmet-poultry-pilaf",
     "name": {
-      "en": "Gourmet Poultry Pilaf"
+      "en": "Gourmet Poultry Pilaf",
+      "es": "Arroz frito con ave XXL"
     },
     "method": "pot",
     "requirements": [
@@ -1741,7 +1796,8 @@
   {
     "id": "prime-poultry-pilaf",
     "name": {
-      "en": "Prime Poultry Pilaf"
+      "en": "Prime Poultry Pilaf",
+      "es": "Arroz frito con ave XL"
     },
     "method": "pot",
     "requirements": [
@@ -1772,7 +1828,8 @@
   {
     "id": "poultry-pilaf",
     "name": {
-      "en": "Poultry Pilaf"
+      "en": "Poultry Pilaf",
+      "es": "Arroz frito con ave"
     },
     "method": "pot",
     "requirements": [
@@ -1803,7 +1860,8 @@
   {
     "id": "vegetable-omelet",
     "name": {
-      "en": "Vegetable Omelet"
+      "en": "Vegetable Omelet",
+      "es": "Tortilla vegetal"
     },
     "method": "pot",
     "requirements": [
@@ -1834,7 +1892,8 @@
   {
     "id": "porgy-meuniere",
     "name": {
-      "en": "Porgy Meunière"
+      "en": "Porgy Meunière",
+      "es": "Dorada a la meunière"
     },
     "method": "pot",
     "requirements": [
@@ -1861,7 +1920,8 @@
   {
     "id": "seafood-meuniere",
     "name": {
-      "en": "Seafood Meunière"
+      "en": "Seafood Meunière",
+      "es": "Pescado a la meunière"
     },
     "method": "pot",
     "requirements": [
@@ -1888,7 +1948,8 @@
   {
     "id": "seafood-fried-rice",
     "name": {
-      "en": "Seafood Fried Rice"
+      "en": "Seafood Fried Rice",
+      "es": "Arroz frito con marisco"
     },
     "method": "pot",
     "requirements": [
@@ -1915,7 +1976,8 @@
   {
     "id": "curry-pilaf",
     "name": {
-      "en": "Curry Pilaf"
+      "en": "Curry Pilaf",
+      "es": "Arroz frito especiado"
     },
     "method": "pot",
     "requirements": [
@@ -1942,7 +2004,8 @@
   {
     "id": "gourmet-meat-and-rice-bowl",
     "name": {
-      "en": "Gourmet Meat and Rice Bowl"
+      "en": "Gourmet Meat and Rice Bowl",
+      "es": "Arroz con carne XXL"
     },
     "method": "pot",
     "requirements": [
@@ -1969,7 +2032,8 @@
   {
     "id": "prime-meat-and-rice-bowl",
     "name": {
-      "en": "Prime Meat and Rice Bowl"
+      "en": "Prime Meat and Rice Bowl",
+      "es": "Arroz con carne XL"
     },
     "method": "pot",
     "requirements": [
@@ -1996,7 +2060,8 @@
   {
     "id": "meat-and-rice-bowl",
     "name": {
-      "en": "Meat and Rice Bowl"
+      "en": "Meat and Rice Bowl",
+      "es": "Arroz con carne"
     },
     "method": "pot",
     "requirements": [
@@ -2023,7 +2088,8 @@
   {
     "id": "fried-egg-and-rice",
     "name": {
-      "en": "Fried Egg and Rice"
+      "en": "Fried Egg and Rice",
+      "es": "Arroz con huevo frito"
     },
     "method": "pot",
     "requirements": [
@@ -2045,7 +2111,8 @@
   {
     "id": "meaty-rice-balls",
     "name": {
-      "en": "Meaty Rice Balls"
+      "en": "Meaty Rice Balls",
+      "es": "Bolas de arroz con carne"
     },
     "method": "pot",
     "requirements": [
@@ -2068,7 +2135,8 @@
   {
     "id": "seafood-rice-balls",
     "name": {
-      "en": "Seafood Rice Balls"
+      "en": "Seafood Rice Balls",
+      "es": "Bolas de arroz con pescado"
     },
     "method": "pot",
     "requirements": [
@@ -2091,7 +2159,8 @@
   {
     "id": "mushroom-rice-balls",
     "name": {
-      "en": "Mushroom Rice Balls"
+      "en": "Mushroom Rice Balls",
+      "es": "Bolas de arroz con setas"
     },
     "method": "pot",
     "requirements": [
@@ -2114,7 +2183,8 @@
   {
     "id": "veggie-rice-balls",
     "name": {
-      "en": "Veggie Rice Balls"
+      "en": "Veggie Rice Balls",
+      "es": "Bolas de arroz con verdura"
     },
     "method": "pot",
     "requirements": [
@@ -2137,7 +2207,8 @@
   {
     "id": "hot-buttered-apple",
     "name": {
-      "en": "Hot Buttered Apple"
+      "en": "Hot Buttered Apple",
+      "es": "Manzanas a la manteca"
     },
     "method": "pot",
     "requirements": [
@@ -2160,7 +2231,8 @@
   {
     "id": "meat-stuffed-pumpkin",
     "name": {
-      "en": "Meat-Stuffed Pumpkin"
+      "en": "Meat-Stuffed Pumpkin",
+      "es": "Calabaza rellena"
     },
     "method": "pot",
     "requirements": [
@@ -2180,7 +2252,8 @@
   {
     "id": "glazed-meat",
     "name": {
-      "en": "Glazed Meat"
+      "en": "Glazed Meat",
+      "es": "Carne glaseada"
     },
     "method": "pot",
     "requirements": [
@@ -2200,7 +2273,8 @@
   {
     "id": "glazed-seafood",
     "name": {
-      "en": "Glazed Seafood"
+      "en": "Glazed Seafood",
+      "es": "Pescado glaseado"
     },
     "method": "pot",
     "requirements": [
@@ -2223,7 +2297,8 @@
   {
     "id": "glazed-mushrooms",
     "name": {
-      "en": "Glazed Mushrooms"
+      "en": "Glazed Mushrooms",
+      "es": "Setas glaseadas"
     },
     "method": "pot",
     "requirements": [
@@ -2246,7 +2321,8 @@
   {
     "id": "glazed-veggies",
     "name": {
-      "en": "Glazed Veggies"
+      "en": "Glazed Veggies",
+      "es": "Verduras glaseadas"
     },
     "method": "pot",
     "requirements": [
@@ -2269,7 +2345,8 @@
   {
     "id": "curry-rice",
     "name": {
-      "en": "Curry Rice"
+      "en": "Curry Rice",
+      "es": "Arroz especiado"
     },
     "method": "pot",
     "requirements": [
@@ -2292,7 +2369,8 @@
   {
     "id": "honeyed-apple",
     "name": {
-      "en": "Honeyed Apple"
+      "en": "Honeyed Apple",
+      "es": "Manzanas a la miel"
     },
     "method": "pot",
     "requirements": [
@@ -2312,7 +2390,8 @@
   {
     "id": "honeyed-fruits",
     "name": {
-      "en": "Honeyed Fruits"
+      "en": "Honeyed Fruits",
+      "es": "Frutas a la miel"
     },
     "method": "pot",
     "requirements": [
@@ -2335,7 +2414,8 @@
   {
     "id": "gourmet-spiced-meat-skewer",
     "name": {
-      "en": "Gourmet Spiced Meat Skewer"
+      "en": "Gourmet Spiced Meat Skewer",
+      "es": "Pincho de carne XXL"
     },
     "method": "pot",
     "requirements": [
@@ -2358,7 +2438,8 @@
   {
     "id": "prime-spiced-meat-skewer",
     "name": {
-      "en": "Prime Spiced Meat Skewer"
+      "en": "Prime Spiced Meat Skewer",
+      "es": "Pincho de carne XL"
     },
     "method": "pot",
     "requirements": [
@@ -2381,7 +2462,8 @@
   {
     "id": "spiced-meat-skewer",
     "name": {
-      "en": "Spiced Meat Skewer"
+      "en": "Spiced Meat Skewer",
+      "es": "Pincho de carne"
     },
     "method": "pot",
     "requirements": [
@@ -2404,7 +2486,8 @@
   {
     "id": "fragrant-mushroom-saute",
     "name": {
-      "en": "Fragrant Mushroom Sauté"
+      "en": "Fragrant Mushroom Sauté",
+      "es": "Salteado aromático de setas"
     },
     "method": "pot",
     "requirements": [
@@ -2427,7 +2510,8 @@
   {
     "id": "herb-saute",
     "name": {
-      "en": "Herb Sauté"
+      "en": "Herb Sauté",
+      "es": "Salteado aromático de hierbas"
     },
     "method": "pot",
     "requirements": [
@@ -2449,7 +2533,8 @@
   {
     "id": "salt-grilled-gourmet-meat",
     "name": {
-      "en": "Salt-Grilled Gourmet Meat"
+      "en": "Salt-Grilled Gourmet Meat",
+      "es": "Carne a la parrilla XXL"
     },
     "method": "pot",
     "requirements": [
@@ -2472,7 +2557,8 @@
   {
     "id": "salt-grilled-prime-meat",
     "name": {
-      "en": "Salt-Grilled Prime Meat"
+      "en": "Salt-Grilled Prime Meat",
+      "es": "Carne a la parrilla XL"
     },
     "method": "pot",
     "requirements": [
@@ -2495,7 +2581,8 @@
   {
     "id": "salt-grilled-meat",
     "name": {
-      "en": "Salt-Grilled Meat"
+      "en": "Salt-Grilled Meat",
+      "es": "Carne a la parrilla"
     },
     "method": "pot",
     "requirements": [
@@ -2518,7 +2605,8 @@
   {
     "id": "crab-stir-fry",
     "name": {
-      "en": "Crab Stir-Fry"
+      "en": "Crab Stir-Fry",
+      "es": "Cangrejo salteado"
     },
     "method": "pot",
     "requirements": [
@@ -2541,7 +2629,8 @@
   {
     "id": "salt-grilled-crab",
     "name": {
-      "en": "Salt-Grilled Crab"
+      "en": "Salt-Grilled Crab",
+      "es": "Cangrejo a la parrilla"
     },
     "method": "pot",
     "requirements": [
@@ -2564,7 +2653,8 @@
   {
     "id": "salt-grilled-fish",
     "name": {
-      "en": "Salt-Grilled Fish"
+      "en": "Salt-Grilled Fish",
+      "es": "Pescado a la parrilla"
     },
     "method": "pot",
     "requirements": [
@@ -2587,7 +2677,8 @@
   {
     "id": "wheat-bread",
     "name": {
-      "en": "Wheat Bread"
+      "en": "Wheat Bread",
+      "es": "Pan de trigo"
     },
     "method": "pot",
     "requirements": [
@@ -2610,7 +2701,8 @@
   {
     "id": "salt-grilled-greens",
     "name": {
-      "en": "Salt-Grilled Greens"
+      "en": "Salt-Grilled Greens",
+      "es": "Verduras a la parrilla"
     },
     "method": "pot",
     "requirements": [
@@ -2632,7 +2724,8 @@
   {
     "id": "salt-grilled-mushrooms",
     "name": {
-      "en": "Salt-Grilled Mushrooms"
+      "en": "Salt-Grilled Mushrooms",
+      "es": "Setas a la parrilla"
     },
     "method": "pot",
     "requirements": [
@@ -2655,7 +2748,8 @@
   {
     "id": "copious-meat-skewers",
     "name": {
-      "en": "Copious Meat Skewers"
+      "en": "Copious Meat Skewers",
+      "es": "Brochetas de carne variada"
     },
     "method": "pot",
     "requirements": [
@@ -2675,7 +2769,8 @@
   {
     "id": "copious-fried-wild-greens",
     "name": {
-      "en": "Copious Fried Wild Greens"
+      "en": "Copious Fried Wild Greens",
+      "es": "Salteado de montaña variado"
     },
     "method": "pot",
     "requirements": [
@@ -2694,7 +2789,8 @@
   {
     "id": "copious-simmered-fruit",
     "name": {
-      "en": "Copious Simmered Fruit"
+      "en": "Copious Simmered Fruit",
+      "es": "Frutas variadas pochadas"
     },
     "method": "pot",
     "requirements": [
@@ -2714,7 +2810,8 @@
   {
     "id": "copious-mushroom-skewers",
     "name": {
-      "en": "Copious Mushroom Skewers"
+      "en": "Copious Mushroom Skewers",
+      "es": "Brochetas de setas variadas"
     },
     "method": "pot",
     "requirements": [
@@ -2731,7 +2828,8 @@
   {
     "id": "copious-seafood-skewers",
     "name": {
-      "en": "Copious Seafood Skewers"
+      "en": "Copious Seafood Skewers",
+      "es": "Brochetas de pescado variado"
     },
     "method": "pot",
     "requirements": [
@@ -2748,7 +2846,8 @@
   {
     "id": "meat-skewer",
     "name": {
-      "en": "Meat Skewer"
+      "en": "Meat Skewer",
+      "es": "Brocheta de carne"
     },
     "method": "pot",
     "requirements": [
@@ -2767,7 +2866,8 @@
   {
     "id": "meat-skewer-2",
     "name": {
-      "en": "Meat Skewer"
+      "en": "Meat Skewer",
+      "es": "Brocheta de carne"
     },
     "method": "pot",
     "requirements": [
@@ -2790,7 +2890,8 @@
   {
     "id": "simmered-fruit",
     "name": {
-      "en": "Simmered Fruit"
+      "en": "Simmered Fruit",
+      "es": "Frutas pochadas"
     },
     "method": "pot",
     "requirements": [
@@ -2809,7 +2910,8 @@
   {
     "id": "simmered-fruit-2",
     "name": {
-      "en": "Simmered Fruit"
+      "en": "Simmered Fruit",
+      "es": "Frutas pochadas"
     },
     "method": "pot",
     "requirements": [
@@ -2832,7 +2934,8 @@
   {
     "id": "mushroom-skewer",
     "name": {
-      "en": "Mushroom Skewer"
+      "en": "Mushroom Skewer",
+      "es": "Brocheta de setas"
     },
     "method": "pot",
     "requirements": [
@@ -2851,7 +2954,8 @@
   {
     "id": "mushroom-skewer-2",
     "name": {
-      "en": "Mushroom Skewer"
+      "en": "Mushroom Skewer",
+      "es": "Brocheta de setas"
     },
     "method": "pot",
     "requirements": [
@@ -2874,7 +2978,8 @@
   {
     "id": "fried-wild-greens",
     "name": {
-      "en": "Fried Wild Greens"
+      "en": "Fried Wild Greens",
+      "es": "Salteado de montaña"
     },
     "method": "pot",
     "requirements": [
@@ -2892,7 +2997,8 @@
   {
     "id": "fried-wild-greens-2",
     "name": {
-      "en": "Fried Wild Greens"
+      "en": "Fried Wild Greens",
+      "es": "Salteado de montaña"
     },
     "method": "pot",
     "requirements": [
@@ -2914,7 +3020,8 @@
   {
     "id": "gourmet-meat-and-seafood-fry",
     "name": {
-      "en": "Gourmet Meat and Seafood Fry"
+      "en": "Gourmet Meat and Seafood Fry",
+      "es": "Carne con pescado XXL"
     },
     "method": "pot",
     "requirements": [
@@ -2937,7 +3044,8 @@
   {
     "id": "prime-meat-and-seafood-fry",
     "name": {
-      "en": "Prime Meat and Seafood Fry"
+      "en": "Prime Meat and Seafood Fry",
+      "es": "Carne con pescado XL"
     },
     "method": "pot",
     "requirements": [
@@ -2960,7 +3068,8 @@
   {
     "id": "meat-and-seafood-fry",
     "name": {
-      "en": "Meat and Seafood Fry"
+      "en": "Meat and Seafood Fry",
+      "es": "Carne con pescado"
     },
     "method": "pot",
     "requirements": [
@@ -2983,7 +3092,8 @@
   {
     "id": "pepper-steak",
     "name": {
-      "en": "Pepper Steak"
+      "en": "Pepper Steak",
+      "es": "Carne asada"
     },
     "method": "pot",
     "requirements": [
@@ -3003,7 +3113,8 @@
   {
     "id": "pepper-seafood",
     "name": {
-      "en": "Pepper Seafood"
+      "en": "Pepper Seafood",
+      "es": "Pescado asado"
     },
     "method": "pot",
     "requirements": [
@@ -3026,7 +3137,8 @@
   {
     "id": "seafood-skewer",
     "name": {
-      "en": "Seafood Skewer"
+      "en": "Seafood Skewer",
+      "es": "Brocheta de frutos del mar"
     },
     "method": "pot",
     "requirements": [
@@ -3051,7 +3163,8 @@
   {
     "id": "seafood-skewer-2",
     "name": {
-      "en": "Seafood Skewer"
+      "en": "Seafood Skewer",
+      "es": "Brocheta de frutos del mar"
     },
     "method": "pot",
     "requirements": [
@@ -3080,7 +3193,8 @@
   {
     "id": "fish-skewer",
     "name": {
-      "en": "Fish Skewer"
+      "en": "Fish Skewer",
+      "es": "Brocheta de pescado"
     },
     "method": "pot",
     "requirements": [
@@ -3099,7 +3213,8 @@
   {
     "id": "fish-skewer-2",
     "name": {
-      "en": "Fish Skewer"
+      "en": "Fish Skewer",
+      "es": "Brocheta de pescado"
     },
     "method": "pot",
     "requirements": [
@@ -3122,7 +3237,8 @@
   {
     "id": "steamed-meat",
     "name": {
-      "en": "Steamed Meat"
+      "en": "Steamed Meat",
+      "es": "Carne al vapor"
     },
     "method": "pot",
     "requirements": [
@@ -3145,7 +3261,8 @@
   {
     "id": "steamed-fish",
     "name": {
-      "en": "Steamed Fish"
+      "en": "Steamed Fish",
+      "es": "Pescado al vapor"
     },
     "method": "pot",
     "requirements": [
@@ -3168,7 +3285,8 @@
   {
     "id": "steamed-mushrooms",
     "name": {
-      "en": "Steamed Mushrooms"
+      "en": "Steamed Mushrooms",
+      "es": "Setas al vapor"
     },
     "method": "pot",
     "requirements": [
@@ -3191,7 +3309,8 @@
   {
     "id": "steamed-fruit",
     "name": {
-      "en": "Steamed Fruit"
+      "en": "Steamed Fruit",
+      "es": "Frutas al vapor"
     },
     "method": "pot",
     "requirements": [
@@ -3214,7 +3333,8 @@
   {
     "id": "fish-and-mushroom-skewer",
     "name": {
-      "en": "Fish and Mushroom Skewer"
+      "en": "Fish and Mushroom Skewer",
+      "es": "Brocheta de pescado y setas"
     },
     "method": "pot",
     "requirements": [
@@ -3237,7 +3357,8 @@
   {
     "id": "meat-and-mushroom-skewer",
     "name": {
-      "en": "Meat and Mushroom Skewer"
+      "en": "Meat and Mushroom Skewer",
+      "es": "Brocheta de carne y setas"
     },
     "method": "pot",
     "requirements": [
@@ -3257,7 +3378,8 @@
   {
     "id": "fruit-and-mushroom-mix",
     "name": {
-      "en": "Fruit and Mushroom Mix"
+      "en": "Fruit and Mushroom Mix",
+      "es": "Salteado de frutas y setas"
     },
     "method": "pot",
     "requirements": [
@@ -3280,7 +3402,8 @@
   {
     "id": "omelet",
     "name": {
-      "en": "Omelet"
+      "en": "Omelet",
+      "es": "Tortilla"
     },
     "method": "pot",
     "requirements": [
@@ -3298,7 +3421,8 @@
   {
     "id": "milk",
     "name": {
-      "en": "Milk"
+      "en": "Milk",
+      "es": "Leche caliente"
     },
     "method": "pot",
     "requirements": [
@@ -3313,7 +3437,8 @@
   {
     "id": "sauteed-nuts",
     "name": {
-      "en": "Sautéed Nuts"
+      "en": "Sautéed Nuts",
+      "es": "Semillas salteadas"
     },
     "method": "pot",
     "requirements": [
@@ -3328,7 +3453,8 @@
   {
     "id": "sauteed-nuts-2",
     "name": {
-      "en": "Sautéed Nuts"
+      "en": "Sautéed Nuts",
+      "es": "Semillas salteadas"
     },
     "method": "pot",
     "requirements": [
@@ -3347,7 +3473,8 @@
   {
     "id": "sauteed-peppers",
     "name": {
-      "en": "Sautéed Peppers"
+      "en": "Sautéed Peppers",
+      "es": "Bayas salteadas"
     },
     "method": "pot",
     "requirements": [
@@ -3363,7 +3490,8 @@
   {
     "id": "honey-candy",
     "name": {
-      "en": "Honey Candy"
+      "en": "Honey Candy",
+      "es": "Dulce de miel"
     },
     "method": "pot",
     "requirements": [
@@ -3379,7 +3507,8 @@
   {
     "id": "chilly-elixir",
     "name": {
-      "en": "Chilly Elixir"
+      "en": "Chilly Elixir",
+      "es": "Elixir gélido"
     },
     "method": "pot",
     "requirements": [
@@ -3401,7 +3530,8 @@
   {
     "id": "electro-elixir",
     "name": {
-      "en": "Electro Elixir"
+      "en": "Electro Elixir",
+      "es": "Elixir electrizante"
     },
     "method": "pot",
     "requirements": [
@@ -3423,7 +3553,8 @@
   {
     "id": "energizing-elixir",
     "name": {
-      "en": "Energizing Elixir"
+      "en": "Energizing Elixir",
+      "es": "Elixir vigorizante"
     },
     "method": "pot",
     "requirements": [
@@ -3445,7 +3576,8 @@
   {
     "id": "enduring-elixir",
     "name": {
-      "en": "Enduring Elixir"
+      "en": "Enduring Elixir",
+      "es": "Elixir tonificante"
     },
     "method": "pot",
     "requirements": [
@@ -3467,7 +3599,8 @@
   {
     "id": "fireproof-elixir",
     "name": {
-      "en": "Fireproof Elixir"
+      "en": "Fireproof Elixir",
+      "es": "Elixir ignífugo"
     },
     "method": "pot",
     "requirements": [
@@ -3489,7 +3622,8 @@
   {
     "id": "hasty-elixir",
     "name": {
-      "en": "Hasty Elixir"
+      "en": "Hasty Elixir",
+      "es": "Elixir raudo"
     },
     "method": "pot",
     "requirements": [
@@ -3511,7 +3645,8 @@
   {
     "id": "hearty-elixir",
     "name": {
-      "en": "Hearty Elixir"
+      "en": "Hearty Elixir",
+      "es": "Elixir vivaz"
     },
     "method": "pot",
     "requirements": [
@@ -3533,7 +3668,8 @@
   {
     "id": "mighty-elixir",
     "name": {
-      "en": "Mighty Elixir"
+      "en": "Mighty Elixir",
+      "es": "Elixir recio"
     },
     "method": "pot",
     "requirements": [
@@ -3555,7 +3691,8 @@
   {
     "id": "sneaky-elixir",
     "name": {
-      "en": "Sneaky Elixir"
+      "en": "Sneaky Elixir",
+      "es": "Elixir sigiloso"
     },
     "method": "pot",
     "requirements": [
@@ -3577,7 +3714,8 @@
   {
     "id": "spicy-elixir",
     "name": {
-      "en": "Spicy Elixir"
+      "en": "Spicy Elixir",
+      "es": "Elixir picante"
     },
     "method": "pot",
     "requirements": [
@@ -3599,7 +3737,8 @@
   {
     "id": "tough-elixir",
     "name": {
-      "en": "Tough Elixir"
+      "en": "Tough Elixir",
+      "es": "Elixir protector"
     },
     "method": "pot",
     "requirements": [
@@ -3621,7 +3760,8 @@
   {
     "id": "roasted-carp",
     "name": {
-      "en": "Roasted Carp"
+      "en": "Roasted Carp",
+      "es": "Carpa asada"
     },
     "method": "fire",
     "requirements": [
@@ -3640,7 +3780,8 @@
   {
     "id": "frozen-carp",
     "name": {
-      "en": "Frozen Carp"
+      "en": "Frozen Carp",
+      "es": "Carpa helada"
     },
     "method": "freeze",
     "requirements": [
@@ -3659,7 +3800,8 @@
   {
     "id": "roasted-porgy",
     "name": {
-      "en": "Roasted Porgy"
+      "en": "Roasted Porgy",
+      "es": "Dorada asada"
     },
     "method": "fire",
     "requirements": [
@@ -3678,7 +3820,8 @@
   {
     "id": "frozen-porgy",
     "name": {
-      "en": "Frozen Porgy"
+      "en": "Frozen Porgy",
+      "es": "Dorada helada"
     },
     "method": "freeze",
     "requirements": [
@@ -3694,7 +3837,8 @@
   {
     "id": "blackened-crab",
     "name": {
-      "en": "Blackened Crab"
+      "en": "Blackened Crab",
+      "es": "Cangrejo asado"
     },
     "method": "fire",
     "requirements": [
@@ -3713,7 +3857,8 @@
   {
     "id": "frozen-crab",
     "name": {
-      "en": "Frozen Crab"
+      "en": "Frozen Crab",
+      "es": "Cangrejo helado"
     },
     "method": "freeze",
     "requirements": [
@@ -3732,7 +3877,8 @@
   {
     "id": "roasted-trout",
     "name": {
-      "en": "Roasted Trout"
+      "en": "Roasted Trout",
+      "es": "Trucha asada"
     },
     "method": "fire",
     "requirements": [
@@ -3751,7 +3897,8 @@
   {
     "id": "frozen-trout",
     "name": {
-      "en": "Frozen Trout"
+      "en": "Frozen Trout",
+      "es": "Trucha helada"
     },
     "method": "freeze",
     "requirements": [
@@ -3770,7 +3917,8 @@
   {
     "id": "roasted-hearty-bass",
     "name": {
-      "en": "Roasted Hearty Bass"
+      "en": "Roasted Hearty Bass",
+      "es": "Lubina vivaz asada"
     },
     "method": "fire",
     "requirements": [
@@ -3789,7 +3937,8 @@
   {
     "id": "frozen-hearty-bass",
     "name": {
-      "en": "Frozen Hearty Bass"
+      "en": "Frozen Hearty Bass",
+      "es": "Lubina vivaz helada"
     },
     "method": "freeze",
     "requirements": [
@@ -3808,7 +3957,8 @@
   {
     "id": "blueshell-escargot",
     "name": {
-      "en": "Blueshell Escargot"
+      "en": "Blueshell Escargot",
+      "es": "Caracol vivaz asado"
     },
     "method": "fire",
     "requirements": [
@@ -3827,7 +3977,8 @@
   {
     "id": "icy-hearty-blueshell-snail",
     "name": {
-      "en": "Icy Hearty Blueshell Snail"
+      "en": "Icy Hearty Blueshell Snail",
+      "es": "Caracol vivaz helado"
     },
     "method": "freeze",
     "requirements": [
@@ -3846,7 +3997,8 @@
   {
     "id": "roasted-hearty-salmon",
     "name": {
-      "en": "Roasted Hearty Salmon"
+      "en": "Roasted Hearty Salmon",
+      "es": "Salmón vivaz asado"
     },
     "method": "fire",
     "requirements": [
@@ -3865,7 +4017,8 @@
   {
     "id": "frozen-hearty-salmon",
     "name": {
-      "en": "Frozen Hearty Salmon"
+      "en": "Frozen Hearty Salmon",
+      "es": "Salmón vivaz helado"
     },
     "method": "freeze",
     "requirements": [
@@ -3884,7 +4037,8 @@
   {
     "id": "roasted-bass",
     "name": {
-      "en": "Roasted Bass"
+      "en": "Roasted Bass",
+      "es": "Lubina de Hyrule asada"
     },
     "method": "fire",
     "requirements": [
@@ -3903,7 +4057,8 @@
   {
     "id": "frozen-bass",
     "name": {
-      "en": "Frozen Bass"
+      "en": "Frozen Bass",
+      "es": "Lubina helada"
     },
     "method": "freeze",
     "requirements": [
@@ -3922,7 +4077,8 @@
   {
     "id": "blackened-crab-2",
     "name": {
-      "en": "Blackened Crab"
+      "en": "Blackened Crab",
+      "es": "Cangrejo asado"
     },
     "method": "fire",
     "requirements": [
@@ -3941,7 +4097,8 @@
   {
     "id": "frozen-crab-2",
     "name": {
-      "en": "Frozen Crab"
+      "en": "Frozen Crab",
+      "es": "Cangrejo helado"
     },
     "method": "freeze",
     "requirements": [
@@ -3960,7 +4117,8 @@
   {
     "id": "roasted-carp-2",
     "name": {
-      "en": "Roasted Carp"
+      "en": "Roasted Carp",
+      "es": "Carpa asada"
     },
     "method": "fire",
     "requirements": [
@@ -3979,7 +4137,8 @@
   {
     "id": "frozen-carp-2",
     "name": {
-      "en": "Frozen Carp"
+      "en": "Frozen Carp",
+      "es": "Carpa helada"
     },
     "method": "freeze",
     "requirements": [
@@ -3998,7 +4157,8 @@
   {
     "id": "roasted-porgy-2",
     "name": {
-      "en": "Roasted Porgy"
+      "en": "Roasted Porgy",
+      "es": "Dorada asada"
     },
     "method": "fire",
     "requirements": [
@@ -4017,7 +4177,8 @@
   {
     "id": "frozen-porgy-2",
     "name": {
-      "en": "Frozen Porgy"
+      "en": "Frozen Porgy",
+      "es": "Dorada helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4033,7 +4194,8 @@
   {
     "id": "roasted-bird-drumstick",
     "name": {
-      "en": "Roasted Bird Drumstick"
+      "en": "Roasted Bird Drumstick",
+      "es": "Carne de ave asada"
     },
     "method": "fire",
     "requirements": [
@@ -4052,7 +4214,8 @@
   {
     "id": "frozen-bird-drumstick",
     "name": {
-      "en": "Frozen Bird Drumstick"
+      "en": "Frozen Bird Drumstick",
+      "es": "Carne de ave helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4071,7 +4234,8 @@
   {
     "id": "roasted-bird-thigh",
     "name": {
-      "en": "Roasted Bird Thigh"
+      "en": "Roasted Bird Thigh",
+      "es": "Carne de ave XL asada"
     },
     "method": "fire",
     "requirements": [
@@ -4090,7 +4254,8 @@
   {
     "id": "frozen-bird-thigh",
     "name": {
-      "en": "Frozen Bird Thigh"
+      "en": "Frozen Bird Thigh",
+      "es": "Carne de ave XL helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4109,7 +4274,8 @@
   {
     "id": "seared-gourmet-steak",
     "name": {
-      "en": "Seared Gourmet Steak"
+      "en": "Seared Gourmet Steak",
+      "es": "Carne de caza XXL asada"
     },
     "method": "fire",
     "requirements": [
@@ -4128,7 +4294,8 @@
   {
     "id": "icy-gourmet-meat",
     "name": {
-      "en": "Icy Gourmet Meat"
+      "en": "Icy Gourmet Meat",
+      "es": "Carne de caza XXL helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4147,7 +4314,8 @@
   {
     "id": "seared-steak",
     "name": {
-      "en": "Seared Steak"
+      "en": "Seared Steak",
+      "es": "Carne de caza asada"
     },
     "method": "fire",
     "requirements": [
@@ -4166,7 +4334,8 @@
   {
     "id": "icy-meat",
     "name": {
-      "en": "Icy Meat"
+      "en": "Icy Meat",
+      "es": "Carne de caza helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4185,7 +4354,8 @@
   {
     "id": "seared-prime-steak",
     "name": {
-      "en": "Seared Prime Steak"
+      "en": "Seared Prime Steak",
+      "es": "Carne de caza XL asada"
     },
     "method": "fire",
     "requirements": [
@@ -4204,7 +4374,8 @@
   {
     "id": "icy-prime-meat",
     "name": {
-      "en": "Icy Prime Meat"
+      "en": "Icy Prime Meat",
+      "es": "Carne de caza XL helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4223,7 +4394,8 @@
   {
     "id": "roasted-whole-bird",
     "name": {
-      "en": "Roasted Whole Bird"
+      "en": "Roasted Whole Bird",
+      "es": "Carne de ave XXL asada"
     },
     "method": "fire",
     "requirements": [
@@ -4242,7 +4414,8 @@
   {
     "id": "frozen-whole-bird",
     "name": {
-      "en": "Frozen Whole Bird"
+      "en": "Frozen Whole Bird",
+      "es": "Carne de ave XXL helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4261,7 +4434,8 @@
   {
     "id": "blackened-crab-3",
     "name": {
-      "en": "Blackened Crab"
+      "en": "Blackened Crab",
+      "es": "Cangrejo asado"
     },
     "method": "fire",
     "requirements": [
@@ -4280,7 +4454,8 @@
   {
     "id": "frozen-crab-3",
     "name": {
-      "en": "Frozen Crab"
+      "en": "Frozen Crab",
+      "es": "Cangrejo helado"
     },
     "method": "freeze",
     "requirements": [
@@ -4299,7 +4474,8 @@
   {
     "id": "roasted-carp-3",
     "name": {
-      "en": "Roasted Carp"
+      "en": "Roasted Carp",
+      "es": "Carpa asada"
     },
     "method": "fire",
     "requirements": [
@@ -4318,7 +4494,8 @@
   {
     "id": "frozen-carp-3",
     "name": {
-      "en": "Frozen Carp"
+      "en": "Frozen Carp",
+      "es": "Carpa helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4337,7 +4514,8 @@
   {
     "id": "roasted-trout-2",
     "name": {
-      "en": "Roasted Trout"
+      "en": "Roasted Trout",
+      "es": "Trucha asada"
     },
     "method": "fire",
     "requirements": [
@@ -4356,7 +4534,8 @@
   {
     "id": "frozen-trout-2",
     "name": {
-      "en": "Frozen Trout"
+      "en": "Frozen Trout",
+      "es": "Trucha helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4375,7 +4554,8 @@
   {
     "id": "sneaky-river-escargot",
     "name": {
-      "en": "Sneaky River Escargot"
+      "en": "Sneaky River Escargot",
+      "es": "Caracol sigiloso asado"
     },
     "method": "fire",
     "requirements": [
@@ -4394,7 +4574,8 @@
   {
     "id": "frozen-river-snail",
     "name": {
-      "en": "Frozen River Snail"
+      "en": "Frozen River Snail",
+      "es": "Caracol sigiloso helado"
     },
     "method": "freeze",
     "requirements": [
@@ -4413,7 +4594,8 @@
   {
     "id": "roasted-bass-2",
     "name": {
-      "en": "Roasted Bass"
+      "en": "Roasted Bass",
+      "es": "Lubina de Hyrule asada"
     },
     "method": "fire",
     "requirements": [
@@ -4432,7 +4614,8 @@
   {
     "id": "frozen-bass-2",
     "name": {
-      "en": "Frozen Bass"
+      "en": "Frozen Bass",
+      "es": "Lubina helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4451,7 +4634,8 @@
   {
     "id": "roasted-trout-3",
     "name": {
-      "en": "Roasted Trout"
+      "en": "Roasted Trout",
+      "es": "Trucha asada"
     },
     "method": "fire",
     "requirements": [
@@ -4470,7 +4654,8 @@
   {
     "id": "frozen-trout-3",
     "name": {
-      "en": "Frozen Trout"
+      "en": "Frozen Trout",
+      "es": "Trucha helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4489,7 +4674,8 @@
   {
     "id": "roasted-trout-4",
     "name": {
-      "en": "Roasted Trout"
+      "en": "Roasted Trout",
+      "es": "Trucha asada"
     },
     "method": "fire",
     "requirements": [
@@ -4508,7 +4694,8 @@
   {
     "id": "frozen-trout-4",
     "name": {
-      "en": "Frozen Trout"
+      "en": "Frozen Trout",
+      "es": "Trucha helada"
     },
     "method": "freeze",
     "requirements": [
@@ -4527,7 +4714,8 @@
   {
     "id": "roasted-acorn",
     "name": {
-      "en": "Roasted Acorn"
+      "en": "Roasted Acorn",
+      "es": "Bellota asada"
     },
     "method": "fire",
     "requirements": [
@@ -4546,7 +4734,8 @@
   {
     "id": "baked-apple",
     "name": {
-      "en": "Baked Apple"
+      "en": "Baked Apple",
+      "es": "Manzana asada"
     },
     "method": "fire",
     "requirements": [
@@ -4565,7 +4754,8 @@
   {
     "id": "roasted-armoranth",
     "name": {
-      "en": "Roasted Armoranth"
+      "en": "Roasted Armoranth",
+      "es": "Bulbo robusto asado"
     },
     "method": "fire",
     "requirements": [
@@ -4584,7 +4774,8 @@
   {
     "id": "roasted-big-radish",
     "name": {
-      "en": "Roasted Big Radish"
+      "en": "Roasted Big Radish",
+      "es": "Rábano grande asado"
     },
     "method": "fire",
     "requirements": [
@@ -4603,7 +4794,8 @@
   {
     "id": "toasted-big-hearty-truffle",
     "name": {
-      "en": "Toasted Big Hearty Truffle"
+      "en": "Toasted Big Hearty Truffle",
+      "es": "Trufón vivaz asado"
     },
     "method": "fire",
     "requirements": [
@@ -4622,7 +4814,8 @@
   {
     "id": "roasted-tree-nut",
     "name": {
-      "en": "Roasted Tree Nut"
+      "en": "Roasted Tree Nut",
+      "es": "Fruto de árbol asado"
     },
     "method": "fire",
     "requirements": [
@@ -4641,7 +4834,8 @@
   {
     "id": "toasty-chillshroom",
     "name": {
-      "en": "Toasty Chillshroom"
+      "en": "Toasty Chillshroom",
+      "es": "Seta gélida asada"
     },
     "method": "fire",
     "requirements": [
@@ -4660,7 +4854,8 @@
   {
     "id": "roasted-endura-carrot",
     "name": {
-      "en": "Roasted Endura Carrot"
+      "en": "Roasted Endura Carrot",
+      "es": "Zanahoria briosa asada"
     },
     "method": "fire",
     "requirements": [
@@ -4679,7 +4874,8 @@
   {
     "id": "toasty-endura-shroom",
     "name": {
-      "en": "Toasty Endura Shroom"
+      "en": "Toasty Endura Shroom",
+      "es": "Seta briosa asada"
     },
     "method": "fire",
     "requirements": [
@@ -4698,7 +4894,8 @@
   {
     "id": "roasted-lotus-seeds",
     "name": {
-      "en": "Roasted Lotus Seeds"
+      "en": "Roasted Lotus Seeds",
+      "es": "Semilla de loto asada"
     },
     "method": "fire",
     "requirements": [
@@ -4717,7 +4914,8 @@
   {
     "id": "baked-fortified-pumpkin",
     "name": {
-      "en": "Baked Fortified Pumpkin"
+      "en": "Baked Fortified Pumpkin",
+      "es": "Calabaza robusta asada"
     },
     "method": "fire",
     "requirements": [
@@ -4736,7 +4934,8 @@
   {
     "id": "roasted-hearty-durian",
     "name": {
-      "en": "Roasted Hearty Durian"
+      "en": "Roasted Hearty Durian",
+      "es": "Durián vivaz asado"
     },
     "method": "fire",
     "requirements": [
@@ -4755,7 +4954,8 @@
   {
     "id": "roasted-radish",
     "name": {
-      "en": "Roasted Radish"
+      "en": "Roasted Radish",
+      "es": "Rábano asado"
     },
     "method": "fire",
     "requirements": [
@@ -4774,7 +4974,8 @@
   {
     "id": "toasted-hearty-truffle",
     "name": {
-      "en": "Toasted Hearty Truffle"
+      "en": "Toasted Hearty Truffle",
+      "es": "Trufa vivaz asada"
     },
     "method": "fire",
     "requirements": [
@@ -4793,7 +4994,8 @@
   {
     "id": "roasted-hydromelon",
     "name": {
-      "en": "Roasted Hydromelon"
+      "en": "Roasted Hydromelon",
+      "es": "Sandía gélida asada"
     },
     "method": "fire",
     "requirements": [
@@ -4812,7 +5014,8 @@
   {
     "id": "toasty-hylian-shroom",
     "name": {
-      "en": "Toasty Hylian Shroom"
+      "en": "Toasty Hylian Shroom",
+      "es": "Seta de Hyrule asada"
     },
     "method": "fire",
     "requirements": [
@@ -4831,7 +5034,8 @@
   {
     "id": "toasty-ironshroom",
     "name": {
-      "en": "Toasty Ironshroom"
+      "en": "Toasty Ironshroom",
+      "es": "Seta robusta asada"
     },
     "method": "fire",
     "requirements": [
@@ -4850,7 +5054,8 @@
   {
     "id": "roasted-mighty-bananas",
     "name": {
-      "en": "Roasted Mighty Bananas"
+      "en": "Roasted Mighty Bananas",
+      "es": "Plátanos recios asados"
     },
     "method": "fire",
     "requirements": [
@@ -4869,7 +5074,8 @@
   {
     "id": "roasted-mighty-thistle",
     "name": {
-      "en": "Roasted Mighty Thistle"
+      "en": "Roasted Mighty Thistle",
+      "es": "Bulbo recio asado"
     },
     "method": "fire",
     "requirements": [
@@ -4888,7 +5094,8 @@
   {
     "id": "baked-palm-fruit",
     "name": {
-      "en": "Baked Palm Fruit"
+      "en": "Baked Palm Fruit",
+      "es": "Coco asado"
     },
     "method": "fire",
     "requirements": [
@@ -4907,7 +5114,8 @@
   {
     "id": "toasty-razorshroom",
     "name": {
-      "en": "Toasty Razorshroom"
+      "en": "Toasty Razorshroom",
+      "es": "Seta recia asada"
     },
     "method": "fire",
     "requirements": [
@@ -4926,7 +5134,8 @@
   {
     "id": "toasty-rushroom",
     "name": {
-      "en": "Toasty Rushroom"
+      "en": "Toasty Rushroom",
+      "es": "Seta rauda asada"
     },
     "method": "fire",
     "requirements": [
@@ -4945,7 +5154,8 @@
   {
     "id": "toasty-silent-shroom",
     "name": {
-      "en": "Toasty Silent Shroom"
+      "en": "Toasty Silent Shroom",
+      "es": "Seta sigilosa asada"
     },
     "method": "fire",
     "requirements": [
@@ -4964,7 +5174,8 @@
   {
     "id": "charred-pepper",
     "name": {
-      "en": "Charred Pepper"
+      "en": "Charred Pepper",
+      "es": "Baya ígnea asada"
     },
     "method": "fire",
     "requirements": [
@@ -4983,7 +5194,8 @@
   {
     "id": "toasty-stamella-shroom",
     "name": {
-      "en": "Toasty Stamella Shroom"
+      "en": "Toasty Stamella Shroom",
+      "es": "Seta vigorosa asada"
     },
     "method": "fire",
     "requirements": [
@@ -5002,7 +5214,8 @@
   {
     "id": "toasty-sunshroom",
     "name": {
-      "en": "Toasty Sunshroom"
+      "en": "Toasty Sunshroom",
+      "es": "Seta ígnea asada"
     },
     "method": "fire",
     "requirements": [
@@ -5021,7 +5234,8 @@
   {
     "id": "roasted-swift-carrot",
     "name": {
-      "en": "Roasted Swift Carrot"
+      "en": "Roasted Swift Carrot",
+      "es": "Zanahoria rauda asada"
     },
     "method": "fire",
     "requirements": [
@@ -5040,7 +5254,8 @@
   {
     "id": "roasted-voltfruit",
     "name": {
-      "en": "Roasted Voltfruit"
+      "en": "Roasted Voltfruit",
+      "es": "Fruta electro asada"
     },
     "method": "fire",
     "requirements": [
@@ -5059,7 +5274,8 @@
   {
     "id": "roasted-wildberry",
     "name": {
-      "en": "Roasted Wildberry"
+      "en": "Roasted Wildberry",
+      "es": "Frambuesa asada"
     },
     "method": "fire",
     "requirements": [
@@ -5078,7 +5294,8 @@
   {
     "id": "toasty-zapshroom",
     "name": {
-      "en": "Toasty Zapshroom"
+      "en": "Toasty Zapshroom",
+      "es": "Seta electro asada"
     },
     "method": "fire",
     "requirements": [
@@ -5097,7 +5314,8 @@
   {
     "id": "campfire-egg",
     "name": {
-      "en": "Campfire Egg"
+      "en": "Campfire Egg",
+      "es": "Huevo frito"
     },
     "method": "fire",
     "requirements": [
@@ -5116,7 +5334,8 @@
   {
     "id": "hard-boiled-egg",
     "name": {
-      "en": "Hard-Boiled Egg"
+      "en": "Hard-Boiled Egg",
+      "es": "Huevo cocido"
     },
     "method": "hot-spring",
     "requirements": [

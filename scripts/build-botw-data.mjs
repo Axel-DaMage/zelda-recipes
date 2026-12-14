@@ -499,6 +499,8 @@ for (const ingredient of ingredients) {
   if (!ingredient.icon && previous?.icon) ingredient.icon = previous.icon
   if (!ingredient.description && previous?.description)
     ingredient.description = previous.description
+  if (!ingredient.name.es && previous?.name?.es)
+    ingredient.name.es = previous.name.es
 }
 const previousRecipes = new Map(
   (await readExisting('recipes.json')).map((recipe) => [recipe.id, recipe]),
@@ -508,6 +510,7 @@ for (const recipe of recipes) {
   if (!recipe.icon && previous?.icon) recipe.icon = previous.icon
   if (!recipe.description && previous?.description)
     recipe.description = previous.description
+  if (!recipe.name.es && previous?.name?.es) recipe.name.es = previous.name.es
 }
 
 await mkdir(OUT_DIR, { recursive: true })
