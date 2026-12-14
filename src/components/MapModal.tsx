@@ -240,11 +240,21 @@ export default function MapModal({
                 {failed ? t("map.loadError") : t("app.loading")}
               </p>
             ) : !selected ? (
-              <p className="map-notice">{t("map.selectPrompt")}</p>
+              <>
+                <div className="map-empty-mark" aria-hidden="true">
+                  ?
+                </div>
+                <p className="map-notice">{t("map.selectPrompt")}</p>
+              </>
             ) : kind ? (
-              <p className="map-notice">
-                {t(KIND_KEYS[kind] ?? "map.special")}
-              </p>
+              <>
+                <div className="map-empty-mark" aria-hidden="true">
+                  ?
+                </div>
+                <p className="map-notice">
+                  {t(KIND_KEYS[kind] ?? "map.special")}
+                </p>
+              </>
             ) : allSpots > 0 ? (
               <>
                 <div className="map-view-wrap">
@@ -289,7 +299,12 @@ export default function MapModal({
                 </div>
               </>
             ) : (
-              <p className="map-notice">{t("map.special")}</p>
+              <>
+                <div className="map-empty-mark" aria-hidden="true">
+                  ?
+                </div>
+                <p className="map-notice">{t("map.special")}</p>
+              </>
             )}
           </div>
         </div>
