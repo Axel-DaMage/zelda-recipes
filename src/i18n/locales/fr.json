@@ -1,0 +1,113 @@
+{
+  "app": {
+    "title": "Zelda Recipes",
+    "subtitle": "Calculateur de cuisine BotW & TotK",
+    "disclaimer": "Projet de fan non officiel. Ni affilié à, ni approuvé ou sponsorisé par Nintendo. Tous les noms, images et données du jeu sont la propriété de Nintendo.",
+    "loading": "Chargement du livre de recettes…"
+  },
+  "game": {
+    "botw": "Breath of the Wild",
+    "totk": "Tears of the Kingdom"
+  },
+  "inventory": {
+    "title": "Votre inventaire",
+    "search": "Rechercher des ingrédients…",
+    "empty": "Aucun ingrédient pour l'instant — ajoutez ceux que vous avez en jeu.",
+    "clear": "Tout effacer",
+    "items_one": "{{count}} objet",
+    "items_other": "{{count}} objets",
+    "fillAll": "Tout remplir",
+    "tileLabel": "{{name}}, quantité {{count}}, effet {{effect}} — appuyez sur Entrée pour en ajouter un",
+    "decrease": "Retirer un {{name}}",
+    "increase": "Ajouter un {{name}}"
+  },
+  "results": {
+    "title": "Ce que vous pouvez cuisiner",
+    "nothing": "Ajoutez des ingrédients pour voir ce que vous pouvez cuisiner.",
+    "hearts": "{{count}} ♥",
+    "level": "Niv. {{level}}",
+    "duration": "{{min}}m {{sec}}s",
+    "suggestions": "Suggestions",
+    "suggestionHint": "Meilleures combinaisons pour l'effet choisi.",
+    "quickAdd": "Ajout rapide",
+    "random": "Surprenez-moi",
+    "tryOther": "Aucun résultat — essayez un autre effet ou ajoutez des ingrédients.",
+    "elixirs": "Remèdes",
+    "anyMonster": "n'importe quelle partie de monstre",
+    "emptyTitle": "Rien à cuisiner pour l'instant",
+    "elixirHint": "Ajoutez une créature et une partie de monstre pour préparer des remèdes.",
+    "openDetails": "Ouvrir les détails de {{name}}"
+  },
+  "filters": {
+    "allEffects": "Tous les effets",
+    "allCategories": "Toutes les catégories",
+    "effect": "Effet",
+    "category": "Catégorie",
+    "method": "Méthode"
+  },
+  "category": {
+    "fruit": "Fruit",
+    "vegetable": "Légume",
+    "mushroom": "Champignon",
+    "meat": "Viande",
+    "fish": "Poisson",
+    "seasoning": "Assaisonnement",
+    "monster": "Partie de monstre",
+    "critter": "Créature",
+    "ore": "Minerai",
+    "dairy": "Produit laitier",
+    "other": "Autre"
+  },
+  "effect": {
+    "none": "Aucun effet",
+    "hearty": "Cœurs max",
+    "enduring": "Endurance max",
+    "energizing": "Endurance",
+    "hasty": "Vitesse",
+    "spicy": "Anti-froid",
+    "chilly": "Anti-chaleur",
+    "electro": "Anti-électricité",
+    "fireproof": "Ignifuge",
+    "tough": "Défense",
+    "sneaky": "Furtivité",
+    "mighty": "Attaque",
+    "sticky": "Antidérapant",
+    "bright": "Luminescence",
+    "warding": "Anti-miasmes",
+    "gloomy": "Guérison des miasmes",
+    "rapid": "Vitesse de nage",
+    "scorching": "Attaque par temps chaud",
+    "biting": "Attaque par temps froid",
+    "stormy": "Attaque par temps orageux"
+  },
+  "locations": "Où en trouver",
+  "ingredients": "Ingrédients",
+  "viewRecipe": "Livre de recettes",
+  "lang": "Langue",
+  "footer": {
+    "creator": "Créé par Axel-DaMage",
+    "legal": "Mentions légales et crédits"
+  },
+  "legal": {
+    "title": "Mentions légales, crédits et sources",
+    "disclaimerT": "Avertissement",
+    "disclaimer": "Projet de fan non officiel. Ni affilié à, ni approuvé ou sponsorisé par Nintendo. The Legend of Zelda, Breath of the Wild et Tears of the Kingdom sont des marques de Nintendo. Toutes les données, tous les noms et toutes les images du jeu appartiennent à Nintendo et sont utilisés ici selon l'usage des projets de fans.",
+    "dataT": "Sources des données",
+    "imagesT": "Images",
+    "imagesNote": "Toutes les icônes et illustrations d'objets sont des ressources des jeux Nintendo, hébergées localement — pas de liens externes.",
+    "techT": "Technologie",
+    "techNote": "le site est entièrement statique, sans backend, hébergé sur GitHub Pages.",
+    "aiNote": "Certaines parties du code et des pipelines de données ont été générées avec l'aide d'une IA (Devin, Cognition) ; le tout a été revu, testé et assemblé de zéro pour ce projet.",
+    "licenseT": "Licence",
+    "license": "Le code source est publié sous GPL-3.0. Les données et images du jeu restent la propriété de Nintendo ; les jeux de données communautaires sont utilisés sous leurs licences respectives (MIT, BSD-2, CC-BY-SA)."
+  },
+  "a11y": {
+    "close": "Fermer",
+    "carouselPrev": "Éléments précédents",
+    "carouselNext": "Éléments suivants",
+    "hearts_one": "{{count}} cœur",
+    "hearts_other": "{{count}} cœurs"
+  },
+  "share": "Copier le lien de partage",
+  "copied": "Copié !"
+}

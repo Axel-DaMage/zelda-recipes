@@ -1,0 +1,113 @@
+{
+  "app": {
+    "title": "Zelda Recipes",
+    "subtitle": "BotW- & TotK-Kochrechner",
+    "disclaimer": "Inoffizielles Fanprojekt. Nicht mit Nintendo verbunden, von Nintendo unterstützt oder gesponsert. Alle Spielnamen, Bilder und Daten sind Eigentum von Nintendo.",
+    "loading": "Kochbuch wird geladen…"
+  },
+  "game": {
+    "botw": "Breath of the Wild",
+    "totk": "Tears of the Kingdom"
+  },
+  "inventory": {
+    "title": "Dein Inventar",
+    "search": "Zutaten suchen…",
+    "empty": "Noch keine Zutaten — füge hinzu, was du im Spiel hast.",
+    "clear": "Alles löschen",
+    "items_one": "{{count}} Zutat",
+    "items_other": "{{count}} Zutaten",
+    "fillAll": "Alle auffüllen",
+    "tileLabel": "{{name}}, Anzahl {{count}}, Effekt {{effect}} — Eingabetaste drücken, um eines hinzuzufügen",
+    "decrease": "Ein {{name}} entfernen",
+    "increase": "Ein {{name}} hinzufügen"
+  },
+  "results": {
+    "title": "Was du kochen kannst",
+    "nothing": "Füge Zutaten hinzu, um zu sehen, was du kochen kannst.",
+    "hearts": "{{count}} ♥",
+    "level": "Stufe {{level}}",
+    "duration": "{{min}}m {{sec}}s",
+    "suggestions": "Vorschläge",
+    "suggestionHint": "Beste Kombos für den gewählten Effekt.",
+    "quickAdd": "Schnell hinzufügen",
+    "random": "Überrasch mich",
+    "tryOther": "Keine Treffer — versuch einen anderen Effekt oder füge Zutaten hinzu.",
+    "elixirs": "Medizin",
+    "anyMonster": "beliebiges Monsterteil",
+    "emptyTitle": "Noch nichts zu kochen",
+    "elixirHint": "Füge ein Kleintier und ein Monsterteil hinzu, um Medizin zu brauen.",
+    "openDetails": "Details zu {{name}} öffnen"
+  },
+  "filters": {
+    "allEffects": "Alle Effekte",
+    "allCategories": "Alle Kategorien",
+    "effect": "Effekt",
+    "category": "Kategorie",
+    "method": "Methode"
+  },
+  "category": {
+    "fruit": "Obst",
+    "vegetable": "Gemüse",
+    "mushroom": "Pilz",
+    "meat": "Fleisch",
+    "fish": "Fisch",
+    "seasoning": "Gewürz",
+    "monster": "Monsterteil",
+    "critter": "Kleintier",
+    "ore": "Erz",
+    "dairy": "Milchprodukt",
+    "other": "Sonstiges"
+  },
+  "effect": {
+    "none": "Kein Effekt",
+    "hearty": "Extraherzen",
+    "enduring": "Extra-Ausdauer",
+    "energizing": "Ausdauer",
+    "hasty": "Tempo",
+    "spicy": "Kälteschutz",
+    "chilly": "Hitzeschutz",
+    "electro": "Elektroschutz",
+    "fireproof": "Feuerfest",
+    "tough": "Abwehr",
+    "sneaky": "Schleichen",
+    "mighty": "Angriff",
+    "sticky": "Rutschfest",
+    "bright": "Leuchten",
+    "warding": "Miasmaschutz",
+    "gloomy": "Miasma-Heilung",
+    "rapid": "Schwimmtempo",
+    "scorching": "Hitze-Attacke",
+    "biting": "Frost-Attacke",
+    "stormy": "Gewitter-Attacke"
+  },
+  "locations": "Zu finden in",
+  "ingredients": "Zutaten",
+  "viewRecipe": "Rezeptbuch",
+  "lang": "Sprache",
+  "footer": {
+    "creator": "Erstellt von Axel-DaMage",
+    "legal": "Rechtliches & Credits"
+  },
+  "legal": {
+    "title": "Rechtliches, Credits & Quellen",
+    "disclaimerT": "Haftungsausschluss",
+    "disclaimer": "Inoffizielles Fanprojekt. Nicht mit Nintendo verbunden, von Nintendo unterstützt oder gesponsert. The Legend of Zelda, Breath of the Wild und Tears of the Kingdom sind Marken von Nintendo. Alle Spieldaten, Namen und Bilder sind Eigentum von Nintendo und werden hier nach Fanprojekt-Konvention verwendet.",
+    "dataT": "Datenquellen",
+    "imagesT": "Bilder",
+    "imagesNote": "Alle Item-Icons und Grafiken sind Nintendo-Spielassets, lokal abgelegt — kein Hotlinking.",
+    "techT": "Technik",
+    "techNote": "die Seite ist komplett statisch, ohne Backend, gehostet auf GitHub Pages.",
+    "aiNote": "Teile des Codes und der Daten-Pipelines wurden mit KI-Unterstützung erstellt (Devin, Cognition); alles wurde für dieses Projekt geprüft, getestet und von Grund auf zusammengestellt.",
+    "licenseT": "Lizenz",
+    "license": "Der Quellcode steht unter GPL-3.0. Spieldaten und -bilder bleiben Eigentum von Nintendo; Community-Datensätze werden unter ihren jeweiligen Lizenzen genutzt (MIT, BSD-2, CC-BY-SA)."
+  },
+  "a11y": {
+    "close": "Schließen",
+    "carouselPrev": "Vorherige Elemente",
+    "carouselNext": "Nächste Elemente",
+    "hearts_one": "{{count}} Herz",
+    "hearts_other": "{{count}} Herzen"
+  },
+  "share": "Link zum Teilen kopieren",
+  "copied": "Kopiert!"
+}

@@ -3,7 +3,11 @@
     "id": "fairy-tonic",
     "name": {
       "en": "Fairy Tonic",
-      "es": "Tónico feérico"
+      "es": "Tónico feérico",
+      "fr": "Élixir féérique",
+      "de": "Feenwasser",
+      "it": "Tonico fatato",
+      "ja": "妖精の力水"
     },
     "method": "pot",
     "requirements": [
@@ -23,7 +27,11 @@
     "id": "fairy-tonic-2",
     "name": {
       "en": "Fairy Tonic",
-      "es": "Tónico feérico"
+      "es": "Tónico feérico",
+      "fr": "Élixir féérique",
+      "de": "Feenwasser",
+      "it": "Tonico fatato",
+      "ja": "妖精の力水"
     },
     "method": "pot",
     "requirements": [
@@ -112,7 +120,11 @@
     "id": "fairy-tonic-3",
     "name": {
       "en": "Fairy Tonic",
-      "es": "Tónico feérico"
+      "es": "Tónico feérico",
+      "fr": "Élixir féérique",
+      "de": "Feenwasser",
+      "it": "Tonico fatato",
+      "ja": "妖精の力水"
     },
     "method": "pot",
     "requirements": [
@@ -140,7 +152,11 @@
     "id": "fairy-tonic-4",
     "name": {
       "en": "Fairy Tonic",
-      "es": "Tónico feérico"
+      "es": "Tónico feérico",
+      "fr": "Élixir féérique",
+      "de": "Feenwasser",
+      "it": "Tonico fatato",
+      "ja": "妖精の力水"
     },
     "method": "pot",
     "requirements": [
@@ -182,7 +198,11 @@
     "id": "rock-hard-food",
     "name": {
       "en": "Rock-Hard Food",
-      "es": "Comida pesada"
+      "es": "Comida pesada",
+      "fr": "Plat brise-dents",
+      "de": "Harter Brocken",
+      "it": "Cibo durissimo",
+      "ja": "硬すぎ料理"
     },
     "method": "pot",
     "requirements": [
@@ -211,7 +231,11 @@
     "id": "elixir",
     "name": {
       "en": "Elixir",
-      "es": "Elixir"
+      "es": "Elixir",
+      "fr": "Remède",
+      "de": "Medizin",
+      "it": "Pozione",
+      "ja": "薬"
     },
     "method": "pot",
     "requirements": [
@@ -231,7 +255,11 @@
     "id": "dubious-food",
     "name": {
       "en": "Dubious Food",
-      "es": "Comida sospechosa"
+      "es": "Comida sospechosa",
+      "fr": "Plat douteux",
+      "de": "Dubiose Matsche",
+      "it": "Poltiglia",
+      "ja": "微妙な料理"
     },
     "method": "pot",
     "requirements": [
@@ -307,12 +335,19 @@
     "id": "fruitcake",
     "name": {
       "en": "Fruitcake",
-      "es": "Pastel de frutas"
+      "es": "Pastel de frutas",
+      "fr": "Gâteau aux fruits",
+      "de": "Obsttorte",
+      "it": "Torta alla frutta",
+      "ja": "フルーツケーキ"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["apple", "wildberry"],
+        "anyOf": [
+          "apple",
+          "wildberry"
+        ],
         "qty": 1,
         "distinct": true,
         "distinctKey": "fruitcake-fruit"
@@ -351,12 +386,19 @@
     "id": "seafood-paella",
     "name": {
       "en": "Seafood Paella",
-      "es": "Arroz con marisco"
+      "es": "Arroz con marisco",
+      "fr": "Paella de la mer",
+      "de": "Paella",
+      "it": "Paella ai frutti di mare",
+      "ja": "海鮮パエリア"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["mighty-porgy", "armored-porgy"],
+        "anyOf": [
+          "mighty-porgy",
+          "armored-porgy"
+        ],
         "qty": 1
       },
       {
@@ -387,7 +429,11 @@
     "id": "monster-curry",
     "name": {
       "en": "Monster Curry",
-      "es": "Arroz especiado de monstruo"
+      "es": "Arroz especiado de monstruo",
+      "fr": "Curry de monstre",
+      "de": "Monstercurry",
+      "it": "Curry di mostro",
+      "ja": "マモノカレー"
     },
     "method": "pot",
     "requirements": [
@@ -415,7 +461,11 @@
     "id": "monster-rice-balls",
     "name": {
       "en": "Monster Rice Balls",
-      "es": "Bolas de arroz de monstruo"
+      "es": "Bolas de arroz de monstruo",
+      "fr": "Boulettes au monstre",
+      "de": "Monster-Reisbällchen",
+      "it": "Onigiri di mostro",
+      "ja": "マモノおにぎり"
     },
     "method": "pot",
     "requirements": [
@@ -442,7 +492,11 @@
     "id": "monster-cake",
     "name": {
       "en": "Monster Cake",
-      "es": "Pastelito de monstruo"
+      "es": "Pastelito de monstruo",
+      "fr": "Gâteau au monstre",
+      "de": "Monsterkuchen",
+      "it": "Torta di mostro",
+      "ja": "マモノケーキ"
     },
     "method": "pot",
     "requirements": [
@@ -473,7 +527,11 @@
     "id": "monster-soup",
     "name": {
       "en": "Monster Soup",
-      "es": "Sopa de monstruo"
+      "es": "Sopa de monstruo",
+      "fr": "Soupe de monstre",
+      "de": "Monstersuppe",
+      "it": "Zuppa di mostro",
+      "ja": "マモノスープ"
     },
     "method": "pot",
     "requirements": [
@@ -505,7 +563,11 @@
     "id": "monster-stew",
     "name": {
       "en": "Monster Stew",
-      "es": "Estofado de monstruo"
+      "es": "Estofado de monstruo",
+      "fr": "Ragoût de monstre",
+      "de": "Monstereintopf",
+      "it": "Mostro sobbollito",
+      "ja": "マモノ煮込み"
     },
     "method": "pot",
     "requirements": [
@@ -532,12 +594,19 @@
     "id": "creamy-heart-soup",
     "name": {
       "en": "Creamy Heart Soup",
-      "es": "Crema de la pasión"
+      "es": "Crema de la pasión",
+      "fr": "Velouté de cœur",
+      "de": "Herzchensuppe",
+      "it": "Zuppa dell'amore",
+      "ja": "ハートミルクスープ"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["hearty-radish", "big-hearty-radish"],
+        "anyOf": [
+          "hearty-radish",
+          "big-hearty-radish"
+        ],
         "qty": 1
       },
       {
@@ -595,7 +664,11 @@
     "id": "pumpkin-stew",
     "name": {
       "en": "Pumpkin Stew",
-      "es": "Guiso de calabaza"
+      "es": "Guiso de calabaza",
+      "fr": "Ragoût de citrouille",
+      "de": "Kürbiseintopf",
+      "it": "Stufato di zucca",
+      "ja": "カボチャシチュー"
     },
     "method": "pot",
     "requirements": [
@@ -627,12 +700,19 @@
     "id": "gourmet-meat-stew",
     "name": {
       "en": "Gourmet Meat Stew",
-      "es": "Guiso de carne XXL"
+      "es": "Guiso de carne XXL",
+      "fr": "Ragoût de viande divine",
+      "de": "Luxuseintopf",
+      "it": "Spezzatino di carne XXL",
+      "ja": "極上肉シチュー"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["raw-gourmet-meat", "raw-whole-bird"],
+        "anyOf": [
+          "raw-gourmet-meat",
+          "raw-whole-bird"
+        ],
         "qty": 1
       },
       {
@@ -659,12 +739,19 @@
     "id": "prime-meat-stew",
     "name": {
       "en": "Prime Meat Stew",
-      "es": "Guiso de carne XL"
+      "es": "Guiso de carne XL",
+      "fr": "Ragoût de viande fine",
+      "de": "Edeleintopf",
+      "it": "Spezzatino di carne XL",
+      "ja": "上肉シチュー"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["raw-prime-meat", "raw-bird-thigh"],
+        "anyOf": [
+          "raw-prime-meat",
+          "raw-bird-thigh"
+        ],
         "qty": 1
       },
       {
@@ -691,12 +778,19 @@
     "id": "meat-stew",
     "name": {
       "en": "Meat Stew",
-      "es": "Guiso de carne"
+      "es": "Guiso de carne",
+      "fr": "Ragoût de viande",
+      "de": "Fleischeintopf",
+      "it": "Spezzatino di carne",
+      "ja": "肉シチュー"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["raw-meat", "raw-bird-drumstick"],
+        "anyOf": [
+          "raw-meat",
+          "raw-bird-drumstick"
+        ],
         "qty": 1
       },
       {
@@ -723,7 +817,11 @@
     "id": "gourmet-meat-curry",
     "name": {
       "en": "Gourmet Meat Curry",
-      "es": "Arroz especiado con carne XXL"
+      "es": "Arroz especiado con carne XXL",
+      "fr": "Curry de venaison divine",
+      "de": "Luxuswildcurry",
+      "it": "Curry di selvaggina XXL",
+      "ja": "極上肉カレー"
     },
     "method": "pot",
     "requirements": [
@@ -751,7 +849,11 @@
     "id": "gourmet-poultry-curry",
     "name": {
       "en": "Gourmet Poultry Curry",
-      "es": "Arroz especiado con ave XXL"
+      "es": "Arroz especiado con ave XXL",
+      "fr": "Curry de volaille divine",
+      "de": "Luxusgeflügelcurry",
+      "it": "Curry di pollo XXL",
+      "ja": "極上チキンカレー"
     },
     "method": "pot",
     "requirements": [
@@ -779,7 +881,11 @@
     "id": "prime-meat-curry",
     "name": {
       "en": "Prime Meat Curry",
-      "es": "Arroz especiado con carne XL"
+      "es": "Arroz especiado con carne XL",
+      "fr": "Curry de venaison fine",
+      "de": "Edelwildcurry",
+      "it": "Curry di selvaggina XL",
+      "ja": "上肉カレー"
     },
     "method": "pot",
     "requirements": [
@@ -807,7 +913,11 @@
     "id": "prime-poultry-curry",
     "name": {
       "en": "Prime Poultry Curry",
-      "es": "Arroz especiado con ave XL"
+      "es": "Arroz especiado con ave XL",
+      "fr": "Curry de volaille fine",
+      "de": "Edelgeflügelcurry",
+      "it": "Curry di pollo XL",
+      "ja": "上チキンカレー"
     },
     "method": "pot",
     "requirements": [
@@ -835,7 +945,11 @@
     "id": "meat-curry",
     "name": {
       "en": "Meat Curry",
-      "es": "Arroz especiado con carne"
+      "es": "Arroz especiado con carne",
+      "fr": "Curry de venaison",
+      "de": "Wildcurry",
+      "it": "Curry di selvaggina",
+      "ja": "ケモノ肉カレー"
     },
     "method": "pot",
     "requirements": [
@@ -863,7 +977,11 @@
     "id": "poultry-curry",
     "name": {
       "en": "Poultry Curry",
-      "es": "Arroz especiado con ave"
+      "es": "Arroz especiado con ave",
+      "fr": "Curry de volaille",
+      "de": "Geflügelcurry",
+      "it": "Curry di pollo",
+      "ja": "チキンカレー"
     },
     "method": "pot",
     "requirements": [
@@ -891,12 +1009,20 @@
     "id": "seafood-curry",
     "name": {
       "en": "Seafood Curry",
-      "es": "Arroz especiado con marisco"
+      "es": "Arroz especiado con marisco",
+      "fr": "Curry de fruits de mer",
+      "de": "Fischcurry",
+      "it": "Curry di pesce",
+      "ja": "海の幸カレー"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["hearty-blueshell-snail", "mighty-porgy", "armored-porgy"],
+        "anyOf": [
+          "hearty-blueshell-snail",
+          "mighty-porgy",
+          "armored-porgy"
+        ],
         "qty": 1
       },
       {
@@ -919,12 +1045,20 @@
     "id": "vegetable-curry",
     "name": {
       "en": "Vegetable Curry",
-      "es": "Arroz especiado con verduras"
+      "es": "Arroz especiado con verduras",
+      "fr": "Curry végétarien",
+      "de": "Gemüsecurry",
+      "it": "Curry di verdure",
+      "ja": "野菜カレー"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["fortified-pumpkin", "swift-carrot", "endura-carrot"],
+        "anyOf": [
+          "fortified-pumpkin",
+          "swift-carrot",
+          "endura-carrot"
+        ],
         "qty": 1
       },
       {
@@ -947,7 +1081,11 @@
     "id": "pumpkin-pie",
     "name": {
       "en": "Pumpkin Pie",
-      "es": "Pastel de calabaza"
+      "es": "Pastel de calabaza",
+      "fr": "Gâteau à la citrouille",
+      "de": "Kürbiskuchen",
+      "it": "Torta di zucca",
+      "ja": "カボチャケーキ"
     },
     "method": "pot",
     "requirements": [
@@ -979,12 +1117,19 @@
     "id": "carrot-cake",
     "name": {
       "en": "Carrot Cake",
-      "es": "Pastel de zanahoria"
+      "es": "Pastel de zanahoria",
+      "fr": "Gâteau à la carotte",
+      "de": "Karottenkuchen",
+      "it": "Torta di carote",
+      "ja": "ニンジンケーキ"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["swift-carrot", "endura-carrot"],
+        "anyOf": [
+          "swift-carrot",
+          "endura-carrot"
+        ],
         "qty": 1
       },
       {
@@ -1011,7 +1156,11 @@
     "id": "wildberry-crepe",
     "name": {
       "en": "Wildberry Crepe",
-      "es": "Torta con frambuesas"
+      "es": "Torta con frambuesas",
+      "fr": "Crêpe aux baies",
+      "de": "Wildbeeren-Crêpe",
+      "it": "Crespella alla fragola",
+      "ja": "イチゴクレープ"
     },
     "method": "pot",
     "requirements": [
@@ -1047,7 +1196,11 @@
     "id": "honey-crepe",
     "name": {
       "en": "Honey Crepe",
-      "es": "Torta con miel"
+      "es": "Torta con miel",
+      "fr": "Crêpe au miel",
+      "de": "Honig-Crêpe",
+      "it": "Crespella al miele",
+      "ja": "ハチミツクレープ"
     },
     "method": "pot",
     "requirements": [
@@ -1083,7 +1236,11 @@
     "id": "plain-crepe",
     "name": {
       "en": "Plain Crepe",
-      "es": "Torta con mantequilla"
+      "es": "Torta con mantequilla",
+      "fr": "Crêpe",
+      "de": "Crêpe",
+      "it": "Crespella",
+      "ja": "プレーンクレープ"
     },
     "method": "pot",
     "requirements": [
@@ -1115,7 +1272,11 @@
     "id": "apple-pie",
     "name": {
       "en": "Apple Pie",
-      "es": "Tarta de manzana"
+      "es": "Tarta de manzana",
+      "fr": "Tarte aux pommes",
+      "de": "Apfelkuchen",
+      "it": "Torta di mele",
+      "ja": "アップルパイ"
     },
     "method": "pot",
     "requirements": [
@@ -1147,7 +1308,11 @@
     "id": "nutcake",
     "name": {
       "en": "Nutcake",
-      "es": "Bizcocho de semillas"
+      "es": "Bizcocho de semillas",
+      "fr": "Gâteau aux graines",
+      "de": "Nusskuchen",
+      "it": "Dolce di frutta secca",
+      "ja": "ナッツケーキ"
     },
     "method": "pot",
     "requirements": [
@@ -1164,7 +1329,10 @@
         "qty": 1
       },
       {
-        "anyOf": ["chickaloo-tree-nut", "acorn"],
+        "anyOf": [
+          "chickaloo-tree-nut",
+          "acorn"
+        ],
         "qty": 1
       }
     ],
@@ -1179,7 +1347,11 @@
     "id": "egg-tart",
     "name": {
       "en": "Egg Tart",
-      "es": "Tartaleta de huevo"
+      "es": "Tartaleta de huevo",
+      "fr": "Tarte aux œufs",
+      "de": "Eiertorte",
+      "it": "Crostata alle uova",
+      "ja": "エッグタルト"
     },
     "method": "pot",
     "requirements": [
@@ -1211,7 +1383,11 @@
     "id": "egg-pudding",
     "name": {
       "en": "Egg Pudding",
-      "es": "Flan de huevo"
+      "es": "Flan de huevo",
+      "fr": "Flan",
+      "de": "Eierpudding",
+      "it": "Budino",
+      "ja": "たまごプリン"
     },
     "method": "pot",
     "requirements": [
@@ -1239,7 +1415,11 @@
     "id": "fried-bananas",
     "name": {
       "en": "Fried Bananas",
-      "es": "Plátanos fritos"
+      "es": "Plátanos fritos",
+      "fr": "Bananes frites",
+      "de": "Bratbanane",
+      "it": "Banane fritte",
+      "ja": "あげバナナ"
     },
     "method": "pot",
     "requirements": [
@@ -1267,7 +1447,11 @@
     "id": "fruit-pie",
     "name": {
       "en": "Fruit Pie",
-      "es": "Pastelito de frutas"
+      "es": "Pastelito de frutas",
+      "fr": "Tarte aux fruits",
+      "de": "Obstkuchen",
+      "it": "Crostata di frutta",
+      "ja": "フルーツパイ"
     },
     "method": "pot",
     "requirements": [
@@ -1299,7 +1483,11 @@
     "id": "meat-pie",
     "name": {
       "en": "Meat Pie",
-      "es": "Hojaldre de carne"
+      "es": "Hojaldre de carne",
+      "fr": "Tourte à la viande",
+      "de": "Fleischpastete",
+      "it": "Sformato di carne",
+      "ja": "ミートパイ"
     },
     "method": "pot",
     "requirements": [
@@ -1331,7 +1519,11 @@
     "id": "fish-pie",
     "name": {
       "en": "Fish Pie",
-      "es": "Pescado de hojaldre"
+      "es": "Pescado de hojaldre",
+      "fr": "Tourte au poisson",
+      "de": "Fischpastete",
+      "it": "Sformato di pesce",
+      "ja": "フィッシュパイ"
     },
     "method": "pot",
     "requirements": [
@@ -1363,7 +1555,11 @@
     "id": "salmon-meuniere",
     "name": {
       "en": "Salmon Meunière",
-      "es": "Salmón a la meunière"
+      "es": "Salmón a la meunière",
+      "fr": "Saumon meunière",
+      "de": "Knusperlachs",
+      "it": "Salmone alla mugnaia",
+      "ja": "サーモンムニエル"
     },
     "method": "pot",
     "requirements": [
@@ -1390,7 +1586,11 @@
     "id": "salmon-risotto",
     "name": {
       "en": "Salmon Risotto",
-      "es": "Arroz con salmón"
+      "es": "Arroz con salmón",
+      "fr": "Risotto au saumon",
+      "de": "Lachsrisotto",
+      "it": "Risotto al salmone",
+      "ja": "サーモンリゾット"
     },
     "method": "pot",
     "requirements": [
@@ -1421,12 +1621,20 @@
     "id": "crab-risotto",
     "name": {
       "en": "Crab Risotto",
-      "es": "Arroz con cangrejo"
+      "es": "Arroz con cangrejo",
+      "fr": "Risotto au crabe",
+      "de": "Krabbenrisotto",
+      "it": "Risotto al granchio",
+      "ja": "カニリゾート"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["razorclaw-crab", "ironshell-crab", "bright-eyed-crab"],
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
         "qty": 1
       },
       {
@@ -1453,12 +1661,20 @@
     "id": "vegetable-risotto",
     "name": {
       "en": "Vegetable Risotto",
-      "es": "Arroz con verduras"
+      "es": "Arroz con verduras",
+      "fr": "Risotto aux légumes",
+      "de": "Gemüserisotto",
+      "it": "Risotto alle verdure",
+      "ja": "野菜リゾット"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["fortified-pumpkin", "swift-carrot", "endura-carrot"],
+        "anyOf": [
+          "fortified-pumpkin",
+          "swift-carrot",
+          "endura-carrot"
+        ],
         "qty": 1
       },
       {
@@ -1485,7 +1701,11 @@
     "id": "mushroom-risotto",
     "name": {
       "en": "Mushroom Risotto",
-      "es": "Arroz con setas"
+      "es": "Arroz con setas",
+      "fr": "Risotto aux champis",
+      "de": "Pilzrisotto",
+      "it": "Risotto ai funghi",
+      "ja": "キノコリゾット"
     },
     "method": "pot",
     "requirements": [
@@ -1517,7 +1737,11 @@
     "id": "cream-of-mushroom-soup",
     "name": {
       "en": "Cream of Mushroom Soup",
-      "es": "Sopa de setas"
+      "es": "Sopa de setas",
+      "fr": "Velouté de champis",
+      "de": "Pilzcremesuppe",
+      "it": "Zuppa di funghi",
+      "ja": "キノコミルクスープ"
     },
     "method": "pot",
     "requirements": [
@@ -1549,12 +1773,20 @@
     "id": "veggie-cream-soup",
     "name": {
       "en": "Veggie Cream Soup",
-      "es": "Sopa de verduras"
+      "es": "Sopa de verduras",
+      "fr": "Velouté de légumes",
+      "de": "Gemüsecremesuppe",
+      "it": "Vellutata di verdure",
+      "ja": "野菜クリームスープ"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["fortified-pumpkin", "swift-carrot", "endura-carrot"],
+        "anyOf": [
+          "fortified-pumpkin",
+          "swift-carrot",
+          "endura-carrot"
+        ],
         "qty": 1
       },
       {
@@ -1577,7 +1809,11 @@
     "id": "creamy-meat-soup",
     "name": {
       "en": "Creamy Meat Soup",
-      "es": "Sopa de carne"
+      "es": "Sopa de carne",
+      "fr": "Velouté de viande",
+      "de": "Fleischsuppe",
+      "it": "Vellutata di carne",
+      "ja": "肉入りミルクスープ"
     },
     "method": "pot",
     "requirements": [
@@ -1609,7 +1845,11 @@
     "id": "creamy-seafood-soup",
     "name": {
       "en": "Creamy Seafood Soup",
-      "es": "Sopa de pescado"
+      "es": "Sopa de pescado",
+      "fr": "Velouté de poisson",
+      "de": "Fischsuppe",
+      "it": "Vellutata di pesce",
+      "ja": "魚入りミルクスープ"
     },
     "method": "pot",
     "requirements": [
@@ -1641,7 +1881,11 @@
     "id": "cream-of-vegetable-soup",
     "name": {
       "en": "Cream of Vegetable Soup",
-      "es": "Crema de verduras"
+      "es": "Crema de verduras",
+      "fr": "Bouillon de légumes",
+      "de": "Gemüsesuppe",
+      "it": "Zuppa di verdure",
+      "ja": "野菜ミルクスープ"
     },
     "method": "pot",
     "requirements": [
@@ -1669,12 +1913,19 @@
     "id": "carrot-stew",
     "name": {
       "en": "Carrot Stew",
-      "es": "Guiso de zanahoria"
+      "es": "Guiso de zanahoria",
+      "fr": "Ragoût de carotte",
+      "de": "Karotteneintopf",
+      "it": "Ftufato di carote",
+      "ja": "ニンジンシチュー"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["swift-carrot", "endura-carrot"],
+        "anyOf": [
+          "swift-carrot",
+          "endura-carrot"
+        ],
         "qty": 1
       },
       {
@@ -1701,7 +1952,11 @@
     "id": "mushroom-omelet",
     "name": {
       "en": "Mushroom Omelet",
-      "es": "Tortilla de setas"
+      "es": "Tortilla de setas",
+      "fr": "Omelette aux champis",
+      "de": "Pilzomelett",
+      "it": "Omelette di funghi",
+      "ja": "キノコオムレツ"
     },
     "method": "pot",
     "requirements": [
@@ -1733,12 +1988,20 @@
     "id": "crab-omelet-with-rice",
     "name": {
       "en": "Crab Omelet with Rice",
-      "es": "Arroz frito con cangrejo"
+      "es": "Arroz frito con cangrejo",
+      "fr": "Riz frit œuf-crabe",
+      "de": "Krabbenreis",
+      "it": "Riso con uova e granchio",
+      "ja": "カニ玉チャーハン"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["razorclaw-crab", "ironshell-crab", "bright-eyed-crab"],
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
         "qty": 1
       },
       {
@@ -1765,7 +2028,11 @@
     "id": "gourmet-poultry-pilaf",
     "name": {
       "en": "Gourmet Poultry Pilaf",
-      "es": "Arroz frito con ave XXL"
+      "es": "Arroz frito con ave XXL",
+      "fr": "Pilaf de volaille divine",
+      "de": "Luxusgeflügel-Pilaw",
+      "it": "Riso con pollo XXL",
+      "ja": "極上チキンピラフ"
     },
     "method": "pot",
     "requirements": [
@@ -1797,7 +2064,11 @@
     "id": "prime-poultry-pilaf",
     "name": {
       "en": "Prime Poultry Pilaf",
-      "es": "Arroz frito con ave XL"
+      "es": "Arroz frito con ave XL",
+      "fr": "Pilaf de volaille fine",
+      "de": "Edelgeflügel-Pilaw",
+      "it": "Riso con pollo XL",
+      "ja": "上チキンピラフ"
     },
     "method": "pot",
     "requirements": [
@@ -1829,7 +2100,11 @@
     "id": "poultry-pilaf",
     "name": {
       "en": "Poultry Pilaf",
-      "es": "Arroz frito con ave"
+      "es": "Arroz frito con ave",
+      "fr": "Pilaf de volaille",
+      "de": "Geflügel-Pilaw",
+      "it": "Riso con pollo",
+      "ja": "チキンピラフ"
     },
     "method": "pot",
     "requirements": [
@@ -1861,7 +2136,11 @@
     "id": "vegetable-omelet",
     "name": {
       "en": "Vegetable Omelet",
-      "es": "Tortilla vegetal"
+      "es": "Tortilla vegetal",
+      "fr": "Omelette aux herbes",
+      "de": "Gemüseomelett",
+      "it": "Omelette di verdure",
+      "ja": "野菜オムレツ"
     },
     "method": "pot",
     "requirements": [
@@ -1893,12 +2172,19 @@
     "id": "porgy-meuniere",
     "name": {
       "en": "Porgy Meunière",
-      "es": "Dorada a la meunière"
+      "es": "Dorada a la meunière",
+      "fr": "Daurade meunière",
+      "de": "Knusperschnapper",
+      "it": "Orata alla mugnaia",
+      "ja": "鯛ムニエル"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["mighty-porgy", "armored-porgy"],
+        "anyOf": [
+          "mighty-porgy",
+          "armored-porgy"
+        ],
         "qty": 1
       },
       {
@@ -1921,7 +2207,11 @@
     "id": "seafood-meuniere",
     "name": {
       "en": "Seafood Meunière",
-      "es": "Pescado a la meunière"
+      "es": "Pescado a la meunière",
+      "fr": "Poisson meunière",
+      "de": "Knusperfisch",
+      "it": "Pesce alla mugnaia",
+      "ja": "魚ムニエル"
     },
     "method": "pot",
     "requirements": [
@@ -1949,12 +2239,20 @@
     "id": "seafood-fried-rice",
     "name": {
       "en": "Seafood Fried Rice",
-      "es": "Arroz frito con marisco"
+      "es": "Arroz frito con marisco",
+      "fr": "Riz frit de la mer",
+      "de": "Meeresfrüchtereis",
+      "it": "Riso ai frutti di mare",
+      "ja": "海鮮チャーハン"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["hearty-blueshell-snail", "mighty-porgy", "armored-porgy"],
+        "anyOf": [
+          "hearty-blueshell-snail",
+          "mighty-porgy",
+          "armored-porgy"
+        ],
         "qty": 1
       },
       {
@@ -1977,7 +2275,11 @@
     "id": "curry-pilaf",
     "name": {
       "en": "Curry Pilaf",
-      "es": "Arroz frito especiado"
+      "es": "Arroz frito especiado",
+      "fr": "Riz au curry",
+      "de": "Curry-Pilaw",
+      "it": "Risotto al curry",
+      "ja": "カレーピラフ"
     },
     "method": "pot",
     "requirements": [
@@ -2005,7 +2307,11 @@
     "id": "gourmet-meat-and-rice-bowl",
     "name": {
       "en": "Gourmet Meat and Rice Bowl",
-      "es": "Arroz con carne XXL"
+      "es": "Arroz con carne XXL",
+      "fr": "Riz à la venaison divine",
+      "de": "Luxuswild-Reis",
+      "it": "Riso con selvaggina XXL",
+      "ja": "極上ケモノ肉丼"
     },
     "method": "pot",
     "requirements": [
@@ -2033,7 +2339,11 @@
     "id": "prime-meat-and-rice-bowl",
     "name": {
       "en": "Prime Meat and Rice Bowl",
-      "es": "Arroz con carne XL"
+      "es": "Arroz con carne XL",
+      "fr": "Riz à la venaison fine",
+      "de": "Edelwild-Reis",
+      "it": "Riso con selvaggina XL",
+      "ja": "上ケモノ肉丼"
     },
     "method": "pot",
     "requirements": [
@@ -2061,7 +2371,11 @@
     "id": "meat-and-rice-bowl",
     "name": {
       "en": "Meat and Rice Bowl",
-      "es": "Arroz con carne"
+      "es": "Arroz con carne",
+      "fr": "Riz à la venaison",
+      "de": "Wild-Reis",
+      "it": "Riso con selvaggina",
+      "ja": "ケモノ肉丼"
     },
     "method": "pot",
     "requirements": [
@@ -2089,7 +2403,11 @@
     "id": "fried-egg-and-rice",
     "name": {
       "en": "Fried Egg and Rice",
-      "es": "Arroz con huevo frito"
+      "es": "Arroz con huevo frito",
+      "fr": "Œuf au plat au riz",
+      "de": "Spiegelei mit Reis",
+      "it": "Riso con uovo",
+      "ja": "目玉焼きライス"
     },
     "method": "pot",
     "requirements": [
@@ -2112,7 +2430,11 @@
     "id": "meaty-rice-balls",
     "name": {
       "en": "Meaty Rice Balls",
-      "es": "Bolas de arroz con carne"
+      "es": "Bolas de arroz con carne",
+      "fr": "Boulettes à la viande",
+      "de": "Fleisch-Reisbällchen",
+      "it": "Onigiri con carne",
+      "ja": "肉おにぎり"
     },
     "method": "pot",
     "requirements": [
@@ -2136,7 +2458,11 @@
     "id": "seafood-rice-balls",
     "name": {
       "en": "Seafood Rice Balls",
-      "es": "Bolas de arroz con pescado"
+      "es": "Bolas de arroz con pescado",
+      "fr": "Boulettes au poisson",
+      "de": "Fischreisbällchen",
+      "it": "Onigiri ai frutti di mare",
+      "ja": "海鮮おにぎり"
     },
     "method": "pot",
     "requirements": [
@@ -2160,7 +2486,11 @@
     "id": "mushroom-rice-balls",
     "name": {
       "en": "Mushroom Rice Balls",
-      "es": "Bolas de arroz con setas"
+      "es": "Bolas de arroz con setas",
+      "fr": "Boulettes aux champis",
+      "de": "Pilz-Reisbällchen",
+      "it": "Onigiri ai funghi",
+      "ja": "キノコおにぎり"
     },
     "method": "pot",
     "requirements": [
@@ -2184,7 +2514,11 @@
     "id": "veggie-rice-balls",
     "name": {
       "en": "Veggie Rice Balls",
-      "es": "Bolas de arroz con verdura"
+      "es": "Bolas de arroz con verdura",
+      "fr": "Boulettes aux herbes",
+      "de": "Kräuter-Reisbällchen",
+      "it": "Onigiri alle erbe",
+      "ja": "山菜おにぎり"
     },
     "method": "pot",
     "requirements": [
@@ -2208,7 +2542,11 @@
     "id": "hot-buttered-apple",
     "name": {
       "en": "Hot Buttered Apple",
-      "es": "Manzanas a la manteca"
+      "es": "Manzanas a la manteca",
+      "fr": "Pommes au four",
+      "de": "Butterapfel",
+      "it": "Mela al burro",
+      "ja": "リンゴバター"
     },
     "method": "pot",
     "requirements": [
@@ -2232,7 +2570,11 @@
     "id": "meat-stuffed-pumpkin",
     "name": {
       "en": "Meat-Stuffed Pumpkin",
-      "es": "Calabaza rellena"
+      "es": "Calabaza rellena",
+      "fr": "Citrouille farcie",
+      "de": "Fleischkürbis",
+      "it": "Carne in zucca",
+      "ja": "肉詰めカボチャ"
     },
     "method": "pot",
     "requirements": [
@@ -2253,7 +2595,11 @@
     "id": "glazed-meat",
     "name": {
       "en": "Glazed Meat",
-      "es": "Carne glaseada"
+      "es": "Carne glaseada",
+      "fr": "Viande marinée",
+      "de": "Festtagsgulasch",
+      "it": "Carne glassata",
+      "ja": "甘露煮肉"
     },
     "method": "pot",
     "requirements": [
@@ -2274,7 +2620,11 @@
     "id": "glazed-seafood",
     "name": {
       "en": "Glazed Seafood",
-      "es": "Pescado glaseado"
+      "es": "Pescado glaseado",
+      "fr": "Poisson mariné",
+      "de": "Festtagsfisch",
+      "it": "Pesce glassato",
+      "ja": "甘露煮魚"
     },
     "method": "pot",
     "requirements": [
@@ -2298,7 +2648,11 @@
     "id": "glazed-mushrooms",
     "name": {
       "en": "Glazed Mushrooms",
-      "es": "Setas glaseadas"
+      "es": "Setas glaseadas",
+      "fr": "Champis marinés",
+      "de": "Festtagspilze",
+      "it": "Funghi glassati",
+      "ja": "甘露煮キノコ"
     },
     "method": "pot",
     "requirements": [
@@ -2322,7 +2676,11 @@
     "id": "glazed-veggies",
     "name": {
       "en": "Glazed Veggies",
-      "es": "Verduras glaseadas"
+      "es": "Verduras glaseadas",
+      "fr": "Légumes marinés",
+      "de": "Festtagsgemüse",
+      "it": "Verdure glassate",
+      "ja": "甘露煮野菜"
     },
     "method": "pot",
     "requirements": [
@@ -2346,7 +2704,11 @@
     "id": "curry-rice",
     "name": {
       "en": "Curry Rice",
-      "es": "Arroz especiado"
+      "es": "Arroz especiado",
+      "fr": "Curry",
+      "de": "Curryreis",
+      "it": "Riso con curry",
+      "ja": "カレーライス"
     },
     "method": "pot",
     "requirements": [
@@ -2370,7 +2732,11 @@
     "id": "honeyed-apple",
     "name": {
       "en": "Honeyed Apple",
-      "es": "Manzanas a la miel"
+      "es": "Manzanas a la miel",
+      "fr": "Pommes au miel",
+      "de": "Honigapfel",
+      "it": "Mela al miele",
+      "ja": "ハチミツリンゴ"
     },
     "method": "pot",
     "requirements": [
@@ -2391,7 +2757,11 @@
     "id": "honeyed-fruits",
     "name": {
       "en": "Honeyed Fruits",
-      "es": "Frutas a la miel"
+      "es": "Frutas a la miel",
+      "fr": "Fruits au miel",
+      "de": "Honigobst",
+      "it": "Frutta al miele",
+      "ja": "ハチミツ果実"
     },
     "method": "pot",
     "requirements": [
@@ -2415,7 +2785,11 @@
     "id": "gourmet-spiced-meat-skewer",
     "name": {
       "en": "Gourmet Spiced Meat Skewer",
-      "es": "Pincho de carne XXL"
+      "es": "Pincho de carne XXL",
+      "fr": "Steak de venaison divine",
+      "de": "Luxuswild-Schaschlik",
+      "it": "Triplo arrosticione",
+      "ja": "極上ケモノステーキ"
     },
     "method": "pot",
     "requirements": [
@@ -2439,7 +2813,11 @@
     "id": "prime-spiced-meat-skewer",
     "name": {
       "en": "Prime Spiced Meat Skewer",
-      "es": "Pincho de carne XL"
+      "es": "Pincho de carne XL",
+      "fr": "Steak de venaison fine",
+      "de": "Edelwild-Schaschlik",
+      "it": "Doppio arrosticione",
+      "ja": "上ケモノステーキ"
     },
     "method": "pot",
     "requirements": [
@@ -2463,7 +2841,11 @@
     "id": "spiced-meat-skewer",
     "name": {
       "en": "Spiced Meat Skewer",
-      "es": "Pincho de carne"
+      "es": "Pincho de carne",
+      "fr": "Steak de venaison",
+      "de": "Wild-Schaschlik",
+      "it": "Arrosticione",
+      "ja": "ケモノステーキ"
     },
     "method": "pot",
     "requirements": [
@@ -2487,7 +2869,11 @@
     "id": "fragrant-mushroom-saute",
     "name": {
       "en": "Fragrant Mushroom Sauté",
-      "es": "Salteado aromático de setas"
+      "es": "Salteado aromático de setas",
+      "fr": "Sauté de champis odorant",
+      "de": "Duftpilzpfanne",
+      "it": "Funghi saltati",
+      "ja": "香りキノコ炒め"
     },
     "method": "pot",
     "requirements": [
@@ -2511,7 +2897,11 @@
     "id": "herb-saute",
     "name": {
       "en": "Herb Sauté",
-      "es": "Salteado aromático de hierbas"
+      "es": "Salteado aromático de hierbas",
+      "fr": "Sauté aux herbes",
+      "de": "Kräuterpfanne",
+      "it": "Erbe saltate",
+      "ja": "香草炒め"
     },
     "method": "pot",
     "requirements": [
@@ -2534,12 +2924,19 @@
     "id": "salt-grilled-gourmet-meat",
     "name": {
       "en": "Salt-Grilled Gourmet Meat",
-      "es": "Carne a la parrilla XXL"
+      "es": "Carne a la parrilla XXL",
+      "fr": "Viande divine salée",
+      "de": "Luxusschmorbraten",
+      "it": "Carne al sale XXL",
+      "ja": "極上岩塩焼き肉"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["raw-gourmet-meat", "raw-whole-bird"],
+        "anyOf": [
+          "raw-gourmet-meat",
+          "raw-whole-bird"
+        ],
         "qty": 1
       },
       {
@@ -2558,12 +2955,19 @@
     "id": "salt-grilled-prime-meat",
     "name": {
       "en": "Salt-Grilled Prime Meat",
-      "es": "Carne a la parrilla XL"
+      "es": "Carne a la parrilla XL",
+      "fr": "Viande fine salée",
+      "de": "Edelschmorbraten",
+      "it": "Carne al sale XL",
+      "ja": "上岩塩焼き肉"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["raw-bird-thigh", "raw-prime-meat"],
+        "anyOf": [
+          "raw-bird-thigh",
+          "raw-prime-meat"
+        ],
         "qty": 1
       },
       {
@@ -2582,12 +2986,19 @@
     "id": "salt-grilled-meat",
     "name": {
       "en": "Salt-Grilled Meat",
-      "es": "Carne a la parrilla"
+      "es": "Carne a la parrilla",
+      "fr": "Viane salée",
+      "de": "Schmorbraten",
+      "it": "Carne al sale",
+      "ja": "岩塩焼き肉"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["raw-meat", "raw-bird-drumstick"],
+        "anyOf": [
+          "raw-meat",
+          "raw-bird-drumstick"
+        ],
         "qty": 1
       },
       {
@@ -2606,12 +3017,20 @@
     "id": "crab-stir-fry",
     "name": {
       "en": "Crab Stir-Fry",
-      "es": "Cangrejo salteado"
+      "es": "Cangrejo salteado",
+      "fr": "Crabe sauté",
+      "de": "Krabbenpfanne",
+      "it": "Granchio rosolato",
+      "ja": "炒めガニ"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["razorclaw-crab", "ironshell-crab", "bright-eyed-crab"],
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
         "qty": 1
       },
       {
@@ -2630,12 +3049,20 @@
     "id": "salt-grilled-crab",
     "name": {
       "en": "Salt-Grilled Crab",
-      "es": "Cangrejo a la parrilla"
+      "es": "Cangrejo a la parrilla",
+      "fr": "Crabe salé",
+      "de": "Schmorkrabbe",
+      "it": "Granchio al sale",
+      "ja": "岩塩焼きガニ"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["razorclaw-crab", "ironshell-crab", "bright-eyed-crab"],
+        "anyOf": [
+          "razorclaw-crab",
+          "ironshell-crab",
+          "bright-eyed-crab"
+        ],
         "qty": 1
       },
       {
@@ -2654,7 +3081,11 @@
     "id": "salt-grilled-fish",
     "name": {
       "en": "Salt-Grilled Fish",
-      "es": "Pescado a la parrilla"
+      "es": "Pescado a la parrilla",
+      "fr": "Poisson salé",
+      "de": "Schmorfisch",
+      "it": "Pesce al sale",
+      "ja": "塩焼き魚"
     },
     "method": "pot",
     "requirements": [
@@ -2678,7 +3109,11 @@
     "id": "wheat-bread",
     "name": {
       "en": "Wheat Bread",
-      "es": "Pan de trigo"
+      "es": "Pan de trigo",
+      "fr": "Pain au froment",
+      "de": "Weizenbrot",
+      "it": "Pagnotta",
+      "ja": "小麦パン"
     },
     "method": "pot",
     "requirements": [
@@ -2702,7 +3137,11 @@
     "id": "salt-grilled-greens",
     "name": {
       "en": "Salt-Grilled Greens",
-      "es": "Verduras a la parrilla"
+      "es": "Verduras a la parrilla",
+      "fr": "Légumes salés",
+      "de": "Schmorgemüse",
+      "it": "Verdure al sale",
+      "ja": "塩焼き山菜"
     },
     "method": "pot",
     "requirements": [
@@ -2725,7 +3164,11 @@
     "id": "salt-grilled-mushrooms",
     "name": {
       "en": "Salt-Grilled Mushrooms",
-      "es": "Setas a la parrilla"
+      "es": "Setas a la parrilla",
+      "fr": "Champis salés",
+      "de": "Schmorpilze",
+      "it": "Funghi al sale",
+      "ja": "塩焼きキノコ"
     },
     "method": "pot",
     "requirements": [
@@ -2749,7 +3192,11 @@
     "id": "copious-meat-skewers",
     "name": {
       "en": "Copious Meat Skewers",
-      "es": "Brochetas de carne variada"
+      "es": "Brochetas de carne variada",
+      "fr": "Brochettes de viande",
+      "de": "Riesenfleischspieße",
+      "it": "Doppio spiedino di carne",
+      "ja": "山盛串焼き肉"
     },
     "method": "pot",
     "requirements": [
@@ -2770,7 +3217,11 @@
     "id": "copious-fried-wild-greens",
     "name": {
       "en": "Copious Fried Wild Greens",
-      "es": "Salteado de montaña variado"
+      "es": "Salteado de montaña variado",
+      "fr": "Grande poêlée végétale",
+      "de": "Wildgemüse-Schmaus",
+      "it": "Verdure rosolate XL",
+      "ja": "山盛焼き山菜"
     },
     "method": "pot",
     "requirements": [
@@ -2790,7 +3241,11 @@
     "id": "copious-simmered-fruit",
     "name": {
       "en": "Copious Simmered Fruit",
-      "es": "Frutas variadas pochadas"
+      "es": "Frutas variadas pochadas",
+      "fr": "Grand chutney de fruits",
+      "de": "Kochobst-Schmaus",
+      "it": "Frutta cotta XL",
+      "ja": "山盛煮込み果実"
     },
     "method": "pot",
     "requirements": [
@@ -2811,7 +3266,11 @@
     "id": "copious-mushroom-skewers",
     "name": {
       "en": "Copious Mushroom Skewers",
-      "es": "Brochetas de setas variadas"
+      "es": "Brochetas de setas variadas",
+      "fr": "Brochettes de champis",
+      "de": "Pilzspießteller",
+      "it": "Doppio spiedino di funghi",
+      "ja": "山盛焼きキノコ"
     },
     "method": "pot",
     "requirements": [
@@ -2829,7 +3288,11 @@
     "id": "copious-seafood-skewers",
     "name": {
       "en": "Copious Seafood Skewers",
-      "es": "Brochetas de pescado variado"
+      "es": "Brochetas de pescado variado",
+      "fr": "Brochettes de poisson",
+      "de": "Riesenfischspieße",
+      "it": "Doppio spiedino di pesce",
+      "ja": "山盛串焼き魚"
     },
     "method": "pot",
     "requirements": [
@@ -2847,7 +3310,11 @@
     "id": "meat-skewer",
     "name": {
       "en": "Meat Skewer",
-      "es": "Brocheta de carne"
+      "es": "Brocheta de carne",
+      "fr": "Brochette de viande",
+      "de": "Fleischspieß",
+      "it": "Spiedino di carne",
+      "ja": "串焼き肉"
     },
     "method": "pot",
     "requirements": [
@@ -2867,7 +3334,11 @@
     "id": "meat-skewer-2",
     "name": {
       "en": "Meat Skewer",
-      "es": "Brocheta de carne"
+      "es": "Brocheta de carne",
+      "fr": "Brochette de viande",
+      "de": "Fleischspieß",
+      "it": "Spiedino di carne",
+      "ja": "串焼き肉"
     },
     "method": "pot",
     "requirements": [
@@ -2891,7 +3362,11 @@
     "id": "simmered-fruit",
     "name": {
       "en": "Simmered Fruit",
-      "es": "Frutas pochadas"
+      "es": "Frutas pochadas",
+      "fr": "Chutney de fruits",
+      "de": "Kochobst",
+      "it": "Frutta cotta",
+      "ja": "煮込み果実"
     },
     "method": "pot",
     "requirements": [
@@ -2911,7 +3386,11 @@
     "id": "simmered-fruit-2",
     "name": {
       "en": "Simmered Fruit",
-      "es": "Frutas pochadas"
+      "es": "Frutas pochadas",
+      "fr": "Chutney de fruits",
+      "de": "Kochobst",
+      "it": "Frutta cotta",
+      "ja": "煮込み果実"
     },
     "method": "pot",
     "requirements": [
@@ -2935,7 +3414,11 @@
     "id": "mushroom-skewer",
     "name": {
       "en": "Mushroom Skewer",
-      "es": "Brocheta de setas"
+      "es": "Brocheta de setas",
+      "fr": "Brochette de champis",
+      "de": "Pilzspieß",
+      "it": "Spiedino di funghi",
+      "ja": "串焼きキノコ"
     },
     "method": "pot",
     "requirements": [
@@ -2955,7 +3438,11 @@
     "id": "mushroom-skewer-2",
     "name": {
       "en": "Mushroom Skewer",
-      "es": "Brocheta de setas"
+      "es": "Brocheta de setas",
+      "fr": "Brochette de champis",
+      "de": "Pilzspieß",
+      "it": "Spiedino di funghi",
+      "ja": "串焼きキノコ"
     },
     "method": "pot",
     "requirements": [
@@ -2979,7 +3466,11 @@
     "id": "fried-wild-greens",
     "name": {
       "en": "Fried Wild Greens",
-      "es": "Salteado de montaña"
+      "es": "Salteado de montaña",
+      "fr": "Poêlée végétale",
+      "de": "Wildgemüse",
+      "it": "Verdure rosolate",
+      "ja": "焼き山菜"
     },
     "method": "pot",
     "requirements": [
@@ -2998,7 +3489,11 @@
     "id": "fried-wild-greens-2",
     "name": {
       "en": "Fried Wild Greens",
-      "es": "Salteado de montaña"
+      "es": "Salteado de montaña",
+      "fr": "Poêlée végétale",
+      "de": "Wildgemüse",
+      "it": "Verdure rosolate",
+      "ja": "焼き山菜"
     },
     "method": "pot",
     "requirements": [
@@ -3021,7 +3516,11 @@
     "id": "gourmet-meat-and-seafood-fry",
     "name": {
       "en": "Gourmet Meat and Seafood Fry",
-      "es": "Carne con pescado XXL"
+      "es": "Carne con pescado XXL",
+      "fr": "Grillade terre-mer divine",
+      "de": "Luxusgrillteller",
+      "it": "Grigliata mista XXL",
+      "ja": "極上山海焼き"
     },
     "method": "pot",
     "requirements": [
@@ -3030,7 +3529,10 @@
         "qty": 1
       },
       {
-        "anyOf": ["raw-gourmet-meat", "raw-whole-bird"],
+        "anyOf": [
+          "raw-gourmet-meat",
+          "raw-whole-bird"
+        ],
         "qty": 1
       }
     ],
@@ -3045,7 +3547,11 @@
     "id": "prime-meat-and-seafood-fry",
     "name": {
       "en": "Prime Meat and Seafood Fry",
-      "es": "Carne con pescado XL"
+      "es": "Carne con pescado XL",
+      "fr": "Grillade terre-mer fine",
+      "de": "Edelgrillteller",
+      "it": "Grigliata mista XL",
+      "ja": "上山海焼き"
     },
     "method": "pot",
     "requirements": [
@@ -3054,7 +3560,10 @@
         "qty": 1
       },
       {
-        "anyOf": ["raw-prime-meat", "raw-bird-thigh"],
+        "anyOf": [
+          "raw-prime-meat",
+          "raw-bird-thigh"
+        ],
         "qty": 1
       }
     ],
@@ -3069,7 +3578,11 @@
     "id": "meat-and-seafood-fry",
     "name": {
       "en": "Meat and Seafood Fry",
-      "es": "Carne con pescado"
+      "es": "Carne con pescado",
+      "fr": "Grillade terre-mer",
+      "de": "Grillteller",
+      "it": "Grigliata mista",
+      "ja": "山海焼き"
     },
     "method": "pot",
     "requirements": [
@@ -3093,7 +3606,11 @@
     "id": "pepper-steak",
     "name": {
       "en": "Pepper Steak",
-      "es": "Carne asada"
+      "es": "Carne asada",
+      "fr": "Viande épicée",
+      "de": "Chili-Fleisch",
+      "it": "Bistecca al caldoperone",
+      "ja": "スパイシー焼き肉"
     },
     "method": "pot",
     "requirements": [
@@ -3114,7 +3631,11 @@
     "id": "pepper-seafood",
     "name": {
       "en": "Pepper Seafood",
-      "es": "Pescado asado"
+      "es": "Pescado asado",
+      "fr": "Poisson grillé relevé",
+      "de": "Chili-Fisch",
+      "it": "Pesce al caldoperone",
+      "ja": "スパイシー焼き魚"
     },
     "method": "pot",
     "requirements": [
@@ -3138,7 +3659,11 @@
     "id": "seafood-skewer",
     "name": {
       "en": "Seafood Skewer",
-      "es": "Brocheta de frutos del mar"
+      "es": "Brocheta de frutos del mar",
+      "fr": "Brochette de la mer",
+      "de": "Meeresfrüchtespieß",
+      "it": "Spiedino di frutti di mare",
+      "ja": "魚貝串焼き"
     },
     "method": "pot",
     "requirements": [
@@ -3164,7 +3689,11 @@
     "id": "seafood-skewer-2",
     "name": {
       "en": "Seafood Skewer",
-      "es": "Brocheta de frutos del mar"
+      "es": "Brocheta de frutos del mar",
+      "fr": "Brochette de la mer",
+      "de": "Meeresfrüchtespieß",
+      "it": "Spiedino di frutti di mare",
+      "ja": "魚貝串焼き"
     },
     "method": "pot",
     "requirements": [
@@ -3194,7 +3723,11 @@
     "id": "fish-skewer",
     "name": {
       "en": "Fish Skewer",
-      "es": "Brocheta de pescado"
+      "es": "Brocheta de pescado",
+      "fr": "Brochette de poisson",
+      "de": "Fischspieß",
+      "it": "Spiedino di pesce",
+      "ja": "串焼き魚"
     },
     "method": "pot",
     "requirements": [
@@ -3214,7 +3747,11 @@
     "id": "fish-skewer-2",
     "name": {
       "en": "Fish Skewer",
-      "es": "Brocheta de pescado"
+      "es": "Brocheta de pescado",
+      "fr": "Brochette de poisson",
+      "de": "Fischspieß",
+      "it": "Spiedino di pesce",
+      "ja": "串焼き魚"
     },
     "method": "pot",
     "requirements": [
@@ -3238,7 +3775,11 @@
     "id": "steamed-meat",
     "name": {
       "en": "Steamed Meat",
-      "es": "Carne al vapor"
+      "es": "Carne al vapor",
+      "fr": "Viande vapeur",
+      "de": "Dampffleisch",
+      "it": "Carne al cartoccio",
+      "ja": "包み焼き肉"
     },
     "method": "pot",
     "requirements": [
@@ -3262,7 +3803,11 @@
     "id": "steamed-fish",
     "name": {
       "en": "Steamed Fish",
-      "es": "Pescado al vapor"
+      "es": "Pescado al vapor",
+      "fr": "Poisson vapeur",
+      "de": "Dampffisch",
+      "it": "Pesce al cartoccio",
+      "ja": "包み焼き魚"
     },
     "method": "pot",
     "requirements": [
@@ -3286,7 +3831,11 @@
     "id": "steamed-mushrooms",
     "name": {
       "en": "Steamed Mushrooms",
-      "es": "Setas al vapor"
+      "es": "Setas al vapor",
+      "fr": "Champis vapeur",
+      "de": "Dampfpilze",
+      "it": "Funghi al cartoccio",
+      "ja": "包み焼きキノコ"
     },
     "method": "pot",
     "requirements": [
@@ -3310,7 +3859,11 @@
     "id": "steamed-fruit",
     "name": {
       "en": "Steamed Fruit",
-      "es": "Frutas al vapor"
+      "es": "Frutas al vapor",
+      "fr": "Fruits vapeur",
+      "de": "Dampfobst",
+      "it": "Frutta al cartoccio",
+      "ja": "蒸し焼き果実"
     },
     "method": "pot",
     "requirements": [
@@ -3334,7 +3887,11 @@
     "id": "fish-and-mushroom-skewer",
     "name": {
       "en": "Fish and Mushroom Skewer",
-      "es": "Brocheta de pescado y setas"
+      "es": "Brocheta de pescado y setas",
+      "fr": "Délice des bois au poisson",
+      "de": "Fischspieß mit Pilzen",
+      "it": "Spiedino di pesce e funghi",
+      "ja": "串焼き魚キノコ添え"
     },
     "method": "pot",
     "requirements": [
@@ -3358,7 +3915,11 @@
     "id": "meat-and-mushroom-skewer",
     "name": {
       "en": "Meat and Mushroom Skewer",
-      "es": "Brocheta de carne y setas"
+      "es": "Brocheta de carne y setas",
+      "fr": "Délice des bois à la viande",
+      "de": "Fleischspieß mit Pilzen",
+      "it": "Spiedino di carne e funghi",
+      "ja": "串焼き肉キノコ添え"
     },
     "method": "pot",
     "requirements": [
@@ -3379,7 +3940,11 @@
     "id": "fruit-and-mushroom-mix",
     "name": {
       "en": "Fruit and Mushroom Mix",
-      "es": "Salteado de frutas y setas"
+      "es": "Salteado de frutas y setas",
+      "fr": "Assiette fruits et champis",
+      "de": "Obst mit Pilzen",
+      "it": "Insalata di frutti e funghi",
+      "ja": "果実のキノコあえ"
     },
     "method": "pot",
     "requirements": [
@@ -3403,7 +3968,11 @@
     "id": "omelet",
     "name": {
       "en": "Omelet",
-      "es": "Tortilla"
+      "es": "Tortilla",
+      "fr": "Omelette nature",
+      "de": "Omelett",
+      "it": "Omelette",
+      "ja": "たまご焼き"
     },
     "method": "pot",
     "requirements": [
@@ -3422,7 +3991,11 @@
     "id": "milk",
     "name": {
       "en": "Milk",
-      "es": "Leche caliente"
+      "es": "Leche caliente",
+      "fr": "Lait chaud",
+      "de": "Warme Milch",
+      "it": "Latte caldo",
+      "ja": "ホットミルク"
     },
     "method": "pot",
     "requirements": [
@@ -3438,12 +4011,19 @@
     "id": "sauteed-nuts",
     "name": {
       "en": "Sautéed Nuts",
-      "es": "Semillas salteadas"
+      "es": "Semillas salteadas",
+      "fr": "Sauté de fruits de la forêt",
+      "de": "Röstnüsse",
+      "it": "Frutta secca tostata",
+      "ja": "ナッツ炒め"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["acorn", "chickaloo-tree-nut"],
+        "anyOf": [
+          "acorn",
+          "chickaloo-tree-nut"
+        ],
         "qty": 1
       }
     ],
@@ -3454,7 +4034,11 @@
     "id": "sauteed-nuts-2",
     "name": {
       "en": "Sautéed Nuts",
-      "es": "Semillas salteadas"
+      "es": "Semillas salteadas",
+      "fr": "Sauté de fruits de la forêt",
+      "de": "Röstnüsse",
+      "it": "Frutta secca tostata",
+      "ja": "ナッツ炒め"
     },
     "method": "pot",
     "requirements": [
@@ -3474,7 +4058,11 @@
     "id": "sauteed-peppers",
     "name": {
       "en": "Sautéed Peppers",
-      "es": "Bayas salteadas"
+      "es": "Bayas salteadas",
+      "fr": "Piments sautés",
+      "de": "Bratchilis",
+      "it": "Caldoperoni saltati",
+      "ja": "炒めポカポカ"
     },
     "method": "pot",
     "requirements": [
@@ -3491,7 +4079,11 @@
     "id": "honey-candy",
     "name": {
       "en": "Honey Candy",
-      "es": "Dulce de miel"
+      "es": "Dulce de miel",
+      "fr": "Bonbon au miel",
+      "de": "Honigbonbon",
+      "it": "Caramella al miele",
+      "ja": "ハチミツアメ"
     },
     "method": "pot",
     "requirements": [
@@ -3508,12 +4100,19 @@
     "id": "chilly-elixir",
     "name": {
       "en": "Chilly Elixir",
-      "es": "Elixir gélido"
+      "es": "Elixir gélido",
+      "fr": "Remède glagla",
+      "de": "Kühlungs-Medizin",
+      "it": "Pozione semifredda",
+      "ja": "ひんやり薬"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["winterwing-butterfly", "cold-darner"],
+        "anyOf": [
+          "winterwing-butterfly",
+          "cold-darner"
+        ],
         "qty": 1
       },
       {
@@ -3531,12 +4130,19 @@
     "id": "electro-elixir",
     "name": {
       "en": "Electro Elixir",
-      "es": "Elixir electrizante"
+      "es": "Elixir electrizante",
+      "fr": "Remède électro",
+      "de": "Elektro-Medizin",
+      "it": "Pozione isolante",
+      "ja": "エレキ薬"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["thunderwing-butterfly", "electric-darner"],
+        "anyOf": [
+          "thunderwing-butterfly",
+          "electric-darner"
+        ],
         "qty": 1
       },
       {
@@ -3554,12 +4160,19 @@
     "id": "energizing-elixir",
     "name": {
       "en": "Energizing Elixir",
-      "es": "Elixir vigorizante"
+      "es": "Elixir vigorizante",
+      "fr": "Remède enduro",
+      "de": "Ausdauer-Medizin",
+      "it": "Pozione levafatica",
+      "ja": "がんばり薬"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["restless-cricket", "energetic-rhino-beetle"],
+        "anyOf": [
+          "restless-cricket",
+          "energetic-rhino-beetle"
+        ],
         "qty": 1
       },
       {
@@ -3577,7 +4190,11 @@
     "id": "enduring-elixir",
     "name": {
       "en": "Enduring Elixir",
-      "es": "Elixir tonificante"
+      "es": "Elixir tonificante",
+      "fr": "Remède vitalis",
+      "de": "Fitness-Medizin",
+      "it": "Pozione prendifiato",
+      "ja": "スタミナ薬"
     },
     "method": "pot",
     "requirements": [
@@ -3600,12 +4217,19 @@
     "id": "fireproof-elixir",
     "name": {
       "en": "Fireproof Elixir",
-      "es": "Elixir ignífugo"
+      "es": "Elixir ignífugo",
+      "fr": "Remède ignifus",
+      "de": "Brandschutz-Medizin",
+      "it": "Pozione ignifuga",
+      "ja": "燃えず薬"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["fireproof-lizard", "smotherwing-butterfly"],
+        "anyOf": [
+          "fireproof-lizard",
+          "smotherwing-butterfly"
+        ],
         "qty": 1
       },
       {
@@ -3623,12 +4247,19 @@
     "id": "hasty-elixir",
     "name": {
       "en": "Hasty Elixir",
-      "es": "Elixir raudo"
+      "es": "Elixir raudo",
+      "fr": "Remède tempo",
+      "de": "Spurt-Medizin",
+      "it": "Pozione sprint",
+      "ja": "ゴーゴー薬"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["hightail-lizard", "hot-footed-frog"],
+        "anyOf": [
+          "hightail-lizard",
+          "hot-footed-frog"
+        ],
         "qty": 1
       },
       {
@@ -3646,7 +4277,11 @@
     "id": "hearty-elixir",
     "name": {
       "en": "Hearty Elixir",
-      "es": "Elixir vivaz"
+      "es": "Elixir vivaz",
+      "fr": "Remède max",
+      "de": "Maxi-Medizin",
+      "it": "Pozione vivax",
+      "ja": "マックス薬"
     },
     "method": "pot",
     "requirements": [
@@ -3669,7 +4304,11 @@
     "id": "mighty-elixir",
     "name": {
       "en": "Mighty Elixir",
-      "es": "Elixir recio"
+      "es": "Elixir recio",
+      "fr": "Remède robusto",
+      "de": "Kraft-Medizin",
+      "it": "Pozione rinforzante",
+      "ja": "チカラ薬"
     },
     "method": "pot",
     "requirements": [
@@ -3692,7 +4331,11 @@
     "id": "sneaky-elixir",
     "name": {
       "en": "Sneaky Elixir",
-      "es": "Elixir sigiloso"
+      "es": "Elixir sigiloso",
+      "fr": "Remède silencio",
+      "de": "Scheich-Medizin",
+      "it": "Pozione furtiva",
+      "ja": "しのび薬"
     },
     "method": "pot",
     "requirements": [
@@ -3715,12 +4358,19 @@
     "id": "spicy-elixir",
     "name": {
       "en": "Spicy Elixir",
-      "es": "Elixir picante"
+      "es": "Elixir picante",
+      "fr": "Remède pikpik",
+      "de": "Scharfe Medizin",
+      "it": "Pozione piccapicca",
+      "ja": "ピリ辛薬"
     },
     "method": "pot",
     "requirements": [
       {
-        "anyOf": ["summerwing-butterfly", "warm-darner"],
+        "anyOf": [
+          "summerwing-butterfly",
+          "warm-darner"
+        ],
         "qty": 1
       },
       {
@@ -3738,7 +4388,11 @@
     "id": "tough-elixir",
     "name": {
       "en": "Tough Elixir",
-      "es": "Elixir protector"
+      "es": "Elixir protector",
+      "fr": "Remède protecto",
+      "de": "Abwehr-Medizin",
+      "it": "Pozione scorzadura",
+      "ja": "カチコチ薬"
     },
     "method": "pot",
     "requirements": [
@@ -3761,7 +4415,11 @@
     "id": "roasted-carp",
     "name": {
       "en": "Roasted Carp",
-      "es": "Carpa asada"
+      "es": "Carpa asada",
+      "fr": "Carpe grillée",
+      "de": "Röstkarpfen",
+      "it": "Carpa cotta",
+      "ja": "焼きゴイ"
     },
     "method": "fire",
     "requirements": [
@@ -3781,7 +4439,11 @@
     "id": "frozen-carp",
     "name": {
       "en": "Frozen Carp",
-      "es": "Carpa helada"
+      "es": "Carpa helada",
+      "fr": "Carpe congelée",
+      "de": "Gefrorener Karpen",
+      "it": "Carpa congelata",
+      "ja": "凍結ゴイ"
     },
     "method": "freeze",
     "requirements": [
@@ -3801,7 +4463,11 @@
     "id": "roasted-porgy",
     "name": {
       "en": "Roasted Porgy",
-      "es": "Dorada asada"
+      "es": "Dorada asada",
+      "fr": "Daurade grillée",
+      "de": "Röstschnapper",
+      "it": "Orata cotta",
+      "ja": "焼きダイ"
     },
     "method": "fire",
     "requirements": [
@@ -3821,7 +4487,11 @@
     "id": "frozen-porgy",
     "name": {
       "en": "Frozen Porgy",
-      "es": "Dorada helada"
+      "es": "Dorada helada",
+      "fr": "Daurade congelée",
+      "de": "Gefrorener Schnapper",
+      "it": "Orata congelata",
+      "ja": "凍結ダイ"
     },
     "method": "freeze",
     "requirements": [
@@ -3838,7 +4508,11 @@
     "id": "blackened-crab",
     "name": {
       "en": "Blackened Crab",
-      "es": "Cangrejo asado"
+      "es": "Cangrejo asado",
+      "fr": "Crabe grillé",
+      "de": "Röstkrabbe",
+      "it": "Granchio cotto",
+      "ja": "焼きガニ"
     },
     "method": "fire",
     "requirements": [
@@ -3858,7 +4532,11 @@
     "id": "frozen-crab",
     "name": {
       "en": "Frozen Crab",
-      "es": "Cangrejo helado"
+      "es": "Cangrejo helado",
+      "fr": "Crabe congelé",
+      "de": "Gefrorene Krabbe",
+      "it": "Granchio congelato",
+      "ja": "凍結ガニ"
     },
     "method": "freeze",
     "requirements": [
@@ -3878,7 +4556,11 @@
     "id": "roasted-trout",
     "name": {
       "en": "Roasted Trout",
-      "es": "Trucha asada"
+      "es": "Trucha asada",
+      "fr": "Truite grillée",
+      "de": "Röstforelle",
+      "it": "Trota cotto",
+      "ja": "焼きマス"
     },
     "method": "fire",
     "requirements": [
@@ -3898,7 +4580,11 @@
     "id": "frozen-trout",
     "name": {
       "en": "Frozen Trout",
-      "es": "Trucha helada"
+      "es": "Trucha helada",
+      "fr": "Truite congelée",
+      "de": "Gefrorene Forelle",
+      "it": "Trota congelata",
+      "ja": "凍結マス"
     },
     "method": "freeze",
     "requirements": [
@@ -3918,7 +4604,11 @@
     "id": "roasted-hearty-bass",
     "name": {
       "en": "Roasted Hearty Bass",
-      "es": "Lubina vivaz asada"
+      "es": "Lubina vivaz asada",
+      "fr": "Perche max grillée",
+      "de": "Röst-Maxi-Barsch",
+      "it": "Aspio vivax cotto",
+      "ja": "焼きマックスバス"
     },
     "method": "fire",
     "requirements": [
@@ -3938,7 +4628,11 @@
     "id": "frozen-hearty-bass",
     "name": {
       "en": "Frozen Hearty Bass",
-      "es": "Lubina vivaz helada"
+      "es": "Lubina vivaz helada",
+      "fr": "Perche max congelée",
+      "de": "Gefrorener Maxi-Barsch",
+      "it": "Aspio vivax congelato",
+      "ja": "凍結マックスバス"
     },
     "method": "freeze",
     "requirements": [
@@ -3958,7 +4652,11 @@
     "id": "blueshell-escargot",
     "name": {
       "en": "Blueshell Escargot",
-      "es": "Caracol vivaz asado"
+      "es": "Caracol vivaz asado",
+      "fr": "Turbo max grillé",
+      "de": "Röst-Maxi-Muschel",
+      "it": "Lumaca vivax cotta",
+      "ja": "焼きマックスサザエ"
     },
     "method": "fire",
     "requirements": [
@@ -3978,7 +4676,11 @@
     "id": "icy-hearty-blueshell-snail",
     "name": {
       "en": "Icy Hearty Blueshell Snail",
-      "es": "Caracol vivaz helado"
+      "es": "Caracol vivaz helado",
+      "fr": "Turbo max congelé",
+      "de": "Gefrorene Maxi-Muschel",
+      "it": "Lumaca vivax congelata",
+      "ja": "凍結マックスサザエ"
     },
     "method": "freeze",
     "requirements": [
@@ -3998,7 +4700,11 @@
     "id": "roasted-hearty-salmon",
     "name": {
       "en": "Roasted Hearty Salmon",
-      "es": "Salmón vivaz asado"
+      "es": "Salmón vivaz asado",
+      "fr": "Saumon max grillé",
+      "de": "Röst-Maxi-Lachs",
+      "it": "Salmone vivax cotto",
+      "ja": "焼きマックス サーモン"
     },
     "method": "fire",
     "requirements": [
@@ -4018,7 +4724,11 @@
     "id": "frozen-hearty-salmon",
     "name": {
       "en": "Frozen Hearty Salmon",
-      "es": "Salmón vivaz helado"
+      "es": "Salmón vivaz helado",
+      "fr": "Saumon max congelé",
+      "de": "Gefrorener Maxi-Lachs",
+      "it": "Salmone vivax congelato",
+      "ja": "凍結マックスサーモン"
     },
     "method": "freeze",
     "requirements": [
@@ -4038,7 +4748,11 @@
     "id": "roasted-bass",
     "name": {
       "en": "Roasted Bass",
-      "es": "Lubina de Hyrule asada"
+      "es": "Lubina de Hyrule asada",
+      "fr": "Perche grillée",
+      "de": "Röstbarsch",
+      "it": "Aspio cotto",
+      "ja": "焼きバス"
     },
     "method": "fire",
     "requirements": [
@@ -4058,7 +4772,11 @@
     "id": "frozen-bass",
     "name": {
       "en": "Frozen Bass",
-      "es": "Lubina helada"
+      "es": "Lubina helada",
+      "fr": "Perche congelée",
+      "de": "Gefrorener Barsch",
+      "it": "Aspio congelato",
+      "ja": "凍結バス"
     },
     "method": "freeze",
     "requirements": [
@@ -4078,7 +4796,11 @@
     "id": "blackened-crab-2",
     "name": {
       "en": "Blackened Crab",
-      "es": "Cangrejo asado"
+      "es": "Cangrejo asado",
+      "fr": "Crabe grillé",
+      "de": "Röstkrabbe",
+      "it": "Granchio cotto",
+      "ja": "焼きガニ"
     },
     "method": "fire",
     "requirements": [
@@ -4098,7 +4820,11 @@
     "id": "frozen-crab-2",
     "name": {
       "en": "Frozen Crab",
-      "es": "Cangrejo helado"
+      "es": "Cangrejo helado",
+      "fr": "Crabe congelé",
+      "de": "Gefrorene Krabbe",
+      "it": "Granchio congelato",
+      "ja": "凍結ガニ"
     },
     "method": "freeze",
     "requirements": [
@@ -4118,7 +4844,11 @@
     "id": "roasted-carp-2",
     "name": {
       "en": "Roasted Carp",
-      "es": "Carpa asada"
+      "es": "Carpa asada",
+      "fr": "Carpe grillée",
+      "de": "Röstkarpfen",
+      "it": "Carpa cotta",
+      "ja": "焼きゴイ"
     },
     "method": "fire",
     "requirements": [
@@ -4138,7 +4868,11 @@
     "id": "frozen-carp-2",
     "name": {
       "en": "Frozen Carp",
-      "es": "Carpa helada"
+      "es": "Carpa helada",
+      "fr": "Carpe congelée",
+      "de": "Gefrorener Karpen",
+      "it": "Carpa congelata",
+      "ja": "凍結ゴイ"
     },
     "method": "freeze",
     "requirements": [
@@ -4158,7 +4892,11 @@
     "id": "roasted-porgy-2",
     "name": {
       "en": "Roasted Porgy",
-      "es": "Dorada asada"
+      "es": "Dorada asada",
+      "fr": "Daurade grillée",
+      "de": "Röstschnapper",
+      "it": "Orata cotta",
+      "ja": "焼きダイ"
     },
     "method": "fire",
     "requirements": [
@@ -4178,7 +4916,11 @@
     "id": "frozen-porgy-2",
     "name": {
       "en": "Frozen Porgy",
-      "es": "Dorada helada"
+      "es": "Dorada helada",
+      "fr": "Daurade congelée",
+      "de": "Gefrorener Schnapper",
+      "it": "Orata congelata",
+      "ja": "凍結ダイ"
     },
     "method": "freeze",
     "requirements": [
@@ -4195,7 +4937,11 @@
     "id": "roasted-bird-drumstick",
     "name": {
       "en": "Roasted Bird Drumstick",
-      "es": "Carne de ave asada"
+      "es": "Carne de ave asada",
+      "fr": "Viande de volaille",
+      "de": "Grill-Geflügel",
+      "it": "Pollame cotto",
+      "ja": "焼きトリ肉"
     },
     "method": "fire",
     "requirements": [
@@ -4215,7 +4961,11 @@
     "id": "frozen-bird-drumstick",
     "name": {
       "en": "Frozen Bird Drumstick",
-      "es": "Carne de ave helada"
+      "es": "Carne de ave helada",
+      "fr": "Volaille congelée",
+      "de": "Gefrorenes Geflügel",
+      "it": "Pollame congelato",
+      "ja": "凍結トリ肉"
     },
     "method": "freeze",
     "requirements": [
@@ -4235,7 +4985,11 @@
     "id": "roasted-bird-thigh",
     "name": {
       "en": "Roasted Bird Thigh",
-      "es": "Carne de ave XL asada"
+      "es": "Carne de ave XL asada",
+      "fr": "Volaille fine grillée",
+      "de": "Grill-Edelgeflügel",
+      "it": "Collame cotto XL",
+      "ja": "焼き上トリ肉"
     },
     "method": "fire",
     "requirements": [
@@ -4255,7 +5009,11 @@
     "id": "frozen-bird-thigh",
     "name": {
       "en": "Frozen Bird Thigh",
-      "es": "Carne de ave XL helada"
+      "es": "Carne de ave XL helada",
+      "fr": "Volaille fine congelée",
+      "de": "Gefrorenes Edelgeflügel",
+      "it": "Pollame congelato XL",
+      "ja": "凍結上トリ肉"
     },
     "method": "freeze",
     "requirements": [
@@ -4275,7 +5033,11 @@
     "id": "seared-gourmet-steak",
     "name": {
       "en": "Seared Gourmet Steak",
-      "es": "Carne de caza XXL asada"
+      "es": "Carne de caza XXL asada",
+      "fr": "Viande divine grillée",
+      "de": "Grill-Luxuswild",
+      "it": "Carne cotta XXL",
+      "ja": "焼き極上ケモノ肉"
     },
     "method": "fire",
     "requirements": [
@@ -4295,7 +5057,11 @@
     "id": "icy-gourmet-meat",
     "name": {
       "en": "Icy Gourmet Meat",
-      "es": "Carne de caza XXL helada"
+      "es": "Carne de caza XXL helada",
+      "fr": "Viande divine congelée",
+      "de": "Gefrorenes Luxuswild",
+      "it": "Carne congelata XXL",
+      "ja": "凍結極上ケモノ肉"
     },
     "method": "freeze",
     "requirements": [
@@ -4315,7 +5081,11 @@
     "id": "seared-steak",
     "name": {
       "en": "Seared Steak",
-      "es": "Carne de caza asada"
+      "es": "Carne de caza asada",
+      "fr": "Viande grillée",
+      "de": "Grill-Wild",
+      "it": "Carne cotta",
+      "ja": "焼きケモノ肉"
     },
     "method": "fire",
     "requirements": [
@@ -4335,7 +5105,11 @@
     "id": "icy-meat",
     "name": {
       "en": "Icy Meat",
-      "es": "Carne de caza helada"
+      "es": "Carne de caza helada",
+      "fr": "Viande congelée",
+      "de": "Gefrorenes Wild",
+      "it": "Carne congelata",
+      "ja": "凍結ケモノ肉"
     },
     "method": "freeze",
     "requirements": [
@@ -4355,7 +5129,11 @@
     "id": "seared-prime-steak",
     "name": {
       "en": "Seared Prime Steak",
-      "es": "Carne de caza XL asada"
+      "es": "Carne de caza XL asada",
+      "fr": "Viande fine grillée",
+      "de": "Grill-Edelwild",
+      "it": "Carne cotta XL",
+      "ja": "焼き上ケモノ肉"
     },
     "method": "fire",
     "requirements": [
@@ -4375,7 +5153,11 @@
     "id": "icy-prime-meat",
     "name": {
       "en": "Icy Prime Meat",
-      "es": "Carne de caza XL helada"
+      "es": "Carne de caza XL helada",
+      "fr": "Viande fine congelée",
+      "de": "Gefrorenes Edelwild",
+      "it": "Carne congelata XL",
+      "ja": "凍結上ケモノ肉"
     },
     "method": "freeze",
     "requirements": [
@@ -4395,7 +5177,11 @@
     "id": "roasted-whole-bird",
     "name": {
       "en": "Roasted Whole Bird",
-      "es": "Carne de ave XXL asada"
+      "es": "Carne de ave XXL asada",
+      "fr": "Volaille divine grillée",
+      "de": "Grill-Luxusgeflügel",
+      "it": "Pollame cotto XXL",
+      "ja": "焼き極上トリ肉"
     },
     "method": "fire",
     "requirements": [
@@ -4415,7 +5201,11 @@
     "id": "frozen-whole-bird",
     "name": {
       "en": "Frozen Whole Bird",
-      "es": "Carne de ave XXL helada"
+      "es": "Carne de ave XXL helada",
+      "fr": "Volaille divine congelée",
+      "de": "Gefrorenes Luxusgeflügel",
+      "it": "Pollame congelato XXL",
+      "ja": "凍結極上トリ肉"
     },
     "method": "freeze",
     "requirements": [
@@ -4435,7 +5225,11 @@
     "id": "blackened-crab-3",
     "name": {
       "en": "Blackened Crab",
-      "es": "Cangrejo asado"
+      "es": "Cangrejo asado",
+      "fr": "Crabe grillé",
+      "de": "Röstkrabbe",
+      "it": "Granchio cotto",
+      "ja": "焼きガニ"
     },
     "method": "fire",
     "requirements": [
@@ -4455,7 +5249,11 @@
     "id": "frozen-crab-3",
     "name": {
       "en": "Frozen Crab",
-      "es": "Cangrejo helado"
+      "es": "Cangrejo helado",
+      "fr": "Crabe congelé",
+      "de": "Gefrorene Krabbe",
+      "it": "Granchio congelato",
+      "ja": "凍結ガニ"
     },
     "method": "freeze",
     "requirements": [
@@ -4475,7 +5273,11 @@
     "id": "roasted-carp-3",
     "name": {
       "en": "Roasted Carp",
-      "es": "Carpa asada"
+      "es": "Carpa asada",
+      "fr": "Carpe grillée",
+      "de": "Röstkarpfen",
+      "it": "Carpa cotta",
+      "ja": "焼きゴイ"
     },
     "method": "fire",
     "requirements": [
@@ -4495,7 +5297,11 @@
     "id": "frozen-carp-3",
     "name": {
       "en": "Frozen Carp",
-      "es": "Carpa helada"
+      "es": "Carpa helada",
+      "fr": "Carpe congelée",
+      "de": "Gefrorener Karpen",
+      "it": "Carpa congelata",
+      "ja": "凍結ゴイ"
     },
     "method": "freeze",
     "requirements": [
@@ -4515,7 +5321,11 @@
     "id": "roasted-trout-2",
     "name": {
       "en": "Roasted Trout",
-      "es": "Trucha asada"
+      "es": "Trucha asada",
+      "fr": "Truite grillée",
+      "de": "Röstforelle",
+      "it": "Trota cotto",
+      "ja": "焼きマス"
     },
     "method": "fire",
     "requirements": [
@@ -4535,7 +5345,11 @@
     "id": "frozen-trout-2",
     "name": {
       "en": "Frozen Trout",
-      "es": "Trucha helada"
+      "es": "Trucha helada",
+      "fr": "Truite congelée",
+      "de": "Gefrorene Forelle",
+      "it": "Trota congelata",
+      "ja": "凍結マス"
     },
     "method": "freeze",
     "requirements": [
@@ -4555,7 +5369,11 @@
     "id": "sneaky-river-escargot",
     "name": {
       "en": "Sneaky River Escargot",
-      "es": "Caracol sigiloso asado"
+      "es": "Caracol sigiloso asado",
+      "fr": "Escargot silencio grillé",
+      "de": "Röst-Schleichschnecke",
+      "it": "Lumaca silente cotta",
+      "ja": "焼きシノビタニシ"
     },
     "method": "fire",
     "requirements": [
@@ -4575,7 +5393,11 @@
     "id": "frozen-river-snail",
     "name": {
       "en": "Frozen River Snail",
-      "es": "Caracol sigiloso helado"
+      "es": "Caracol sigiloso helado",
+      "fr": "Escargot congelé",
+      "de": "Gefrorene Schnecke",
+      "it": "Lumaca silente congelata",
+      "ja": "凍結タニシ"
     },
     "method": "freeze",
     "requirements": [
@@ -4595,7 +5417,11 @@
     "id": "roasted-bass-2",
     "name": {
       "en": "Roasted Bass",
-      "es": "Lubina de Hyrule asada"
+      "es": "Lubina de Hyrule asada",
+      "fr": "Perche grillée",
+      "de": "Röstbarsch",
+      "it": "Aspio cotto",
+      "ja": "焼きバス"
     },
     "method": "fire",
     "requirements": [
@@ -4615,7 +5441,11 @@
     "id": "frozen-bass-2",
     "name": {
       "en": "Frozen Bass",
-      "es": "Lubina helada"
+      "es": "Lubina helada",
+      "fr": "Perche congelée",
+      "de": "Gefrorener Barsch",
+      "it": "Aspio congelato",
+      "ja": "凍結バス"
     },
     "method": "freeze",
     "requirements": [
@@ -4635,7 +5465,11 @@
     "id": "roasted-trout-3",
     "name": {
       "en": "Roasted Trout",
-      "es": "Trucha asada"
+      "es": "Trucha asada",
+      "fr": "Truite grillée",
+      "de": "Röstforelle",
+      "it": "Trota cotto",
+      "ja": "焼きマス"
     },
     "method": "fire",
     "requirements": [
@@ -4655,7 +5489,11 @@
     "id": "frozen-trout-3",
     "name": {
       "en": "Frozen Trout",
-      "es": "Trucha helada"
+      "es": "Trucha helada",
+      "fr": "Truite congelée",
+      "de": "Gefrorene Forelle",
+      "it": "Trota congelata",
+      "ja": "凍結マス"
     },
     "method": "freeze",
     "requirements": [
@@ -4675,7 +5513,11 @@
     "id": "roasted-trout-4",
     "name": {
       "en": "Roasted Trout",
-      "es": "Trucha asada"
+      "es": "Trucha asada",
+      "fr": "Truite grillée",
+      "de": "Röstforelle",
+      "it": "Trota cotto",
+      "ja": "焼きマス"
     },
     "method": "fire",
     "requirements": [
@@ -4695,7 +5537,11 @@
     "id": "frozen-trout-4",
     "name": {
       "en": "Frozen Trout",
-      "es": "Trucha helada"
+      "es": "Trucha helada",
+      "fr": "Truite congelée",
+      "de": "Gefrorene Forelle",
+      "it": "Trota congelata",
+      "ja": "凍結マス"
     },
     "method": "freeze",
     "requirements": [
@@ -4715,7 +5561,11 @@
     "id": "roasted-acorn",
     "name": {
       "en": "Roasted Acorn",
-      "es": "Bellota asada"
+      "es": "Bellota asada",
+      "fr": "Gland grillé",
+      "de": "Rösteichel",
+      "it": "Ghianda cotta",
+      "ja": "焼きどんぐり"
     },
     "method": "fire",
     "requirements": [
@@ -4735,7 +5585,11 @@
     "id": "baked-apple",
     "name": {
       "en": "Baked Apple",
-      "es": "Manzana asada"
+      "es": "Manzana asada",
+      "fr": "Pomme grillée",
+      "de": "Röstapfel",
+      "it": "Mela cotta",
+      "ja": "焼きリンゴ"
     },
     "method": "fire",
     "requirements": [
@@ -4755,7 +5609,11 @@
     "id": "roasted-armoranth",
     "name": {
       "en": "Roasted Armoranth",
-      "es": "Bulbo robusto asado"
+      "es": "Bulbo robusto asado",
+      "fr": "Fleur armo grillée",
+      "de": "Röst-Rüstgras",
+      "it": "Carapacciofo cotto",
+      "ja": "焼きヨロイソウ"
     },
     "method": "fire",
     "requirements": [
@@ -4775,7 +5633,11 @@
     "id": "roasted-big-radish",
     "name": {
       "en": "Roasted Big Radish",
-      "es": "Rábano grande asado"
+      "es": "Rábano grande asado",
+      "fr": "Gros radis max grillé",
+      "de": "Große Rösterübe",
+      "it": "Cuoranello grande cotto",
+      "ja": "焼き大ラディッシュ"
     },
     "method": "fire",
     "requirements": [
@@ -4795,7 +5657,11 @@
     "id": "toasted-big-hearty-truffle",
     "name": {
       "en": "Toasted Big Hearty Truffle",
-      "es": "Trufón vivaz asado"
+      "es": "Trufón vivaz asado",
+      "fr": "Grosse truffe max grillée",
+      "de": "Röst-Edeltrüffel",
+      "it": "Cuortufo bianco cotto",
+      "ja": "焼き大マックストリュフ"
     },
     "method": "fire",
     "requirements": [
@@ -4815,7 +5681,11 @@
     "id": "roasted-tree-nut",
     "name": {
       "en": "Roasted Tree Nut",
-      "es": "Fruto de árbol asado"
+      "es": "Fruto de árbol asado",
+      "fr": "Fruit grillé",
+      "de": "Röstkastanie",
+      "it": "Nocciola cotta",
+      "ja": "焼き木の実"
     },
     "method": "fire",
     "requirements": [
@@ -4835,7 +5705,11 @@
     "id": "toasty-chillshroom",
     "name": {
       "en": "Toasty Chillshroom",
-      "es": "Seta gélida asada"
+      "es": "Seta gélida asada",
+      "fr": "Champi glagla grillé",
+      "de": "Röstfrostling",
+      "it": "Ghiaccino cotto",
+      "ja": "焼きヒンヤリダケ"
     },
     "method": "fire",
     "requirements": [
@@ -4855,7 +5729,11 @@
     "id": "roasted-endura-carrot",
     "name": {
       "en": "Roasted Endura Carrot",
-      "es": "Zanahoria briosa asada"
+      "es": "Zanahoria briosa asada",
+      "fr": "Carotte vigeur grillée",
+      "de": "Röst-Fitkarotte",
+      "it": "Briocarota cotta",
+      "ja": "焼きガッツニンジン"
     },
     "method": "fire",
     "requirements": [
@@ -4875,7 +5753,11 @@
     "id": "toasty-endura-shroom",
     "name": {
       "en": "Toasty Endura Shroom",
-      "es": "Seta briosa asada"
+      "es": "Seta briosa asada",
+      "fr": "Champi vigeur grillé",
+      "de": "Röstfittling",
+      "it": "Gagliardello cotto",
+      "ja": "焼きガッツダケ"
     },
     "method": "fire",
     "requirements": [
@@ -4895,7 +5777,11 @@
     "id": "roasted-lotus-seeds",
     "name": {
       "en": "Roasted Lotus Seeds",
-      "es": "Semilla de loto asada"
+      "es": "Semilla de loto asada",
+      "fr": "Fruit de lotus tempo grillé",
+      "de": "Röst-Spurtlotos",
+      "it": "Slancioloto cotto",
+      "ja": "焼きゴーゴーハスの実"
     },
     "method": "fire",
     "requirements": [
@@ -4915,7 +5801,11 @@
     "id": "baked-fortified-pumpkin",
     "name": {
       "en": "Baked Fortified Pumpkin",
-      "es": "Calabaza robusta asada"
+      "es": "Calabaza robusta asada",
+      "fr": "Citrouille armo grillée",
+      "de": "Röst-Rüstungskürbis",
+      "it": "Corazzucca cotta",
+      "ja": "焼きヨロイカボチャ"
     },
     "method": "fire",
     "requirements": [
@@ -4935,7 +5825,11 @@
     "id": "roasted-hearty-durian",
     "name": {
       "en": "Roasted Hearty Durian",
-      "es": "Durián vivaz asado"
+      "es": "Durián vivaz asado",
+      "fr": "Durian max grillé",
+      "de": "Röst-Maxi-Durian",
+      "it": "Durian vivax cotto",
+      "ja": "焼きマックスドリアン"
     },
     "method": "fire",
     "requirements": [
@@ -4955,7 +5849,11 @@
     "id": "roasted-radish",
     "name": {
       "en": "Roasted Radish",
-      "es": "Rábano asado"
+      "es": "Rábano asado",
+      "fr": "Radis max grillé",
+      "de": "Rösttübe",
+      "it": "Cuoranello cotto",
+      "ja": "焼きラディッシュ"
     },
     "method": "fire",
     "requirements": [
@@ -4975,7 +5873,11 @@
     "id": "toasted-hearty-truffle",
     "name": {
       "en": "Toasted Hearty Truffle",
-      "es": "Trufa vivaz asada"
+      "es": "Trufa vivaz asada",
+      "fr": "Truffe max grillée",
+      "de": "Röst-Trüffel",
+      "it": "Cuortufo nero cott",
+      "ja": "焼きマックストリュフ"
     },
     "method": "fire",
     "requirements": [
@@ -4995,7 +5897,11 @@
     "id": "roasted-hydromelon",
     "name": {
       "en": "Roasted Hydromelon",
-      "es": "Sandía gélida asada"
+      "es": "Sandía gélida asada",
+      "fr": "Melon glagla grillé",
+      "de": "Röst-Frostmelone",
+      "it": "Melone fresco cotto",
+      "ja": "焼きヒンヤリメロン"
     },
     "method": "fire",
     "requirements": [
@@ -5015,7 +5921,11 @@
     "id": "toasty-hylian-shroom",
     "name": {
       "en": "Toasty Hylian Shroom",
-      "es": "Seta de Hyrule asada"
+      "es": "Seta de Hyrule asada",
+      "fr": "Champi d'Hyrule grillé",
+      "de": "Röst-Hyrule-Pilz",
+      "it": "Hyrulino cotto",
+      "ja": "焼きハイラルダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5035,7 +5945,11 @@
     "id": "toasty-ironshroom",
     "name": {
       "en": "Toasty Ironshroom",
-      "es": "Seta robusta asada"
+      "es": "Seta robusta asada",
+      "fr": "Champi armo grillé",
+      "de": "Röstrüstling",
+      "it": "Chiodone cotto",
+      "ja": "焼きヨロイダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5055,7 +5969,11 @@
     "id": "roasted-mighty-bananas",
     "name": {
       "en": "Roasted Mighty Bananas",
-      "es": "Plátanos recios asados"
+      "es": "Plátanos recios asados",
+      "fr": "Bananes lame grillées",
+      "de": "Röst-Schwertbanane",
+      "it": "Bananalame cotte",
+      "ja": "焼きツルギバナナ"
     },
     "method": "fire",
     "requirements": [
@@ -5075,7 +5993,11 @@
     "id": "roasted-mighty-thistle",
     "name": {
       "en": "Roasted Mighty Thistle",
-      "es": "Bulbo recio asado"
+      "es": "Bulbo recio asado",
+      "fr": "Fleur lame grillée",
+      "de": "Röst-Schwertgras",
+      "it": "Spadacciofo cotto",
+      "ja": "焼きツルギソウ"
     },
     "method": "fire",
     "requirements": [
@@ -5095,7 +6017,11 @@
     "id": "baked-palm-fruit",
     "name": {
       "en": "Baked Palm Fruit",
-      "es": "Coco asado"
+      "es": "Coco asado",
+      "fr": "Noix de coco grillée",
+      "de": "Röst-Palmfrucht",
+      "it": "Noce di palma cotta",
+      "ja": "焼きヤシの実"
     },
     "method": "fire",
     "requirements": [
@@ -5115,7 +6041,11 @@
     "id": "toasty-razorshroom",
     "name": {
       "en": "Toasty Razorshroom",
-      "es": "Seta recia asada"
+      "es": "Seta recia asada",
+      "fr": "Champi lame grillé",
+      "de": "Röstschwertling",
+      "it": "Spadarolo cotto",
+      "ja": "焼きツルギダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5135,7 +6065,11 @@
     "id": "toasty-rushroom",
     "name": {
       "en": "Toasty Rushroom",
-      "es": "Seta rauda asada"
+      "es": "Seta rauda asada",
+      "fr": "Champi tempo grillé",
+      "de": "Röstspurtling",
+      "it": "Scattola cotta",
+      "ja": "焼きゴーゴーダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5155,7 +6089,11 @@
     "id": "toasty-silent-shroom",
     "name": {
       "en": "Toasty Silent Shroom",
-      "es": "Seta sigilosa asada"
+      "es": "Seta sigilosa asada",
+      "fr": "Champi silencio grillé",
+      "de": "Röstschleichling",
+      "it": "Furtivolo cotto",
+      "ja": "焼きシノビダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5175,7 +6113,11 @@
     "id": "charred-pepper",
     "name": {
       "en": "Charred Pepper",
-      "es": "Baya ígnea asada"
+      "es": "Baya ígnea asada",
+      "fr": "Piment grillé",
+      "de": "Röst-Chili",
+      "it": "Caldoperone cotto",
+      "ja": "焼きポカポカ草の実"
     },
     "method": "fire",
     "requirements": [
@@ -5195,7 +6137,11 @@
     "id": "toasty-stamella-shroom",
     "name": {
       "en": "Toasty Stamella Shroom",
-      "es": "Seta vigorosa asada"
+      "es": "Seta vigorosa asada",
+      "fr": "Champi enduro grillé",
+      "de": "Röstausdauerling",
+      "it": "Vigorino",
+      "ja": "焼きガンバリダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5215,7 +6161,11 @@
     "id": "toasty-sunshroom",
     "name": {
       "en": "Toasty Sunshroom",
-      "es": "Seta ígnea asada"
+      "es": "Seta ígnea asada",
+      "fr": "Champi piment grillé",
+      "de": "Röstglutling",
+      "it": "Caldoncello",
+      "ja": "焼きポカポカダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5235,7 +6185,11 @@
     "id": "roasted-swift-carrot",
     "name": {
       "en": "Roasted Swift Carrot",
-      "es": "Zanahoria rauda asada"
+      "es": "Zanahoria rauda asada",
+      "fr": "Carotte tempo grillée",
+      "de": "Röst-Spurtkarotte",
+      "it": "Carota sprint cotta",
+      "ja": "焼きゴーゴーニンジン"
     },
     "method": "fire",
     "requirements": [
@@ -5255,7 +6209,11 @@
     "id": "roasted-voltfruit",
     "name": {
       "en": "Roasted Voltfruit",
-      "es": "Fruta electro asada"
+      "es": "Fruta electro asada",
+      "fr": "Fruit volt grillé",
+      "de": "Röst-Zitterfrucht",
+      "it": "Frutto shock cotto",
+      "ja": "焼きビリビリフルーツ"
     },
     "method": "fire",
     "requirements": [
@@ -5275,7 +6233,11 @@
     "id": "roasted-wildberry",
     "name": {
       "en": "Roasted Wildberry",
-      "es": "Frambuesa asada"
+      "es": "Frambuesa asada",
+      "fr": "Baie grillée",
+      "de": "Röst-Wildbeere",
+      "it": "Fragola",
+      "ja": "焼きイチゴ"
     },
     "method": "fire",
     "requirements": [
@@ -5295,7 +6257,11 @@
     "id": "toasty-zapshroom",
     "name": {
       "en": "Toasty Zapshroom",
-      "es": "Seta electro asada"
+      "es": "Seta electro asada",
+      "fr": "Champi volt grillé",
+      "de": "Röstzitterling",
+      "it": "Fulminaccio",
+      "ja": "焼きビリビリダケ"
     },
     "method": "fire",
     "requirements": [
@@ -5315,7 +6281,11 @@
     "id": "campfire-egg",
     "name": {
       "en": "Campfire Egg",
-      "es": "Huevo frito"
+      "es": "Huevo frito",
+      "fr": "Œuf grillé",
+      "de": "Röstei",
+      "it": "Uovo cotto",
+      "ja": "焼きタマゴ"
     },
     "method": "fire",
     "requirements": [
@@ -5335,7 +6305,11 @@
     "id": "hard-boiled-egg",
     "name": {
       "en": "Hard-Boiled Egg",
-      "es": "Huevo cocido"
+      "es": "Huevo cocido",
+      "fr": "Œuf dur",
+      "de": "Gekochtes Ei",
+      "it": "Uovo bollito",
+      "ja": "ゆでタマゴ"
     },
     "method": "hot-spring",
     "requirements": [

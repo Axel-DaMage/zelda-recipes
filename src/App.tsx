@@ -23,6 +23,11 @@ const loadInv = (game: Game): Inventory => {
 const LANGS = [
   ["en", "🇬🇧", "English"],
   ["es", "🇪🇸", "Español"],
+  ["fr", "🇫🇷", "Français"],
+  ["de", "🇩🇪", "Deutsch"],
+  ["ja", "🇯🇵", "日本語"],
+  ["pt", "🇵🇹", "Português"],
+  ["it", "🇮🇹", "Italiano"],
 ] as const;
 
 // Game datasets are large JSON payloads; split them out of the main chunk and

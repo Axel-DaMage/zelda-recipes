@@ -3,7 +3,11 @@
     "id": "golden-apple",
     "name": {
       "en": "Golden Apple",
-      "es": "Manzana dorada"
+      "es": "Manzana dorada",
+      "fr": "Pomme d'or",
+      "de": "Goldapfel",
+      "it": "Mela dorata",
+      "ja": "金のリンゴ"
     },
     "category": "fruit",
     "hearts": 1.5,
@@ -17,7 +21,11 @@
     "id": "palm-fruit",
     "name": {
       "en": "Palm Fruit",
-      "es": "Coco"
+      "es": "Coco",
+      "fr": "Noix de coco",
+      "de": "Palmfrucht",
+      "it": "Noce di palma",
+      "ja": "ヤシの実"
     },
     "category": "fruit",
     "hearts": 1,
@@ -30,7 +38,11 @@
     "id": "hylian-tomato",
     "name": {
       "en": "Hylian Tomato",
-      "es": "Tomates hylianos"
+      "es": "Tomates hylianos",
+      "fr": "Grappe de tomates d'Hyrule",
+      "de": "Hyrule-Tomate",
+      "it": "Pomodorini di Hyrule",
+      "ja": "ハイラルトマト"
     },
     "category": "fruit",
     "hearts": 1,
@@ -43,7 +55,11 @@
     "id": "apple",
     "name": {
       "en": "Apple",
-      "es": "Manzana"
+      "es": "Manzana",
+      "fr": "Pomme",
+      "de": "Apfel",
+      "it": "Mela",
+      "ja": "リンゴ"
     },
     "category": "fruit",
     "hearts": 0.5,
@@ -56,7 +72,11 @@
     "id": "wildberry",
     "name": {
       "en": "Wildberry",
-      "es": "Frambuesa"
+      "es": "Frambuesa",
+      "fr": "Baie",
+      "de": "Wildbeere",
+      "it": "Lampone",
+      "ja": "イチゴ"
     },
     "category": "fruit",
     "hearts": 0.5,
@@ -69,7 +89,11 @@
     "id": "voltfruit",
     "name": {
       "en": "Voltfruit",
-      "es": "Fruta electro"
+      "es": "Fruta electro",
+      "fr": "Fruit volt",
+      "de": "Zitterfrucht",
+      "it": "Frutto shock",
+      "ja": "ビリビリフルーツ"
     },
     "category": "fruit",
     "hearts": 0.5,
@@ -83,7 +107,11 @@
     "id": "fleet-lotus-seeds",
     "name": {
       "en": "Fleet-Lotus Seeds",
-      "es": "Semilla de loto rauda"
+      "es": "Semilla de loto rauda",
+      "fr": "Fruit de lotus tempo",
+      "de": "Spurtlotos",
+      "it": "Slancioloto",
+      "ja": "ゴーゴーハスの実"
     },
     "category": "fruit",
     "hearts": 0.5,
@@ -97,7 +125,11 @@
     "id": "hydromelon",
     "name": {
       "en": "Hydromelon",
-      "es": "Sandía gélida"
+      "es": "Sandía gélida",
+      "fr": "Melon glagla",
+      "de": "Frostmelone",
+      "it": "Melone fresco",
+      "ja": "ヒンヤリメロン"
     },
     "category": "fruit",
     "hearts": 0.5,
@@ -111,7 +143,11 @@
     "id": "mighty-bananas",
     "name": {
       "en": "Mighty Bananas",
-      "es": "Plátanos recios"
+      "es": "Plátanos recios",
+      "fr": "Bananes lame",
+      "de": "Schwertbanane",
+      "it": "Bananalame",
+      "ja": "ツルギバナナ"
     },
     "category": "fruit",
     "hearts": 0.5,
@@ -125,7 +161,11 @@
     "id": "spicy-pepper",
     "name": {
       "en": "Spicy Pepper",
-      "es": "Baya ígnea"
+      "es": "Baya ígnea",
+      "fr": "Piment",
+      "de": "Chili",
+      "it": "Caldoperone",
+      "ja": "ポカポカ草の実"
     },
     "category": "fruit",
     "hearts": 0.5,
@@ -139,7 +179,11 @@
     "id": "fire-fruit",
     "name": {
       "en": "Fire Fruit",
-      "es": "Fruto ígneo"
+      "es": "Fruto ígneo",
+      "fr": "Fruit de feu",
+      "de": "Feuerfrucht",
+      "it": "Frutto igneo",
+      "ja": "火炎の実"
     },
     "category": "fruit",
     "hearts": 0.25,
@@ -153,7 +197,11 @@
     "id": "ice-fruit",
     "name": {
       "en": "Ice Fruit",
-      "es": "Fruto gélido"
+      "es": "Fruto gélido",
+      "fr": "Fruit de gel",
+      "de": "Eisfrucht",
+      "it": "Frutto glaciale",
+      "ja": "冷気の実"
     },
     "category": "fruit",
     "hearts": 0.25,
@@ -167,7 +215,11 @@
     "id": "shock-fruit",
     "name": {
       "en": "Shock Fruit",
-      "es": "Fruto eléctrico"
+      "es": "Fruto eléctrico",
+      "fr": "Fruit de foudre",
+      "de": "Elektrofrucht",
+      "it": "Frutto elettrico",
+      "ja": "電気の実"
     },
     "category": "fruit",
     "hearts": 0.25,
@@ -181,7 +233,11 @@
     "id": "splash-fruit",
     "name": {
       "en": "Splash Fruit",
-      "es": "Fruto acuoso"
+      "es": "Fruto acuoso",
+      "fr": "Fruit d'eau",
+      "de": "Wasserfrucht",
+      "it": "Idrofrutto",
+      "ja": "水の実"
     },
     "category": "fruit",
     "hearts": 0.25,
@@ -195,7 +251,11 @@
     "id": "dazzlefruit",
     "name": {
       "en": "Dazzlefruit",
-      "es": "Fruto resplandeciente"
+      "es": "Fruto resplandeciente",
+      "fr": "Fruit de clarté",
+      "de": "Funkelfrucht",
+      "it": "Lucino",
+      "ja": "カガヤキの実"
     },
     "category": "fruit",
     "hearts": 0.25,
@@ -208,7 +268,11 @@
     "id": "bomb-flower",
     "name": {
       "en": "Bomb Flower",
-      "es": "Flor bomba"
+      "es": "Flor bomba",
+      "fr": "Fleur bombe",
+      "de": "Donnerblume",
+      "it": "Fiore bomba",
+      "ja": "バクダン花"
     },
     "category": "fruit",
     "hearts": 0,
@@ -221,7 +285,11 @@
     "id": "puffshroom",
     "name": {
       "en": "Puffshroom",
-      "es": "Seta exhaladora"
+      "es": "Seta exhaladora",
+      "fr": "Champi fumigène",
+      "de": "Qualmerling",
+      "it": "Affumiceto",
+      "ja": "ケムリダケ"
     },
     "category": "fruit",
     "hearts": 0,
@@ -234,7 +302,11 @@
     "id": "muddle-bud",
     "name": {
       "en": "Muddle Bud",
-      "es": "Flor aturdidora"
+      "es": "Flor aturdidora",
+      "fr": "Fleur de confusion",
+      "de": "Irrknospe",
+      "it": "Fiore frastornante",
+      "ja": "コンラン花"
     },
     "category": "fruit",
     "hearts": 0,
@@ -247,7 +319,11 @@
     "id": "big-hearty-truffle",
     "name": {
       "en": "Big Hearty Truffle",
-      "es": "Trufón vivaz"
+      "es": "Trufón vivaz",
+      "fr": "Grosse truffe max",
+      "de": "Maxi-Edeltrüffel",
+      "it": "Cuortufo bianco",
+      "ja": "大マックストリュフ"
     },
     "category": "mushroom",
     "hearts": 3,
@@ -261,7 +337,11 @@
     "id": "hearty-truffle",
     "name": {
       "en": "Hearty Truffle",
-      "es": "Trufa vivaz"
+      "es": "Trufa vivaz",
+      "fr": "Truffe max",
+      "de": "Maxi-Trüffel",
+      "it": "Cuortufo nero",
+      "ja": "マックストリュフ"
     },
     "category": "mushroom",
     "hearts": 2,
@@ -275,7 +355,11 @@
     "id": "endura-shroom",
     "name": {
       "en": "Endura Shroom",
-      "es": "Seta briosa"
+      "es": "Seta briosa",
+      "fr": "Champi vigueur",
+      "de": "Fittling",
+      "it": "Gagliardello",
+      "ja": "ガッツダケ"
     },
     "category": "mushroom",
     "hearts": 1,
@@ -292,7 +376,11 @@
     "id": "rushroom",
     "name": {
       "en": "Rushroom",
-      "es": "Seta rauda"
+      "es": "Seta rauda",
+      "fr": "Champi tempo",
+      "de": "Spurtling",
+      "it": "Scattola",
+      "ja": "ゴーゴーダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -306,7 +394,11 @@
     "id": "brightcap",
     "name": {
       "en": "Brightcap",
-      "es": "Seta luminosa"
+      "es": "Seta luminosa",
+      "fr": "Champi lumos",
+      "de": "Leuchtpilz",
+      "it": "Lucentino",
+      "ja": "アカリダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -320,7 +412,11 @@
     "id": "stamella-shroom",
     "name": {
       "en": "Stamella Shroom",
-      "es": "Seta vigorosa"
+      "es": "Seta vigorosa",
+      "fr": "Champi enduro",
+      "de": "Ausdauerling",
+      "it": "Vigorino",
+      "ja": "ガンバリダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -334,7 +430,11 @@
     "id": "chillshroom",
     "name": {
       "en": "Chillshroom",
-      "es": "Seta gélida"
+      "es": "Seta gélida",
+      "fr": "Champi glagla",
+      "de": "Frostling",
+      "it": "Ghiaccino",
+      "ja": "ヒンヤリダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -348,7 +448,11 @@
     "id": "sunshroom",
     "name": {
       "en": "Sunshroom",
-      "es": "Seta ígnea"
+      "es": "Seta ígnea",
+      "fr": "Champi piment",
+      "de": "Glutling",
+      "it": "Caldoncello",
+      "ja": "ポカポカダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -362,7 +466,11 @@
     "id": "hylian-shroom",
     "name": {
       "en": "Hylian Shroom",
-      "es": "Seta de Hyrule"
+      "es": "Seta de Hyrule",
+      "fr": "Champi d'Hyrule",
+      "de": "Hyrule-Pilz",
+      "it": "Hyrulino",
+      "ja": "ハイラルダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -375,7 +483,11 @@
     "id": "zapshroom",
     "name": {
       "en": "Zapshroom",
-      "es": "Seta electro"
+      "es": "Seta electro",
+      "fr": "Champi volt",
+      "de": "Zitterling",
+      "it": "Fulminaccio",
+      "ja": "ビリビリダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -389,7 +501,11 @@
     "id": "silent-shroom",
     "name": {
       "en": "Silent Shroom",
-      "es": "Seta sigilosa"
+      "es": "Seta sigilosa",
+      "fr": "Champi silencio",
+      "de": "Schleichling",
+      "it": "Furtivolo",
+      "ja": "シノビダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -403,7 +519,11 @@
     "id": "razorshroom",
     "name": {
       "en": "Razorshroom",
-      "es": "Seta recia"
+      "es": "Seta recia",
+      "fr": "Champi lame",
+      "de": "Schwertling",
+      "it": "Spadarolo",
+      "ja": "ツルギダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -417,7 +537,11 @@
     "id": "ironshroom",
     "name": {
       "en": "Ironshroom",
-      "es": "Seta robusta"
+      "es": "Seta robusta",
+      "fr": "Champi armo",
+      "de": "Rüstling",
+      "it": "Chiodone",
+      "ja": "ヨロイダケ"
     },
     "category": "mushroom",
     "hearts": 0.5,
@@ -431,7 +555,11 @@
     "id": "skyshroom",
     "name": {
       "en": "Skyshroom",
-      "es": "Seta celeste"
+      "es": "Seta celeste",
+      "fr": "Champi céleste",
+      "de": "Himmelspilz",
+      "it": "Celestiolo",
+      "ja": "ソラダケ"
     },
     "category": "mushroom",
     "hearts": 0.25,
@@ -444,7 +572,11 @@
     "id": "big-hearty-radish",
     "name": {
       "en": "Big Hearty Radish",
-      "es": "Rábano vivaz grande"
+      "es": "Rábano vivaz grande",
+      "fr": "Gros radis max",
+      "de": "Große Maxi-Rübe",
+      "it": "Cuoranello grande",
+      "ja": "大マックスラディッシュ"
     },
     "category": "vegetable",
     "hearts": 4,
@@ -458,7 +590,11 @@
     "id": "hearty-radish",
     "name": {
       "en": "Hearty Radish",
-      "es": "Rábano vivaz"
+      "es": "Rábano vivaz",
+      "fr": "Radis max",
+      "de": "Maxi-Rübe",
+      "it": "Cuoranello",
+      "ja": "マックスラディッシュ"
     },
     "category": "vegetable",
     "hearts": 2.5,
@@ -472,7 +608,11 @@
     "id": "endura-carrot",
     "name": {
       "en": "Endura Carrot",
-      "es": "Zanahoria briosa"
+      "es": "Zanahoria briosa",
+      "fr": "Carotte vigueur",
+      "de": "Fitkarotte",
+      "it": "Briocarota",
+      "ja": "ガッツニンジン"
     },
     "category": "vegetable",
     "hearts": 2,
@@ -486,7 +626,11 @@
     "id": "hyrule-herb",
     "name": {
       "en": "Hyrule Herb",
-      "es": "Hierba de Hyrule"
+      "es": "Hierba de Hyrule",
+      "fr": "Herbes d'Hyrule",
+      "de": "Hyrule-Gras",
+      "it": "Erba di Hyrule",
+      "ja": "ハイラル草"
     },
     "category": "vegetable",
     "hearts": 1,
@@ -499,7 +643,11 @@
     "id": "silent-princess",
     "name": {
       "en": "Silent Princess",
-      "es": "Princesa de la calma"
+      "es": "Princesa de la calma",
+      "fr": "Princesse de la sérénité",
+      "de": "Prinzessinnen-Enzian",
+      "it": "Principessa serena",
+      "ja": "姫しずか"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -513,7 +661,11 @@
     "id": "fortified-pumpkin",
     "name": {
       "en": "Fortified Pumpkin",
-      "es": "Calabaza robusta"
+      "es": "Calabaza robusta",
+      "fr": "Citrouille armo",
+      "de": "Rüstungskürbis",
+      "it": "Corazzucca",
+      "ja": "ヨロイカボチャ"
     },
     "category": "vegetable",
     "hearts": 0.5,
@@ -527,7 +679,11 @@
     "id": "sun-pumpkin",
     "name": {
       "en": "Sun Pumpkin",
-      "es": "Calabaza luminosa"
+      "es": "Calabaza luminosa",
+      "fr": "Citrouille radieuse",
+      "de": "Sonnenkürbis",
+      "it": "Eliozucca",
+      "ja": "ヒダマリカボチャ"
     },
     "category": "vegetable",
     "hearts": 0.5,
@@ -541,7 +697,11 @@
     "id": "swift-carrot",
     "name": {
       "en": "Swift Carrot",
-      "es": "Zanahoria rauda"
+      "es": "Zanahoria rauda",
+      "fr": "Carotte tempo",
+      "de": "Spurtkarotte",
+      "it": "Carota sprint",
+      "ja": "ゴーゴーニンジン"
     },
     "category": "vegetable",
     "hearts": 0.5,
@@ -555,7 +715,11 @@
     "id": "stambulb",
     "name": {
       "en": "Stambulb",
-      "es": "Planta de vigor"
+      "es": "Planta de vigor",
+      "fr": "Gousse enduro",
+      "de": "Ausdauerknolle",
+      "it": "Pianta del vigore",
+      "ja": "ガンバリ草"
     },
     "category": "vegetable",
     "hearts": 0.5,
@@ -569,7 +733,11 @@
     "id": "korok-frond",
     "name": {
       "en": "Korok Frond",
-      "es": "Palma kolog"
+      "es": "Palma kolog",
+      "fr": "Feuille korogu",
+      "de": "Krog-Wedel",
+      "it": "Foglia Korogu",
+      "ja": "コログの葉"
     },
     "category": "vegetable",
     "hearts": 0.25,
@@ -582,7 +750,11 @@
     "id": "cool-safflina",
     "name": {
       "en": "Cool Safflina",
-      "es": "Hierba gélida"
+      "es": "Hierba gélida",
+      "fr": "Herbes glagla",
+      "de": "Frostkraut",
+      "it": "Erba del gelo",
+      "ja": "ヒンヤリハーブ"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -596,7 +768,11 @@
     "id": "warm-safflina",
     "name": {
       "en": "Warm Safflina",
-      "es": "Hierba ígnea"
+      "es": "Hierba ígnea",
+      "fr": "Herbes piment",
+      "de": "Glutkraut",
+      "it": "Erba del sole",
+      "ja": "ポカポカハーブ"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -610,7 +786,11 @@
     "id": "mighty-thistle",
     "name": {
       "en": "Mighty Thistle",
-      "es": "Bulbo recio"
+      "es": "Bulbo recio",
+      "fr": "Fleur lame",
+      "de": "Schwertgras",
+      "it": "Spadacciofo",
+      "ja": "ツルギソウ"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -624,7 +804,11 @@
     "id": "armoranth",
     "name": {
       "en": "Armoranth",
-      "es": "Bulbo robusto"
+      "es": "Bulbo robusto",
+      "fr": "Fleur armo",
+      "de": "Rüstgras",
+      "it": "Carapacciofo",
+      "ja": "ヨロイソウ"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -638,7 +822,11 @@
     "id": "blue-nightshade",
     "name": {
       "en": "Blue Nightshade",
-      "es": "Flor sigilosa"
+      "es": "Flor sigilosa",
+      "fr": "Fleur silencio",
+      "de": "Schleichglöckchen",
+      "it": "Silentella",
+      "ja": "しのび草"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -652,7 +840,11 @@
     "id": "electric-safflina",
     "name": {
       "en": "Electric Safflina",
-      "es": "Hierba electro"
+      "es": "Hierba electro",
+      "fr": "Herbes volt",
+      "de": "Zitterkraut",
+      "it": "Erba shock",
+      "ja": "ビリビリハーブ"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -666,7 +858,11 @@
     "id": "swift-violet",
     "name": {
       "en": "Swift Violet",
-      "es": "Violeta rauda"
+      "es": "Violeta rauda",
+      "fr": "Violettes tempo",
+      "de": "Spurtveilchen",
+      "it": "Viola sprint",
+      "ja": "ゴーゴースミレ"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -680,7 +876,11 @@
     "id": "sundelion",
     "name": {
       "en": "Sundelion",
-      "es": "Solirio"
+      "es": "Solirio",
+      "fr": "Fleur radieuse",
+      "de": "Sonnenfleckchen",
+      "it": "Tarassaco del sole",
+      "ja": "ヒダマリ草"
     },
     "category": "vegetable",
     "hearts": 0,
@@ -694,7 +894,11 @@
     "id": "raw-gourmet-meat",
     "name": {
       "en": "Raw Gourmet Meat",
-      "es": "Carne de caza XXL"
+      "es": "Carne de caza XXL",
+      "fr": "Venaison divine",
+      "de": "Luxuswild",
+      "it": "Carne XXL",
+      "ja": "極上ケモノ肉"
     },
     "category": "meat",
     "hearts": 3,
@@ -707,7 +911,11 @@
     "id": "raw-whole-bird",
     "name": {
       "en": "Raw Whole Bird",
-      "es": "Carne de ave XXL"
+      "es": "Carne de ave XXL",
+      "fr": "Volaille divine",
+      "de": "Luxusgeflügel",
+      "it": "Pollame XXL",
+      "ja": "極上トリ肉"
     },
     "category": "meat",
     "hearts": 3,
@@ -720,7 +928,11 @@
     "id": "raw-prime-meat",
     "name": {
       "en": "Raw Prime Meat",
-      "es": "Carne de caza XL"
+      "es": "Carne de caza XL",
+      "fr": "Venaison fine",
+      "de": "Edelwild",
+      "it": "Carne XL",
+      "ja": "上ケモノ肉"
     },
     "category": "meat",
     "hearts": 1.5,
@@ -733,7 +945,11 @@
     "id": "raw-bird-thigh",
     "name": {
       "en": "Raw Bird Thigh",
-      "es": "Carne de ave XL"
+      "es": "Carne de ave XL",
+      "fr": "Viande de volaille fine",
+      "de": "Edelgeflügel",
+      "it": "Pollame XL",
+      "ja": "上トリ肉"
     },
     "category": "meat",
     "hearts": 1.5,
@@ -746,7 +962,11 @@
     "id": "raw-meat",
     "name": {
       "en": "Raw Meat",
-      "es": "Carne de caza"
+      "es": "Carne de caza",
+      "fr": "Venaison",
+      "de": "Wild",
+      "it": "Carne",
+      "ja": "ケモノ肉"
     },
     "category": "meat",
     "hearts": 1,
@@ -759,7 +979,11 @@
     "id": "raw-bird-drumstick",
     "name": {
       "en": "Raw Bird Drumstick",
-      "es": "Carne de ave"
+      "es": "Carne de ave",
+      "fr": "Viande de volaille",
+      "de": "Geflügel",
+      "it": "Pollame",
+      "ja": "トリ肉"
     },
     "category": "meat",
     "hearts": 1,
@@ -772,7 +996,11 @@
     "id": "courser-bee-honey",
     "name": {
       "en": "Courser Bee Honey",
-      "es": "Miel de vigor"
+      "es": "Miel de vigor",
+      "fr": "Rayon de miel enduro",
+      "de": "Ausdauerhonig",
+      "it": "Miele di ape briosa",
+      "ja": "ガンバリバチのハチミツ"
     },
     "category": "seasoning",
     "hearts": 2,
@@ -786,7 +1014,11 @@
     "id": "hylian-rice",
     "name": {
       "en": "Hylian Rice",
-      "es": "Arroz de Hyrule"
+      "es": "Arroz de Hyrule",
+      "fr": "Boisseau de riz",
+      "de": "Hyrule-Reis",
+      "it": "Riso di Hyrule",
+      "ja": "ハイラル米"
     },
     "category": "seasoning",
     "hearts": 1,
@@ -800,7 +1032,11 @@
     "id": "bird-egg",
     "name": {
       "en": "Bird Egg",
-      "es": "Huevo de ave"
+      "es": "Huevo de ave",
+      "fr": "Œuf de volatile",
+      "de": "Ei",
+      "it": "Uovo",
+      "ja": "トリのタマゴ"
     },
     "category": "dairy",
     "hearts": 1,
@@ -814,7 +1050,11 @@
     "id": "tabantha-wheat",
     "name": {
       "en": "Tabantha Wheat",
-      "es": "Trigo de Tabanta"
+      "es": "Trigo de Tabanta",
+      "fr": "Boisseau de blé",
+      "de": "Tabanta-Weizen",
+      "it": "Grano di Colbacco",
+      "ja": "タバンタ小麦"
     },
     "category": "seasoning",
     "hearts": 1,
@@ -828,7 +1068,11 @@
     "id": "hateno-cheese",
     "name": {
       "en": "Hateno Cheese",
-      "es": "Queso de Hatelia"
+      "es": "Queso de Hatelia",
+      "fr": "Fromage d'Elimith",
+      "de": "Hateno-Käse",
+      "it": "Formaggio di Finterra",
+      "ja": "ハテノチーズ"
     },
     "category": "dairy",
     "hearts": 1,
@@ -842,7 +1086,11 @@
     "id": "fresh-milk",
     "name": {
       "en": "Fresh Milk",
-      "es": "Leche fresca"
+      "es": "Leche fresca",
+      "fr": "Bouteille de lait frais",
+      "de": "Milch",
+      "it": "Latte fresco",
+      "ja": "フレッシュミルク"
     },
     "category": "dairy",
     "hearts": 0.5,
@@ -856,7 +1104,11 @@
     "id": "acorn",
     "name": {
       "en": "Acorn",
-      "es": "Bellota"
+      "es": "Bellota",
+      "fr": "Gland",
+      "de": "Eichel",
+      "it": "Ghianda",
+      "ja": "どんぐり"
     },
     "category": "other",
     "hearts": 0.25,
@@ -870,7 +1122,11 @@
     "id": "chickaloo-tree-nut",
     "name": {
       "en": "Chickaloo Tree Nut",
-      "es": "Fruto de árbol"
+      "es": "Fruto de árbol",
+      "fr": "Fruit d'oiseau",
+      "de": "Vogelnuss",
+      "it": "Nocciola degli uccellini",
+      "ja": "小鳥の木の実"
     },
     "category": "other",
     "hearts": 0.25,
@@ -884,7 +1140,11 @@
     "id": "cane-sugar",
     "name": {
       "en": "Cane Sugar",
-      "es": "Caña de azúcar"
+      "es": "Caña de azúcar",
+      "fr": "Canne à sucre",
+      "de": "Rohrzucker",
+      "it": "Canna da zucchero",
+      "ja": "きび砂糖"
     },
     "category": "seasoning",
     "hearts": 0,
@@ -898,7 +1158,11 @@
     "id": "goron-spice",
     "name": {
       "en": "Goron Spice",
-      "es": "Especias goron"
+      "es": "Especias goron",
+      "fr": "Flacon d'épices gorons",
+      "de": "Goronengewürz",
+      "it": "Spezie Goron",
+      "ja": "ゴロンの香辛粉"
     },
     "category": "seasoning",
     "hearts": 0,
@@ -912,7 +1176,11 @@
     "id": "goat-butter",
     "name": {
       "en": "Goat Butter",
-      "es": "Manteca de cabra"
+      "es": "Manteca de cabra",
+      "fr": "Motte de beurre",
+      "de": "Ziegenbutter",
+      "it": "Burro di capra",
+      "ja": "ヤギのバター"
     },
     "category": "dairy",
     "hearts": 0,
@@ -926,7 +1194,11 @@
     "id": "monster-extract",
     "name": {
       "en": "Monster Extract",
-      "es": "Esencia de monstruo"
+      "es": "Esencia de monstruo",
+      "fr": "Extrait de monstre",
+      "de": "Monster-Essenz",
+      "it": "Essenza di mostro",
+      "ja": "マモノエキス"
     },
     "category": "seasoning",
     "hearts": 0,
@@ -939,7 +1211,11 @@
     "id": "oil-jar",
     "name": {
       "en": "Oil Jar",
-      "es": "Tarro de aceite"
+      "es": "Tarro de aceite",
+      "fr": "Bouteille d'huile",
+      "de": "Ölflasche",
+      "it": "Bottiglia d'olio",
+      "ja": "油ツボ"
     },
     "category": "seasoning",
     "hearts": 0,
@@ -953,7 +1229,11 @@
     "id": "dark-clump",
     "name": {
       "en": "Dark Clump",
-      "es": "Materia tenebrosa"
+      "es": "Materia tenebrosa",
+      "fr": "Amas de ténèbres",
+      "de": "Finsterklumpen",
+      "it": "Grumo di oscurità",
+      "ja": "闇の塊"
     },
     "category": "seasoning",
     "hearts": 0,
@@ -967,7 +1247,11 @@
     "id": "rock-salt",
     "name": {
       "en": "Rock Salt",
-      "es": "Halita"
+      "es": "Halita",
+      "fr": "Cristal de sel",
+      "de": "Steinsalz",
+      "it": "Salgemma",
+      "ja": "岩塩"
     },
     "category": "seasoning",
     "hearts": 0,
@@ -981,7 +1265,11 @@
     "id": "star-fragment",
     "name": {
       "en": "Star Fragment",
-      "es": "Fragmento de estrella"
+      "es": "Fragmento de estrella",
+      "fr": "Fragment d'étoile",
+      "de": "Sternensplitter",
+      "it": "Scheggia di stella",
+      "ja": "星のかけら"
     },
     "category": "other",
     "hearts": 0,
@@ -995,7 +1283,12 @@
     "id": "hearty-salmon",
     "name": {
       "en": "Hearty Salmon",
-      "es": "Salmón vivaz"
+      "es": "Salmón vivaz",
+      "fr": "Saumon max",
+      "de": "Maxi-Lachs",
+      "it": "Salmone vivax",
+      "ja": "マックスサーモン",
+      "pt": "Salmão nutritivo"
     },
     "category": "fish",
     "hearts": 4,
@@ -1009,7 +1302,12 @@
     "id": "hearty-bass",
     "name": {
       "en": "Hearty Bass",
-      "es": "Lubina vivaz"
+      "es": "Lubina vivaz",
+      "fr": "Perche max",
+      "de": "Maxi-Barsch",
+      "it": "Aspio vivax",
+      "ja": "マックスバス",
+      "pt": "Robalo nutritivo"
     },
     "category": "fish",
     "hearts": 2,
@@ -1023,7 +1321,12 @@
     "id": "hyrule-bass",
     "name": {
       "en": "Hyrule Bass",
-      "es": "Lubina de Hyrule"
+      "es": "Lubina de Hyrule",
+      "fr": "Perche d'Hyrule",
+      "de": "Hyrulebarsch",
+      "it": "Aspio Hyrule",
+      "ja": "ハイラルバス",
+      "pt": "Robalo hyruliano"
     },
     "category": "fish",
     "hearts": 1,
@@ -1036,7 +1339,12 @@
     "id": "staminoka-bass",
     "name": {
       "en": "Staminoka Bass",
-      "es": "Lubina vigorosa"
+      "es": "Lubina vigorosa",
+      "fr": "Perche enduro",
+      "de": "Ausdauerbarsch",
+      "it": "Aspio vigor",
+      "ja": "ガンバリバス",
+      "pt": "Robalo enérgico"
     },
     "category": "fish",
     "hearts": 1,
@@ -1050,7 +1358,12 @@
     "id": "chillfin-trout",
     "name": {
       "en": "Chillfin Trout",
-      "es": "Trucha gélida"
+      "es": "Trucha gélida",
+      "fr": "Truite glagla",
+      "de": "Frostforelle",
+      "it": "Trota gelida",
+      "ja": "ヒンヤリマス",
+      "pt": "Truta glacial"
     },
     "category": "fish",
     "hearts": 1,
@@ -1064,7 +1377,12 @@
     "id": "sizzlefin-trout",
     "name": {
       "en": "Sizzlefin Trout",
-      "es": "Trucha ígnea"
+      "es": "Trucha ígnea",
+      "fr": "Truite piment",
+      "de": "Glutforelle",
+      "it": "Trota ignea",
+      "ja": "ポカポカマス",
+      "pt": "Truta rescaldada"
     },
     "category": "fish",
     "hearts": 1,
@@ -1078,7 +1396,12 @@
     "id": "voltfin-trout",
     "name": {
       "en": "Voltfin Trout",
-      "es": "Trucha electro"
+      "es": "Trucha electro",
+      "fr": "Truite volt",
+      "de": "Zitterforelle",
+      "it": "Trota scossa",
+      "ja": "ビリビリマス",
+      "pt": "Truta voltaica"
     },
     "category": "fish",
     "hearts": 1,
@@ -1092,7 +1415,12 @@
     "id": "stealthfin-trout",
     "name": {
       "en": "Stealthfin Trout",
-      "es": "Trucha sigilosa"
+      "es": "Trucha sigilosa",
+      "fr": "Truite silencio",
+      "de": "Schleichforelle",
+      "it": "Trota fugace",
+      "ja": "シノビマス",
+      "pt": "Truta discreta"
     },
     "category": "fish",
     "hearts": 1,
@@ -1106,7 +1434,12 @@
     "id": "mighty-carp",
     "name": {
       "en": "Mighty Carp",
-      "es": "Carpa recia"
+      "es": "Carpa recia",
+      "fr": "Carpe lame",
+      "de": "Schwertkarpfen",
+      "it": "Carpa spada",
+      "ja": "ツルギゴイ",
+      "pt": "Carpa valente"
     },
     "category": "fish",
     "hearts": 1,
@@ -1120,7 +1453,12 @@
     "id": "armored-carp",
     "name": {
       "en": "Armored Carp",
-      "es": "Carpa robusta"
+      "es": "Carpa robusta",
+      "fr": "Carpe armo",
+      "de": "Rüstungskarpfen",
+      "it": "Carpa corazzata",
+      "ja": "ヨロイゴイ",
+      "pt": "Carpa blindada"
     },
     "category": "fish",
     "hearts": 1,
@@ -1134,7 +1472,12 @@
     "id": "sanke-carp",
     "name": {
       "en": "Sanke Carp",
-      "es": "Carpa tricolor"
+      "es": "Carpa tricolor",
+      "fr": "Carpe tricolore",
+      "de": "Dreifarb-Karpfen",
+      "it": "Carpa tricolore",
+      "ja": "サンケゴイ",
+      "pt": "Carpa tricolor"
     },
     "category": "fish",
     "hearts": 1,
@@ -1147,7 +1490,11 @@
     "id": "ancient-arowana",
     "name": {
       "en": "Ancient Arowana",
-      "es": "Arowana arcaico"
+      "es": "Arowana arcaico",
+      "fr": "Arowana ancien",
+      "de": "Uralter Arowana",
+      "it": "Antico arowana",
+      "ja": "ムカシアロワナ"
     },
     "category": "fish",
     "hearts": 1,
@@ -1160,7 +1507,11 @@
     "id": "glowing-cave-fish",
     "name": {
       "en": "Glowing Cave Fish",
-      "es": "Pez cavernario luminoso"
+      "es": "Pez cavernario luminoso",
+      "fr": "Troglodus lumos",
+      "de": "Leucht-Höhlenfisch",
+      "it": "Cavernario luminoso",
+      "ja": "アカリホラウオ"
     },
     "category": "fish",
     "hearts": 1,
@@ -1174,7 +1525,12 @@
     "id": "mighty-porgy",
     "name": {
       "en": "Mighty Porgy",
-      "es": "Dorada recia"
+      "es": "Dorada recia",
+      "fr": "Daurade lame",
+      "de": "Schwertschnapper",
+      "it": "Orata spada",
+      "ja": "ツルギダイ",
+      "pt": "Pargo valente"
     },
     "category": "fish",
     "hearts": 1,
@@ -1188,7 +1544,12 @@
     "id": "armored-porgy",
     "name": {
       "en": "Armored Porgy",
-      "es": "Dorada robusta"
+      "es": "Dorada robusta",
+      "fr": "Daurade armo",
+      "de": "Rüstungsschnapper",
+      "it": "Orata corazzata",
+      "ja": "ヨロイダイ",
+      "pt": "Pargo blindado"
     },
     "category": "fish",
     "hearts": 1,
@@ -1202,7 +1563,12 @@
     "id": "sneaky-river-snail",
     "name": {
       "en": "Sneaky River Snail",
-      "es": "Caracol sigiloso"
+      "es": "Caracol sigiloso",
+      "fr": "Escargot silencio",
+      "de": "Schleichschnecke",
+      "it": "Lumaca silente",
+      "ja": "シノビタニシ",
+      "pt": "Caramujo discreto"
     },
     "category": "fish",
     "hearts": 1,
@@ -1216,7 +1582,12 @@
     "id": "razorclaw-crab",
     "name": {
       "en": "Razorclaw Crab",
-      "es": "Cangrejo recio"
+      "es": "Cangrejo recio",
+      "fr": "Crabe lame",
+      "de": "Schwertkrabbe",
+      "it": "Granchio spadaccino",
+      "ja": "ツルギガニ",
+      "pt": "Caranguejo espadachim"
     },
     "category": "fish",
     "hearts": 1,
@@ -1230,7 +1601,12 @@
     "id": "ironshell-crab",
     "name": {
       "en": "Ironshell Crab",
-      "es": "Cangrejo robusto"
+      "es": "Cangrejo robusto",
+      "fr": "Crabe armo",
+      "de": "Rüstungskrabbe",
+      "it": "Granchio corazzato",
+      "ja": "ヨロイガニ",
+      "pt": "Caranguejo couraçado"
     },
     "category": "fish",
     "hearts": 1,
@@ -1244,7 +1620,12 @@
     "id": "bright-eyed-crab",
     "name": {
       "en": "Bright-Eyed Crab",
-      "es": "Cangrejo vigoroso"
+      "es": "Cangrejo vigoroso",
+      "fr": "Crabe enduro",
+      "de": "Ausdauerkrabbe",
+      "it": "Granchio podista",
+      "ja": "ガンバリガニ",
+      "pt": "Caranguejo esperto"
     },
     "category": "fish",
     "hearts": 1,
@@ -1258,7 +1639,12 @@
     "id": "fairy",
     "name": {
       "en": "Fairy",
-      "es": "Hada"
+      "es": "Hada",
+      "fr": "Fée",
+      "de": "Fee",
+      "it": "Fata",
+      "ja": "妖精",
+      "pt": "Fada"
     },
     "category": "critter",
     "hearts": 5,
@@ -1272,7 +1658,12 @@
     "id": "winterwing-butterfly",
     "name": {
       "en": "Winterwing Butterfly",
-      "es": "Mariposa gélida"
+      "es": "Mariposa gélida",
+      "fr": "Papillon glagla",
+      "de": "Frostflügler",
+      "it": "Farfalla del gelo",
+      "ja": "ヒンヤリアゲハ",
+      "pt": "Borboleta invernal"
     },
     "category": "critter",
     "hearts": 0,
@@ -1287,7 +1678,12 @@
     "id": "summerwing-butterfly",
     "name": {
       "en": "Summerwing Butterfly",
-      "es": "Mariposa ígnea"
+      "es": "Mariposa ígnea",
+      "fr": "Papillon piment",
+      "de": "Glutflügler",
+      "it": "Farfalla del sole",
+      "ja": "ポカポカアゲハ",
+      "pt": "Borboleta estival"
     },
     "category": "critter",
     "hearts": 0,
@@ -1302,7 +1698,12 @@
     "id": "thunderwing-butterfly",
     "name": {
       "en": "Thunderwing Butterfly",
-      "es": "Mariposa electro"
+      "es": "Mariposa electro",
+      "fr": "Papillon volt",
+      "de": "Zitterflügler",
+      "it": "Farfalla saetta",
+      "ja": "ビリビリアゲハ",
+      "pt": "Borboleta trovejante"
     },
     "category": "critter",
     "hearts": 0,
@@ -1317,7 +1718,12 @@
     "id": "smotherwing-butterfly",
     "name": {
       "en": "Smotherwing Butterfly",
-      "es": "Mariposa ignífuga"
+      "es": "Mariposa ignífuga",
+      "fr": "Papillon ignifus",
+      "de": "Löschflügler",
+      "it": "Farfalla ignifuga",
+      "ja": "ヒケシアゲハ",
+      "pt": "Borboleta abrasadora"
     },
     "category": "critter",
     "hearts": 0,
@@ -1332,7 +1738,12 @@
     "id": "cold-darner",
     "name": {
       "en": "Cold Darner",
-      "es": "Libélula gélida"
+      "es": "Libélula gélida",
+      "fr": "Libellule glagla",
+      "de": "Frostlibelle",
+      "it": "Libellula del gelo",
+      "ja": "ヒンヤリヤンマ",
+      "pt": "Libélula gélida"
     },
     "category": "critter",
     "hearts": 0,
@@ -1347,7 +1758,12 @@
     "id": "warm-darner",
     "name": {
       "en": "Warm Darner",
-      "es": "Libélula ígnea"
+      "es": "Libélula ígnea",
+      "fr": "Libellule piment",
+      "de": "Glutlibelle",
+      "it": "Libellula del sole",
+      "ja": "ポカポカヤンマ",
+      "pt": "Libélula cálida"
     },
     "category": "critter",
     "hearts": 0,
@@ -1362,7 +1778,12 @@
     "id": "electric-darner",
     "name": {
       "en": "Electric Darner",
-      "es": "Libélula electro"
+      "es": "Libélula electro",
+      "fr": "Libellule volt",
+      "de": "Zitterlibelle",
+      "it": "Libellula saetta",
+      "ja": "ビリビリヤンマ",
+      "pt": "Libélula do relâmpago"
     },
     "category": "critter",
     "hearts": 0,
@@ -1377,7 +1798,12 @@
     "id": "energetic-rhino-beetle",
     "name": {
       "en": "Energetic Rhino Beetle",
-      "es": "Escarabajo vigoroso"
+      "es": "Escarabajo vigoroso",
+      "fr": "Scarabée enduro",
+      "de": "Ausdauerkäfer",
+      "it": "Scarabeo aitante",
+      "ja": "ガンバリカブト",
+      "pt": "Escaravelho vibrante"
     },
     "category": "critter",
     "hearts": 0,
@@ -1392,7 +1818,12 @@
     "id": "bladed-rhino-beetle",
     "name": {
       "en": "Bladed Rhino Beetle",
-      "es": "Escarabajo recio"
+      "es": "Escarabajo recio",
+      "fr": "Scarabée lame",
+      "de": "Schwertkäfer",
+      "it": "Scarabeo spadaccino",
+      "ja": "ツルギカブト",
+      "pt": "Escaravelho brigão"
     },
     "category": "critter",
     "hearts": 0,
@@ -1407,7 +1838,12 @@
     "id": "rugged-rhino-beetle",
     "name": {
       "en": "Rugged Rhino Beetle",
-      "es": "Escarabajo robusto"
+      "es": "Escarabajo robusto",
+      "fr": "Scarabée armo",
+      "de": "Rüstungskäfer",
+      "it": "Scarabeo corazzato",
+      "ja": "ヨロイカブト",
+      "pt": "Escaravelho resguardado"
     },
     "category": "critter",
     "hearts": 0,
@@ -1422,7 +1858,12 @@
     "id": "sunset-firefly",
     "name": {
       "en": "Sunset Firefly",
-      "es": "Luciérnaga sigilosa"
+      "es": "Luciérnaga sigilosa",
+      "fr": "Luciole de la sérénité",
+      "de": "Schleichwürmchen",
+      "it": "Lucciola silente",
+      "ja": "シズカホタル",
+      "pt": "Vaga-lume do poente"
     },
     "category": "critter",
     "hearts": 0,
@@ -1437,7 +1878,11 @@
     "id": "deep-firefly",
     "name": {
       "en": "Deep Firefly",
-      "es": "Luciérnaga de las tinieblas"
+      "es": "Luciérnaga de las tinieblas",
+      "fr": "Luciole de l'ombre",
+      "de": "Düsterwürmchen",
+      "it": "Lucciola d'ombra",
+      "ja": "ヤミホタル"
     },
     "category": "critter",
     "hearts": 0,
@@ -1452,7 +1897,12 @@
     "id": "restless-cricket",
     "name": {
       "en": "Restless Cricket",
-      "es": "Grillo vigoroso"
+      "es": "Grillo vigoroso",
+      "fr": "Sauterelle enduro",
+      "de": "Ausdauerschrecke",
+      "it": "Cavalletta vigor",
+      "ja": "ガンバリバッタ",
+      "pt": "Gafanhoto agitado"
     },
     "category": "critter",
     "hearts": 0,
@@ -1467,7 +1917,12 @@
     "id": "tireless-frog",
     "name": {
       "en": "Tireless Frog",
-      "es": "Rana briosa"
+      "es": "Rana briosa",
+      "fr": "Grenouille vigueur",
+      "de": "Fitkröte",
+      "it": "Rana tosta",
+      "ja": "ガッツガエル",
+      "pt": "Sapo obstinado"
     },
     "category": "critter",
     "hearts": 2,
@@ -1482,7 +1937,12 @@
     "id": "hot-footed-frog",
     "name": {
       "en": "Hot-Footed Frog",
-      "es": "Rana rauda"
+      "es": "Rana rauda",
+      "fr": "Grenouille tempo",
+      "de": "Spurtkröte",
+      "it": "Rana lesta",
+      "ja": "ゴーゴーガエル",
+      "pt": "Sapo apressado"
     },
     "category": "critter",
     "hearts": 0,
@@ -1497,7 +1957,11 @@
     "id": "sticky-frog",
     "name": {
       "en": "Sticky Frog",
-      "es": "Rana adherente"
+      "es": "Rana adherente",
+      "fr": "Grenouille adhésio",
+      "de": "Klammerkröte",
+      "it": "Rana scalatrice",
+      "ja": "ハリツキガエル"
     },
     "category": "critter",
     "hearts": 0,
@@ -1512,7 +1976,12 @@
     "id": "hearty-lizard",
     "name": {
       "en": "Hearty Lizard",
-      "es": "Lagarto vivaz"
+      "es": "Lagarto vivaz",
+      "fr": "Lézard max",
+      "de": "Maxi-Echse",
+      "it": "Lucertola vivax",
+      "ja": "マックストカゲ",
+      "pt": "Lagarto nutritivo"
     },
     "category": "critter",
     "hearts": 4,
@@ -1527,7 +1996,12 @@
     "id": "hightail-lizard",
     "name": {
       "en": "Hightail Lizard",
-      "es": "Lagarto raudo"
+      "es": "Lagarto raudo",
+      "fr": "Lézard tempo",
+      "de": "Spurtechse",
+      "it": "Lucertola velox",
+      "ja": "ゴーゴートカゲ",
+      "pt": "Lagarto fujão"
     },
     "category": "critter",
     "hearts": 0,
@@ -1542,7 +2016,12 @@
     "id": "fireproof-lizard",
     "name": {
       "en": "Fireproof Lizard",
-      "es": "Lagarto ignífugo"
+      "es": "Lagarto ignífugo",
+      "fr": "Lézard ignifus",
+      "de": "Löschechse",
+      "it": "Lucertola focus",
+      "ja": "ヒケシトカゲ",
+      "pt": "Lagarto corta-fogo"
     },
     "category": "critter",
     "hearts": 0,
@@ -1557,7 +2036,11 @@
     "id": "sticky-lizard",
     "name": {
       "en": "Sticky Lizard",
-      "es": "Lagarto adherente"
+      "es": "Lagarto adherente",
+      "fr": "Lézard adhésio",
+      "de": "Klammerechse",
+      "it": "Lucertola scalatrice",
+      "ja": "ハリツキトカゲ"
     },
     "category": "critter",
     "hearts": 0,
@@ -1572,7 +2055,11 @@
     "id": "diamond",
     "name": {
       "en": "Diamond",
-      "es": "Diamante"
+      "es": "Diamante",
+      "fr": "Diamant brut",
+      "de": "Diamant",
+      "it": "Diamante",
+      "ja": "ダイヤモンド"
     },
     "category": "ore",
     "hearts": 0,
@@ -1585,7 +2072,11 @@
     "id": "ruby",
     "name": {
       "en": "Ruby",
-      "es": "Rubí"
+      "es": "Rubí",
+      "fr": "Rubis brut",
+      "de": "Rhodonit",
+      "it": "Rubino",
+      "ja": "ルビー"
     },
     "category": "ore",
     "hearts": 0,
@@ -1598,7 +2089,11 @@
     "id": "sapphire",
     "name": {
       "en": "Sapphire",
-      "es": "Zafiro"
+      "es": "Zafiro",
+      "fr": "Saphir brut",
+      "de": "Saphir",
+      "it": "Zaffiro",
+      "ja": "サファイア"
     },
     "category": "ore",
     "hearts": 0,
@@ -1611,7 +2106,11 @@
     "id": "topaz",
     "name": {
       "en": "Topaz",
-      "es": "Topacio"
+      "es": "Topacio",
+      "fr": "Topaze brute",
+      "de": "Topas",
+      "it": "Topazio",
+      "ja": "トパーズ"
     },
     "category": "ore",
     "hearts": 0,
@@ -1624,7 +2123,11 @@
     "id": "opal",
     "name": {
       "en": "Opal",
-      "es": "Ópalo"
+      "es": "Ópalo",
+      "fr": "Opale brute",
+      "de": "Opal",
+      "it": "Opale",
+      "ja": "オパール"
     },
     "category": "ore",
     "hearts": 0,
@@ -1637,7 +2140,11 @@
     "id": "amber",
     "name": {
       "en": "Amber",
-      "es": "Ámbar"
+      "es": "Ámbar",
+      "fr": "Ambre brut",
+      "de": "Bernstein",
+      "it": "Ambra",
+      "ja": "コハク"
     },
     "category": "ore",
     "hearts": 0,
@@ -1650,7 +2157,11 @@
     "id": "luminous-stone",
     "name": {
       "en": "Luminous Stone",
-      "es": "Gema luminosa"
+      "es": "Gema luminosa",
+      "fr": "Gemme nox",
+      "de": "Leuchtstein",
+      "it": "Lumiserite",
+      "ja": "夜光石"
     },
     "category": "ore",
     "hearts": 0,
@@ -1663,7 +2174,11 @@
     "id": "flint",
     "name": {
       "en": "Flint",
-      "es": "Pedernal"
+      "es": "Pedernal",
+      "fr": "Silex",
+      "de": "Feuerstein",
+      "it": "Pietra focaia",
+      "ja": "火打ち石"
     },
     "category": "ore",
     "hearts": 0,
@@ -1676,7 +2191,11 @@
     "id": "bokoblin-guts",
     "name": {
       "en": "Bokoblin Guts",
-      "es": "Víscera de bokoblin"
+      "es": "Víscera de bokoblin",
+      "fr": "Viscère de Bokoblin",
+      "de": "Bokblin-Herz",
+      "it": "Cuore di boblin",
+      "ja": "ボコブリンの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1690,7 +2209,11 @@
     "id": "moblin-guts",
     "name": {
       "en": "Moblin Guts",
-      "es": "Víscera de moblin"
+      "es": "Víscera de moblin",
+      "fr": "Viscère de Moblin",
+      "de": "Moblin-Herz",
+      "it": "Cuore di grublin",
+      "ja": "モリブリンの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1704,7 +2227,11 @@
     "id": "horriblin-guts",
     "name": {
       "en": "Horriblin Guts",
-      "es": "Víscera de horroblin"
+      "es": "Víscera de horroblin",
+      "fr": "Viscère de Trogloblin",
+      "de": "Horrorblin-Herz",
+      "it": "Cuore di obbroblin",
+      "ja": "ホラブリンの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1718,7 +2245,11 @@
     "id": "gibdo-guts",
     "name": {
       "en": "Gibdo Guts",
-      "es": "Víscera de gibdo"
+      "es": "Víscera de gibdo",
+      "fr": "Viscère de Gibdo",
+      "de": "Gibdo-Herz",
+      "it": "Cuore di ghibdo",
+      "ja": "ギブドの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1732,7 +2263,11 @@
     "id": "boss-bokoblin-guts",
     "name": {
       "en": "Boss Bokoblin Guts",
-      "es": "Víscera de gran bokoblin"
+      "es": "Víscera de gran bokoblin",
+      "fr": "Viscère de Chef boko",
+      "de": "Bossbok-Herz",
+      "it": "Cuore di capo boblin",
+      "ja": "ボスボコブリンの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1746,7 +2281,11 @@
     "id": "lynel-guts",
     "name": {
       "en": "Lynel Guts",
-      "es": "Víscera de centaleón"
+      "es": "Víscera de centaleón",
+      "fr": "Viscère de Lynel",
+      "de": "Leunen-Herz",
+      "it": "Cuore di lynel",
+      "ja": "ライネルの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1760,7 +2299,11 @@
     "id": "gleeok-guts",
     "name": {
       "en": "Gleeok Guts",
-      "es": "Víscera de griock"
+      "es": "Víscera de griock",
+      "fr": "Viscère de Griock",
+      "de": "Griock-Herz",
+      "it": "Cuore di griock",
+      "ja": "グリオークの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1774,7 +2317,11 @@
     "id": "frox-guts",
     "name": {
       "en": "Frox Guts",
-      "es": "Víscera de anuronte"
+      "es": "Víscera de anuronte",
+      "fr": "Viscère de Gigatracien",
+      "de": "Gigama-Herz",
+      "it": "Cuore di granfibio",
+      "ja": "デグガーマの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1788,7 +2335,11 @@
     "id": "molduga-guts",
     "name": {
       "en": "Molduga Guts",
-      "es": "Víscera de moldora"
+      "es": "Víscera de moldora",
+      "fr": "Viscère de Moldarquor",
+      "de": "Moldora-Herz",
+      "it": "Cuore di moldenottera",
+      "ja": "モルドラジークの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1802,7 +2353,11 @@
     "id": "hinox-guts",
     "name": {
       "en": "Hinox Guts",
-      "es": "Víscera de hinox"
+      "es": "Víscera de hinox",
+      "fr": "Viscère d'Hinox",
+      "de": "Hinox-Herz",
+      "it": "Cuore di hinox",
+      "ja": "ヒノックスの肝"
     },
     "category": "monster",
     "hearts": 0,
@@ -1816,7 +2371,11 @@
     "id": "red-chuchu-jelly",
     "name": {
       "en": "Red Chuchu Jelly",
-      "es": "Gelatina ígnea"
+      "es": "Gelatina ígnea",
+      "fr": "Gelée chuchu rouge",
+      "de": "Rotes Schleim-Gelee",
+      "it": "Gelatina chuchu rossa",
+      "ja": "赤チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
@@ -1830,7 +2389,11 @@
     "id": "white-chuchu-jelly",
     "name": {
       "en": "White Chuchu Jelly",
-      "es": "Gelatina gélida"
+      "es": "Gelatina gélida",
+      "fr": "Gelée chuchu blanche",
+      "de": "Weißes Schleim-Gelee",
+      "it": "Gelatina chuchu bianca",
+      "ja": "白チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
@@ -1844,7 +2407,11 @@
     "id": "yellow-chuchu-jelly",
     "name": {
       "en": "Yellow Chuchu Jelly",
-      "es": "Gelatina eléctrica"
+      "es": "Gelatina eléctrica",
+      "fr": "Gelée chuchu jaune",
+      "de": "Gelbes Schleim-Gelee",
+      "it": "Gelatina chuchu gialla",
+      "ja": "黄チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
@@ -1858,7 +2425,11 @@
     "id": "chuchu-jelly",
     "name": {
       "en": "Chuchu Jelly",
-      "es": "Gelatina de chuchu"
+      "es": "Gelatina de chuchu",
+      "fr": "Gelée chuchu",
+      "de": "Schleim-Gelee",
+      "it": "Gelatina chuchu",
+      "ja": "チュチュゼリー"
     },
     "category": "monster",
     "hearts": 0,
@@ -1872,7 +2443,11 @@
     "id": "octo-balloon",
     "name": {
       "en": "Octo Balloon",
-      "es": "Globo de octorok"
+      "es": "Globo de octorok",
+      "fr": "Baudruche octo",
+      "de": "Oktorok-Ballon",
+      "it": "Octopallone",
+      "ja": "オクタ風船"
     },
     "category": "monster",
     "hearts": 0,
@@ -1896,7 +2471,11 @@
     "id": "keese-eyeball",
     "name": {
       "en": "Keese Eyeball",
-      "es": "Ojo de keese"
+      "es": "Ojo de keese",
+      "fr": "Œil de Chauve-souris",
+      "de": "Flederbeißerauge",
+      "it": "Occhio di pipistrello",
+      "ja": "キースの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1910,7 +2489,11 @@
     "id": "fire-keese-eyeball",
     "name": {
       "en": "Fire Keese Eyeball",
-      "es": "Ojo de keese de fuego"
+      "es": "Ojo de keese de fuego",
+      "fr": "Œil de feu",
+      "de": "Feuer-Flederbeißerauge",
+      "it": "Occhio di pipistrello igneo",
+      "ja": "ファイアキースの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1924,7 +2507,11 @@
     "id": "ice-keese-eyeball",
     "name": {
       "en": "Ice Keese Eyeball",
-      "es": "Ojo de keese de hielo"
+      "es": "Ojo de keese de hielo",
+      "fr": "Œil de glace",
+      "de": "Eis-Flederbeißerauge",
+      "it": "Occhio di pipistrello glaciale",
+      "ja": "アイスキースの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1938,7 +2525,11 @@
     "id": "electric-keese-eyeball",
     "name": {
       "en": "Electric Keese Eyeball",
-      "es": "Ojo de keese eléctrico"
+      "es": "Ojo de keese eléctrico",
+      "fr": "Œil électrique",
+      "de": "Elektro-Flederbeißerauge",
+      "it": "Occhio di pipistrello elettrico",
+      "ja": "エレキースの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1952,7 +2543,11 @@
     "id": "octorok-eyeball",
     "name": {
       "en": "Octorok Eyeball",
-      "es": "Ojo de octorok"
+      "es": "Ojo de octorok",
+      "fr": "Œil octo",
+      "de": "Oktorok-Auge",
+      "it": "Occhio octo",
+      "ja": "オクタの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1976,7 +2571,11 @@
     "id": "aerocuda-eyeball",
     "name": {
       "en": "Aerocuda Eyeball",
-      "es": "Ojo de aerocuda"
+      "es": "Ojo de aerocuda",
+      "fr": "Œil de Kakuda",
+      "de": "Kakuda-Auge",
+      "it": "Occhio di kakuda",
+      "ja": "カックーダの目玉"
     },
     "category": "monster",
     "hearts": 0,
@@ -1990,7 +2589,11 @@
     "id": "keese-wing",
     "name": {
       "en": "Keese Wing",
-      "es": "Ala de keese"
+      "es": "Ala de keese",
+      "fr": "Aile griffue",
+      "de": "Flederbeißerflügel",
+      "it": "Ala di pipistrello",
+      "ja": "キースの羽"
     },
     "category": "monster",
     "hearts": 0,
@@ -2004,7 +2607,11 @@
     "id": "fire-keese-wing",
     "name": {
       "en": "Fire Keese Wing",
-      "es": "Ala de keese de fuego"
+      "es": "Ala de keese de fuego",
+      "fr": "Aile de feu",
+      "de": "Feuer-Flederbeißerflügel",
+      "it": "Ala di pipistrello igneo",
+      "ja": "ファイアキースの羽"
     },
     "category": "monster",
     "hearts": 0,
@@ -2018,7 +2625,11 @@
     "id": "ice-keese-wing",
     "name": {
       "en": "Ice Keese Wing",
-      "es": "Ala de keese de hielo"
+      "es": "Ala de keese de hielo",
+      "fr": "Aile de glace",
+      "de": "Eis-Flederbeißerflügel",
+      "it": "Ala di pipistrello glaciale",
+      "ja": "アイスキースの羽"
     },
     "category": "monster",
     "hearts": 0,
@@ -2032,7 +2643,11 @@
     "id": "electric-keese-wing",
     "name": {
       "en": "Electric Keese Wing",
-      "es": "Ala de keese eléctrico"
+      "es": "Ala de keese eléctrico",
+      "fr": "Aile électrique",
+      "de": "Elektro-Flederbeißerflügel",
+      "it": "Ala di pipistrello elettrico",
+      "ja": "エレキースの羽"
     },
     "category": "monster",
     "hearts": 0,
@@ -2046,7 +2661,11 @@
     "id": "aerocuda-wing",
     "name": {
       "en": "Aerocuda Wing",
-      "es": "Ala de aerocuda"
+      "es": "Ala de aerocuda",
+      "fr": "Aile de Kakuda",
+      "de": "Kakuda-Flügel",
+      "it": "Ala di kakuda",
+      "ja": "カックーダの羽"
     },
     "category": "monster",
     "hearts": 0,
@@ -2060,7 +2679,11 @@
     "id": "gibdo-wing",
     "name": {
       "en": "Gibdo Wing",
-      "es": "Ala de gibdo"
+      "es": "Ala de gibdo",
+      "fr": "Aile de Gibdo",
+      "de": "Gibdo-Flügel",
+      "it": "Ala di ghibdo",
+      "ja": "ギブドの羽"
     },
     "category": "monster",
     "hearts": 0,
@@ -2074,7 +2697,11 @@
     "id": "gleeok-wing",
     "name": {
       "en": "Gleeok Wing",
-      "es": "Ala de griock"
+      "es": "Ala de griock",
+      "fr": "Aile de Griock",
+      "de": "Griock-Flügel",
+      "it": "Ala di griock",
+      "ja": "グリオークの羽"
     },
     "category": "monster",
     "hearts": 0,
@@ -2088,7 +2715,11 @@
     "id": "molduga-fin",
     "name": {
       "en": "Molduga Fin",
-      "es": "Aleta de moldora"
+      "es": "Aleta de moldora",
+      "fr": "Aileron de Moldarquor",
+      "de": "Moldora-Flosse",
+      "it": "Pinna di moldenottera",
+      "ja": "モルドラジークの背びれ"
     },
     "category": "monster",
     "hearts": 0,
@@ -2102,7 +2733,11 @@
     "id": "bokoblin-horn",
     "name": {
       "en": "Bokoblin Horn",
-      "es": "Cuerno de bokoblin"
+      "es": "Cuerno de bokoblin",
+      "fr": "Corne de Bokoblin",
+      "de": "Bokblin-Horn",
+      "it": "Corno di boblin",
+      "ja": "ボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2116,7 +2751,11 @@
     "id": "blue-bokoblin-horn",
     "name": {
       "en": "Blue Bokoblin Horn",
-      "es": "Cuerno de bokoblin azul"
+      "es": "Cuerno de bokoblin azul",
+      "fr": "Corne de Bokoblin bleu",
+      "de": "Blauer-Bokblin-Horn",
+      "it": "Corno di boblin blu",
+      "ja": "青ボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2130,7 +2769,11 @@
     "id": "black-bokoblin-horn",
     "name": {
       "en": "Black Bokoblin Horn",
-      "es": "Cuerno de bokoblin negro"
+      "es": "Cuerno de bokoblin negro",
+      "fr": "Corne de Bokoblin noir",
+      "de": "Schwarzer-Bokblin-Horn",
+      "it": "Corno di boblin nero",
+      "ja": "黒ボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2144,7 +2787,11 @@
     "id": "silver-bokoblin-horn",
     "name": {
       "en": "Silver Bokoblin Horn",
-      "es": "Cuerno de bokoblin plateado"
+      "es": "Cuerno de bokoblin plateado",
+      "fr": "Corne de Bokoblin d'argent",
+      "de": "Silberner-Bokblin-Horn",
+      "it": "Corno di boblin d'argento",
+      "ja": "白銀ボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2158,7 +2805,11 @@
     "id": "boss-bokoblin-horn",
     "name": {
       "en": "Boss Bokoblin Horn",
-      "es": "Cuerno de gran bokoblin"
+      "es": "Cuerno de gran bokoblin",
+      "fr": "Corne de Chef boko",
+      "de": "Bossbok-Horn",
+      "it": "Corno di capo boblin",
+      "ja": "ボスボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2172,7 +2823,11 @@
     "id": "blue-boss-bokoblin-horn",
     "name": {
       "en": "Blue Boss Bokoblin Horn",
-      "es": "Cuerno de gran bokoblin azul"
+      "es": "Cuerno de gran bokoblin azul",
+      "fr": "Corne de Chef boko bleu",
+      "de": "Blauer-Bossbok-Horn",
+      "it": "Corno di capo boblin blu",
+      "ja": "青ボスボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2186,7 +2841,11 @@
     "id": "black-boss-bokoblin-horn",
     "name": {
       "en": "Black Boss Bokoblin Horn",
-      "es": "Cuerno de gran bokoblin negro"
+      "es": "Cuerno de gran bokoblin negro",
+      "fr": "Corne de Chef boko noir",
+      "de": "Schwarzer-Bossbok-Horn",
+      "it": "Corno di capo boblin nero",
+      "ja": "黒ボスボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2200,7 +2859,11 @@
     "id": "silver-boss-bokoblin-horn",
     "name": {
       "en": "Silver Boss Bokoblin Horn",
-      "es": "Cuerno de gran bokoblin plateado"
+      "es": "Cuerno de gran bokoblin plateado",
+      "fr": "Corne de Chef boko d'argent",
+      "de": "Silberner-Bossbok-Horn",
+      "it": "Corno di capo boblin d'argento",
+      "ja": "白銀ボスボコブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2214,7 +2877,11 @@
     "id": "lizalfos-horn",
     "name": {
       "en": "Lizalfos Horn",
-      "es": "Cuerno de lizalfos"
+      "es": "Cuerno de lizalfos",
+      "fr": "Corne de Lézalfos",
+      "de": "Echsalfos-Horn",
+      "it": "Corno di lizalfos",
+      "ja": "リザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2228,7 +2895,11 @@
     "id": "blue-lizalfos-horn",
     "name": {
       "en": "Blue Lizalfos Horn",
-      "es": "Cuerno de lizalfos azul"
+      "es": "Cuerno de lizalfos azul",
+      "fr": "Corne de Lézalfos bleu",
+      "de": "Blauer-Echsalfos-Horn",
+      "it": "Corno di lizalfos blu",
+      "ja": "青リザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2242,7 +2913,11 @@
     "id": "black-lizalfos-horn",
     "name": {
       "en": "Black Lizalfos Horn",
-      "es": "Cuerno de lizalfos negro"
+      "es": "Cuerno de lizalfos negro",
+      "fr": "Corne de Lézalfos noir",
+      "de": "Schwarzer-Echsalfos-Horn",
+      "it": "Corno di lizalfos nero",
+      "ja": "黒リザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2256,7 +2931,11 @@
     "id": "silver-lizalfos-horn",
     "name": {
       "en": "Silver Lizalfos Horn",
-      "es": "Cuerno de lizalfos plateado"
+      "es": "Cuerno de lizalfos plateado",
+      "fr": "Corne de Lézalfos d'argent",
+      "de": "Silberner-Echsalfos-Horn",
+      "it": "Corno di lizalfos d'argento",
+      "ja": "白銀リザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2270,7 +2949,11 @@
     "id": "fire-breath-lizalfos-horn",
     "name": {
       "en": "Fire-Breath Lizalfos Horn",
-      "es": "Cuerno de lizalfos ígneo"
+      "es": "Cuerno de lizalfos ígneo",
+      "fr": "Corne de Lézalfos de feu",
+      "de": "Feuer-Echsalfos-Horn",
+      "it": "Corno di lizalfos igneo",
+      "ja": "火吹きリザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2284,7 +2967,11 @@
     "id": "ice-breath-lizalfos-horn",
     "name": {
       "en": "Ice-Breath Lizalfos Horn",
-      "es": "Cuerno de lizalfos gélido"
+      "es": "Cuerno de lizalfos gélido",
+      "fr": "Corne de Lézalfos de glace",
+      "de": "Eis-Echsalfos-Horn",
+      "it": "Corno di lizalfos glaciale",
+      "ja": "雹吐きリザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2298,7 +2985,11 @@
     "id": "electric-lizalfos-horn",
     "name": {
       "en": "Electric Lizalfos Horn",
-      "es": "Cuerno de lizalfos eléctrico"
+      "es": "Cuerno de lizalfos eléctrico",
+      "fr": "Corne de Lézalfos électrique",
+      "de": "Elektro-Echsalfos-Horn",
+      "it": "Corno di lizalfos elettrico",
+      "ja": "シビレリザルフォスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2312,7 +3003,11 @@
     "id": "lynel-saber-horn",
     "name": {
       "en": "Lynel Saber Horn",
-      "es": "Cuerno fino de centaleón"
+      "es": "Cuerno fino de centaleón",
+      "fr": "Corne affilée de Lynel",
+      "de": "Leunen-Säbelhorn",
+      "it": "Corno fino di lynel",
+      "ja": "ライネルの刃角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2326,7 +3021,11 @@
     "id": "blue-maned-lynel-saber-horn",
     "name": {
       "en": "Blue-Maned Lynel Saber Horn",
-      "es": "Cuerno fino de centaleón azul"
+      "es": "Cuerno fino de centaleón azul",
+      "fr": "Corne affilée de Lynel bleu",
+      "de": "Blauer-Leune-Säbelhorn",
+      "it": "Corno fino di lynel blu",
+      "ja": "青髪ライネルの刃角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2340,7 +3039,11 @@
     "id": "white-maned-lynel-saber-horn",
     "name": {
       "en": "White-Maned Lynel Saber Horn",
-      "es": "Cuerno fino de centaleón blanco"
+      "es": "Cuerno fino de centaleón blanco",
+      "fr": "Corne affilée de Lynel blanc",
+      "de": "Weißer-Leune-Säbelhorn",
+      "it": "Corno fino di lynel bianco",
+      "ja": "白髪ライネルの刃角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2354,7 +3057,11 @@
     "id": "silver-lynel-saber-horn",
     "name": {
       "en": "Silver Lynel Saber Horn",
-      "es": "Cuerno fino de centaleón plateado"
+      "es": "Cuerno fino de centaleón plateado",
+      "fr": "Corne affilée de Lynel d'argent",
+      "de": "Silberner-Leune-Säbelhorn",
+      "it": "Corno fino di lynel d'argento",
+      "ja": "白銀ライネルの刃角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2368,7 +3075,11 @@
     "id": "soldier-construct-horn",
     "name": {
       "en": "Soldier Construct Horn",
-      "es": "Cuerno de gólem recluta"
+      "es": "Cuerno de gólem recluta",
+      "fr": "Corne de Golem soldat",
+      "de": "Alpha-Kriegerkonstrukt-Horn",
+      "it": "Corno di golem soldato",
+      "ja": "兵隊ゴーレムの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2381,7 +3092,11 @@
     "id": "soldier-construct-ii-horn",
     "name": {
       "en": "Soldier Construct II Horn",
-      "es": "Cuerno de gólem soldado"
+      "es": "Cuerno de gólem soldado",
+      "fr": "Corne de Golem caporal",
+      "de": "Beta-Kriegerkonstrukt-Horn",
+      "it": "Corno di golem caporale",
+      "ja": "兵隊ゴーレムの角(中等)"
     },
     "category": "monster",
     "hearts": 0,
@@ -2394,7 +3109,11 @@
     "id": "soldier-construct-iii-horn",
     "name": {
       "en": "Soldier Construct III Horn",
-      "es": "Cuerno de gólem cabo"
+      "es": "Cuerno de gólem cabo",
+      "fr": "Corne de Golem sergent",
+      "de": "Gamma-Kriegerkonstrukt-Horn",
+      "it": "Corno di golem sergente",
+      "ja": "兵隊ゴーレムの角(上等)"
     },
     "category": "monster",
     "hearts": 0,
@@ -2407,7 +3126,11 @@
     "id": "soldier-construct-iv-horn",
     "name": {
       "en": "Soldier Construct IV Horn",
-      "es": "Cuerno de gólem sargento"
+      "es": "Cuerno de gólem sargento",
+      "fr": "Corne de Golem major",
+      "de": "Delta-Kriegerkonstrukt-Horn",
+      "it": "Corno di golem maresciallo",
+      "ja": "兵隊ゴーレムの角(特等)"
     },
     "category": "monster",
     "hearts": 0,
@@ -2420,7 +3143,11 @@
     "id": "captain-construct-i-horn",
     "name": {
       "en": "Captain Construct I Horn",
-      "es": "Cuerno de gólem brigada"
+      "es": "Cuerno de gólem brigada",
+      "fr": "Corne de Golem lieutenant",
+      "de": "Alpha-Elitekonstrukt-Horn",
+      "it": "Corno di golem capitano",
+      "ja": "隊長ゴーレムの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2433,7 +3160,11 @@
     "id": "captain-construct-ii-horn",
     "name": {
       "en": "Captain Construct II Horn",
-      "es": "Cuerno de gólem teniente"
+      "es": "Cuerno de gólem teniente",
+      "fr": "Corne de Golem capitaine",
+      "de": "Beta-Elitekonstrukt-Horn",
+      "it": "Corno di golem maggiore",
+      "ja": "隊長ゴーレムの角(中等)"
     },
     "category": "monster",
     "hearts": 0,
@@ -2446,7 +3177,11 @@
     "id": "captain-construct-iii-horn",
     "name": {
       "en": "Captain Construct III Horn",
-      "es": "Cuerno de gólem capitán"
+      "es": "Cuerno de gólem capitán",
+      "fr": "Corne de Golem commandant",
+      "de": "Gamma-Elitekonstrukt-Horn",
+      "it": "Corno di golem colonnello",
+      "ja": "隊長ゴーレムの角(上等)"
     },
     "category": "monster",
     "hearts": 0,
@@ -2459,7 +3194,11 @@
     "id": "captain-construct-iv-horn",
     "name": {
       "en": "Captain Construct IV Horn",
-      "es": "Cuerno de gólem coronel"
+      "es": "Cuerno de gólem coronel",
+      "fr": "Corne de Golem colonel",
+      "de": "Delta-Elitekonstrukt-Horn",
+      "it": "Corno di golem generale",
+      "ja": "隊長ゴーレムの角(特等)"
     },
     "category": "monster",
     "hearts": 0,
@@ -2472,7 +3211,11 @@
     "id": "hinox-toenail",
     "name": {
       "en": "Hinox Toenail",
-      "es": "Uña de hinox"
+      "es": "Uña de hinox",
+      "fr": "Ongle d'Hinox",
+      "de": "Hinox-Fußnagel",
+      "it": "Unghia di hinox",
+      "ja": "ヒノックスの爪"
     },
     "category": "monster",
     "hearts": 0,
@@ -2486,7 +3229,11 @@
     "id": "gleeok-flame-horn",
     "name": {
       "en": "Gleeok Flame Horn",
-      "es": "Cuerno ígneo de griock"
+      "es": "Cuerno ígneo de griock",
+      "fr": "Corne de Griock des flammes",
+      "de": "Griock-Flammenhorn",
+      "it": "Corno igneo di griock",
+      "ja": "グリオークの火炎角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2500,7 +3247,11 @@
     "id": "gleeok-frost-horn",
     "name": {
       "en": "Gleeok Frost Horn",
-      "es": "Cuerno gélido de griock"
+      "es": "Cuerno gélido de griock",
+      "fr": "Corne de Griock des glaces",
+      "de": "Griock-Frosthorn",
+      "it": "Corno gelido di griock",
+      "ja": "グリオークの氷雪角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2514,7 +3265,11 @@
     "id": "gleeok-thunder-horn",
     "name": {
       "en": "Gleeok Thunder Horn",
-      "es": "Cuerno eléctrico de griock"
+      "es": "Cuerno eléctrico de griock",
+      "fr": "Corne de Griock électrique",
+      "de": "Griock-Donnerhorn",
+      "it": "Corno elettrico di griock",
+      "ja": "グリオークの雷電角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2528,7 +3283,11 @@
     "id": "dinraals-horn",
     "name": {
       "en": "Dinraal's Horn",
-      "es": "Cuerno de Elden"
+      "es": "Cuerno de Elden",
+      "fr": "Corne d'Ordrac",
+      "de": "Eldra-Horn",
+      "it": "Corno di Oldra",
+      "ja": "オルドラの角"
     },
     "category": "other",
     "hearts": 0,
@@ -2542,7 +3301,11 @@
     "id": "naydras-horn",
     "name": {
       "en": "Naydra's Horn",
-      "es": "Cuerno de Nayen"
+      "es": "Cuerno de Nayen",
+      "fr": "Corne de Nedrac",
+      "de": "Naydra-Horn",
+      "it": "Corno di Neldra",
+      "ja": "ネルドラの角"
     },
     "category": "other",
     "hearts": 0,
@@ -2556,7 +3319,11 @@
     "id": "faroshs-horn",
     "name": {
       "en": "Farosh's Horn",
-      "es": "Cuerno de Faren"
+      "es": "Cuerno de Faren",
+      "fr": "Corne de Rordrac",
+      "de": "Farodra-Horn",
+      "it": "Corno di Firodra",
+      "ja": "フロドラの角"
     },
     "category": "other",
     "hearts": 0,
@@ -2570,7 +3337,11 @@
     "id": "light-dragons-horn",
     "name": {
       "en": "Light Dragon's Horn",
-      "es": "Cuerno del dragón blanco"
+      "es": "Cuerno del dragón blanco",
+      "fr": "Corne du dragon blanc",
+      "de": "Weißdrachenhorn",
+      "it": "Corno di drago eburneo",
+      "ja": "白龍の角"
     },
     "category": "other",
     "hearts": 0,
@@ -2584,7 +3355,11 @@
     "id": "like-like-stone",
     "name": {
       "en": "Like Like Stone",
-      "es": "Gastrolito de like like"
+      "es": "Gastrolito de like like",
+      "fr": "Gastrolithe de Like like",
+      "de": "Raubschleim-Stein",
+      "it": "Gastrolite di like like",
+      "ja": "ライクライクの胃石"
     },
     "category": "monster",
     "hearts": 0,
@@ -2598,7 +3373,11 @@
     "id": "fire-like-stone",
     "name": {
       "en": "Fire Like Stone",
-      "es": "Gastrolito de like ígneo"
+      "es": "Gastrolito de like ígneo",
+      "fr": "Gastrolithe de Pyrolike",
+      "de": "Feuer-Raubschleim-Stein",
+      "it": "Gastrolite di like igneo",
+      "ja": "ファイアライクの胃石"
     },
     "category": "monster",
     "hearts": 0,
@@ -2612,7 +3391,11 @@
     "id": "ice-like-stone",
     "name": {
       "en": "Ice Like Stone",
-      "es": "Gastrolito de like gélido"
+      "es": "Gastrolito de like gélido",
+      "fr": "Gastrolithe de Cryolike",
+      "de": "Eis-Raubschleim-Stein",
+      "it": "Gastrolite di like glaciale",
+      "ja": "アイスライクの胃石"
     },
     "category": "monster",
     "hearts": 0,
@@ -2626,7 +3409,11 @@
     "id": "shock-like-stone",
     "name": {
       "en": "Shock Like Stone",
-      "es": "Gastrolito de like eléctrico"
+      "es": "Gastrolito de like eléctrico",
+      "fr": "Gastrolithe d'Électrolike",
+      "de": "Elektro-Raubschleim-Stein",
+      "it": "Gastrolite di like elettrico",
+      "ja": "エレキライクの胃石"
     },
     "category": "monster",
     "hearts": 0,
@@ -2640,7 +3427,11 @@
     "id": "moblin-horn",
     "name": {
       "en": "Moblin Horn",
-      "es": "Cuerno de moblin"
+      "es": "Cuerno de moblin",
+      "fr": "Corne de Moblin",
+      "de": "Moblin-Horn",
+      "it": "Corno di grublin",
+      "ja": "モリブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2654,7 +3445,11 @@
     "id": "blue-moblin-horn",
     "name": {
       "en": "Blue Moblin Horn",
-      "es": "Cuerno de moblin azul"
+      "es": "Cuerno de moblin azul",
+      "fr": "Corne de Moblin bleu",
+      "de": "Blauer-Moblin-Horn",
+      "it": "Corno di grublin blu",
+      "ja": "青モリブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2668,7 +3463,11 @@
     "id": "black-moblin-horn",
     "name": {
       "en": "Black Moblin Horn",
-      "es": "Cuerno de moblin negro"
+      "es": "Cuerno de moblin negro",
+      "fr": "Corne de Moblin noir",
+      "de": "Schwarzer-Moblin-Horn",
+      "it": "Corno di grublin nero",
+      "ja": "黒モリブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2682,7 +3481,11 @@
     "id": "silver-moblin-horn",
     "name": {
       "en": "Silver Moblin Horn",
-      "es": "Cuerno de moblin plateado"
+      "es": "Cuerno de moblin plateado",
+      "fr": "Corne de Moblin d'argent",
+      "de": "Silberner-Moblin-Horn",
+      "it": "Corno di grublin d'argento",
+      "ja": "白銀モリブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2696,7 +3499,11 @@
     "id": "horriblin-horn",
     "name": {
       "en": "Horriblin Horn",
-      "es": "Cuerno de horroblin"
+      "es": "Cuerno de horroblin",
+      "fr": "Corne de Trogloblin",
+      "de": "Horrorblin-Horn",
+      "it": "Corno di obbroblin",
+      "ja": "ホラブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2710,7 +3517,11 @@
     "id": "blue-horriblin-horn",
     "name": {
       "en": "Blue Horriblin Horn",
-      "es": "Cuerno de horroblin azul"
+      "es": "Cuerno de horroblin azul",
+      "fr": "Corne de Trogloblin bleu",
+      "de": "Blauer-Horrorblin-Horn",
+      "it": "Corno di obbroblin blu",
+      "ja": "青ホラブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2724,7 +3535,11 @@
     "id": "black-horriblin-horn",
     "name": {
       "en": "Black Horriblin Horn",
-      "es": "Cuerno de horroblin negro"
+      "es": "Cuerno de horroblin negro",
+      "fr": "Corne de Trogloblin noir",
+      "de": "Schwarzer-Horrorblin-Horn",
+      "it": "Corno di obbroblin nero",
+      "ja": "黒ホラブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2738,7 +3553,11 @@
     "id": "silver-horriblin-horn",
     "name": {
       "en": "Silver Horriblin Horn",
-      "es": "Cuerno de horroblin plateado"
+      "es": "Cuerno de horroblin plateado",
+      "fr": "Corne de Trogloblin d'argent",
+      "de": "Silberner-Horrorblin-Horn",
+      "it": "Corno di obbroblin d'argento",
+      "ja": "白銀ホラブリンの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2752,7 +3571,11 @@
     "id": "lynel-hoof",
     "name": {
       "en": "Lynel Hoof",
-      "es": "Pezuña de centaleón"
+      "es": "Pezuña de centaleón",
+      "fr": "Sabot de Lynel",
+      "de": "Leunen-Huf",
+      "it": "Zoccolo di lynel",
+      "ja": "ライネルのひづめ"
     },
     "category": "monster",
     "hearts": 0,
@@ -2766,7 +3589,11 @@
     "id": "lynel-mace-horn",
     "name": {
       "en": "Lynel Mace Horn",
-      "es": "Cuerno pesado de centaleón"
+      "es": "Cuerno pesado de centaleón",
+      "fr": "Corne briseuse de Lynel",
+      "de": "Leunen-Massivhorn",
+      "it": "Corno tozzo di lynel",
+      "ja": "ライネルの砕角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2780,7 +3607,11 @@
     "id": "blue-maned-lynel-mace-horn",
     "name": {
       "en": "Blue-Maned Lynel Mace Horn",
-      "es": "Cuerno pesado de centaleón azul"
+      "es": "Cuerno pesado de centaleón azul",
+      "fr": "Corne briseuse de Lynel bleu",
+      "de": "Blauer-Leune-Massivhorn",
+      "it": "Corno tozzo di lynel blu",
+      "ja": "青髪ライネルの砕角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2794,7 +3625,11 @@
     "id": "white-maned-lynel-mace-horn",
     "name": {
       "en": "White-Maned Lynel Mace Horn",
-      "es": "Cuerno pesado de centaleón blanco"
+      "es": "Cuerno pesado de centaleón blanco",
+      "fr": "Corne briseuse de Lynel blanc",
+      "de": "Weißer-Leune-Massivhorn",
+      "it": "Corno tozzo di lynel bianco",
+      "ja": "白髪ライネルの砕角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2808,7 +3643,11 @@
     "id": "silver-lynel-mace-horn",
     "name": {
       "en": "Silver Lynel Mace Horn",
-      "es": "Cuerno pesado de centaleón plateado"
+      "es": "Cuerno pesado de centaleón plateado",
+      "fr": "Corne briseuse de Lynel d'argent",
+      "de": "Silberner-Leune-Massivhorn",
+      "it": "Corno tozzo di lynel d'argento",
+      "ja": "白銀ライネルの砕角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2822,7 +3661,11 @@
     "id": "hinox-horn",
     "name": {
       "en": "Hinox Horn",
-      "es": "Cuerno de hinox"
+      "es": "Cuerno de hinox",
+      "fr": "Corne d'Hinox",
+      "de": "Hinox-Horn",
+      "it": "Corno di hinox",
+      "ja": "ヒノックスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2836,7 +3679,11 @@
     "id": "blue-hinox-horn",
     "name": {
       "en": "Blue Hinox Horn",
-      "es": "Cuerno de hinox azul"
+      "es": "Cuerno de hinox azul",
+      "fr": "Corne d'Hinox bleu",
+      "de": "Blauer-Hinox-Horn",
+      "it": "Corno di hinox blu",
+      "ja": "青ヒノックスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2850,7 +3697,11 @@
     "id": "black-hinox-horn",
     "name": {
       "en": "Black Hinox Horn",
-      "es": "Cuerno de hinox negro"
+      "es": "Cuerno de hinox negro",
+      "fr": "Corne d'Hinox noir",
+      "de": "Schwarzer-Hinox-Horn",
+      "it": "Corno di hinox nero",
+      "ja": "黒ヒノックスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2864,7 +3715,11 @@
     "id": "stalnox-horn",
     "name": {
       "en": "Stalnox Horn",
-      "es": "Cuerno de hinox esquelético"
+      "es": "Cuerno de hinox esquelético",
+      "fr": "Corne de Stalhinox",
+      "de": "Stalhinox-Horn",
+      "it": "Corno di stalhinox",
+      "ja": "スタルヒノックスの角"
     },
     "category": "monster",
     "hearts": 0,
@@ -2878,7 +3733,11 @@
     "id": "molduga-jaw",
     "name": {
       "en": "Molduga Jaw",
-      "es": "Mandíbula de moldora"
+      "es": "Mandíbula de moldora",
+      "fr": "Mâchoire de Moldarquor",
+      "de": "Moldora-Kiefer",
+      "it": "Mandibola di moldenottera",
+      "ja": "モルドラジークのアゴ骨"
     },
     "category": "monster",
     "hearts": 0,
@@ -2892,7 +3751,11 @@
     "id": "frox-fang",
     "name": {
       "en": "Frox Fang",
-      "es": "Gran colmillo de anuronte"
+      "es": "Gran colmillo de anuronte",
+      "fr": "Dent de Gigatracien",
+      "de": "Gigama-Riesenzahn",
+      "it": "Zanna di granfibio",
+      "ja": "デグガーマの大牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -2906,7 +3769,11 @@
     "id": "obsidian-frox-fang",
     "name": {
       "en": "Obsidian Frox Fang",
-      "es": "Gran colmillo de anuronte oscuro"
+      "es": "Gran colmillo de anuronte oscuro",
+      "fr": "Dent de Gigatracien anthracite",
+      "de": "Obsidian-Gigama-Riesenzahn",
+      "it": "Zanna di granfibio scuro",
+      "ja": "黒曜デグガーマの大牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -2920,7 +3787,11 @@
     "id": "blue-white-frox-fang",
     "name": {
       "en": "Blue-White Frox Fang",
-      "es": "Gran colmillo de anuronte albo"
+      "es": "Gran colmillo de anuronte albo",
+      "fr": "Dent de Gigatracien opalin",
+      "de": "Kristall-Gigama-Riesenzahn",
+      "it": "Zanna di granfibio chiaro",
+      "ja": "白蒼デグガーマの大牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -2934,7 +3805,11 @@
     "id": "shard-of-dinraals-spike",
     "name": {
       "en": "Shard of Dinraal's Spike",
-      "es": "Roca dracónica de Elden"
+      "es": "Roca dracónica de Elden",
+      "fr": "Dracoroche d'Ordrac",
+      "de": "Eldra-Drachenstein",
+      "it": "Roccia draconica di Oldra",
+      "ja": "オルドラの龍岩石"
     },
     "category": "other",
     "hearts": 0,
@@ -2948,7 +3823,11 @@
     "id": "shard-of-naydras-spike",
     "name": {
       "en": "Shard of Naydra's Spike",
-      "es": "Roca dracónica de Nayen"
+      "es": "Roca dracónica de Nayen",
+      "fr": "Dracoroche de Nedrac",
+      "de": "Naydra-Drachenstein",
+      "it": "Roccia draconica di Neldra",
+      "ja": "ネルドラの龍岩石"
     },
     "category": "other",
     "hearts": 0,
@@ -2962,7 +3841,11 @@
     "id": "shard-of-faroshs-spike",
     "name": {
       "en": "Shard of Farosh's Spike",
-      "es": "Roca dracónica de Faren"
+      "es": "Roca dracónica de Faren",
+      "fr": "Dracoroche de Rordrac",
+      "de": "Farodra-Drachenstein",
+      "it": "Roccia draconica di Firodra",
+      "ja": "フロドラの龍岩石"
     },
     "category": "other",
     "hearts": 0,
@@ -2976,7 +3859,11 @@
     "id": "shard-of-light-dragons-spike",
     "name": {
       "en": "Shard of Light Dragon's Spike",
-      "es": "Roca dracónica del dragón blanco"
+      "es": "Roca dracónica del dragón blanco",
+      "fr": "Dracoroche du dragon blanc",
+      "de": "Weißdrachenstein",
+      "it": "Roccia draconica del drago eburneo",
+      "ja": "白龍の龍岩石"
     },
     "category": "other",
     "hearts": 0,
@@ -2990,7 +3877,11 @@
     "id": "lizalfos-tail",
     "name": {
       "en": "Lizalfos Tail",
-      "es": "Cola de lizalfos"
+      "es": "Cola de lizalfos",
+      "fr": "Queue de Lézalfos",
+      "de": "Echsalfos-Schwanz",
+      "it": "Coda di lizalfos",
+      "ja": "リザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -3004,7 +3895,11 @@
     "id": "blue-lizalfos-tail",
     "name": {
       "en": "Blue Lizalfos Tail",
-      "es": "Cola de lizalfos azul"
+      "es": "Cola de lizalfos azul",
+      "fr": "Queue de Lézalfos bleu",
+      "de": "Blauer-Echsalfos-Schwanz",
+      "it": "Coda di lizalfos blu",
+      "ja": "青リザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -3018,7 +3913,11 @@
     "id": "black-lizalfos-tail",
     "name": {
       "en": "Black Lizalfos Tail",
-      "es": "Cola de lizalfos negro"
+      "es": "Cola de lizalfos negro",
+      "fr": "Queue de Lézalfos noir",
+      "de": "Schwarzer-Echsalfos-Schwanz",
+      "it": "Coda di lizalfos nero",
+      "ja": "黒リザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -3032,7 +3931,11 @@
     "id": "silver-lizalfos-tail",
     "name": {
       "en": "Silver Lizalfos Tail",
-      "es": "Cola de lizalfos plateado"
+      "es": "Cola de lizalfos plateado",
+      "fr": "Queue de Lézalfos d'argent",
+      "de": "Silberner-Echsalfos-Schwanz",
+      "it": "Coda di lizalfos d'argento",
+      "ja": "白銀リザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -3046,7 +3949,11 @@
     "id": "fire-breath-lizalfos-tail",
     "name": {
       "en": "Fire-Breath Lizalfos Tail",
-      "es": "Cola de lizalfos ígneo"
+      "es": "Cola de lizalfos ígneo",
+      "fr": "Queue de Lézalfos de feu",
+      "de": "Feuer-Echsalfos-Schwanz",
+      "it": "Coda di lizalfos igneo",
+      "ja": "火吹きリザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -3060,7 +3967,11 @@
     "id": "ice-breath-lizalfos-tail",
     "name": {
       "en": "Ice-Breath Lizalfos Tail",
-      "es": "Cola de lizalfos gélido"
+      "es": "Cola de lizalfos gélido",
+      "fr": "Queue de Lézalfos de glace",
+      "de": "Eis-Echsalfos-Schwanz",
+      "it": "Coda di lizalfos glaciale",
+      "ja": "雹吐きリザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -3074,7 +3985,11 @@
     "id": "electric-lizalfos-tail",
     "name": {
       "en": "Electric Lizalfos Tail",
-      "es": "Cola de lizalfos eléctrico"
+      "es": "Cola de lizalfos eléctrico",
+      "fr": "Queue de Lézalfos électrique",
+      "de": "Elektro-Echsalfos-Schwanz",
+      "it": "Coda di lizalfos elettrico",
+      "ja": "シビレリザルフォスのしっぽ"
     },
     "category": "monster",
     "hearts": 0,
@@ -3088,7 +4003,11 @@
     "id": "gibdo-bone",
     "name": {
       "en": "Gibdo Bone",
-      "es": "Costillar de gibdo"
+      "es": "Costillar de gibdo",
+      "fr": "Côtes de Gibdo",
+      "de": "Gibdo-Knochen",
+      "it": "Costato di ghibdo",
+      "ja": "ギブドの骨"
     },
     "category": "monster",
     "hearts": 0,
@@ -3102,7 +4021,11 @@
     "id": "octorok-tentacle",
     "name": {
       "en": "Octorok Tentacle",
-      "es": "Tentáculo de octorok"
+      "es": "Tentáculo de octorok",
+      "fr": "Tentacule octo",
+      "de": "Oktorok-Tentakel",
+      "it": "Tentacolo octo",
+      "ja": "オクタの足"
     },
     "category": "monster",
     "hearts": 0,
@@ -3126,7 +4049,11 @@
     "id": "bokoblin-fang",
     "name": {
       "en": "Bokoblin Fang",
-      "es": "Colmillo de bokoblin"
+      "es": "Colmillo de bokoblin",
+      "fr": "Croc de Bokoblin",
+      "de": "Bokblin-Hauer",
+      "it": "Zanna di boblin",
+      "ja": "ボコブリンの牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -3140,7 +4067,11 @@
     "id": "moblin-fang",
     "name": {
       "en": "Moblin Fang",
-      "es": "Colmillo de moblin"
+      "es": "Colmillo de moblin",
+      "fr": "Croc de Moblin",
+      "de": "Moblin-Hauer",
+      "it": "Zanna di grublin",
+      "ja": "モリブリンの牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -3154,7 +4085,11 @@
     "id": "boss-bokoblin-fang",
     "name": {
       "en": "Boss Bokoblin Fang",
-      "es": "Colmillo de gran bokoblin"
+      "es": "Colmillo de gran bokoblin",
+      "fr": "Croc de Chef boko",
+      "de": "Bossbok-Hauer",
+      "it": "Zanna di capo boblin",
+      "ja": "ボスボコブリンの牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -3168,7 +4103,11 @@
     "id": "hinox-tooth",
     "name": {
       "en": "Hinox Tooth",
-      "es": "Colmillo de hinox"
+      "es": "Colmillo de hinox",
+      "fr": "Dent d'Hinox",
+      "de": "Hinox-Zahn",
+      "it": "Dente di hinox",
+      "ja": "ヒノックスの牙"
     },
     "category": "monster",
     "hearts": 0,
@@ -3182,7 +4121,11 @@
     "id": "horriblin-claw",
     "name": {
       "en": "Horriblin Claw",
-      "es": "Garra de horroblin"
+      "es": "Garra de horroblin",
+      "fr": "Griffe de Trogloblin",
+      "de": "Horrorblin-Kralle",
+      "it": "Artiglio di obbroblin",
+      "ja": "ホラブリンの爪"
     },
     "category": "monster",
     "hearts": 0,
@@ -3196,7 +4139,11 @@
     "id": "lizalfos-talon",
     "name": {
       "en": "Lizalfos Talon",
-      "es": "Garra de lizalfos"
+      "es": "Garra de lizalfos",
+      "fr": "Griffe de Lézalfos",
+      "de": "Echsalfos-Sporn",
+      "it": "Artiglio di lizalfos",
+      "ja": "リザルフォスの爪"
     },
     "category": "monster",
     "hearts": 0,
@@ -3210,7 +4157,11 @@
     "id": "frox-fingernail",
     "name": {
       "en": "Frox Fingernail",
-      "es": "Uña de anuronte"
+      "es": "Uña de anuronte",
+      "fr": "Ongle de Gigatracien",
+      "de": "Gigama-Nagel",
+      "it": "Unghia di granfibio",
+      "ja": "デグガーマの爪"
     },
     "category": "monster",
     "hearts": 0,
@@ -3224,7 +4175,11 @@
     "id": "dinraals-scale",
     "name": {
       "en": "Dinraal's Scale",
-      "es": "Escama de Elden"
+      "es": "Escama de Elden",
+      "fr": "Écaille d'Ordrac",
+      "de": "Eldra-Schuppe",
+      "it": "Squama di Oldra",
+      "ja": "オルドラのウロコ"
     },
     "category": "other",
     "hearts": 0,
@@ -3238,7 +4193,11 @@
     "id": "naydras-scale",
     "name": {
       "en": "Naydra's Scale",
-      "es": "Escama de Nayen"
+      "es": "Escama de Nayen",
+      "fr": "Écaille de Nedrac",
+      "de": "Naydra-Schuppe",
+      "it": "Squama di Neldra",
+      "ja": "ネルドラのウロコ"
     },
     "category": "other",
     "hearts": 0,
@@ -3252,7 +4211,11 @@
     "id": "faroshs-scale",
     "name": {
       "en": "Farosh's Scale",
-      "es": "Escama de Faren"
+      "es": "Escama de Faren",
+      "fr": "Écaille de Rordrac",
+      "de": "Farodra-Schuppe",
+      "it": "Squama di Firodra",
+      "ja": "フロドラのウロコ"
     },
     "category": "other",
     "hearts": 0,
@@ -3266,7 +4229,11 @@
     "id": "light-dragons-scale",
     "name": {
       "en": "Light Dragon's Scale",
-      "es": "Escama del dragón blanco"
+      "es": "Escama del dragón blanco",
+      "fr": "Écaille du dragon blanc",
+      "de": "Weißdrachenschuppe",
+      "it": "Scaglia di drago eburneo",
+      "ja": "白龍のウロコ"
     },
     "category": "other",
     "hearts": 0,
@@ -3280,7 +4247,11 @@
     "id": "dinraals-claw",
     "name": {
       "en": "Dinraal's Claw",
-      "es": "Garra de Elden"
+      "es": "Garra de Elden",
+      "fr": "Griffe d'Ordrac",
+      "de": "Eldra-Klaue",
+      "it": "Artiglio di Oldra",
+      "ja": "オルドラの爪"
     },
     "category": "other",
     "hearts": 0,
@@ -3294,7 +4265,11 @@
     "id": "naydras-claw",
     "name": {
       "en": "Naydra's Claw",
-      "es": "Garra de Nayen"
+      "es": "Garra de Nayen",
+      "fr": "Griffe de Nedrac",
+      "de": "Naydra-Klaue",
+      "it": "Artiglio di Neldra",
+      "ja": "ネルドラの爪"
     },
     "category": "other",
     "hearts": 0,
@@ -3308,7 +4283,11 @@
     "id": "faroshs-claw",
     "name": {
       "en": "Farosh's Claw",
-      "es": "Garra de Faren"
+      "es": "Garra de Faren",
+      "fr": "Griffe de Rordrac",
+      "de": "Farodra-Klaue",
+      "it": "Artiglio di Firodra",
+      "ja": "フロドラの爪"
     },
     "category": "other",
     "hearts": 0,
@@ -3322,7 +4301,11 @@
     "id": "light-dragons-talon",
     "name": {
       "en": "Light Dragon's Talon",
-      "es": "Garra del dragón blanco"
+      "es": "Garra del dragón blanco",
+      "fr": "Griffe du dragon blanc",
+      "de": "Weißdrachenklaue",
+      "it": "Artiglio di drago eburneo",
+      "ja": "白龍の爪"
     },
     "category": "other",
     "hearts": 0,
@@ -3336,7 +4319,11 @@
     "id": "shard-of-dinraals-fang",
     "name": {
       "en": "Shard of Dinraal's Fang",
-      "es": "Colmillo de Elden"
+      "es": "Colmillo de Elden",
+      "fr": "Éclat de croc d'Ordrac",
+      "de": "Eldra-Zahn",
+      "it": "Dente di Oldra",
+      "ja": "オルドラの牙のかけら"
     },
     "category": "other",
     "hearts": 0,
@@ -3350,7 +4337,11 @@
     "id": "shard-of-naydras-fang",
     "name": {
       "en": "Shard of Naydra's Fang",
-      "es": "Colmillo de Nayen"
+      "es": "Colmillo de Nayen",
+      "fr": "Éclat de croc de Nedrac",
+      "de": "Naydra-Zahn",
+      "it": "Dente di Neldra",
+      "ja": "ネルドラの牙のかけら"
     },
     "category": "other",
     "hearts": 0,
@@ -3364,7 +4355,11 @@
     "id": "shard-of-faroshs-fang",
     "name": {
       "en": "Shard of Farosh's Fang",
-      "es": "Colmillo de Faren"
+      "es": "Colmillo de Faren",
+      "fr": "Éclat de croc de Rordrac",
+      "de": "Farodra-Zahn",
+      "it": "Dente di Firodra",
+      "ja": "フロドラの牙のかけら"
     },
     "category": "other",
     "hearts": 0,
@@ -3378,7 +4373,11 @@
     "id": "shard-of-light-dragons-fang",
     "name": {
       "en": "Shard of Light Dragon's Fang",
-      "es": "Colmillo del dragón blanco"
+      "es": "Colmillo del dragón blanco",
+      "fr": "Éclat de croc du dragon blanc",
+      "de": "Weißdrachenzahn",
+      "it": "Dente di drago eburneo",
+      "ja": "白龍の牙のかけら"
     },
     "category": "other",
     "hearts": 0,
@@ -3392,7 +4391,11 @@
     "id": "ancient-blade",
     "name": {
       "en": "Ancient Blade",
-      "es": "Hoja ancestral"
+      "es": "Hoja ancestral",
+      "fr": "Lame ancestrale",
+      "de": "Antiker Dolch",
+      "it": "Cuspide ancestrale",
+      "ja": "古代の刃"
     },
     "category": "other",
     "hearts": 0,
@@ -3405,7 +4408,11 @@
     "id": "kings-scale",
     "name": {
       "en": "King's Scale",
-      "es": "Escama del rey"
+      "es": "Escama del rey",
+      "fr": "Écaille royale",
+      "de": "Königsschuppe",
+      "it": "Squama del re",
+      "ja": "王のウロコ"
     },
     "category": "other",
     "hearts": 0,
@@ -3423,7 +4430,11 @@
     "id": "brightbloom-seed",
     "name": {
       "en": "Brightbloom Seed",
-      "es": "Semilla luminosa"
+      "es": "Semilla luminosa",
+      "fr": "Graine lumos",
+      "de": "Leuchtsamen",
+      "it": "Seme luminoso",
+      "ja": "アカリバナの種"
     },
     "category": "other",
     "hearts": 0,
@@ -3436,7 +4447,11 @@
     "id": "giant-brightbloom-seed",
     "name": {
       "en": "Giant Brightbloom Seed",
-      "es": "Gran semilla luminosa"
+      "es": "Gran semilla luminosa",
+      "fr": "Graine lumos géante",
+      "de": "Riesenleuchtsamen",
+      "it": "Seme luminoso gigante",
+      "ja": "巨大なアカリバナの種"
     },
     "category": "other",
     "hearts": 0,
@@ -3449,7 +4464,11 @@
     "id": "hylian-pine-cone",
     "name": {
       "en": "Hylian Pine Cone",
-      "es": "Piña hyliana"
+      "es": "Piña hyliana",
+      "fr": "Pomme de pin d'Hyrule",
+      "de": "Hyrule-Tannenzapfen",
+      "it": "Pigna di Hyrule",
+      "ja": "ハイラルボックリ"
     },
     "category": "other",
     "hearts": 0,
@@ -3462,7 +4481,11 @@
     "id": "wood",
     "name": {
       "en": "Wood",
-      "es": "Montón de leña"
+      "es": "Montón de leña",
+      "fr": "Fagot de bois",
+      "de": "Holzbündel",
+      "it": "Fascio di legna",
+      "ja": "薪の束"
     },
     "category": "other",
     "hearts": 0,
@@ -3475,7 +4498,11 @@
     "id": "zonaite",
     "name": {
       "en": "Zonaite",
-      "es": "Zonnanio"
+      "es": "Zonnanio",
+      "fr": "Sonium",
+      "de": "Sonanium",
+      "it": "Zonanio",
+      "ja": "ゾナニウム"
     },
     "category": "ore",
     "hearts": 0,
@@ -3488,7 +4515,11 @@
     "id": "large-zonaite",
     "name": {
       "en": "Large Zonaite",
-      "es": "Zonnanio grande"
+      "es": "Zonnanio grande",
+      "fr": "Sonium supérieur",
+      "de": "Großes Sonanium",
+      "it": "Zonanio grande",
+      "ja": "大きなゾナニウム"
     },
     "category": "ore",
     "hearts": 0,
@@ -3501,7 +4532,11 @@
     "id": "zonai-charge",
     "name": {
       "en": "Zonai Charge",
-      "es": "Esfera energética zonnan"
+      "es": "Esfera energética zonnan",
+      "fr": "Orbe d'énergie soneau",
+      "de": "Sonau-Energiesphäre",
+      "it": "Sfera di energia Zonau",
+      "ja": "ゾナウエネルギー"
     },
     "category": "other",
     "hearts": 0,
@@ -3514,7 +4549,11 @@
     "id": "large-zonai-charge",
     "name": {
       "en": "Large Zonai Charge",
-      "es": "Gran esfera energética zonnan"
+      "es": "Gran esfera energética zonnan",
+      "fr": "Grand orbe d'énergie soneau",
+      "de": "Große Sonau-Energiesphäre",
+      "it": "Sfera di energia Zonau XL",
+      "ja": "大きなゾナウエネルギー"
     },
     "category": "other",
     "hearts": 0,

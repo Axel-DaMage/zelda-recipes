@@ -13,6 +13,7 @@ import {
 import { Hearts } from "./Hearts";
 import { RecipeModal, type RecipeDetail } from "./RecipeModal";
 import { ItemIcon } from "./Icon";
+import { localize } from "../i18n/localize";
 import type { RecipeRequirement } from "../types";
 
 const fmtDuration = (sec: number) => ({ m: Math.floor(sec / 60), s: sec % 60 });
@@ -102,7 +103,7 @@ export function ResultsPanel({
   onQuickAdd: (picks: Inventory) => void;
 }) {
   const { t, i18n } = useTranslation();
-  const lang = i18n.language as "en" | "es";
+  const lang = i18n.language;
   const [effect, setEffect] = useState<EffectId | "all">("all");
   const [selected, setSelected] = useState<RecipeDetail | null>(null);
   const heroIcon = useMemo(() => {
@@ -219,7 +220,7 @@ export function ResultsPanel({
   ] as EffectId[];
 
   const detailFor = (r: Recipe): RecipeDetail => ({
-    title: r.name[lang] ?? r.name.en,
+    title: localize(r.name, lang),
     icon: r.icon ?? byId.get(reqIconId(r.requirements[0], data) ?? "")?.icon,
     hearts: r.hearts,
     hearty: r.effect === "hearty",
@@ -229,20 +230,18 @@ export function ResultsPanel({
       : {}),
     num: r.num,
     method: r.method,
-    description: r.description?.[lang] ?? r.description?.en,
+    description: localize(r.description, lang),
     ingredients: r.requirements.map((req) => {
       const id = reqIconId(req, data);
       const ing = id ? byId.get(id) : undefined;
       return {
         icon: ing?.icon,
         label: req.ingredient
-          ? (ing?.name[lang] ?? ing?.name.en ?? req.ingredient)
+          ? (localize(ing?.name, lang) ?? req.ingredient)
           : req.anyOf
             ? req.anyOf
                 .slice(0, 4)
-                .map(
-                  (x) => byId.get(x)?.name[lang] ?? byId.get(x)?.name.en ?? x,
-                )
+                .map((x) => localize(byId.get(x)?.name, lang) ?? x)
                 .join(" / ")
             : t(`category.${req.category}`),
         qty: req.qty,
@@ -257,7 +256,7 @@ export function ResultsPanel({
     const { recipe, result } = entry;
     if (!result) return detailFor(recipe);
     return {
-      title: result.name[lang] ?? result.name.en,
+      title: localize(result.name, lang),
       icon:
         result.recipe?.icon ??
         byId.get(reqIconId(recipe.requirements[0], data) ?? "")?.icon,
@@ -268,10 +267,10 @@ export function ResultsPanel({
       duration: result.duration,
       num: recipe.num,
       method: recipe.method,
-      description: recipe.description?.[lang] ?? recipe.description?.en,
+      description: localize(recipe.description, lang),
       ingredients: result.used.map((u) => ({
         icon: u.ingredient.icon,
-        label: u.ingredient.name[lang] ?? u.ingredient.name.en,
+        label: localize(u.ingredient.name, lang),
         qty: u.qty,
       })),
     };
@@ -282,12 +281,12 @@ export function ResultsPanel({
       const id = reqIconId(req, data);
       const ing = id ? byId.get(id) : undefined;
       const label = req.ingredient
-        ? (ing?.name[lang] ?? ing?.name.en ?? req.ingredient)
+        ? (localize(ing?.name, lang) ?? req.ingredient)
         : req.anyOf
           ? "Any: " +
             req.anyOf
               .slice(0, 3)
-              .map((x) => byId.get(x)?.name.en ?? x)
+              .map((x) => localize(byId.get(x)?.name, lang) ?? x)
               .join("/")
           : (t(`category.${req.category}`) as string);
       return (
@@ -393,8 +392,8 @@ export function ResultsPanel({
               const r = entry.recipe;
               const outcome = entry.result;
               const title = outcome
-                ? (outcome.name[lang] ?? outcome.name.en)
-                : (r.name[lang] ?? r.name.en);
+                ? localize(outcome.name, lang)
+                : localize(r.name, lang);
               const shownEffect = outcome ? outcome.effect : r.effect;
               const shownHearts = outcome ? outcome.hearts : r.hearts;
               const shownEffectLevel = outcome
@@ -456,7 +455,7 @@ export function ResultsPanel({
                       ? outcome.used.map((u, j) => (
                           <span
                             key={j}
-                            title={`${u.ingredient.name[lang] ?? u.ingredient.name.en} ×${u.qty}`}
+                            title={`${localize(u.ingredient.name, lang)} ×${u.qty}`}
                           >
                             <ItemIcon
                               icon={u.ingredient.icon}
@@ -487,23 +486,21 @@ export function ResultsPanel({
                   className="dish-card clickable"
                   key={`e${i}`}
                   aria-label={t("results.openDetails", {
-                    name: result.name[lang] ?? result.name.en,
+                    name: localize(result.name, lang),
                   })}
                   onClick={() =>
                     setSelected({
-                      title: result.name[lang] ?? result.name.en,
+                      title: localize(result.name, lang),
                       icon: "elixir.webp",
                       hearts: result.hearts > 0 ? result.hearts : undefined,
                       hearty: result.effect === "hearty",
                       effect: result.effect,
                       effectLevel: result.effectLevel,
                       duration: result.duration,
-                      description:
-                        result.recipe?.description?.[lang] ??
-                        result.recipe?.description?.en,
+                      description: localize(result.recipe?.description, lang),
                       ingredients: result.used.map((u) => ({
                         icon: u.ingredient.icon,
-                        label: u.ingredient.name[lang] ?? u.ingredient.name.en,
+                        label: localize(u.ingredient.name, lang),
                         qty: u.qty,
                       })),
                     })
@@ -514,7 +511,7 @@ export function ResultsPanel({
                     game={game}
                     alt={result.name.en}
                   />
-                  <h3>{result.name[lang] ?? result.name.en}</h3>
+                  <h3>{localize(result.name, lang)}</h3>
                   <div className="meta">
                     {result.hearts > 0 && <Hearts value={result.hearts} />}
                     {result.effect && (
@@ -538,7 +535,7 @@ export function ResultsPanel({
                     {result.used.map((u, j) => (
                       <span
                         key={j}
-                        title={`${u.ingredient.name[lang] ?? u.ingredient.name.en} ×${u.qty}`}
+                        title={`${localize(u.ingredient.name, lang)} ×${u.qty}`}
                       >
                         <ItemIcon
                           icon={u.ingredient.icon}
@@ -570,11 +567,11 @@ export function ResultsPanel({
                   className="dish-card clickable"
                   key={`s${i}`}
                   aria-label={t("results.openDetails", {
-                    name: s.name[lang] ?? s.name.en,
+                    name: localize(s.name, lang),
                   })}
                   onClick={() =>
                     setSelected({
-                      title: s.name[lang] ?? s.name.en,
+                      title: localize(s.name, lang),
                       icon: s.recipe?.icon ?? s.used[0]?.ingredient.icon,
                       hearts: s.hearts,
                       hearty: s.effect === "hearty",
@@ -583,7 +580,7 @@ export function ResultsPanel({
                       duration: s.duration,
                       ingredients: s.used.map((u) => ({
                         icon: u.ingredient.icon,
-                        label: u.ingredient.name[lang] ?? u.ingredient.name.en,
+                        label: localize(u.ingredient.name, lang),
                         qty: u.qty,
                       })),
                     })
@@ -594,7 +591,7 @@ export function ResultsPanel({
                     game={game}
                     alt={s.name.en}
                   />
-                  <h3>{s.name[lang] ?? s.name.en}</h3>
+                  <h3>{localize(s.name, lang)}</h3>
                   <div className="meta">
                     <Hearts value={s.hearts} hearty={s.effect === "hearty"} />
                     {s.effect && (
@@ -618,7 +615,7 @@ export function ResultsPanel({
                     {s.used.map((u, j) => (
                       <span
                         key={j}
-                        title={`${u.ingredient.name[lang] ?? u.ingredient.name.en} ×${u.qty}`}
+                        title={`${localize(u.ingredient.name, lang)} ×${u.qty}`}
                       >
                         <ItemIcon
                           icon={u.ingredient.icon}
