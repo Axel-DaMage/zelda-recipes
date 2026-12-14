@@ -69,7 +69,11 @@
     "sticky": "Adherente",
     "bright": "Luminoso",
     "warding": "Antiespectral",
-    "gloomy": "Cura de miasma"
+    "gloomy": "Cura de miasma",
+    "rapid": "Nado rápido",
+    "scorching": "Ataque con calor",
+    "biting": "Ataque con frío",
+    "stormy": "Ataque en tormentas"
   },
   "locations": "Se encuentra en",
   "ingredients": "Ingredientes",

@@ -643,6 +643,18 @@ main.layout {
 .ing-tile[data-effect="gloomy"] {
   --eff: #b16bd6;
 }
+.ing-tile[data-effect="rapid"] {
+  --eff: #55d7ff;
+}
+.ing-tile[data-effect="scorching"] {
+  --eff: #ff7043;
+}
+.ing-tile[data-effect="biting"] {
+  --eff: #9de8ff;
+}
+.ing-tile[data-effect="stormy"] {
+  --eff: #e6dc62;
+}
 .ing-tile[data-effect] {
   border-width: 2.5px;
   border-color: var(--eff);

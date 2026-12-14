@@ -1,3991 +1,3995 @@
 [
- {
-  "id": "golden-apple",
-  "name": {
-   "en": "Golden Apple",
-   "es": "Manzana dorada"
-  },
-  "category": "fruit",
-  "hearts": 1.5,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "duration": 20,
-  "icon": "golden-apple.png"
- },
- {
-  "id": "palm-fruit",
-  "name": {
-   "en": "Palm Fruit",
-   "es": "Coco"
-  },
-  "category": "fruit",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "East Necluda",
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "icon": "palm-fruit.png"
- },
- {
-  "id": "hylian-tomato",
-  "name": {
-   "en": "Hylian Tomato",
-   "es": "Tomates hylianos"
-  },
-  "category": "fruit",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "East Necluda",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "icon": "hylian-tomato.png"
- },
- {
-  "id": "apple",
-  "name": {
-   "en": "Apple",
-   "es": "Manzana"
-  },
-  "category": "fruit",
-  "hearts": 0.5,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "icon": "apple.png"
- },
- {
-  "id": "wildberry",
-  "name": {
-   "en": "Wildberry",
-   "es": "Frambuesa"
-  },
-  "category": "fruit",
-  "hearts": 0.5,
-  "effect": null,
-  "locations": [
-   "Gerudo Highlands",
-   "Hebra Mountains"
-  ],
-  "cookable": true,
-  "icon": "wildberry.png"
- },
- {
-  "id": "voltfruit",
-  "name": {
-   "en": "Voltfruit",
-   "es": "Fruta electro"
-  },
-  "category": "fruit",
-  "hearts": 0.5,
-  "effect": "electro",
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "voltfruit.png"
- },
- {
-  "id": "fleet-lotus-seeds",
-  "name": {
-   "en": "Fleet-Lotus Seeds",
-   "es": "Semilla de loto rauda"
-  },
-  "category": "fruit",
-  "hearts": 0.5,
-  "effect": "hasty",
-  "locations": [
-   "Lanayru Great Spring",
-   "Lanayru Wetlands"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "fleet-lotus-seeds.png"
- },
- {
-  "id": "hydromelon",
-  "name": {
-   "en": "Hydromelon",
-   "es": "Sandía gélida"
-  },
-  "category": "fruit",
-  "hearts": 0.5,
-  "effect": "chilly",
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "hydromelon.png"
- },
- {
-  "id": "mighty-bananas",
-  "name": {
-   "en": "Mighty Bananas",
-   "es": "Plátanos recios"
-  },
-  "category": "fruit",
-  "hearts": 0.5,
-  "effect": "mighty",
-  "locations": [
-   "Lake Floria",
-   "Eventide Island"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "mighty-bananas.png"
- },
- {
-  "id": "spicy-pepper",
-  "name": {
-   "en": "Spicy Pepper",
-   "es": "Baya ígnea"
-  },
-  "category": "fruit",
-  "hearts": 0.5,
-  "effect": "spicy",
-  "locations": [
-   "Hyrule Field",
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "spicy-pepper.png"
- },
- {
-  "id": "fire-fruit",
-  "name": {
-   "en": "Fire Fruit",
-   "es": "Fruto ígneo"
-  },
-  "category": "fruit",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Eldin Canyon"
-  ],
-  "cookable": true,
-  "icon": "fire-fruit.png"
- },
- {
-  "id": "ice-fruit",
-  "name": {
-   "en": "Ice Fruit",
-   "es": "Fruto gélido"
-  },
-  "category": "fruit",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Gerudo Highlands",
-   "Hebra Mountains"
-  ],
-  "cookable": true,
-  "icon": "ice-fruit.png"
- },
- {
-  "id": "shock-fruit",
-  "name": {
-   "en": "Shock Fruit",
-   "es": "Fruto eléctrico"
-  },
-  "category": "fruit",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "East Necluda",
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "icon": "shock-fruit.png"
- },
- {
-  "id": "splash-fruit",
-  "name": {
-   "en": "Splash Fruit",
-   "es": "Fruto acuoso"
-  },
-  "category": "fruit",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Lanayru Great Spring",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "icon": "splash-fruit.png"
- },
- {
-  "id": "dazzlefruit",
-  "name": {
-   "en": "Dazzlefruit",
-   "es": "Fruto resplandeciente"
-  },
-  "category": "fruit",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Gerudo Highlands"
-  ],
-  "cookable": true,
-  "icon": "dazzlefruit.png"
- },
- {
-  "id": "bomb-flower",
-  "name": {
-   "en": "Bomb Flower",
-   "es": "Flor bomba"
-  },
-  "category": "fruit",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves The Depths"
-  ],
-  "cookable": true,
-  "icon": "bomb-flower.png"
- },
- {
-  "id": "puffshroom",
-  "name": {
-   "en": "Puffshroom",
-   "es": "Seta exhaladora"
-  },
-  "category": "fruit",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "The Depths"
-  ],
-  "cookable": true,
-  "icon": "puffshroom.png"
- },
- {
-  "id": "muddle-bud",
-  "name": {
-   "en": "Muddle Bud",
-   "es": "Flor aturdidora"
-  },
-  "category": "fruit",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "The Depths"
-  ],
-  "cookable": true,
-  "icon": "muddle-bud.png"
- },
- {
-  "id": "big-hearty-truffle",
-  "name": {
-   "en": "Big Hearty Truffle",
-   "es": "Trufón vivaz"
-  },
-  "category": "mushroom",
-  "hearts": 3,
-  "effect": "hearty",
-  "locations": [
-   "East Necluda",
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "potency": 16,
-  "icon": "big-hearty-truffle.png"
- },
- {
-  "id": "hearty-truffle",
-  "name": {
-   "en": "Hearty Truffle",
-   "es": "Trufa vivaz"
-  },
-  "category": "mushroom",
-  "hearts": 2,
-  "effect": "hearty",
-  "locations": [
-   "Hyrule Field",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "potency": 4,
-  "icon": "hearty-truffle.png"
- },
- {
-  "id": "endura-shroom",
-  "name": {
-   "en": "Endura Shroom",
-   "es": "Seta briosa"
-  },
-  "category": "mushroom",
-  "hearts": 1,
-  "effect": "enduring",
-  "locations": [
-   "North Tabantha Sky Archipelago",
-   "North Necluda Sky Archipelago"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "endura-shroom.png"
- },
- {
-  "id": "rushroom",
-  "name": {
-   "en": "Rushroom",
-   "es": "Seta rauda"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "hasty",
-  "locations": [
-   "Gerudo Highlands",
-   "Tabantha Frontier"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "rushroom.png"
- },
- {
-  "id": "brightcap",
-  "name": {
-   "en": "Brightcap",
-   "es": "Seta luminosa"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "bright",
-  "locations": [
-   "Hyrule Caves"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "brightcap.png"
- },
- {
-  "id": "stamella-shroom",
-  "name": {
-   "en": "Stamella Shroom",
-   "es": "Seta vigorosa"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "energizing",
-  "locations": [
-   "Lanayru Great Spring",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "stamella-shroom.png"
- },
- {
-  "id": "chillshroom",
-  "name": {
-   "en": "Chillshroom",
-   "es": "Seta gélida"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "chilly",
-  "locations": [
-   "Gerudo Highlands",
-   "Hebra Mountains"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "chillshroom.png"
- },
- {
-  "id": "sunshroom",
-  "name": {
-   "en": "Sunshroom",
-   "es": "Seta ígnea"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "spicy",
-  "locations": [
-   "Eldin Canyon",
-   "Gerudo Highlands"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "sunshroom.png"
- },
- {
-  "id": "hylian-shroom",
-  "name": {
-   "en": "Hylian Shroom",
-   "es": "Seta de Hyrule"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "icon": "hylian-shroom.png"
- },
- {
-  "id": "zapshroom",
-  "name": {
-   "en": "Zapshroom",
-   "es": "Seta electro"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "electro",
-  "locations": [
-   "Gerudo Desert",
-   "Lanayru Wetlands"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "zapshroom.png"
- },
- {
-  "id": "silent-shroom",
-  "name": {
-   "en": "Silent Shroom",
-   "es": "Seta sigilosa"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "sneaky",
-  "locations": [
-   "Akkala Highlands",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "silent-shroom.png"
- },
- {
-  "id": "razorshroom",
-  "name": {
-   "en": "Razorshroom",
-   "es": "Seta recia"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "mighty",
-  "locations": [
-   "Great Hyrule Forest",
-   "Tabantha Frontier"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "razorshroom.png"
- },
- {
-  "id": "ironshroom",
-  "name": {
-   "en": "Ironshroom",
-   "es": "Seta robusta"
-  },
-  "category": "mushroom",
-  "hearts": 0.5,
-  "effect": "tough",
-  "locations": [
-   "East Necluda",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "ironshroom.png"
- },
- {
-  "id": "skyshroom",
-  "name": {
-   "en": "Skyshroom",
-   "es": "Seta celeste"
-  },
-  "category": "mushroom",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Great Sky Island",
-   "Thunderhead Isles"
-  ],
-  "cookable": true,
-  "icon": "skyshroom.png"
- },
- {
-  "id": "big-hearty-radish",
-  "name": {
-   "en": "Big Hearty Radish",
-   "es": "Rábano vivaz grande"
-  },
-  "category": "vegetable",
-  "hearts": 4,
-  "effect": "hearty",
-  "locations": [
-   "Thunderhead Isles",
-   "North Necluda Sky Archipelago"
-  ],
-  "cookable": true,
-  "potency": 20,
-  "icon": "big-hearty-radish.png"
- },
- {
-  "id": "hearty-radish",
-  "name": {
-   "en": "Hearty Radish",
-   "es": "Rábano vivaz"
-  },
-  "category": "vegetable",
-  "hearts": 2.5,
-  "effect": "hearty",
-  "locations": [
-   "Lanayru Sky Archipelago",
-   "South Lanayru Sky Archipelago"
-  ],
-  "cookable": true,
-  "potency": 12,
-  "icon": "hearty-radish.png"
- },
- {
-  "id": "endura-carrot",
-  "name": {
-   "en": "Endura Carrot",
-   "es": "Zanahoria briosa"
-  },
-  "category": "vegetable",
-  "hearts": 2,
-  "effect": "enduring",
-  "locations": [
-   "East Necluda",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "potency": 4,
-  "icon": "endura-carrot.png"
- },
- {
-  "id": "hyrule-herb",
-  "name": {
-   "en": "Hyrule Herb",
-   "es": "Hierba de Hyrule"
-  },
-  "category": "vegetable",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "icon": "hyrule-herb.png"
- },
- {
-  "id": "silent-princess",
-  "name": {
-   "en": "Silent Princess",
-   "es": "Princesa de la calma"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "sneaky",
-  "locations": [
-   "Akkala Highlands",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "potency": 3,
-  "icon": "silent-princess.png"
- },
- {
-  "id": "fortified-pumpkin",
-  "name": {
-   "en": "Fortified Pumpkin",
-   "es": "Calabaza robusta"
-  },
-  "category": "vegetable",
-  "hearts": 0.5,
-  "effect": "tough",
-  "locations": [
-   "Kakariko Village",
-   "Hateno Village"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "fortified-pumpkin.png"
- },
- {
-  "id": "sun-pumpkin",
-  "name": {
-   "en": "Sun Pumpkin",
-   "es": "Calabaza luminosa"
-  },
-  "category": "vegetable",
-  "hearts": 0.5,
-  "effect": "gloomy",
-  "locations": [
-   "Hateno Village"
-  ],
-  "cookable": true,
-  "potency": 4,
-  "icon": "sun-pumpkin.png"
- },
- {
-  "id": "swift-carrot",
-  "name": {
-   "en": "Swift Carrot",
-   "es": "Zanahoria rauda"
-  },
-  "category": "vegetable",
-  "hearts": 0.5,
-  "effect": "hasty",
-  "locations": [
-   "Kakariko Village",
-   "Hateno Village"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "swift-carrot.png"
- },
- {
-  "id": "stambulb",
-  "name": {
-   "en": "Stambulb",
-   "es": "Planta de vigor"
-  },
-  "category": "vegetable",
-  "hearts": 0.5,
-  "effect": "energizing",
-  "locations": [
-   "Great Sky Island",
-   "Thunderhead Isles"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "stambulb.png"
- },
- {
-  "id": "korok-frond",
-  "name": {
-   "en": "Korok Frond",
-   "es": "Palma kolog"
-  },
-  "category": "vegetable",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Lanayru Great Spring"
-  ],
-  "cookable": true,
-  "icon": "korok-frond.png"
- },
- {
-  "id": "cool-safflina",
-  "name": {
-   "en": "Cool Safflina",
-   "es": "Hierba gélida"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "chilly",
-  "locations": [
-   "Hebra Mountains",
-   "Tabantha Frontier"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "cool-safflina.png"
- },
- {
-  "id": "warm-safflina",
-  "name": {
-   "en": "Warm Safflina",
-   "es": "Hierba ígnea"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "spicy",
-  "locations": [
-   "Eldin Canyon",
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "warm-safflina.png"
- },
- {
-  "id": "mighty-thistle",
-  "name": {
-   "en": "Mighty Thistle",
-   "es": "Bulbo recio"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "mighty",
-  "locations": [
-   "East Necluda",
-   "Faron Grasslands"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "mighty-thistle.png"
- },
- {
-  "id": "armoranth",
-  "name": {
-   "en": "Armoranth",
-   "es": "Bulbo robusto"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "tough",
-  "locations": [
-   "Hyrule Ridge",
-   "Akkala Highlands"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "armoranth.png"
- },
- {
-  "id": "blue-nightshade",
-  "name": {
-   "en": "Blue Nightshade",
-   "es": "Flor sigilosa"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "sneaky",
-  "locations": [
-   "Great Hyrule Forest",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "blue-nightshade.png"
- },
- {
-  "id": "electric-safflina",
-  "name": {
-   "en": "Electric Safflina",
-   "es": "Hierba electro"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "electro",
-  "locations": [
-   "Gerudo Desert",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "electric-safflina.png"
- },
- {
-  "id": "swift-violet",
-  "name": {
-   "en": "Swift Violet",
-   "es": "Violeta rauda"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "hasty",
-  "locations": [
-   "Hebra Mountains",
-   "Tabantha Frontier"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "swift-violet.png"
- },
- {
-  "id": "sundelion",
-  "name": {
-   "en": "Sundelion",
-   "es": "Solirio"
-  },
-  "category": "vegetable",
-  "hearts": 0,
-  "effect": "gloomy",
-  "locations": [
-   "Hyrule Field",
-   "Eldin Canyon"
-  ],
-  "cookable": true,
-  "potency": 12,
-  "icon": "sundelion.png"
- },
- {
-  "id": "raw-gourmet-meat",
-  "name": {
-   "en": "Raw Gourmet Meat",
-   "es": "Carne de caza XXL"
-  },
-  "category": "meat",
-  "hearts": 3,
-  "effect": null,
-  "locations": [
-   "Dropped by large animals"
-  ],
-  "cookable": true,
-  "icon": "raw-gourmet-meat.png"
- },
- {
-  "id": "raw-whole-bird",
-  "name": {
-   "en": "Raw Whole Bird",
-   "es": "Carne de ave XXL"
-  },
-  "category": "meat",
-  "hearts": 3,
-  "effect": null,
-  "locations": [
-   "Dropped from large birds"
-  ],
-  "cookable": true,
-  "icon": "raw-whole-bird.png"
- },
- {
-  "id": "raw-prime-meat",
-  "name": {
-   "en": "Raw Prime Meat",
-   "es": "Carne de caza XL"
-  },
-  "category": "meat",
-  "hearts": 1.5,
-  "effect": null,
-  "locations": [
-   "Dropped by medium animals"
-  ],
-  "cookable": true,
-  "icon": "raw-prime-meat.png"
- },
- {
-  "id": "raw-bird-thigh",
-  "name": {
-   "en": "Raw Bird Thigh",
-   "es": "Carne de ave XL"
-  },
-  "category": "meat",
-  "hearts": 1.5,
-  "effect": null,
-  "locations": [
-   "Dropped from medium sized birds"
-  ],
-  "cookable": true,
-  "icon": "raw-bird-thigh.png"
- },
- {
-  "id": "raw-meat",
-  "name": {
-   "en": "Raw Meat",
-   "es": "Carne de caza"
-  },
-  "category": "meat",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "Dropped by small animals"
-  ],
-  "cookable": true,
-  "icon": "raw-meat.png"
- },
- {
-  "id": "raw-bird-drumstick",
-  "name": {
-   "en": "Raw Bird Drumstick",
-   "es": "Carne de ave"
-  },
-  "category": "meat",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "Dropped from small birds"
-  ],
-  "cookable": true,
-  "icon": "raw-bird-drumstick.png"
- },
- {
-  "id": "courser-bee-honey",
-  "name": {
-   "en": "Courser Bee Honey",
-   "es": "Miel de vigor"
-  },
-  "category": "seasoning",
-  "hearts": 2,
-  "effect": "energizing",
-  "locations": [
-   "Hyrule Field",
-   "East Necluda"
-  ],
-  "cookable": true,
-  "potency": 2,
-  "icon": "courser-bee-honey.png"
- },
- {
-  "id": "hylian-rice",
-  "name": {
-   "en": "Hylian Rice",
-   "es": "Arroz de Hyrule"
-  },
-  "category": "seasoning",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "East Necluda",
-   "Hateno Village"
-  ],
-  "cookable": true,
-  "duration": 30,
-  "icon": "hylian-rice.png"
- },
- {
-  "id": "bird-egg",
-  "name": {
-   "en": "Bird Egg",
-   "es": "Huevo de ave"
-  },
-  "category": "dairy",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "Hyrule Kingdom"
-  ],
-  "cookable": true,
-  "duration": 60,
-  "icon": "bird-egg.png"
- },
- {
-  "id": "tabantha-wheat",
-  "name": {
-   "en": "Tabantha Wheat",
-   "es": "Trigo de Tabanta"
-  },
-  "category": "seasoning",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "Gerudo Town"
-  ],
-  "cookable": true,
-  "duration": 30,
-  "icon": "tabantha-wheat.png"
- },
- {
-  "id": "hateno-cheese",
-  "name": {
-   "en": "Hateno Cheese",
-   "es": "Queso de Hatelia"
-  },
-  "category": "dairy",
-  "hearts": 1,
-  "effect": null,
-  "locations": [
-   "Hateno Village"
-  ],
-  "cookable": true,
-  "duration": 50,
-  "icon": "hateno-cheese.png"
- },
- {
-  "id": "fresh-milk",
-  "name": {
-   "en": "Fresh Milk",
-   "es": "Leche fresca"
-  },
-  "category": "dairy",
-  "hearts": 0.5,
-  "effect": null,
-  "locations": [
-   "Hateno Village"
-  ],
-  "cookable": true,
-  "duration": 50,
-  "icon": "fresh-milk.png"
- },
- {
-  "id": "acorn",
-  "name": {
-   "en": "Acorn",
-   "es": "Bellota"
-  },
-  "category": "other",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Hyrule Kingdom"
-  ],
-  "cookable": true,
-  "duration": 20,
-  "icon": "acorn.png"
- },
- {
-  "id": "chickaloo-tree-nut",
-  "name": {
-   "en": "Chickaloo Tree Nut",
-   "es": "Fruto de árbol"
-  },
-  "category": "other",
-  "hearts": 0.25,
-  "effect": null,
-  "locations": [
-   "Zora's Domain"
-  ],
-  "cookable": true,
-  "duration": 10,
-  "icon": "chickaloo-tree-nut.png"
- },
- {
-  "id": "cane-sugar",
-  "name": {
-   "en": "Cane Sugar",
-   "es": "Caña de azúcar"
-  },
-  "category": "seasoning",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Goron City",
-   "Rito Village",
-   "Korok Forest"
-  ],
-  "cookable": true,
-  "duration": 50,
-  "icon": "cane-sugar.png"
- },
- {
-  "id": "goron-spice",
-  "name": {
-   "en": "Goron Spice",
-   "es": "Especias goron"
-  },
-  "category": "seasoning",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Goron City"
-  ],
-  "cookable": true,
-  "duration": 60,
-  "icon": "goron-spice.png"
- },
- {
-  "id": "goat-butter",
-  "name": {
-   "en": "Goat Butter",
-   "es": "Manteca de cabra"
-  },
-  "category": "dairy",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Kakariko Village",
-   "Rito Village"
-  ],
-  "cookable": true,
-  "duration": 50,
-  "icon": "goat-butter.png"
- },
- {
-  "id": "monster-extract",
-  "name": {
-   "en": "Monster Extract",
-   "es": "Esencia de monstruo"
-  },
-  "category": "seasoning",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "From Klinton"
-  ],
-  "cookable": true,
-  "icon": "monster-extract.png"
- },
- {
-  "id": "oil-jar",
-  "name": {
-   "en": "Oil Jar",
-   "es": "Tarro de aceite"
-  },
-  "category": "seasoning",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Rito village"
-  ],
-  "cookable": true,
-  "duration": 50,
-  "icon": "oil-jar.png"
- },
- {
-  "id": "dark-clump",
-  "name": {
-   "en": "Dark Clump",
-   "es": "Materia tenebrosa"
-  },
-  "category": "seasoning",
-  "hearts": 0,
-  "effect": "warding",
-  "locations": [
-   "Any Bargainer Statues"
-  ],
-  "cookable": true,
-  "potency": 1,
-  "icon": "dark-clump.png"
- },
- {
-  "id": "rock-salt",
-  "name": {
-   "en": "Rock Salt",
-   "es": "Halita"
-  },
-  "category": "seasoning",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule"
-  ],
-  "cookable": true,
-  "duration": 30,
-  "icon": "rock-salt.png"
- },
- {
-  "id": "star-fragment",
-  "name": {
-   "en": "Star Fragment",
-   "es": "Fragmento de estrella"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Will fall at random"
-  ],
-  "cookable": true,
-  "duration": 60,
-  "icon": "star-fragment.png"
- },
- {
-  "id": "hearty-salmon",
-  "name": {
-   "en": "Hearty Salmon",
-   "es": "Salmón vivaz"
-  },
-  "category": "fish",
-  "hearts": 4,
-  "effect": "hearty",
-  "locations": [],
-  "cookable": true,
-  "potency": 16,
-  "icon": "hearty-salmon.png"
- },
- {
-  "id": "hearty-bass",
-  "name": {
-   "en": "Hearty Bass",
-   "es": "Lubina vivaz"
-  },
-  "category": "fish",
-  "hearts": 2,
-  "effect": "hearty",
-  "locations": [],
-  "cookable": true,
-  "potency": 8,
-  "icon": "hearty-bass.png"
- },
- {
-  "id": "hyrule-bass",
-  "name": {
-   "en": "Hyrule Bass",
-   "es": "Lubina de Hyrule"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "icon": "hyrule-bass.png"
- },
- {
-  "id": "staminoka-bass",
-  "name": {
-   "en": "Staminoka Bass",
-   "es": "Lubina vigorosa"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "energizing",
-  "locations": [],
-  "cookable": true,
-  "potency": 4,
-  "icon": "staminoka-bass.png"
- },
- {
-  "id": "chillfin-trout",
-  "name": {
-   "en": "Chillfin Trout",
-   "es": "Trucha gélida"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "chilly",
-  "locations": [],
-  "cookable": true,
-  "potency": 3,
-  "icon": "chillfin-trout.png"
- },
- {
-  "id": "sizzlefin-trout",
-  "name": {
-   "en": "Sizzlefin Trout",
-   "es": "Trucha ígnea"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "spicy",
-  "locations": [],
-  "cookable": true,
-  "potency": 3,
-  "icon": "sizzlefin-trout.png"
- },
- {
-  "id": "voltfin-trout",
-  "name": {
-   "en": "Voltfin Trout",
-   "es": "Trucha electro"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "electro",
-  "locations": [],
-  "cookable": true,
-  "potency": 3,
-  "icon": "voltfin-trout.png"
- },
- {
-  "id": "stealthfin-trout",
-  "name": {
-   "en": "Stealthfin Trout",
-   "es": "Trucha sigilosa"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "sneaky",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "icon": "stealthfin-trout.png"
- },
- {
-  "id": "mighty-carp",
-  "name": {
-   "en": "Mighty Carp",
-   "es": "Carpa recia"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "mighty",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "icon": "mighty-carp.png"
- },
- {
-  "id": "armored-carp",
-  "name": {
-   "en": "Armored Carp",
-   "es": "Carpa robusta"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "tough",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "icon": "armored-carp.png"
- },
- {
-  "id": "sanke-carp",
-  "name": {
-   "en": "Sanke Carp",
-   "es": "Carpa tricolor"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "icon": "sanke-carp.png"
- },
- {
-  "id": "ancient-arowana",
-  "name": {
-   "en": "Ancient Arowana",
-   "es": "Arowana arcaico"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "icon": "ancient-arowana.png"
- },
- {
-  "id": "glowing-cave-fish",
-  "name": {
-   "en": "Glowing Cave Fish",
-   "es": "Pez cavernario luminoso"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "bright",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "icon": "glowing-cave-fish.png"
- },
- {
-  "id": "mighty-porgy",
-  "name": {
-   "en": "Mighty Porgy",
-   "es": "Dorada recia"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "mighty",
-  "locations": [],
-  "cookable": true,
-  "potency": 3,
-  "icon": "mighty-porgy.png"
- },
- {
-  "id": "armored-porgy",
-  "name": {
-   "en": "Armored Porgy",
-   "es": "Dorada robusta"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "tough",
-  "locations": [],
-  "cookable": true,
-  "potency": 3,
-  "icon": "armored-porgy.png"
- },
- {
-  "id": "sneaky-river-snail",
-  "name": {
-   "en": "Sneaky River Snail",
-   "es": "Caracol sigiloso"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "sneaky",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "icon": "sneaky-river-snail.png"
- },
- {
-  "id": "razorclaw-crab",
-  "name": {
-   "en": "Razorclaw Crab",
-   "es": "Cangrejo recio"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "mighty",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "icon": "razorclaw-crab.png"
- },
- {
-  "id": "ironshell-crab",
-  "name": {
-   "en": "Ironshell Crab",
-   "es": "Cangrejo robusto"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "tough",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "icon": "ironshell-crab.png"
- },
- {
-  "id": "bright-eyed-crab",
-  "name": {
-   "en": "Bright-Eyed Crab",
-   "es": "Cangrejo vigoroso"
-  },
-  "category": "fish",
-  "hearts": 1,
-  "effect": "energizing",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "icon": "bright-eyed-crab.png"
- },
- {
-  "id": "fairy",
-  "name": {
-   "en": "Fairy",
-   "es": "Hada"
-  },
-  "category": "critter",
-  "hearts": 5,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves Hyrule Sky Islands"
-  ],
-  "cookable": true,
-  "critter": true,
-  "icon": "fairy.png"
- },
- {
-  "id": "winterwing-butterfly",
-  "name": {
-   "en": "Winterwing Butterfly",
-   "es": "Mariposa gélida"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "chilly",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "winterwing-butterfly.png"
- },
- {
-  "id": "summerwing-butterfly",
-  "name": {
-   "en": "Summerwing Butterfly",
-   "es": "Mariposa ígnea"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "spicy",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "summerwing-butterfly.png"
- },
- {
-  "id": "thunderwing-butterfly",
-  "name": {
-   "en": "Thunderwing Butterfly",
-   "es": "Mariposa electro"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "electro",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "thunderwing-butterfly.png"
- },
- {
-  "id": "smotherwing-butterfly",
-  "name": {
-   "en": "Smotherwing Butterfly",
-   "es": "Mariposa ignífuga"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "fireproof",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "smotherwing-butterfly.png"
- },
- {
-  "id": "cold-darner",
-  "name": {
-   "en": "Cold Darner",
-   "es": "Libélula gélida"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "chilly",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "cold-darner.png"
- },
- {
-  "id": "warm-darner",
-  "name": {
-   "en": "Warm Darner",
-   "es": "Libélula ígnea"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "spicy",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "warm-darner.png"
- },
- {
-  "id": "electric-darner",
-  "name": {
-   "en": "Electric Darner",
-   "es": "Libélula electro"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "electro",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "electric-darner.png"
- },
- {
-  "id": "energetic-rhino-beetle",
-  "name": {
-   "en": "Energetic Rhino Beetle",
-   "es": "Escarabajo vigoroso"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "energizing",
-  "locations": [],
-  "cookable": true,
-  "potency": 6,
-  "critter": true,
-  "icon": "energetic-rhino-beetle.png"
- },
- {
-  "id": "bladed-rhino-beetle",
-  "name": {
-   "en": "Bladed Rhino Beetle",
-   "es": "Escarabajo recio"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "mighty",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "bladed-rhino-beetle.png"
- },
- {
-  "id": "rugged-rhino-beetle",
-  "name": {
-   "en": "Rugged Rhino Beetle",
-   "es": "Escarabajo robusto"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "tough",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "rugged-rhino-beetle.png"
- },
- {
-  "id": "sunset-firefly",
-  "name": {
-   "en": "Sunset Firefly",
-   "es": "Luciérnaga sigilosa"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "sneaky",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "sunset-firefly.png"
- },
- {
-  "id": "deep-firefly",
-  "name": {
-   "en": "Deep Firefly",
-   "es": "Luciérnaga de las tinieblas"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "bright",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "deep-firefly.png"
- },
- {
-  "id": "restless-cricket",
-  "name": {
-   "en": "Restless Cricket",
-   "es": "Grillo vigoroso"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "energizing",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "restless-cricket.png"
- },
- {
-  "id": "tireless-frog",
-  "name": {
-   "en": "Tireless Frog",
-   "es": "Rana briosa"
-  },
-  "category": "critter",
-  "hearts": 2,
-  "effect": "enduring",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "tireless-frog.png"
- },
- {
-  "id": "hot-footed-frog",
-  "name": {
-   "en": "Hot-Footed Frog",
-   "es": "Rana rauda"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "hasty",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "hot-footed-frog.png"
- },
- {
-  "id": "sticky-frog",
-  "name": {
-   "en": "Sticky Frog",
-   "es": "Rana adherente"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "sticky",
-  "locations": [],
-  "cookable": true,
-  "potency": 2,
-  "critter": true,
-  "icon": "sticky-frog.png"
- },
- {
-  "id": "hearty-lizard",
-  "name": {
-   "en": "Hearty Lizard",
-   "es": "Lagarto vivaz"
-  },
-  "category": "critter",
-  "hearts": 4,
-  "effect": "hearty",
-  "locations": [],
-  "cookable": true,
-  "potency": 16,
-  "critter": true,
-  "icon": "hearty-lizard.png"
- },
- {
-  "id": "hightail-lizard",
-  "name": {
-   "en": "Hightail Lizard",
-   "es": "Lagarto raudo"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "hasty",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "hightail-lizard.png"
- },
- {
-  "id": "fireproof-lizard",
-  "name": {
-   "en": "Fireproof Lizard",
-   "es": "Lagarto ignífugo"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "fireproof",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "fireproof-lizard.png"
- },
- {
-  "id": "sticky-lizard",
-  "name": {
-   "en": "Sticky Lizard",
-   "es": "Lagarto adherente"
-  },
-  "category": "critter",
-  "hearts": 0,
-  "effect": "sticky",
-  "locations": [],
-  "cookable": true,
-  "potency": 1,
-  "critter": true,
-  "icon": "sticky-lizard.png"
- },
- {
-  "id": "diamond",
-  "name": {
-   "en": "Diamond",
-   "es": "Diamante"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Shrines"
-  ],
-  "cookable": false,
-  "icon": "diamond.png"
- },
- {
-  "id": "ruby",
-  "name": {
-   "en": "Ruby",
-   "es": "Rubí"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain"
-  ],
-  "cookable": false,
-  "icon": "ruby.png"
- },
- {
-  "id": "sapphire",
-  "name": {
-   "en": "Sapphire",
-   "es": "Zafiro"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain"
-  ],
-  "cookable": false,
-  "icon": "sapphire.png"
- },
- {
-  "id": "topaz",
-  "name": {
-   "en": "Topaz",
-   "es": "Topacio"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain"
-  ],
-  "cookable": false,
-  "icon": "topaz.png"
- },
- {
-  "id": "opal",
-  "name": {
-   "en": "Opal",
-   "es": "Ópalo"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain"
-  ],
-  "cookable": false,
-  "icon": "opal.png"
- },
- {
-  "id": "amber",
-  "name": {
-   "en": "Amber",
-   "es": "Ámbar"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain"
-  ],
-  "cookable": false,
-  "icon": "amber.png"
- },
- {
-  "id": "luminous-stone",
-  "name": {
-   "en": "Luminous Stone",
-   "es": "Gema luminosa"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Dropped by Luminous Stone Talus Glowing ore deposits"
-  ],
-  "cookable": false,
-  "icon": "luminous-stone.png"
- },
- {
-  "id": "flint",
-  "name": {
-   "en": "Flint",
-   "es": "Pedernal"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule"
-  ],
-  "cookable": false,
-  "icon": "flint.png"
- },
- {
-  "id": "bokoblin-guts",
-  "name": {
-   "en": "Bokoblin Guts",
-   "es": "Víscera de bokoblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 160,
-  "icon": "bokoblin-guts.png"
- },
- {
-  "id": "moblin-guts",
-  "name": {
-   "en": "Moblin Guts",
-   "es": "Víscera de moblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "moblin-guts.png"
- },
- {
-  "id": "horriblin-guts",
-  "name": {
-   "en": "Horriblin Guts",
-   "es": "Víscera de horroblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves Eldin Canyon Deapths"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "horriblin-guts.png"
- },
- {
-  "id": "gibdo-guts",
-  "name": {
-   "en": "Gibdo Guts",
-   "es": "Víscera de gibdo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "gibdo-guts.png"
- },
- {
-  "id": "boss-bokoblin-guts",
-  "name": {
-   "en": "Boss Bokoblin Guts",
-   "es": "Víscera de gran bokoblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 160,
-  "icon": "boss-bokoblin-guts.png"
- },
- {
-  "id": "lynel-guts",
-  "name": {
-   "en": "Lynel Guts",
-   "es": "Víscera de centaleón"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "lynel-guts.png"
- },
- {
-  "id": "gleeok-guts",
-  "name": {
-   "en": "Gleeok Guts",
-   "es": "Víscera de griock"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Canyon",
-   "Gerudo Summit"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "gleeok-guts.png"
- },
- {
-  "id": "frox-guts",
-  "name": {
-   "en": "Frox Guts",
-   "es": "Víscera de anuronte"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 160,
-  "icon": "frox-guts.png"
- },
- {
-  "id": "molduga-guts",
-  "name": {
-   "en": "Molduga Guts",
-   "es": "Víscera de moldora"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "molduga-guts.png"
- },
- {
-  "id": "hinox-guts",
-  "name": {
-   "en": "Hinox Guts",
-   "es": "Víscera de hinox"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Ridge",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "hinox-guts.png"
- },
- {
-  "id": "red-chuchu-jelly",
-  "name": {
-   "en": "Red Chuchu Jelly",
-   "es": "Gelatina ígnea"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Eldin Canyon",
-   "Eldin Mountains"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "red-chuchu-jelly.png"
- },
- {
-  "id": "white-chuchu-jelly",
-  "name": {
-   "en": "White Chuchu Jelly",
-   "es": "Gelatina gélida"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hebra Mountains",
-   "Gerudo Highlands"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "white-chuchu-jelly.png"
- },
- {
-  "id": "yellow-chuchu-jelly",
-  "name": {
-   "en": "Yellow Chuchu Jelly",
-   "es": "Gelatina eléctrica"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "West Necluda",
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "yellow-chuchu-jelly.png"
- },
- {
-  "id": "chuchu-jelly",
-  "name": {
-   "en": "Chuchu Jelly",
-   "es": "Gelatina de chuchu"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "East Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "chuchu-jelly.png"
- },
- {
-  "id": "octo-balloon",
-  "name": {
-   "en": "Octo Balloon",
-   "es": "Globo de octorok"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain",
-   "Eldin Canyon",
-   "Deep Akkala",
-   "Lanayru Great Spring",
-   "West Necluda",
-   "Gerudo Highlands",
-   "Hebra Mountains",
-   "Faron Grasslands",
-   "Water Temple"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "octo-balloon.png"
- },
- {
-  "id": "keese-eyeball",
-  "name": {
-   "en": "Keese Eyeball",
-   "es": "Ojo de keese"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "keese-eyeball.png"
- },
- {
-  "id": "fire-keese-eyeball",
-  "name": {
-   "en": "Fire Keese Eyeball",
-   "es": "Ojo de keese de fuego"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Eldin Mountains"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "fire-keese-eyeball.png"
- },
- {
-  "id": "ice-keese-eyeball",
-  "name": {
-   "en": "Ice Keese Eyeball",
-   "es": "Ojo de keese de hielo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hebra Mountains",
-   "Mount Lanayru"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "ice-keese-eyeball.png"
- },
- {
-  "id": "electric-keese-eyeball",
-  "name": {
-   "en": "Electric Keese Eyeball",
-   "es": "Ojo de keese eléctrico"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "electric-keese-eyeball.png"
- },
- {
-  "id": "octorok-eyeball",
-  "name": {
-   "en": "Octorok Eyeball",
-   "es": "Ojo de octorok"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain",
-   "Eldin Canyon",
-   "Deep Akkala",
-   "Lanayru Great Spring",
-   "West Necluda",
-   "Gerudo Highlands",
-   "Hebra Mountains",
-   "Faron Grasslands",
-   "Water Temple"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "octorok-eyeball.png"
- },
- {
-  "id": "aerocuda-eyeball",
-  "name": {
-   "en": "Aerocuda Eyeball",
-   "es": "Ojo de aerocuda"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Greater Hyrule"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "aerocuda-eyeball.png"
- },
- {
-  "id": "keese-wing",
-  "name": {
-   "en": "Keese Wing",
-   "es": "Ala de keese"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "keese-wing.png"
- },
- {
-  "id": "fire-keese-wing",
-  "name": {
-   "en": "Fire Keese Wing",
-   "es": "Ala de keese de fuego"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Eldin Mountains"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "fire-keese-wing.png"
- },
- {
-  "id": "ice-keese-wing",
-  "name": {
-   "en": "Ice Keese Wing",
-   "es": "Ala de keese de hielo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hebra Mountains",
-   "Mount Lanayru"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "ice-keese-wing.png"
- },
- {
-  "id": "electric-keese-wing",
-  "name": {
-   "en": "Electric Keese Wing",
-   "es": "Ala de keese eléctrico"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "electric-keese-wing.png"
- },
- {
-  "id": "aerocuda-wing",
-  "name": {
-   "en": "Aerocuda Wing",
-   "es": "Ala de aerocuda"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Mountians"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "aerocuda-wing.png"
- },
- {
-  "id": "gibdo-wing",
-  "name": {
-   "en": "Gibdo Wing",
-   "es": "Ala de gibdo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "gibdo-wing.png"
- },
- {
-  "id": "gleeok-wing",
-  "name": {
-   "en": "Gleeok Wing",
-   "es": "Ala de griock"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Canyon",
-   "Gerudo Summit"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "gleeok-wing.png"
- },
- {
-  "id": "molduga-fin",
-  "name": {
-   "en": "Molduga Fin",
-   "es": "Aleta de moldora"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "molduga-fin.png"
- },
- {
-  "id": "bokoblin-horn",
-  "name": {
-   "en": "Bokoblin Horn",
-   "es": "Cuerno de bokoblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "bokoblin-horn.png"
- },
- {
-  "id": "blue-bokoblin-horn",
-  "name": {
-   "en": "Blue Bokoblin Horn",
-   "es": "Cuerno de bokoblin azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Eldin Canyon"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-bokoblin-horn.png"
- },
- {
-  "id": "black-bokoblin-horn",
-  "name": {
-   "en": "Black Bokoblin Horn",
-   "es": "Cuerno de bokoblin negro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "black-bokoblin-horn.png"
- },
- {
-  "id": "silver-bokoblin-horn",
-  "name": {
-   "en": "Silver Bokoblin Horn",
-   "es": "Cuerno de bokoblin plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "{{{location}}}"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "silver-bokoblin-horn.png"
- },
- {
-  "id": "boss-bokoblin-horn",
-  "name": {
-   "en": "Boss Bokoblin Horn",
-   "es": "Cuerno de gran bokoblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "boss-bokoblin-horn.png"
- },
- {
-  "id": "blue-boss-bokoblin-horn",
-  "name": {
-   "en": "Blue Boss Bokoblin Horn",
-   "es": "Cuerno de gran bokoblin azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Lanayru Great Spring"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-boss-bokoblin-horn.png"
- },
- {
-  "id": "black-boss-bokoblin-horn",
-  "name": {
-   "en": "Black Boss Bokoblin Horn",
-   "es": "Cuerno de gran bokoblin negro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "East Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "black-boss-bokoblin-horn.png"
- },
- {
-  "id": "silver-boss-bokoblin-horn",
-  "name": {
-   "en": "Silver Boss Bokoblin Horn",
-   "es": "Cuerno de gran bokoblin plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "{{{location}}}"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "silver-boss-bokoblin-horn.png"
- },
- {
-  "id": "lizalfos-horn",
-  "name": {
-   "en": "Lizalfos Horn",
-   "es": "Cuerno de lizalfos"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Lanayru Wetlands",
-   "Lanayru Great Spring"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "lizalfos-horn.png"
- },
- {
-  "id": "blue-lizalfos-horn",
-  "name": {
-   "en": "Blue Lizalfos Horn",
-   "es": "Cuerno de lizalfos azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Mount Lanayru"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-lizalfos-horn.png"
- },
- {
-  "id": "black-lizalfos-horn",
-  "name": {
-   "en": "Black Lizalfos Horn",
-   "es": "Cuerno de lizalfos negro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert",
-   "East Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "black-lizalfos-horn.png"
- },
- {
-  "id": "silver-lizalfos-horn",
-  "name": {
-   "en": "Silver Lizalfos Horn",
-   "es": "Cuerno de lizalfos plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "silver-lizalfos-horn.png"
- },
- {
-  "id": "fire-breath-lizalfos-horn",
-  "name": {
-   "en": "Fire-Breath Lizalfos Horn",
-   "es": "Cuerno de lizalfos ígneo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Eldin Canyon",
-   "Gerudo Highlands"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "fire-breath-lizalfos-horn.png"
- },
- {
-  "id": "ice-breath-lizalfos-horn",
-  "name": {
-   "en": "Ice-Breath Lizalfos Horn",
-   "es": "Cuerno de lizalfos gélido"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Herba Mountains",
-   "Gerudo Highlands"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "ice-breath-lizalfos-horn.png"
- },
- {
-  "id": "electric-lizalfos-horn",
-  "name": {
-   "en": "Electric Lizalfos Horn",
-   "es": "Cuerno de lizalfos eléctrico"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert",
-   "Faron"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "electric-lizalfos-horn.png"
- },
- {
-  "id": "lynel-saber-horn",
-  "name": {
-   "en": "Lynel Saber Horn",
-   "es": "Cuerno fino de centaleón"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "lynel-saber-horn.png"
- },
- {
-  "id": "blue-maned-lynel-saber-horn",
-  "name": {
-   "en": "Blue-Maned Lynel Saber Horn",
-   "es": "Cuerno fino de centaleón azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Lanayru Great Spring"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-maned-lynel-saber-horn.png"
- },
- {
-  "id": "white-maned-lynel-saber-horn",
-  "name": {
-   "en": "White-Maned Lynel Saber Horn",
-   "es": "Cuerno fino de centaleón blanco"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "white-maned-lynel-saber-horn.png"
- },
- {
-  "id": "silver-lynel-saber-horn",
-  "name": {
-   "en": "Silver Lynel Saber Horn",
-   "es": "Cuerno fino de centaleón plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Central Hyrule",
-   "Faron",
-   "Lanayru",
-   "Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "silver-lynel-saber-horn.png"
- },
- {
-  "id": "soldier-construct-horn",
-  "name": {
-   "en": "Soldier Construct Horn",
-   "es": "Cuerno de gólem recluta"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Great Sky Island",
-   "North Gerudo Sky Archipelago"
-  ],
-  "cookable": true,
-  "icon": "soldier-construct-horn.png"
- },
- {
-  "id": "soldier-construct-ii-horn",
-  "name": {
-   "en": "Soldier Construct II Horn",
-   "es": "Cuerno de gólem soldado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hebra Mountains",
-   "Rising Island Chain"
-  ],
-  "cookable": true,
-  "icon": "soldier-construct-ii-horn.png"
- },
- {
-  "id": "soldier-construct-iii-horn",
-  "name": {
-   "en": "Soldier Construct III Horn",
-   "es": "Cuerno de gólem cabo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Lanayru Sky Archipelago",
-   "Thunderhead Isles"
-  ],
-  "cookable": true,
-  "icon": "soldier-construct-iii-horn.png"
- },
- {
-  "id": "soldier-construct-iv-horn",
-  "name": {
-   "en": "Soldier Construct IV Horn",
-   "es": "Cuerno de gólem sargento"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Location goes here"
-  ],
-  "cookable": true,
-  "icon": "soldier-construct-iv-horn.png"
- },
- {
-  "id": "captain-construct-i-horn",
-  "name": {
-   "en": "Captain Construct I Horn",
-   "es": "Cuerno de gólem brigada"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Great Sky Island",
-   "Rising Island Chain"
-  ],
-  "cookable": true,
-  "icon": "captain-construct-i-horn.png"
- },
- {
-  "id": "captain-construct-ii-horn",
-  "name": {
-   "en": "Captain Construct II Horn",
-   "es": "Cuerno de gólem teniente"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Lanayru Sky Archipelago",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "icon": "captain-construct-ii-horn.png"
- },
- {
-  "id": "captain-construct-iii-horn",
-  "name": {
-   "en": "Captain Construct III Horn",
-   "es": "Cuerno de gólem capitán"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Thyphlo Ruins",
-   "Lanayru Sky Archipelago"
-  ],
-  "cookable": true,
-  "icon": "captain-construct-iii-horn.png"
- },
- {
-  "id": "captain-construct-iv-horn",
-  "name": {
-   "en": "Captain Construct IV Horn",
-   "es": "Cuerno de gólem coronel"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Unknown"
-  ],
-  "cookable": true,
-  "icon": "captain-construct-iv-horn.png"
- },
- {
-  "id": "hinox-toenail",
-  "name": {
-   "en": "Hinox Toenail",
-   "es": "Uña de hinox"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Ridge",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "hinox-toenail.png"
- },
- {
-  "id": "gleeok-flame-horn",
-  "name": {
-   "en": "Gleeok Flame Horn",
-   "es": "Cuerno ígneo de griock"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Eldin Canyon",
-   "Lake Hylia"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "gleeok-flame-horn.png"
- },
- {
-  "id": "gleeok-frost-horn",
-  "name": {
-   "en": "Gleeok Frost Horn",
-   "es": "Cuerno gélido de griock"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Highlands",
-   "Hebra Mountains"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "gleeok-frost-horn.png"
- },
- {
-  "id": "gleeok-thunder-horn",
-  "name": {
-   "en": "Gleeok Thunder Horn",
-   "es": "Cuerno eléctrico de griock"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Faron Grasslands"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "gleeok-thunder-horn.png"
- },
- {
-  "id": "dinraals-horn",
-  "name": {
-   "en": "Dinraal's Horn",
-   "es": "Cuerno de Elden"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 1800,
-  "icon": "dinraals-horn.png"
- },
- {
-  "id": "naydras-horn",
-  "name": {
-   "en": "Naydra's Horn",
-   "es": "Cuerno de Nayen"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 1800,
-  "icon": "naydras-horn.png"
- },
- {
-  "id": "faroshs-horn",
-  "name": {
-   "en": "Farosh's Horn",
-   "es": "Cuerno de Faren"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 1800,
-  "icon": "faroshs-horn.png"
- },
- {
-  "id": "light-dragons-horn",
-  "name": {
-   "en": "Light Dragon's Horn",
-   "es": "Cuerno del dragón blanco"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 1800,
-  "icon": "light-dragons-horn.png"
- },
- {
-  "id": "like-like-stone",
-  "name": {
-   "en": "Like Like Stone",
-   "es": "Gastrolito de like like"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Eldin Mountains"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "like-like-stone.png"
- },
- {
-  "id": "fire-like-stone",
-  "name": {
-   "en": "Fire Like Stone",
-   "es": "Gastrolito de like ígneo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Eldin Mountains"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "fire-like-stone.png"
- },
- {
-  "id": "ice-like-stone",
-  "name": {
-   "en": "Ice Like Stone",
-   "es": "Gastrolito de like gélido"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Mount Lanayru",
-   "Gerudo Highlands"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "ice-like-stone.png"
- },
- {
-  "id": "shock-like-stone",
-  "name": {
-   "en": "Shock Like Stone",
-   "es": "Gastrolito de like eléctrico"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "East Necluda"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "shock-like-stone.png"
- },
- {
-  "id": "moblin-horn",
-  "name": {
-   "en": "Moblin Horn",
-   "es": "Cuerno de moblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "moblin-horn.png"
- },
- {
-  "id": "blue-moblin-horn",
-  "name": {
-   "en": "Blue Moblin Horn",
-   "es": "Cuerno de moblin azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Eldin Canyon"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-moblin-horn.png"
- },
- {
-  "id": "black-moblin-horn",
-  "name": {
-   "en": "Black Moblin Horn",
-   "es": "Cuerno de moblin negro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Highlands",
-   "Deep Akkala"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "black-moblin-horn.png"
- },
- {
-  "id": "silver-moblin-horn",
-  "name": {
-   "en": "Silver Moblin Horn",
-   "es": "Cuerno de moblin plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Kingdom"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "silver-moblin-horn.png"
- },
- {
-  "id": "horriblin-horn",
-  "name": {
-   "en": "Horriblin Horn",
-   "es": "Cuerno de horroblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves Eldin Canyon Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "horriblin-horn.png"
- },
- {
-  "id": "blue-horriblin-horn",
-  "name": {
-   "en": "Blue Horriblin Horn",
-   "es": "Cuerno de horroblin azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-horriblin-horn.png"
- },
- {
-  "id": "black-horriblin-horn",
-  "name": {
-   "en": "Black Horriblin Horn",
-   "es": "Cuerno de horroblin negro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves Gerudo Desert Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "black-horriblin-horn.png"
- },
- {
-  "id": "silver-horriblin-horn",
-  "name": {
-   "en": "Silver Horriblin Horn",
-   "es": "Cuerno de horroblin plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hebra Dark Skeleton"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "silver-horriblin-horn.png"
- },
- {
-  "id": "lynel-hoof",
-  "name": {
-   "en": "Lynel Hoof",
-   "es": "Pezuña de centaleón"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "lynel-hoof.png"
- },
- {
-  "id": "lynel-mace-horn",
-  "name": {
-   "en": "Lynel Mace Horn",
-   "es": "Cuerno pesado de centaleón"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "lynel-mace-horn.png"
- },
- {
-  "id": "blue-maned-lynel-mace-horn",
-  "name": {
-   "en": "Blue-Maned Lynel Mace Horn",
-   "es": "Cuerno pesado de centaleón azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Lanayru Great Spring"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-maned-lynel-mace-horn.png"
- },
- {
-  "id": "white-maned-lynel-mace-horn",
-  "name": {
-   "en": "White-Maned Lynel Mace Horn",
-   "es": "Cuerno pesado de centaleón blanco"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "white-maned-lynel-mace-horn.png"
- },
- {
-  "id": "silver-lynel-mace-horn",
-  "name": {
-   "en": "Silver Lynel Mace Horn",
-   "es": "Cuerno pesado de centaleón plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Central Hyrule",
-   "Faron",
-   "Lanayru",
-   "Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "silver-lynel-mace-horn.png"
- },
- {
-  "id": "hinox-horn",
-  "name": {
-   "en": "Hinox Horn",
-   "es": "Cuerno de hinox"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Ridge",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "hinox-horn.png"
- },
- {
-  "id": "blue-hinox-horn",
-  "name": {
-   "en": "Blue Hinox Horn",
-   "es": "Cuerno de hinox azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "West Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-hinox-horn.png"
- },
- {
-  "id": "black-hinox-horn",
-  "name": {
-   "en": "Black Hinox Horn",
-   "es": "Cuerno de hinox negro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "East Necluda"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "black-hinox-horn.png"
- },
- {
-  "id": "stalnox-horn",
-  "name": {
-   "en": "Stalnox Horn",
-   "es": "Cuerno de hinox esquelético"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "East Necluda",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "stalnox-horn.png"
- },
- {
-  "id": "molduga-jaw",
-  "name": {
-   "en": "Molduga Jaw",
-   "es": "Mandíbula de moldora"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "molduga-jaw.png"
- },
- {
-  "id": "frox-fang",
-  "name": {
-   "en": "Frox Fang",
-   "es": "Gran colmillo de anuronte"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "frox-fang.png"
- },
- {
-  "id": "obsidian-frox-fang",
-  "name": {
-   "en": "Obsidian Frox Fang",
-   "es": "Gran colmillo de anuronte oscuro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert Depths Hyrule Ridge Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "obsidian-frox-fang.png"
- },
- {
-  "id": "blue-white-frox-fang",
-  "name": {
-   "en": "Blue-White Frox Fang",
-   "es": "Gran colmillo de anuronte albo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hebra Mountains Depths Tabantha Frontier Depths"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "blue-white-frox-fang.png"
- },
- {
-  "id": "shard-of-dinraals-spike",
-  "name": {
-   "en": "Shard of Dinraal's Spike",
-   "es": "Roca dracónica de Elden"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 80,
-  "icon": "shard-of-dinraals-spike.png"
- },
- {
-  "id": "shard-of-naydras-spike",
-  "name": {
-   "en": "Shard of Naydra's Spike",
-   "es": "Roca dracónica de Nayen"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 80,
-  "icon": "shard-of-naydras-spike.png"
- },
- {
-  "id": "shard-of-faroshs-spike",
-  "name": {
-   "en": "Shard of Farosh's Spike",
-   "es": "Roca dracónica de Faren"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 80,
-  "icon": "shard-of-faroshs-spike.png"
- },
- {
-  "id": "shard-of-light-dragons-spike",
-  "name": {
-   "en": "Shard of Light Dragon's Spike",
-   "es": "Roca dracónica del dragón blanco"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 80,
-  "icon": "shard-of-light-dragons-spike.png"
- },
- {
-  "id": "lizalfos-tail",
-  "name": {
-   "en": "Lizalfos Tail",
-   "es": "Cola de lizalfos"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Lanayru Wetlands",
-   "Lanayru Great Spring"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "lizalfos-tail.png"
- },
- {
-  "id": "blue-lizalfos-tail",
-  "name": {
-   "en": "Blue Lizalfos Tail",
-   "es": "Cola de lizalfos azul"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert",
-   "Tabantha Frontier"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "blue-lizalfos-tail.png"
- },
- {
-  "id": "black-lizalfos-tail",
-  "name": {
-   "en": "Black Lizalfos Tail",
-   "es": "Cola de lizalfos negro"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Hebra Mountains"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "black-lizalfos-tail.png"
- },
- {
-  "id": "silver-lizalfos-tail",
-  "name": {
-   "en": "Silver Lizalfos Tail",
-   "es": "Cola de lizalfos plateado"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 160,
-  "icon": "silver-lizalfos-tail.png"
- },
- {
-  "id": "fire-breath-lizalfos-tail",
-  "name": {
-   "en": "Fire-Breath Lizalfos Tail",
-   "es": "Cola de lizalfos ígneo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 160,
-  "icon": "fire-breath-lizalfos-tail.png"
- },
- {
-  "id": "ice-breath-lizalfos-tail",
-  "name": {
-   "en": "Ice-Breath Lizalfos Tail",
-   "es": "Cola de lizalfos gélido"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 160,
-  "icon": "ice-breath-lizalfos-tail.png"
- },
- {
-  "id": "electric-lizalfos-tail",
-  "name": {
-   "en": "Electric Lizalfos Tail",
-   "es": "Cola de lizalfos eléctrico"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 160,
-  "icon": "electric-lizalfos-tail.png"
- },
- {
-  "id": "gibdo-bone",
-  "name": {
-   "en": "Gibdo Bone",
-   "es": "Costillar de gibdo"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Gerudo Desert"
-  ],
-  "cookable": true,
-  "duration": 40,
-  "icon": "gibdo-bone.png"
- },
- {
-  "id": "octorok-tentacle",
-  "name": {
-   "en": "Octorok Tentacle",
-   "es": "Tentáculo de octorok"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Death Mountain",
-   "Eldin Canyon",
-   "Deep Akkala",
-   "Lanayru Great Spring",
-   "West Necluda",
-   "Gerudo Highlands",
-   "Hebra Mountains",
-   "Faron Grasslands",
-   "Water Temple"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "octorok-tentacle.png"
- },
- {
-  "id": "bokoblin-fang",
-  "name": {
-   "en": "Bokoblin Fang",
-   "es": "Colmillo de bokoblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 80,
-  "icon": "bokoblin-fang.png"
- },
- {
-  "id": "moblin-fang",
-  "name": {
-   "en": "Moblin Fang",
-   "es": "Colmillo de moblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Central Hyrule Depths"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "moblin-fang.png"
- },
- {
-  "id": "boss-bokoblin-fang",
-  "name": {
-   "en": "Boss Bokoblin Fang",
-   "es": "Colmillo de gran bokoblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field",
-   "Hyrule Ridge"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "boss-bokoblin-fang.png"
- },
- {
-  "id": "hinox-tooth",
-  "name": {
-   "en": "Hinox Tooth",
-   "es": "Colmillo de hinox"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Ridge",
-   "West Necluda"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "hinox-tooth.png"
- },
- {
-  "id": "horriblin-claw",
-  "name": {
-   "en": "Horriblin Claw",
-   "es": "Garra de horroblin"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves Eldin Canyon Deapths"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "horriblin-claw.png"
- },
- {
-  "id": "lizalfos-talon",
-  "name": {
-   "en": "Lizalfos Talon",
-   "es": "Garra de lizalfos"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Lanayru Wetlands",
-   "Lanayru Great Spring"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "lizalfos-talon.png"
- },
- {
-  "id": "frox-fingernail",
-  "name": {
-   "en": "Frox Fingernail",
-   "es": "Uña de anuronte"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Field Skyview Tower"
-  ],
-  "cookable": true,
-  "duration": 80,
-  "icon": "frox-fingernail.png"
- },
- {
-  "id": "dinraals-scale",
-  "name": {
-   "en": "Dinraal's Scale",
-   "es": "Escama de Elden"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 60,
-  "icon": "dinraals-scale.png"
- },
- {
-  "id": "naydras-scale",
-  "name": {
-   "en": "Naydra's Scale",
-   "es": "Escama de Nayen"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 60,
-  "icon": "naydras-scale.png"
- },
- {
-  "id": "faroshs-scale",
-  "name": {
-   "en": "Farosh's Scale",
-   "es": "Escama de Faren"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 60,
-  "icon": "faroshs-scale.png"
- },
- {
-  "id": "light-dragons-scale",
-  "name": {
-   "en": "Light Dragon's Scale",
-   "es": "Escama del dragón blanco"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule"
-  ],
-  "cookable": true,
-  "duration": 60,
-  "icon": "light-dragons-scale.png"
- },
- {
-  "id": "dinraals-claw",
-  "name": {
-   "en": "Dinraal's Claw",
-   "es": "Garra de Elden"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 180,
-  "icon": "dinraals-claw.png"
- },
- {
-  "id": "naydras-claw",
-  "name": {
-   "en": "Naydra's Claw",
-   "es": "Garra de Nayen"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 180,
-  "icon": "naydras-claw.png"
- },
- {
-  "id": "faroshs-claw",
-  "name": {
-   "en": "Farosh's Claw",
-   "es": "Garra de Faren"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 180,
-  "icon": "faroshs-claw.png"
- },
- {
-  "id": "light-dragons-talon",
-  "name": {
-   "en": "Light Dragon's Talon",
-   "es": "Garra del dragón blanco"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 180,
-  "icon": "light-dragons-talon.png"
- },
- {
-  "id": "shard-of-dinraals-fang",
-  "name": {
-   "en": "Shard of Dinraal's Fang",
-   "es": "Colmillo de Elden"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 600,
-  "icon": "shard-of-dinraals-fang.png"
- },
- {
-  "id": "shard-of-naydras-fang",
-  "name": {
-   "en": "Shard of Naydra's Fang",
-   "es": "Colmillo de Nayen"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 600,
-  "icon": "shard-of-naydras-fang.png"
- },
- {
-  "id": "shard-of-faroshs-fang",
-  "name": {
-   "en": "Shard of Farosh's Fang",
-   "es": "Colmillo de Faren"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": true,
-  "duration": 600,
-  "icon": "shard-of-faroshs-fang.png"
- },
- {
-  "id": "shard-of-light-dragons-fang",
-  "name": {
-   "en": "Shard of Light Dragon's Fang",
-   "es": "Colmillo del dragón blanco"
-  },
-  "category": "monster",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule"
-  ],
-  "cookable": true,
-  "duration": 600,
-  "icon": "shard-of-light-dragons-fang.png"
- },
- {
-  "id": "ancient-blade",
-  "name": {
-   "en": "Ancient Blade",
-   "es": "Hoja ancestral"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [],
-  "cookable": false,
-  "icon": "ancient-blade.png"
- },
- {
-  "id": "kings-scale",
-  "name": {
-   "en": "King's Scale",
-   "es": "Escama del rey"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Pristine Sanctum",
-   "Clues to the Sky",
-   "Zora's Domain",
-   "Sidon of the Zora"
-  ],
-  "cookable": false,
-  "icon": "kings-scale.png"
- },
- {
-  "id": "brightbloom-seed",
-  "name": {
-   "en": "Brightbloom Seed",
-   "es": "Semilla luminosa"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves"
-  ],
-  "cookable": true,
-  "icon": "brightbloom-seed.png"
- },
- {
-  "id": "giant-brightbloom-seed",
-  "name": {
-   "en": "Giant Brightbloom Seed",
-   "es": "Gran semilla luminosa"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hyrule Caves"
-  ],
-  "cookable": true,
-  "icon": "giant-brightbloom-seed.png"
- },
- {
-  "id": "hylian-pine-cone",
-  "name": {
-   "en": "Hylian Pine Cone",
-   "es": "Piña hyliana"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hebra Mountains",
-   "Lanayru Great Spring"
-  ],
-  "cookable": false,
-  "icon": "hylian-pine-cone.png"
- },
- {
-  "id": "wood",
-  "name": {
-   "en": "Wood",
-   "es": "Montón de leña"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Cutting tree logs"
-  ],
-  "cookable": false,
-  "icon": "wood.png"
- },
- {
-  "id": "zonaite",
-  "name": {
-   "en": "Zonaite",
-   "es": "Zonnanio"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Hylia Canyon Mine Faloraa Canyon Mine Daphmes Canyon Mine"
-  ],
-  "cookable": false,
-  "icon": "zonaite.png"
- },
- {
-  "id": "large-zonaite",
-  "name": {
-   "en": "Large Zonaite",
-   "es": "Zonnanio grande"
-  },
-  "category": "ore",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Frox",
-   "Obsidian Frox",
-   "Blue-White Frox"
-  ],
-  "cookable": false,
-  "icon": "large-zonaite.png"
- },
- {
-  "id": "zonai-charge",
-  "name": {
-   "en": "Zonai Charge",
-   "es": "Esfera energética zonnan"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Defeating Flux Constructs Forged Constructs"
-  ],
-  "cookable": false,
-  "icon": "zonai-charge.png"
- },
- {
-  "id": "large-zonai-charge",
-  "name": {
-   "en": "Large Zonai Charge",
-   "es": "Gran esfera energética zonnan"
-  },
-  "category": "other",
-  "hearts": 0,
-  "effect": null,
-  "locations": [
-   "Defeating Flux Constructs Forged Constructs"
-  ],
-  "cookable": false,
-  "icon": "large-zonai-charge.png"
- }
+  {
+    "id": "golden-apple",
+    "name": {
+      "en": "Golden Apple",
+      "es": "Manzana dorada"
+    },
+    "category": "fruit",
+    "hearts": 1.5,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "duration": 20,
+    "icon": "golden-apple.png"
+  },
+  {
+    "id": "palm-fruit",
+    "name": {
+      "en": "Palm Fruit",
+      "es": "Coco"
+    },
+    "category": "fruit",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "icon": "palm-fruit.png"
+  },
+  {
+    "id": "hylian-tomato",
+    "name": {
+      "en": "Hylian Tomato",
+      "es": "Tomates hylianos"
+    },
+    "category": "fruit",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "icon": "hylian-tomato.png"
+  },
+  {
+    "id": "apple",
+    "name": {
+      "en": "Apple",
+      "es": "Manzana"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "icon": "apple.png"
+  },
+  {
+    "id": "wildberry",
+    "name": {
+      "en": "Wildberry",
+      "es": "Frambuesa"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "icon": "wildberry.png"
+  },
+  {
+    "id": "voltfruit",
+    "name": {
+      "en": "Voltfruit",
+      "es": "Fruta electro"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "electro",
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "voltfruit.png"
+  },
+  {
+    "id": "fleet-lotus-seeds",
+    "name": {
+      "en": "Fleet-Lotus Seeds",
+      "es": "Semilla de loto rauda"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "hasty",
+    "locations": [
+      "Lanayru Great Spring",
+      "Lanayru Wetlands"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "fleet-lotus-seeds.png"
+  },
+  {
+    "id": "hydromelon",
+    "name": {
+      "en": "Hydromelon",
+      "es": "Sandía gélida"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "chilly",
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "hydromelon.png"
+  },
+  {
+    "id": "mighty-bananas",
+    "name": {
+      "en": "Mighty Bananas",
+      "es": "Plátanos recios"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "mighty",
+    "locations": [
+      "Lake Floria",
+      "Eventide Island"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "mighty-bananas.png"
+  },
+  {
+    "id": "spicy-pepper",
+    "name": {
+      "en": "Spicy Pepper",
+      "es": "Baya ígnea"
+    },
+    "category": "fruit",
+    "hearts": 0.5,
+    "effect": "spicy",
+    "locations": [
+      "Hyrule Field",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "spicy-pepper.png"
+  },
+  {
+    "id": "fire-fruit",
+    "name": {
+      "en": "Fire Fruit",
+      "es": "Fruto ígneo"
+    },
+    "category": "fruit",
+    "hearts": 0.25,
+    "effect": "scorching",
+    "locations": [
+      "Hyrule Field",
+      "Eldin Canyon"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "fire-fruit.png"
+  },
+  {
+    "id": "ice-fruit",
+    "name": {
+      "en": "Ice Fruit",
+      "es": "Fruto gélido"
+    },
+    "category": "fruit",
+    "hearts": 0.25,
+    "effect": "biting",
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "ice-fruit.png"
+  },
+  {
+    "id": "shock-fruit",
+    "name": {
+      "en": "Shock Fruit",
+      "es": "Fruto eléctrico"
+    },
+    "category": "fruit",
+    "hearts": 0.25,
+    "effect": "stormy",
+    "locations": [
+      "East Necluda",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "shock-fruit.png"
+  },
+  {
+    "id": "splash-fruit",
+    "name": {
+      "en": "Splash Fruit",
+      "es": "Fruto acuoso"
+    },
+    "category": "fruit",
+    "hearts": 0.25,
+    "effect": "rapid",
+    "locations": [
+      "Lanayru Great Spring",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "splash-fruit.png"
+  },
+  {
+    "id": "dazzlefruit",
+    "name": {
+      "en": "Dazzlefruit",
+      "es": "Fruto resplandeciente"
+    },
+    "category": "fruit",
+    "hearts": 0.25,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "icon": "dazzlefruit.png"
+  },
+  {
+    "id": "bomb-flower",
+    "name": {
+      "en": "Bomb Flower",
+      "es": "Flor bomba"
+    },
+    "category": "fruit",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves The Depths"
+    ],
+    "cookable": true,
+    "icon": "bomb-flower.png"
+  },
+  {
+    "id": "puffshroom",
+    "name": {
+      "en": "Puffshroom",
+      "es": "Seta exhaladora"
+    },
+    "category": "fruit",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "The Depths"
+    ],
+    "cookable": true,
+    "icon": "puffshroom.png"
+  },
+  {
+    "id": "muddle-bud",
+    "name": {
+      "en": "Muddle Bud",
+      "es": "Flor aturdidora"
+    },
+    "category": "fruit",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "The Depths"
+    ],
+    "cookable": true,
+    "icon": "muddle-bud.png"
+  },
+  {
+    "id": "big-hearty-truffle",
+    "name": {
+      "en": "Big Hearty Truffle",
+      "es": "Trufón vivaz"
+    },
+    "category": "mushroom",
+    "hearts": 3,
+    "effect": "hearty",
+    "locations": [
+      "East Necluda",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "potency": 16,
+    "icon": "big-hearty-truffle.png"
+  },
+  {
+    "id": "hearty-truffle",
+    "name": {
+      "en": "Hearty Truffle",
+      "es": "Trufa vivaz"
+    },
+    "category": "mushroom",
+    "hearts": 2,
+    "effect": "hearty",
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 4,
+    "icon": "hearty-truffle.png"
+  },
+  {
+    "id": "endura-shroom",
+    "name": {
+      "en": "Endura Shroom",
+      "es": "Seta briosa"
+    },
+    "category": "mushroom",
+    "hearts": 1,
+    "effect": "enduring",
+    "locations": [
+      "North Tabantha Sky Archipelago",
+      "North Necluda Sky Archipelago"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "endura-shroom.png"
+  },
+  {
+    "id": "rushroom",
+    "name": {
+      "en": "Rushroom",
+      "es": "Seta rauda"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "hasty",
+    "locations": [
+      "Gerudo Highlands",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "rushroom.png"
+  },
+  {
+    "id": "brightcap",
+    "name": {
+      "en": "Brightcap",
+      "es": "Seta luminosa"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "bright",
+    "locations": [
+      "Hyrule Caves"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "brightcap.png"
+  },
+  {
+    "id": "stamella-shroom",
+    "name": {
+      "en": "Stamella Shroom",
+      "es": "Seta vigorosa"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "energizing",
+    "locations": [
+      "Lanayru Great Spring",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "stamella-shroom.png"
+  },
+  {
+    "id": "chillshroom",
+    "name": {
+      "en": "Chillshroom",
+      "es": "Seta gélida"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "chilly",
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "chillshroom.png"
+  },
+  {
+    "id": "sunshroom",
+    "name": {
+      "en": "Sunshroom",
+      "es": "Seta ígnea"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "spicy",
+    "locations": [
+      "Eldin Canyon",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "sunshroom.png"
+  },
+  {
+    "id": "hylian-shroom",
+    "name": {
+      "en": "Hylian Shroom",
+      "es": "Seta de Hyrule"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "icon": "hylian-shroom.png"
+  },
+  {
+    "id": "zapshroom",
+    "name": {
+      "en": "Zapshroom",
+      "es": "Seta electro"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "electro",
+    "locations": [
+      "Gerudo Desert",
+      "Lanayru Wetlands"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "zapshroom.png"
+  },
+  {
+    "id": "silent-shroom",
+    "name": {
+      "en": "Silent Shroom",
+      "es": "Seta sigilosa"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "sneaky",
+    "locations": [
+      "Akkala Highlands",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "silent-shroom.png"
+  },
+  {
+    "id": "razorshroom",
+    "name": {
+      "en": "Razorshroom",
+      "es": "Seta recia"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "mighty",
+    "locations": [
+      "Great Hyrule Forest",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "razorshroom.png"
+  },
+  {
+    "id": "ironshroom",
+    "name": {
+      "en": "Ironshroom",
+      "es": "Seta robusta"
+    },
+    "category": "mushroom",
+    "hearts": 0.5,
+    "effect": "tough",
+    "locations": [
+      "East Necluda",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "ironshroom.png"
+  },
+  {
+    "id": "skyshroom",
+    "name": {
+      "en": "Skyshroom",
+      "es": "Seta celeste"
+    },
+    "category": "mushroom",
+    "hearts": 0.25,
+    "effect": null,
+    "locations": [
+      "Great Sky Island",
+      "Thunderhead Isles"
+    ],
+    "cookable": true,
+    "icon": "skyshroom.png"
+  },
+  {
+    "id": "big-hearty-radish",
+    "name": {
+      "en": "Big Hearty Radish",
+      "es": "Rábano vivaz grande"
+    },
+    "category": "vegetable",
+    "hearts": 4,
+    "effect": "hearty",
+    "locations": [
+      "Thunderhead Isles",
+      "North Necluda Sky Archipelago"
+    ],
+    "cookable": true,
+    "potency": 20,
+    "icon": "big-hearty-radish.png"
+  },
+  {
+    "id": "hearty-radish",
+    "name": {
+      "en": "Hearty Radish",
+      "es": "Rábano vivaz"
+    },
+    "category": "vegetable",
+    "hearts": 2.5,
+    "effect": "hearty",
+    "locations": [
+      "Lanayru Sky Archipelago",
+      "South Lanayru Sky Archipelago"
+    ],
+    "cookable": true,
+    "potency": 12,
+    "icon": "hearty-radish.png"
+  },
+  {
+    "id": "endura-carrot",
+    "name": {
+      "en": "Endura Carrot",
+      "es": "Zanahoria briosa"
+    },
+    "category": "vegetable",
+    "hearts": 2,
+    "effect": "enduring",
+    "locations": [
+      "East Necluda",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 4,
+    "icon": "endura-carrot.png"
+  },
+  {
+    "id": "hyrule-herb",
+    "name": {
+      "en": "Hyrule Herb",
+      "es": "Hierba de Hyrule"
+    },
+    "category": "vegetable",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "icon": "hyrule-herb.png"
+  },
+  {
+    "id": "silent-princess",
+    "name": {
+      "en": "Silent Princess",
+      "es": "Princesa de la calma"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "sneaky",
+    "locations": [
+      "Akkala Highlands",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 3,
+    "icon": "silent-princess.png"
+  },
+  {
+    "id": "fortified-pumpkin",
+    "name": {
+      "en": "Fortified Pumpkin",
+      "es": "Calabaza robusta"
+    },
+    "category": "vegetable",
+    "hearts": 0.5,
+    "effect": "tough",
+    "locations": [
+      "Kakariko Village",
+      "Hateno Village"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "fortified-pumpkin.png"
+  },
+  {
+    "id": "sun-pumpkin",
+    "name": {
+      "en": "Sun Pumpkin",
+      "es": "Calabaza luminosa"
+    },
+    "category": "vegetable",
+    "hearts": 0.5,
+    "effect": "gloomy",
+    "locations": [
+      "Hateno Village"
+    ],
+    "cookable": true,
+    "potency": 4,
+    "icon": "sun-pumpkin.png"
+  },
+  {
+    "id": "swift-carrot",
+    "name": {
+      "en": "Swift Carrot",
+      "es": "Zanahoria rauda"
+    },
+    "category": "vegetable",
+    "hearts": 0.5,
+    "effect": "hasty",
+    "locations": [
+      "Kakariko Village",
+      "Hateno Village"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "swift-carrot.png"
+  },
+  {
+    "id": "stambulb",
+    "name": {
+      "en": "Stambulb",
+      "es": "Planta de vigor"
+    },
+    "category": "vegetable",
+    "hearts": 0.5,
+    "effect": "energizing",
+    "locations": [
+      "Great Sky Island",
+      "Thunderhead Isles"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "stambulb.png"
+  },
+  {
+    "id": "korok-frond",
+    "name": {
+      "en": "Korok Frond",
+      "es": "Palma kolog"
+    },
+    "category": "vegetable",
+    "hearts": 0.25,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "icon": "korok-frond.png"
+  },
+  {
+    "id": "cool-safflina",
+    "name": {
+      "en": "Cool Safflina",
+      "es": "Hierba gélida"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "chilly",
+    "locations": [
+      "Hebra Mountains",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "cool-safflina.png"
+  },
+  {
+    "id": "warm-safflina",
+    "name": {
+      "en": "Warm Safflina",
+      "es": "Hierba ígnea"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "spicy",
+    "locations": [
+      "Eldin Canyon",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "warm-safflina.png"
+  },
+  {
+    "id": "mighty-thistle",
+    "name": {
+      "en": "Mighty Thistle",
+      "es": "Bulbo recio"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "mighty",
+    "locations": [
+      "East Necluda",
+      "Faron Grasslands"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "mighty-thistle.png"
+  },
+  {
+    "id": "armoranth",
+    "name": {
+      "en": "Armoranth",
+      "es": "Bulbo robusto"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "tough",
+    "locations": [
+      "Hyrule Ridge",
+      "Akkala Highlands"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "armoranth.png"
+  },
+  {
+    "id": "blue-nightshade",
+    "name": {
+      "en": "Blue Nightshade",
+      "es": "Flor sigilosa"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "sneaky",
+    "locations": [
+      "Great Hyrule Forest",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "blue-nightshade.png"
+  },
+  {
+    "id": "electric-safflina",
+    "name": {
+      "en": "Electric Safflina",
+      "es": "Hierba electro"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "electro",
+    "locations": [
+      "Gerudo Desert",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "electric-safflina.png"
+  },
+  {
+    "id": "swift-violet",
+    "name": {
+      "en": "Swift Violet",
+      "es": "Violeta rauda"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "hasty",
+    "locations": [
+      "Hebra Mountains",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "swift-violet.png"
+  },
+  {
+    "id": "sundelion",
+    "name": {
+      "en": "Sundelion",
+      "es": "Solirio"
+    },
+    "category": "vegetable",
+    "hearts": 0,
+    "effect": "gloomy",
+    "locations": [
+      "Hyrule Field",
+      "Eldin Canyon"
+    ],
+    "cookable": true,
+    "potency": 12,
+    "icon": "sundelion.png"
+  },
+  {
+    "id": "raw-gourmet-meat",
+    "name": {
+      "en": "Raw Gourmet Meat",
+      "es": "Carne de caza XXL"
+    },
+    "category": "meat",
+    "hearts": 3,
+    "effect": null,
+    "locations": [
+      "Dropped by large animals"
+    ],
+    "cookable": true,
+    "icon": "raw-gourmet-meat.png"
+  },
+  {
+    "id": "raw-whole-bird",
+    "name": {
+      "en": "Raw Whole Bird",
+      "es": "Carne de ave XXL"
+    },
+    "category": "meat",
+    "hearts": 3,
+    "effect": null,
+    "locations": [
+      "Dropped from large birds"
+    ],
+    "cookable": true,
+    "icon": "raw-whole-bird.png"
+  },
+  {
+    "id": "raw-prime-meat",
+    "name": {
+      "en": "Raw Prime Meat",
+      "es": "Carne de caza XL"
+    },
+    "category": "meat",
+    "hearts": 1.5,
+    "effect": null,
+    "locations": [
+      "Dropped by medium animals"
+    ],
+    "cookable": true,
+    "icon": "raw-prime-meat.png"
+  },
+  {
+    "id": "raw-bird-thigh",
+    "name": {
+      "en": "Raw Bird Thigh",
+      "es": "Carne de ave XL"
+    },
+    "category": "meat",
+    "hearts": 1.5,
+    "effect": null,
+    "locations": [
+      "Dropped from medium sized birds"
+    ],
+    "cookable": true,
+    "icon": "raw-bird-thigh.png"
+  },
+  {
+    "id": "raw-meat",
+    "name": {
+      "en": "Raw Meat",
+      "es": "Carne de caza"
+    },
+    "category": "meat",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Dropped by small animals"
+    ],
+    "cookable": true,
+    "icon": "raw-meat.png"
+  },
+  {
+    "id": "raw-bird-drumstick",
+    "name": {
+      "en": "Raw Bird Drumstick",
+      "es": "Carne de ave"
+    },
+    "category": "meat",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Dropped from small birds"
+    ],
+    "cookable": true,
+    "icon": "raw-bird-drumstick.png"
+  },
+  {
+    "id": "courser-bee-honey",
+    "name": {
+      "en": "Courser Bee Honey",
+      "es": "Miel de vigor"
+    },
+    "category": "seasoning",
+    "hearts": 2,
+    "effect": "energizing",
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "potency": 2,
+    "icon": "courser-bee-honey.png"
+  },
+  {
+    "id": "hylian-rice",
+    "name": {
+      "en": "Hylian Rice",
+      "es": "Arroz de Hyrule"
+    },
+    "category": "seasoning",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "Hateno Village"
+    ],
+    "cookable": true,
+    "duration": 30,
+    "icon": "hylian-rice.png"
+  },
+  {
+    "id": "bird-egg",
+    "name": {
+      "en": "Bird Egg",
+      "es": "Huevo de ave"
+    },
+    "category": "dairy",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Hyrule Kingdom"
+    ],
+    "cookable": true,
+    "duration": 60,
+    "icon": "bird-egg.png"
+  },
+  {
+    "id": "tabantha-wheat",
+    "name": {
+      "en": "Tabantha Wheat",
+      "es": "Trigo de Tabanta"
+    },
+    "category": "seasoning",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Gerudo Town"
+    ],
+    "cookable": true,
+    "duration": 30,
+    "icon": "tabantha-wheat.png"
+  },
+  {
+    "id": "hateno-cheese",
+    "name": {
+      "en": "Hateno Cheese",
+      "es": "Queso de Hatelia"
+    },
+    "category": "dairy",
+    "hearts": 1,
+    "effect": null,
+    "locations": [
+      "Hateno Village"
+    ],
+    "cookable": true,
+    "duration": 50,
+    "icon": "hateno-cheese.png"
+  },
+  {
+    "id": "fresh-milk",
+    "name": {
+      "en": "Fresh Milk",
+      "es": "Leche fresca"
+    },
+    "category": "dairy",
+    "hearts": 0.5,
+    "effect": null,
+    "locations": [
+      "Hateno Village"
+    ],
+    "cookable": true,
+    "duration": 50,
+    "icon": "fresh-milk.png"
+  },
+  {
+    "id": "acorn",
+    "name": {
+      "en": "Acorn",
+      "es": "Bellota"
+    },
+    "category": "other",
+    "hearts": 0.25,
+    "effect": null,
+    "locations": [
+      "Hyrule Kingdom"
+    ],
+    "cookable": true,
+    "duration": 20,
+    "icon": "acorn.png"
+  },
+  {
+    "id": "chickaloo-tree-nut",
+    "name": {
+      "en": "Chickaloo Tree Nut",
+      "es": "Fruto de árbol"
+    },
+    "category": "other",
+    "hearts": 0.25,
+    "effect": null,
+    "locations": [
+      "Zora's Domain"
+    ],
+    "cookable": true,
+    "duration": 10,
+    "icon": "chickaloo-tree-nut.png"
+  },
+  {
+    "id": "cane-sugar",
+    "name": {
+      "en": "Cane Sugar",
+      "es": "Caña de azúcar"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Goron City",
+      "Rito Village",
+      "Korok Forest"
+    ],
+    "cookable": true,
+    "duration": 50,
+    "icon": "cane-sugar.png"
+  },
+  {
+    "id": "goron-spice",
+    "name": {
+      "en": "Goron Spice",
+      "es": "Especias goron"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Goron City"
+    ],
+    "cookable": true,
+    "duration": 60,
+    "icon": "goron-spice.png"
+  },
+  {
+    "id": "goat-butter",
+    "name": {
+      "en": "Goat Butter",
+      "es": "Manteca de cabra"
+    },
+    "category": "dairy",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Kakariko Village",
+      "Rito Village"
+    ],
+    "cookable": true,
+    "duration": 50,
+    "icon": "goat-butter.png"
+  },
+  {
+    "id": "monster-extract",
+    "name": {
+      "en": "Monster Extract",
+      "es": "Esencia de monstruo"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "From Klinton"
+    ],
+    "cookable": true,
+    "icon": "monster-extract.png"
+  },
+  {
+    "id": "oil-jar",
+    "name": {
+      "en": "Oil Jar",
+      "es": "Tarro de aceite"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Rito village"
+    ],
+    "cookable": true,
+    "duration": 50,
+    "icon": "oil-jar.png"
+  },
+  {
+    "id": "dark-clump",
+    "name": {
+      "en": "Dark Clump",
+      "es": "Materia tenebrosa"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": "warding",
+    "locations": [
+      "Any Bargainer Statues"
+    ],
+    "cookable": true,
+    "potency": 1,
+    "icon": "dark-clump.png"
+  },
+  {
+    "id": "rock-salt",
+    "name": {
+      "en": "Rock Salt",
+      "es": "Halita"
+    },
+    "category": "seasoning",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule"
+    ],
+    "cookable": true,
+    "duration": 30,
+    "icon": "rock-salt.png"
+  },
+  {
+    "id": "star-fragment",
+    "name": {
+      "en": "Star Fragment",
+      "es": "Fragmento de estrella"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Will fall at random"
+    ],
+    "cookable": true,
+    "duration": 60,
+    "icon": "star-fragment.png"
+  },
+  {
+    "id": "hearty-salmon",
+    "name": {
+      "en": "Hearty Salmon",
+      "es": "Salmón vivaz"
+    },
+    "category": "fish",
+    "hearts": 4,
+    "effect": "hearty",
+    "locations": [],
+    "cookable": true,
+    "potency": 16,
+    "icon": "hearty-salmon.png"
+  },
+  {
+    "id": "hearty-bass",
+    "name": {
+      "en": "Hearty Bass",
+      "es": "Lubina vivaz"
+    },
+    "category": "fish",
+    "hearts": 2,
+    "effect": "hearty",
+    "locations": [],
+    "cookable": true,
+    "potency": 8,
+    "icon": "hearty-bass.png"
+  },
+  {
+    "id": "hyrule-bass",
+    "name": {
+      "en": "Hyrule Bass",
+      "es": "Lubina de Hyrule"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "icon": "hyrule-bass.png"
+  },
+  {
+    "id": "staminoka-bass",
+    "name": {
+      "en": "Staminoka Bass",
+      "es": "Lubina vigorosa"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "energizing",
+    "locations": [],
+    "cookable": true,
+    "potency": 4,
+    "icon": "staminoka-bass.png"
+  },
+  {
+    "id": "chillfin-trout",
+    "name": {
+      "en": "Chillfin Trout",
+      "es": "Trucha gélida"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "chilly",
+    "locations": [],
+    "cookable": true,
+    "potency": 3,
+    "icon": "chillfin-trout.png"
+  },
+  {
+    "id": "sizzlefin-trout",
+    "name": {
+      "en": "Sizzlefin Trout",
+      "es": "Trucha ígnea"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "spicy",
+    "locations": [],
+    "cookable": true,
+    "potency": 3,
+    "icon": "sizzlefin-trout.png"
+  },
+  {
+    "id": "voltfin-trout",
+    "name": {
+      "en": "Voltfin Trout",
+      "es": "Trucha electro"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "electro",
+    "locations": [],
+    "cookable": true,
+    "potency": 3,
+    "icon": "voltfin-trout.png"
+  },
+  {
+    "id": "stealthfin-trout",
+    "name": {
+      "en": "Stealthfin Trout",
+      "es": "Trucha sigilosa"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "sneaky",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "icon": "stealthfin-trout.png"
+  },
+  {
+    "id": "mighty-carp",
+    "name": {
+      "en": "Mighty Carp",
+      "es": "Carpa recia"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "mighty",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "icon": "mighty-carp.png"
+  },
+  {
+    "id": "armored-carp",
+    "name": {
+      "en": "Armored Carp",
+      "es": "Carpa robusta"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "tough",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "icon": "armored-carp.png"
+  },
+  {
+    "id": "sanke-carp",
+    "name": {
+      "en": "Sanke Carp",
+      "es": "Carpa tricolor"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "icon": "sanke-carp.png"
+  },
+  {
+    "id": "ancient-arowana",
+    "name": {
+      "en": "Ancient Arowana",
+      "es": "Arowana arcaico"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "icon": "ancient-arowana.png"
+  },
+  {
+    "id": "glowing-cave-fish",
+    "name": {
+      "en": "Glowing Cave Fish",
+      "es": "Pez cavernario luminoso"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "bright",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "icon": "glowing-cave-fish.png"
+  },
+  {
+    "id": "mighty-porgy",
+    "name": {
+      "en": "Mighty Porgy",
+      "es": "Dorada recia"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "mighty",
+    "locations": [],
+    "cookable": true,
+    "potency": 3,
+    "icon": "mighty-porgy.png"
+  },
+  {
+    "id": "armored-porgy",
+    "name": {
+      "en": "Armored Porgy",
+      "es": "Dorada robusta"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "tough",
+    "locations": [],
+    "cookable": true,
+    "potency": 3,
+    "icon": "armored-porgy.png"
+  },
+  {
+    "id": "sneaky-river-snail",
+    "name": {
+      "en": "Sneaky River Snail",
+      "es": "Caracol sigiloso"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "sneaky",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "icon": "sneaky-river-snail.png"
+  },
+  {
+    "id": "razorclaw-crab",
+    "name": {
+      "en": "Razorclaw Crab",
+      "es": "Cangrejo recio"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "mighty",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "icon": "razorclaw-crab.png"
+  },
+  {
+    "id": "ironshell-crab",
+    "name": {
+      "en": "Ironshell Crab",
+      "es": "Cangrejo robusto"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "tough",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "icon": "ironshell-crab.png"
+  },
+  {
+    "id": "bright-eyed-crab",
+    "name": {
+      "en": "Bright-Eyed Crab",
+      "es": "Cangrejo vigoroso"
+    },
+    "category": "fish",
+    "hearts": 1,
+    "effect": "energizing",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "icon": "bright-eyed-crab.png"
+  },
+  {
+    "id": "fairy",
+    "name": {
+      "en": "Fairy",
+      "es": "Hada"
+    },
+    "category": "critter",
+    "hearts": 5,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves Hyrule Sky Islands"
+    ],
+    "cookable": true,
+    "critter": true,
+    "icon": "fairy.png"
+  },
+  {
+    "id": "winterwing-butterfly",
+    "name": {
+      "en": "Winterwing Butterfly",
+      "es": "Mariposa gélida"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "chilly",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "winterwing-butterfly.png"
+  },
+  {
+    "id": "summerwing-butterfly",
+    "name": {
+      "en": "Summerwing Butterfly",
+      "es": "Mariposa ígnea"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "spicy",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "summerwing-butterfly.png"
+  },
+  {
+    "id": "thunderwing-butterfly",
+    "name": {
+      "en": "Thunderwing Butterfly",
+      "es": "Mariposa electro"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "electro",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "thunderwing-butterfly.png"
+  },
+  {
+    "id": "smotherwing-butterfly",
+    "name": {
+      "en": "Smotherwing Butterfly",
+      "es": "Mariposa ignífuga"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "fireproof",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "smotherwing-butterfly.png"
+  },
+  {
+    "id": "cold-darner",
+    "name": {
+      "en": "Cold Darner",
+      "es": "Libélula gélida"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "chilly",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "cold-darner.png"
+  },
+  {
+    "id": "warm-darner",
+    "name": {
+      "en": "Warm Darner",
+      "es": "Libélula ígnea"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "spicy",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "warm-darner.png"
+  },
+  {
+    "id": "electric-darner",
+    "name": {
+      "en": "Electric Darner",
+      "es": "Libélula electro"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "electro",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "electric-darner.png"
+  },
+  {
+    "id": "energetic-rhino-beetle",
+    "name": {
+      "en": "Energetic Rhino Beetle",
+      "es": "Escarabajo vigoroso"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "energizing",
+    "locations": [],
+    "cookable": true,
+    "potency": 6,
+    "critter": true,
+    "icon": "energetic-rhino-beetle.png"
+  },
+  {
+    "id": "bladed-rhino-beetle",
+    "name": {
+      "en": "Bladed Rhino Beetle",
+      "es": "Escarabajo recio"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "mighty",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "bladed-rhino-beetle.png"
+  },
+  {
+    "id": "rugged-rhino-beetle",
+    "name": {
+      "en": "Rugged Rhino Beetle",
+      "es": "Escarabajo robusto"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "tough",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "rugged-rhino-beetle.png"
+  },
+  {
+    "id": "sunset-firefly",
+    "name": {
+      "en": "Sunset Firefly",
+      "es": "Luciérnaga sigilosa"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "sneaky",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "sunset-firefly.png"
+  },
+  {
+    "id": "deep-firefly",
+    "name": {
+      "en": "Deep Firefly",
+      "es": "Luciérnaga de las tinieblas"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "bright",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "deep-firefly.png"
+  },
+  {
+    "id": "restless-cricket",
+    "name": {
+      "en": "Restless Cricket",
+      "es": "Grillo vigoroso"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "energizing",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "restless-cricket.png"
+  },
+  {
+    "id": "tireless-frog",
+    "name": {
+      "en": "Tireless Frog",
+      "es": "Rana briosa"
+    },
+    "category": "critter",
+    "hearts": 2,
+    "effect": "enduring",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "tireless-frog.png"
+  },
+  {
+    "id": "hot-footed-frog",
+    "name": {
+      "en": "Hot-Footed Frog",
+      "es": "Rana rauda"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "hasty",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "hot-footed-frog.png"
+  },
+  {
+    "id": "sticky-frog",
+    "name": {
+      "en": "Sticky Frog",
+      "es": "Rana adherente"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "sticky",
+    "locations": [],
+    "cookable": true,
+    "potency": 2,
+    "critter": true,
+    "icon": "sticky-frog.png"
+  },
+  {
+    "id": "hearty-lizard",
+    "name": {
+      "en": "Hearty Lizard",
+      "es": "Lagarto vivaz"
+    },
+    "category": "critter",
+    "hearts": 4,
+    "effect": "hearty",
+    "locations": [],
+    "cookable": true,
+    "potency": 16,
+    "critter": true,
+    "icon": "hearty-lizard.png"
+  },
+  {
+    "id": "hightail-lizard",
+    "name": {
+      "en": "Hightail Lizard",
+      "es": "Lagarto raudo"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "hasty",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "hightail-lizard.png"
+  },
+  {
+    "id": "fireproof-lizard",
+    "name": {
+      "en": "Fireproof Lizard",
+      "es": "Lagarto ignífugo"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "fireproof",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "fireproof-lizard.png"
+  },
+  {
+    "id": "sticky-lizard",
+    "name": {
+      "en": "Sticky Lizard",
+      "es": "Lagarto adherente"
+    },
+    "category": "critter",
+    "hearts": 0,
+    "effect": "sticky",
+    "locations": [],
+    "cookable": true,
+    "potency": 1,
+    "critter": true,
+    "icon": "sticky-lizard.png"
+  },
+  {
+    "id": "diamond",
+    "name": {
+      "en": "Diamond",
+      "es": "Diamante"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Shrines"
+    ],
+    "cookable": true,
+    "icon": "diamond.png"
+  },
+  {
+    "id": "ruby",
+    "name": {
+      "en": "Ruby",
+      "es": "Rubí"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "icon": "ruby.png"
+  },
+  {
+    "id": "sapphire",
+    "name": {
+      "en": "Sapphire",
+      "es": "Zafiro"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "icon": "sapphire.png"
+  },
+  {
+    "id": "topaz",
+    "name": {
+      "en": "Topaz",
+      "es": "Topacio"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "icon": "topaz.png"
+  },
+  {
+    "id": "opal",
+    "name": {
+      "en": "Opal",
+      "es": "Ópalo"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "icon": "opal.png"
+  },
+  {
+    "id": "amber",
+    "name": {
+      "en": "Amber",
+      "es": "Ámbar"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "icon": "amber.png"
+  },
+  {
+    "id": "luminous-stone",
+    "name": {
+      "en": "Luminous Stone",
+      "es": "Gema luminosa"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Dropped by Luminous Stone Talus Glowing ore deposits"
+    ],
+    "cookable": true,
+    "icon": "luminous-stone.png"
+  },
+  {
+    "id": "flint",
+    "name": {
+      "en": "Flint",
+      "es": "Pedernal"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule"
+    ],
+    "cookable": true,
+    "icon": "flint.png"
+  },
+  {
+    "id": "bokoblin-guts",
+    "name": {
+      "en": "Bokoblin Guts",
+      "es": "Víscera de bokoblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 160,
+    "icon": "bokoblin-guts.png"
+  },
+  {
+    "id": "moblin-guts",
+    "name": {
+      "en": "Moblin Guts",
+      "es": "Víscera de moblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "moblin-guts.png"
+  },
+  {
+    "id": "horriblin-guts",
+    "name": {
+      "en": "Horriblin Guts",
+      "es": "Víscera de horroblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves Eldin Canyon Deapths"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "horriblin-guts.png"
+  },
+  {
+    "id": "gibdo-guts",
+    "name": {
+      "en": "Gibdo Guts",
+      "es": "Víscera de gibdo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "gibdo-guts.png"
+  },
+  {
+    "id": "boss-bokoblin-guts",
+    "name": {
+      "en": "Boss Bokoblin Guts",
+      "es": "Víscera de gran bokoblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 160,
+    "icon": "boss-bokoblin-guts.png"
+  },
+  {
+    "id": "lynel-guts",
+    "name": {
+      "en": "Lynel Guts",
+      "es": "Víscera de centaleón"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "lynel-guts.png"
+  },
+  {
+    "id": "gleeok-guts",
+    "name": {
+      "en": "Gleeok Guts",
+      "es": "Víscera de griock"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Canyon",
+      "Gerudo Summit"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "gleeok-guts.png"
+  },
+  {
+    "id": "frox-guts",
+    "name": {
+      "en": "Frox Guts",
+      "es": "Víscera de anuronte"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 160,
+    "icon": "frox-guts.png"
+  },
+  {
+    "id": "molduga-guts",
+    "name": {
+      "en": "Molduga Guts",
+      "es": "Víscera de moldora"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "molduga-guts.png"
+  },
+  {
+    "id": "hinox-guts",
+    "name": {
+      "en": "Hinox Guts",
+      "es": "Víscera de hinox"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Ridge",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "hinox-guts.png"
+  },
+  {
+    "id": "red-chuchu-jelly",
+    "name": {
+      "en": "Red Chuchu Jelly",
+      "es": "Gelatina ígnea"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Canyon",
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "red-chuchu-jelly.png"
+  },
+  {
+    "id": "white-chuchu-jelly",
+    "name": {
+      "en": "White Chuchu Jelly",
+      "es": "Gelatina gélida"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Mountains",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "white-chuchu-jelly.png"
+  },
+  {
+    "id": "yellow-chuchu-jelly",
+    "name": {
+      "en": "Yellow Chuchu Jelly",
+      "es": "Gelatina eléctrica"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda",
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "yellow-chuchu-jelly.png"
+  },
+  {
+    "id": "chuchu-jelly",
+    "name": {
+      "en": "Chuchu Jelly",
+      "es": "Gelatina de chuchu"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "chuchu-jelly.png"
+  },
+  {
+    "id": "octo-balloon",
+    "name": {
+      "en": "Octo Balloon",
+      "es": "Globo de octorok"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain",
+      "Eldin Canyon",
+      "Deep Akkala",
+      "Lanayru Great Spring",
+      "West Necluda",
+      "Gerudo Highlands",
+      "Hebra Mountains",
+      "Faron Grasslands",
+      "Water Temple"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "octo-balloon.png"
+  },
+  {
+    "id": "keese-eyeball",
+    "name": {
+      "en": "Keese Eyeball",
+      "es": "Ojo de keese"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "keese-eyeball.png"
+  },
+  {
+    "id": "fire-keese-eyeball",
+    "name": {
+      "en": "Fire Keese Eyeball",
+      "es": "Ojo de keese de fuego"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "fire-keese-eyeball.png"
+  },
+  {
+    "id": "ice-keese-eyeball",
+    "name": {
+      "en": "Ice Keese Eyeball",
+      "es": "Ojo de keese de hielo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Mountains",
+      "Mount Lanayru"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "ice-keese-eyeball.png"
+  },
+  {
+    "id": "electric-keese-eyeball",
+    "name": {
+      "en": "Electric Keese Eyeball",
+      "es": "Ojo de keese eléctrico"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "electric-keese-eyeball.png"
+  },
+  {
+    "id": "octorok-eyeball",
+    "name": {
+      "en": "Octorok Eyeball",
+      "es": "Ojo de octorok"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain",
+      "Eldin Canyon",
+      "Deep Akkala",
+      "Lanayru Great Spring",
+      "West Necluda",
+      "Gerudo Highlands",
+      "Hebra Mountains",
+      "Faron Grasslands",
+      "Water Temple"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "octorok-eyeball.png"
+  },
+  {
+    "id": "aerocuda-eyeball",
+    "name": {
+      "en": "Aerocuda Eyeball",
+      "es": "Ojo de aerocuda"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Greater Hyrule"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "aerocuda-eyeball.png"
+  },
+  {
+    "id": "keese-wing",
+    "name": {
+      "en": "Keese Wing",
+      "es": "Ala de keese"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "keese-wing.png"
+  },
+  {
+    "id": "fire-keese-wing",
+    "name": {
+      "en": "Fire Keese Wing",
+      "es": "Ala de keese de fuego"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "fire-keese-wing.png"
+  },
+  {
+    "id": "ice-keese-wing",
+    "name": {
+      "en": "Ice Keese Wing",
+      "es": "Ala de keese de hielo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Mountains",
+      "Mount Lanayru"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "ice-keese-wing.png"
+  },
+  {
+    "id": "electric-keese-wing",
+    "name": {
+      "en": "Electric Keese Wing",
+      "es": "Ala de keese eléctrico"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "electric-keese-wing.png"
+  },
+  {
+    "id": "aerocuda-wing",
+    "name": {
+      "en": "Aerocuda Wing",
+      "es": "Ala de aerocuda"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Mountians"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "aerocuda-wing.png"
+  },
+  {
+    "id": "gibdo-wing",
+    "name": {
+      "en": "Gibdo Wing",
+      "es": "Ala de gibdo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "gibdo-wing.png"
+  },
+  {
+    "id": "gleeok-wing",
+    "name": {
+      "en": "Gleeok Wing",
+      "es": "Ala de griock"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Canyon",
+      "Gerudo Summit"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "gleeok-wing.png"
+  },
+  {
+    "id": "molduga-fin",
+    "name": {
+      "en": "Molduga Fin",
+      "es": "Aleta de moldora"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "molduga-fin.png"
+  },
+  {
+    "id": "bokoblin-horn",
+    "name": {
+      "en": "Bokoblin Horn",
+      "es": "Cuerno de bokoblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "bokoblin-horn.png"
+  },
+  {
+    "id": "blue-bokoblin-horn",
+    "name": {
+      "en": "Blue Bokoblin Horn",
+      "es": "Cuerno de bokoblin azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Eldin Canyon"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-bokoblin-horn.png"
+  },
+  {
+    "id": "black-bokoblin-horn",
+    "name": {
+      "en": "Black Bokoblin Horn",
+      "es": "Cuerno de bokoblin negro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "black-bokoblin-horn.png"
+  },
+  {
+    "id": "silver-bokoblin-horn",
+    "name": {
+      "en": "Silver Bokoblin Horn",
+      "es": "Cuerno de bokoblin plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "{{{location}}}"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "silver-bokoblin-horn.png"
+  },
+  {
+    "id": "boss-bokoblin-horn",
+    "name": {
+      "en": "Boss Bokoblin Horn",
+      "es": "Cuerno de gran bokoblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "boss-bokoblin-horn.png"
+  },
+  {
+    "id": "blue-boss-bokoblin-horn",
+    "name": {
+      "en": "Blue Boss Bokoblin Horn",
+      "es": "Cuerno de gran bokoblin azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-boss-bokoblin-horn.png"
+  },
+  {
+    "id": "black-boss-bokoblin-horn",
+    "name": {
+      "en": "Black Boss Bokoblin Horn",
+      "es": "Cuerno de gran bokoblin negro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "black-boss-bokoblin-horn.png"
+  },
+  {
+    "id": "silver-boss-bokoblin-horn",
+    "name": {
+      "en": "Silver Boss Bokoblin Horn",
+      "es": "Cuerno de gran bokoblin plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "{{{location}}}"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "silver-boss-bokoblin-horn.png"
+  },
+  {
+    "id": "lizalfos-horn",
+    "name": {
+      "en": "Lizalfos Horn",
+      "es": "Cuerno de lizalfos"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Wetlands",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "lizalfos-horn.png"
+  },
+  {
+    "id": "blue-lizalfos-horn",
+    "name": {
+      "en": "Blue Lizalfos Horn",
+      "es": "Cuerno de lizalfos azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Mount Lanayru"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-lizalfos-horn.png"
+  },
+  {
+    "id": "black-lizalfos-horn",
+    "name": {
+      "en": "Black Lizalfos Horn",
+      "es": "Cuerno de lizalfos negro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "black-lizalfos-horn.png"
+  },
+  {
+    "id": "silver-lizalfos-horn",
+    "name": {
+      "en": "Silver Lizalfos Horn",
+      "es": "Cuerno de lizalfos plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "silver-lizalfos-horn.png"
+  },
+  {
+    "id": "fire-breath-lizalfos-horn",
+    "name": {
+      "en": "Fire-Breath Lizalfos Horn",
+      "es": "Cuerno de lizalfos ígneo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Canyon",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "fire-breath-lizalfos-horn.png"
+  },
+  {
+    "id": "ice-breath-lizalfos-horn",
+    "name": {
+      "en": "Ice-Breath Lizalfos Horn",
+      "es": "Cuerno de lizalfos gélido"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Herba Mountains",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "ice-breath-lizalfos-horn.png"
+  },
+  {
+    "id": "electric-lizalfos-horn",
+    "name": {
+      "en": "Electric Lizalfos Horn",
+      "es": "Cuerno de lizalfos eléctrico"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert",
+      "Faron"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "electric-lizalfos-horn.png"
+  },
+  {
+    "id": "lynel-saber-horn",
+    "name": {
+      "en": "Lynel Saber Horn",
+      "es": "Cuerno fino de centaleón"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "lynel-saber-horn.png"
+  },
+  {
+    "id": "blue-maned-lynel-saber-horn",
+    "name": {
+      "en": "Blue-Maned Lynel Saber Horn",
+      "es": "Cuerno fino de centaleón azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-maned-lynel-saber-horn.png"
+  },
+  {
+    "id": "white-maned-lynel-saber-horn",
+    "name": {
+      "en": "White-Maned Lynel Saber Horn",
+      "es": "Cuerno fino de centaleón blanco"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "white-maned-lynel-saber-horn.png"
+  },
+  {
+    "id": "silver-lynel-saber-horn",
+    "name": {
+      "en": "Silver Lynel Saber Horn",
+      "es": "Cuerno fino de centaleón plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Central Hyrule",
+      "Faron",
+      "Lanayru",
+      "Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "silver-lynel-saber-horn.png"
+  },
+  {
+    "id": "soldier-construct-horn",
+    "name": {
+      "en": "Soldier Construct Horn",
+      "es": "Cuerno de gólem recluta"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Great Sky Island",
+      "North Gerudo Sky Archipelago"
+    ],
+    "cookable": true,
+    "icon": "soldier-construct-horn.png"
+  },
+  {
+    "id": "soldier-construct-ii-horn",
+    "name": {
+      "en": "Soldier Construct II Horn",
+      "es": "Cuerno de gólem soldado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Mountains",
+      "Rising Island Chain"
+    ],
+    "cookable": true,
+    "icon": "soldier-construct-ii-horn.png"
+  },
+  {
+    "id": "soldier-construct-iii-horn",
+    "name": {
+      "en": "Soldier Construct III Horn",
+      "es": "Cuerno de gólem cabo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Sky Archipelago",
+      "Thunderhead Isles"
+    ],
+    "cookable": true,
+    "icon": "soldier-construct-iii-horn.png"
+  },
+  {
+    "id": "soldier-construct-iv-horn",
+    "name": {
+      "en": "Soldier Construct IV Horn",
+      "es": "Cuerno de gólem sargento"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Location goes here"
+    ],
+    "cookable": true,
+    "icon": "soldier-construct-iv-horn.png"
+  },
+  {
+    "id": "captain-construct-i-horn",
+    "name": {
+      "en": "Captain Construct I Horn",
+      "es": "Cuerno de gólem brigada"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Great Sky Island",
+      "Rising Island Chain"
+    ],
+    "cookable": true,
+    "icon": "captain-construct-i-horn.png"
+  },
+  {
+    "id": "captain-construct-ii-horn",
+    "name": {
+      "en": "Captain Construct II Horn",
+      "es": "Cuerno de gólem teniente"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Sky Archipelago",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "icon": "captain-construct-ii-horn.png"
+  },
+  {
+    "id": "captain-construct-iii-horn",
+    "name": {
+      "en": "Captain Construct III Horn",
+      "es": "Cuerno de gólem capitán"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Thyphlo Ruins",
+      "Lanayru Sky Archipelago"
+    ],
+    "cookable": true,
+    "icon": "captain-construct-iii-horn.png"
+  },
+  {
+    "id": "captain-construct-iv-horn",
+    "name": {
+      "en": "Captain Construct IV Horn",
+      "es": "Cuerno de gólem coronel"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Unknown"
+    ],
+    "cookable": true,
+    "icon": "captain-construct-iv-horn.png"
+  },
+  {
+    "id": "hinox-toenail",
+    "name": {
+      "en": "Hinox Toenail",
+      "es": "Uña de hinox"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Ridge",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "hinox-toenail.png"
+  },
+  {
+    "id": "gleeok-flame-horn",
+    "name": {
+      "en": "Gleeok Flame Horn",
+      "es": "Cuerno ígneo de griock"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Canyon",
+      "Lake Hylia"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "gleeok-flame-horn.png"
+  },
+  {
+    "id": "gleeok-frost-horn",
+    "name": {
+      "en": "Gleeok Frost Horn",
+      "es": "Cuerno gélido de griock"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "gleeok-frost-horn.png"
+  },
+  {
+    "id": "gleeok-thunder-horn",
+    "name": {
+      "en": "Gleeok Thunder Horn",
+      "es": "Cuerno eléctrico de griock"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Faron Grasslands"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "gleeok-thunder-horn.png"
+  },
+  {
+    "id": "dinraals-horn",
+    "name": {
+      "en": "Dinraal's Horn",
+      "es": "Cuerno de Elden"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 1800,
+    "icon": "dinraals-horn.png"
+  },
+  {
+    "id": "naydras-horn",
+    "name": {
+      "en": "Naydra's Horn",
+      "es": "Cuerno de Nayen"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 1800,
+    "icon": "naydras-horn.png"
+  },
+  {
+    "id": "faroshs-horn",
+    "name": {
+      "en": "Farosh's Horn",
+      "es": "Cuerno de Faren"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 1800,
+    "icon": "faroshs-horn.png"
+  },
+  {
+    "id": "light-dragons-horn",
+    "name": {
+      "en": "Light Dragon's Horn",
+      "es": "Cuerno del dragón blanco"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 1800,
+    "icon": "light-dragons-horn.png"
+  },
+  {
+    "id": "like-like-stone",
+    "name": {
+      "en": "Like Like Stone",
+      "es": "Gastrolito de like like"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "like-like-stone.png"
+  },
+  {
+    "id": "fire-like-stone",
+    "name": {
+      "en": "Fire Like Stone",
+      "es": "Gastrolito de like ígneo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Eldin Mountains"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "fire-like-stone.png"
+  },
+  {
+    "id": "ice-like-stone",
+    "name": {
+      "en": "Ice Like Stone",
+      "es": "Gastrolito de like gélido"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Mount Lanayru",
+      "Gerudo Highlands"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "ice-like-stone.png"
+  },
+  {
+    "id": "shock-like-stone",
+    "name": {
+      "en": "Shock Like Stone",
+      "es": "Gastrolito de like eléctrico"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "shock-like-stone.png"
+  },
+  {
+    "id": "moblin-horn",
+    "name": {
+      "en": "Moblin Horn",
+      "es": "Cuerno de moblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "moblin-horn.png"
+  },
+  {
+    "id": "blue-moblin-horn",
+    "name": {
+      "en": "Blue Moblin Horn",
+      "es": "Cuerno de moblin azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Eldin Canyon"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-moblin-horn.png"
+  },
+  {
+    "id": "black-moblin-horn",
+    "name": {
+      "en": "Black Moblin Horn",
+      "es": "Cuerno de moblin negro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Highlands",
+      "Deep Akkala"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "black-moblin-horn.png"
+  },
+  {
+    "id": "silver-moblin-horn",
+    "name": {
+      "en": "Silver Moblin Horn",
+      "es": "Cuerno de moblin plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Kingdom"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "silver-moblin-horn.png"
+  },
+  {
+    "id": "horriblin-horn",
+    "name": {
+      "en": "Horriblin Horn",
+      "es": "Cuerno de horroblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves Eldin Canyon Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "horriblin-horn.png"
+  },
+  {
+    "id": "blue-horriblin-horn",
+    "name": {
+      "en": "Blue Horriblin Horn",
+      "es": "Cuerno de horroblin azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-horriblin-horn.png"
+  },
+  {
+    "id": "black-horriblin-horn",
+    "name": {
+      "en": "Black Horriblin Horn",
+      "es": "Cuerno de horroblin negro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves Gerudo Desert Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "black-horriblin-horn.png"
+  },
+  {
+    "id": "silver-horriblin-horn",
+    "name": {
+      "en": "Silver Horriblin Horn",
+      "es": "Cuerno de horroblin plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Dark Skeleton"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "silver-horriblin-horn.png"
+  },
+  {
+    "id": "lynel-hoof",
+    "name": {
+      "en": "Lynel Hoof",
+      "es": "Pezuña de centaleón"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "lynel-hoof.png"
+  },
+  {
+    "id": "lynel-mace-horn",
+    "name": {
+      "en": "Lynel Mace Horn",
+      "es": "Cuerno pesado de centaleón"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "lynel-mace-horn.png"
+  },
+  {
+    "id": "blue-maned-lynel-mace-horn",
+    "name": {
+      "en": "Blue-Maned Lynel Mace Horn",
+      "es": "Cuerno pesado de centaleón azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-maned-lynel-mace-horn.png"
+  },
+  {
+    "id": "white-maned-lynel-mace-horn",
+    "name": {
+      "en": "White-Maned Lynel Mace Horn",
+      "es": "Cuerno pesado de centaleón blanco"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "white-maned-lynel-mace-horn.png"
+  },
+  {
+    "id": "silver-lynel-mace-horn",
+    "name": {
+      "en": "Silver Lynel Mace Horn",
+      "es": "Cuerno pesado de centaleón plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Central Hyrule",
+      "Faron",
+      "Lanayru",
+      "Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "silver-lynel-mace-horn.png"
+  },
+  {
+    "id": "hinox-horn",
+    "name": {
+      "en": "Hinox Horn",
+      "es": "Cuerno de hinox"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Ridge",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "hinox-horn.png"
+  },
+  {
+    "id": "blue-hinox-horn",
+    "name": {
+      "en": "Blue Hinox Horn",
+      "es": "Cuerno de hinox azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-hinox-horn.png"
+  },
+  {
+    "id": "black-hinox-horn",
+    "name": {
+      "en": "Black Hinox Horn",
+      "es": "Cuerno de hinox negro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "East Necluda"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "black-hinox-horn.png"
+  },
+  {
+    "id": "stalnox-horn",
+    "name": {
+      "en": "Stalnox Horn",
+      "es": "Cuerno de hinox esquelético"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "East Necluda",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "stalnox-horn.png"
+  },
+  {
+    "id": "molduga-jaw",
+    "name": {
+      "en": "Molduga Jaw",
+      "es": "Mandíbula de moldora"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "molduga-jaw.png"
+  },
+  {
+    "id": "frox-fang",
+    "name": {
+      "en": "Frox Fang",
+      "es": "Gran colmillo de anuronte"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "frox-fang.png"
+  },
+  {
+    "id": "obsidian-frox-fang",
+    "name": {
+      "en": "Obsidian Frox Fang",
+      "es": "Gran colmillo de anuronte oscuro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert Depths Hyrule Ridge Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "obsidian-frox-fang.png"
+  },
+  {
+    "id": "blue-white-frox-fang",
+    "name": {
+      "en": "Blue-White Frox Fang",
+      "es": "Gran colmillo de anuronte albo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Mountains Depths Tabantha Frontier Depths"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "blue-white-frox-fang.png"
+  },
+  {
+    "id": "shard-of-dinraals-spike",
+    "name": {
+      "en": "Shard of Dinraal's Spike",
+      "es": "Roca dracónica de Elden"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 80,
+    "icon": "shard-of-dinraals-spike.png"
+  },
+  {
+    "id": "shard-of-naydras-spike",
+    "name": {
+      "en": "Shard of Naydra's Spike",
+      "es": "Roca dracónica de Nayen"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 80,
+    "icon": "shard-of-naydras-spike.png"
+  },
+  {
+    "id": "shard-of-faroshs-spike",
+    "name": {
+      "en": "Shard of Farosh's Spike",
+      "es": "Roca dracónica de Faren"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 80,
+    "icon": "shard-of-faroshs-spike.png"
+  },
+  {
+    "id": "shard-of-light-dragons-spike",
+    "name": {
+      "en": "Shard of Light Dragon's Spike",
+      "es": "Roca dracónica del dragón blanco"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 80,
+    "icon": "shard-of-light-dragons-spike.png"
+  },
+  {
+    "id": "lizalfos-tail",
+    "name": {
+      "en": "Lizalfos Tail",
+      "es": "Cola de lizalfos"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Wetlands",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "lizalfos-tail.png"
+  },
+  {
+    "id": "blue-lizalfos-tail",
+    "name": {
+      "en": "Blue Lizalfos Tail",
+      "es": "Cola de lizalfos azul"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert",
+      "Tabantha Frontier"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "blue-lizalfos-tail.png"
+  },
+  {
+    "id": "black-lizalfos-tail",
+    "name": {
+      "en": "Black Lizalfos Tail",
+      "es": "Cola de lizalfos negro"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Hebra Mountains"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "black-lizalfos-tail.png"
+  },
+  {
+    "id": "silver-lizalfos-tail",
+    "name": {
+      "en": "Silver Lizalfos Tail",
+      "es": "Cola de lizalfos plateado"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 160,
+    "icon": "silver-lizalfos-tail.png"
+  },
+  {
+    "id": "fire-breath-lizalfos-tail",
+    "name": {
+      "en": "Fire-Breath Lizalfos Tail",
+      "es": "Cola de lizalfos ígneo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 160,
+    "icon": "fire-breath-lizalfos-tail.png"
+  },
+  {
+    "id": "ice-breath-lizalfos-tail",
+    "name": {
+      "en": "Ice-Breath Lizalfos Tail",
+      "es": "Cola de lizalfos gélido"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 160,
+    "icon": "ice-breath-lizalfos-tail.png"
+  },
+  {
+    "id": "electric-lizalfos-tail",
+    "name": {
+      "en": "Electric Lizalfos Tail",
+      "es": "Cola de lizalfos eléctrico"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 160,
+    "icon": "electric-lizalfos-tail.png"
+  },
+  {
+    "id": "gibdo-bone",
+    "name": {
+      "en": "Gibdo Bone",
+      "es": "Costillar de gibdo"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Gerudo Desert"
+    ],
+    "cookable": true,
+    "duration": 40,
+    "icon": "gibdo-bone.png"
+  },
+  {
+    "id": "octorok-tentacle",
+    "name": {
+      "en": "Octorok Tentacle",
+      "es": "Tentáculo de octorok"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Death Mountain",
+      "Eldin Canyon",
+      "Deep Akkala",
+      "Lanayru Great Spring",
+      "West Necluda",
+      "Gerudo Highlands",
+      "Hebra Mountains",
+      "Faron Grasslands",
+      "Water Temple"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "octorok-tentacle.png"
+  },
+  {
+    "id": "bokoblin-fang",
+    "name": {
+      "en": "Bokoblin Fang",
+      "es": "Colmillo de bokoblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 80,
+    "icon": "bokoblin-fang.png"
+  },
+  {
+    "id": "moblin-fang",
+    "name": {
+      "en": "Moblin Fang",
+      "es": "Colmillo de moblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Central Hyrule Depths"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "moblin-fang.png"
+  },
+  {
+    "id": "boss-bokoblin-fang",
+    "name": {
+      "en": "Boss Bokoblin Fang",
+      "es": "Colmillo de gran bokoblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field",
+      "Hyrule Ridge"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "boss-bokoblin-fang.png"
+  },
+  {
+    "id": "hinox-tooth",
+    "name": {
+      "en": "Hinox Tooth",
+      "es": "Colmillo de hinox"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Ridge",
+      "West Necluda"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "hinox-tooth.png"
+  },
+  {
+    "id": "horriblin-claw",
+    "name": {
+      "en": "Horriblin Claw",
+      "es": "Garra de horroblin"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves Eldin Canyon Deapths"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "horriblin-claw.png"
+  },
+  {
+    "id": "lizalfos-talon",
+    "name": {
+      "en": "Lizalfos Talon",
+      "es": "Garra de lizalfos"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Lanayru Wetlands",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "lizalfos-talon.png"
+  },
+  {
+    "id": "frox-fingernail",
+    "name": {
+      "en": "Frox Fingernail",
+      "es": "Uña de anuronte"
+    },
+    "category": "monster",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Field Skyview Tower"
+    ],
+    "cookable": true,
+    "duration": 80,
+    "icon": "frox-fingernail.png"
+  },
+  {
+    "id": "dinraals-scale",
+    "name": {
+      "en": "Dinraal's Scale",
+      "es": "Escama de Elden"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 60,
+    "icon": "dinraals-scale.png"
+  },
+  {
+    "id": "naydras-scale",
+    "name": {
+      "en": "Naydra's Scale",
+      "es": "Escama de Nayen"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 60,
+    "icon": "naydras-scale.png"
+  },
+  {
+    "id": "faroshs-scale",
+    "name": {
+      "en": "Farosh's Scale",
+      "es": "Escama de Faren"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 60,
+    "icon": "faroshs-scale.png"
+  },
+  {
+    "id": "light-dragons-scale",
+    "name": {
+      "en": "Light Dragon's Scale",
+      "es": "Escama del dragón blanco"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule"
+    ],
+    "cookable": true,
+    "duration": 60,
+    "icon": "light-dragons-scale.png"
+  },
+  {
+    "id": "dinraals-claw",
+    "name": {
+      "en": "Dinraal's Claw",
+      "es": "Garra de Elden"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 180,
+    "icon": "dinraals-claw.png"
+  },
+  {
+    "id": "naydras-claw",
+    "name": {
+      "en": "Naydra's Claw",
+      "es": "Garra de Nayen"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 180,
+    "icon": "naydras-claw.png"
+  },
+  {
+    "id": "faroshs-claw",
+    "name": {
+      "en": "Farosh's Claw",
+      "es": "Garra de Faren"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 180,
+    "icon": "faroshs-claw.png"
+  },
+  {
+    "id": "light-dragons-talon",
+    "name": {
+      "en": "Light Dragon's Talon",
+      "es": "Garra del dragón blanco"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 180,
+    "icon": "light-dragons-talon.png"
+  },
+  {
+    "id": "shard-of-dinraals-fang",
+    "name": {
+      "en": "Shard of Dinraal's Fang",
+      "es": "Colmillo de Elden"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 600,
+    "icon": "shard-of-dinraals-fang.png"
+  },
+  {
+    "id": "shard-of-naydras-fang",
+    "name": {
+      "en": "Shard of Naydra's Fang",
+      "es": "Colmillo de Nayen"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 600,
+    "icon": "shard-of-naydras-fang.png"
+  },
+  {
+    "id": "shard-of-faroshs-fang",
+    "name": {
+      "en": "Shard of Farosh's Fang",
+      "es": "Colmillo de Faren"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": true,
+    "duration": 600,
+    "icon": "shard-of-faroshs-fang.png"
+  },
+  {
+    "id": "shard-of-light-dragons-fang",
+    "name": {
+      "en": "Shard of Light Dragon's Fang",
+      "es": "Colmillo del dragón blanco"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule"
+    ],
+    "cookable": true,
+    "duration": 600,
+    "icon": "shard-of-light-dragons-fang.png"
+  },
+  {
+    "id": "ancient-blade",
+    "name": {
+      "en": "Ancient Blade",
+      "es": "Hoja ancestral"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [],
+    "cookable": false,
+    "icon": "ancient-blade.png"
+  },
+  {
+    "id": "kings-scale",
+    "name": {
+      "en": "King's Scale",
+      "es": "Escama del rey"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Pristine Sanctum",
+      "Clues to the Sky",
+      "Zora's Domain",
+      "Sidon of the Zora"
+    ],
+    "cookable": true,
+    "icon": "kings-scale.png"
+  },
+  {
+    "id": "brightbloom-seed",
+    "name": {
+      "en": "Brightbloom Seed",
+      "es": "Semilla luminosa"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves"
+    ],
+    "cookable": true,
+    "icon": "brightbloom-seed.png"
+  },
+  {
+    "id": "giant-brightbloom-seed",
+    "name": {
+      "en": "Giant Brightbloom Seed",
+      "es": "Gran semilla luminosa"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hyrule Caves"
+    ],
+    "cookable": true,
+    "icon": "giant-brightbloom-seed.png"
+  },
+  {
+    "id": "hylian-pine-cone",
+    "name": {
+      "en": "Hylian Pine Cone",
+      "es": "Piña hyliana"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hebra Mountains",
+      "Lanayru Great Spring"
+    ],
+    "cookable": true,
+    "icon": "hylian-pine-cone.png"
+  },
+  {
+    "id": "wood",
+    "name": {
+      "en": "Wood",
+      "es": "Montón de leña"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Cutting tree logs"
+    ],
+    "cookable": true,
+    "icon": "wood.png"
+  },
+  {
+    "id": "zonaite",
+    "name": {
+      "en": "Zonaite",
+      "es": "Zonnanio"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Hylia Canyon Mine Faloraa Canyon Mine Daphmes Canyon Mine"
+    ],
+    "cookable": true,
+    "icon": "zonaite.png"
+  },
+  {
+    "id": "large-zonaite",
+    "name": {
+      "en": "Large Zonaite",
+      "es": "Zonnanio grande"
+    },
+    "category": "ore",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Frox",
+      "Obsidian Frox",
+      "Blue-White Frox"
+    ],
+    "cookable": true,
+    "icon": "large-zonaite.png"
+  },
+  {
+    "id": "zonai-charge",
+    "name": {
+      "en": "Zonai Charge",
+      "es": "Esfera energética zonnan"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Defeating Flux Constructs Forged Constructs"
+    ],
+    "cookable": true,
+    "icon": "zonai-charge.png"
+  },
+  {
+    "id": "large-zonai-charge",
+    "name": {
+      "en": "Large Zonai Charge",
+      "es": "Gran esfera energética zonnan"
+    },
+    "category": "other",
+    "hearts": 0,
+    "effect": null,
+    "locations": [
+      "Defeating Flux Constructs Forged Constructs"
+    ],
+    "cookable": true,
+    "icon": "large-zonai-charge.png"
+  }
 ]

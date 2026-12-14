@@ -29,7 +29,11 @@ export type EffectId =
   | "sticky"
   | "bright"
   | "warding"
-  | "gloomy";
+  | "gloomy"
+  | "rapid"
+  | "scorching"
+  | "biting"
+  | "stormy";
 
 export interface LocalizedText {
   en: string;
@@ -67,6 +71,10 @@ export interface RecipeRequirement {
   /** or any member of this named group (e.g. 'any-fruit') */
   anyOf?: string[];
   qty: number;
+  /** true when qty represents different material types (e.g. copious dishes) */
+  distinct?: boolean;
+  /** shared key when distinctness spans multiple requirement slots */
+  distinctKey?: string;
 }
 
 export type CookMethod = "pot" | "fire" | "freeze" | "hot-spring";
