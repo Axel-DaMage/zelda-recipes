@@ -221,6 +221,31 @@ main.layout {
   .ingredient-grid {
     max-height: 55vh;
   }
+  /* larger touch targets on mobile */
+  .game-switch button,
+  .lang-dropdown > .lang,
+  .game-switch-btn {
+    height: 44px;
+  }
+  .lang-dropdown > .lang,
+  .game-switch-btn {
+    width: 44px;
+  }
+  .ing-tile .ctrl button {
+    flex: 1;
+    min-width: 0;
+    height: 2rem;
+    font-size: 0.9rem;
+  }
+  .carousel-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.3rem;
+  }
+  footer.foot a,
+  footer.foot button.linklike {
+    padding: 0.35rem 0.5rem;
+  }
 }
 
 .panel {
@@ -283,12 +308,31 @@ main.layout {
   border-radius: 0.6rem;
   padding: 0.5rem 0.35rem;
   text-align: center;
-  cursor: pointer;
   user-select: none;
   transition:
     transform 0.15s ease,
     border-color 0.15s,
     box-shadow 0.15s;
+}
+/* The tile's main click target is a real button stretched across the tile;
+   the −/+ controls stay as separate sibling buttons so no interactive
+   element is nested inside another. */
+.ing-tile .tile-btn {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+.ing-tile .tile-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+  border-radius: 0.45rem;
 }
 .ing-tile:hover {
   z-index: 5;
@@ -406,9 +450,12 @@ main.layout {
   right: 0.15rem;
 }
 
-/* dish card — styled after the in-game recipe book */
+/* dish card — styled after the in-game recipe book (rendered as <button>) */
 .dish-card {
   flex: 0 0 168px;
+  font: inherit;
+  color: inherit;
+  appearance: none;
   background: linear-gradient(
     165deg,
     var(--dish-card),
@@ -682,7 +729,8 @@ main.layout {
     transform 0.15s,
     box-shadow 0.15s;
 }
-.dish-card.clickable:hover {
+.dish-card.clickable:hover,
+.dish-card.clickable:focus-visible {
   transform: translateY(-3px);
   box-shadow:
     0 10px 24px rgba(0, 0, 0, 0.5),
@@ -963,4 +1011,44 @@ footer.foot svg {
   font-family: "Cinzel", serif;
   letter-spacing: 0.08em;
   opacity: 0.9;
+}
+
+/* ---- accessibility: visible keyboard focus ---- */
+/* :focus-visible only matches keyboard/programmatic focus, so mouse users
+   never see these outlines. */
+.app :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.app :focus:not(:focus-visible) {
+  outline: none;
+}
+/* The parchment recipe modal is light — keep the ring readable on it. */
+.recipe-modal :focus-visible {
+  outline-color: #6b5f2e;
+}
+/* Dialog containers get programmatic focus via tabindex=-1; the ring belongs
+   on the interactive elements inside, not on the dialog box itself. */
+.recipe-modal:focus-visible,
+.legal-modal:focus-visible {
+  outline: none;
+}
+/* Keyboard focus on a tile's main button also lights up the tile frame. */
+.ing-tile:focus-within {
+  border-color: var(--accent);
+}
+
+/* ---- reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .app::before {
+    animation: none;
+  }
 }

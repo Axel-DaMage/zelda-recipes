@@ -16,7 +16,10 @@
     "clear": "Clear all",
     "items_one": "{{count}} item",
     "items_other": "{{count}} items",
-    "fillAll": "Fill all"
+    "fillAll": "Fill all",
+    "tileLabel": "{{name}}, quantity {{count}}, effect {{effect}} — press Enter to add one",
+    "decrease": "Remove one {{name}}",
+    "increase": "Add one {{name}}"
   },
   "results": {
     "title": "What you can cook",
@@ -32,7 +35,8 @@
     "elixirs": "Elixirs",
     "anyMonster": "any monster part",
     "emptyTitle": "Nothing to cook yet",
-    "elixirHint": "Add a critter and a monster part to brew elixirs."
+    "elixirHint": "Add a critter and a monster part to brew elixirs.",
+    "openDetails": "Open details for {{name}}"
   },
   "filters": {
     "allEffects": "All effects",
@@ -80,6 +84,12 @@
   "ingredients": "Ingredients",
   "viewRecipe": "Recipe book",
   "lang": "Language",
+  "a11y": {
+    "close": "Close",
+    "carouselPrev": "Previous items",
+    "carouselNext": "Next items",
+    "hearts": "{{count}} hearts"
+  },
   "footer": {
     "creator": "Created by Axel-DaMage",
     "legal": "Legal & Credits"

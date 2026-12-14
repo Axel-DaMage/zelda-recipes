@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { Game, GameData } from "./types";
 import type { Inventory } from "./engine/cook";
@@ -54,6 +54,35 @@ export default function App() {
     localStorage.setItem(`inv-${game}`, JSON.stringify(inventories[game]));
   }, [game, inventories]);
 
+  // Keep the document language in sync with the active UI language so
+  // screen readers announce content with the right pronunciation rules.
+  useEffect(() => {
+    document.documentElement.lang = i18n.language;
+  }, [i18n.language]);
+
+  // Language menu: close on Escape (returning focus to the trigger) and on
+  // any pointer interaction outside the dropdown.
+  const langRef = useRef<HTMLDivElement>(null);
+  const langBtnRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!langOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setLangOpen(false);
+        langBtnRef.current?.focus();
+      }
+    };
+    const onPointer = (e: PointerEvent) => {
+      if (!langRef.current?.contains(e.target as Node)) setLangOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onPointer);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onPointer);
+    };
+  }, [langOpen]);
+
   const setInventory = useCallback(
     (inv: Inventory) => setInventories((prev) => ({ ...prev, [game]: inv })),
     [game],
@@ -97,6 +126,7 @@ export default function App() {
               className={game === g ? "active" : ""}
               onClick={() => setGame(g)}
               title={t(`game.${g}`)}
+              aria-pressed={game === g}
             >
               <img
                 src={`${import.meta.env.BASE_URL}branding/${g}-logo.webp`}
@@ -105,24 +135,30 @@ export default function App() {
             </button>
           ))}
         </div>
-        <div className="lang-dropdown">
+        <div className="lang-dropdown" ref={langRef}>
           <button
             className="lang"
+            ref={langBtnRef}
             onClick={() => setLangOpen((v) => !v)}
             title={t("lang")}
             aria-label={t("lang")}
+            aria-haspopup="menu"
+            aria-expanded={langOpen}
           >
             {LANGS.find(([l]) => l === i18n.language)?.[1] ?? "🌐"}
           </button>
           {langOpen && (
-            <div className="lang-menu">
+            <div className="lang-menu" role="menu" aria-label={t("lang")}>
               {LANGS.map(([lng, flag, name]) => (
                 <button
                   key={lng}
+                  role="menuitemradio"
+                  aria-checked={i18n.language === lng}
                   className={i18n.language === lng ? "active" : ""}
                   onClick={() => {
                     setLang(lng);
                     setLangOpen(false);
+                    langBtnRef.current?.focus();
                   }}
                 >
                   {flag} {name}

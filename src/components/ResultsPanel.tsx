@@ -27,6 +27,9 @@ function reqIconId(req: RecipeRequirement, data: GameData): string | null {
   return pool[0] ?? null;
 }
 
+const reducedMotion = () =>
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 function Carousel({
   children,
   resetKey,
@@ -34,9 +37,13 @@ function Carousel({
   children: React.ReactNode;
   resetKey?: string;
 }) {
+  const { t } = useTranslation();
   const ref = useRef<HTMLDivElement>(null);
   const scroll = (dir: 1 | -1) =>
-    ref.current?.scrollBy({ left: dir * 360, behavior: "smooth" });
+    ref.current?.scrollBy({
+      left: dir * 360,
+      behavior: reducedMotion() ? "auto" : "smooth",
+    });
   useEffect(() => {
     ref.current?.scrollTo({ left: 0, behavior: "instant" as ScrollBehavior });
   }, [resetKey]);
@@ -52,7 +59,10 @@ function Carousel({
       const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
       if ((e.deltaY < 0 && atStart) || (e.deltaY > 0 && atEnd)) return;
       e.preventDefault();
-      el.scrollBy({ left: e.deltaY, behavior: "smooth" });
+      el.scrollBy({
+        left: e.deltaY,
+        behavior: reducedMotion() ? "auto" : "smooth",
+      });
     };
     el.addEventListener("wheel", onWheel, { passive: false });
     return () => el.removeEventListener("wheel", onWheel);
@@ -62,7 +72,7 @@ function Carousel({
       <button
         className="carousel-btn prev"
         onClick={() => scroll(-1)}
-        aria-label="previous"
+        aria-label={t("a11y.carouselPrev")}
       >
         ‹
       </button>
@@ -72,7 +82,7 @@ function Carousel({
       <button
         className="carousel-btn next"
         onClick={() => scroll(1)}
-        aria-label="next"
+        aria-label={t("a11y.carouselNext")}
       >
         ›
       </button>
@@ -293,6 +303,7 @@ export function ResultsPanel({
       <div className="toolbar">
         <select
           value={effect}
+          aria-label={t("filters.effect")}
           onChange={(e) => setEffect(e.target.value as EffectId | "all")}
         >
           <option value="all">{t("filters.allEffects")}</option>
@@ -397,9 +408,11 @@ export function ResultsPanel({
                   ? 60
                   : 0;
               return (
-                <div
+                <button
+                  type="button"
                   className="dish-card clickable"
                   key={r.id}
+                  aria-label={t("results.openDetails", { name: title })}
                   onClick={() => setSelected(detailForEntry(entry))}
                 >
                   <ItemIcon
@@ -454,7 +467,7 @@ export function ResultsPanel({
                         ))
                       : chips(r)}
                   </div>
-                </div>
+                </button>
               );
             })}
           </Carousel>
@@ -469,9 +482,13 @@ export function ResultsPanel({
             <h3 className="section-title">{t("results.elixirs")}</h3>
             <Carousel>
               {elixirs.map((result, i) => (
-                <div
+                <button
+                  type="button"
                   className="dish-card clickable"
                   key={`e${i}`}
+                  aria-label={t("results.openDetails", {
+                    name: result.name[lang] ?? result.name.en,
+                  })}
                   onClick={() =>
                     setSelected({
                       title: result.name[lang] ?? result.name.en,
@@ -531,7 +548,7 @@ export function ResultsPanel({
                       </span>
                     ))}
                   </div>
-                </div>
+                </button>
               ))}
             </Carousel>
           </>
@@ -548,9 +565,13 @@ export function ResultsPanel({
             </p>
             <Carousel>
               {suggestions.map((s, i) => (
-                <div
+                <button
+                  type="button"
                   className="dish-card clickable"
                   key={`s${i}`}
+                  aria-label={t("results.openDetails", {
+                    name: s.name[lang] ?? s.name.en,
+                  })}
                   onClick={() =>
                     setSelected({
                       title: s.name[lang] ?? s.name.en,
@@ -607,7 +628,7 @@ export function ResultsPanel({
                       </span>
                     ))}
                   </div>
-                </div>
+                </button>
               ))}
             </Carousel>
           </>

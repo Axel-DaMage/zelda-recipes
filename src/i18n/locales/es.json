@@ -16,7 +16,10 @@
     "clear": "Vaciar todo",
     "items_one": "{{count}} ítem",
     "items_other": "{{count}} ítems",
-    "fillAll": "Llenar todo"
+    "fillAll": "Llenar todo",
+    "tileLabel": "{{name}}, cantidad {{count}}, efecto {{effect}} — pulsa Enter para agregar uno",
+    "decrease": "Quitar uno: {{name}}",
+    "increase": "Agregar uno: {{name}}"
   },
   "results": {
     "title": "Lo que puedes cocinar",
@@ -32,7 +35,8 @@
     "elixirs": "Elixires",
     "anyMonster": "cualquier parte de monstruo",
     "emptyTitle": "Nada para cocinar aún",
-    "elixirHint": "Agrega un bicho y una parte de monstruo para crear elixires."
+    "elixirHint": "Agrega un bicho y una parte de monstruo para crear elixires.",
+    "openDetails": "Ver detalles de {{name}}"
   },
   "filters": {
     "allEffects": "Todos los efectos",
@@ -80,6 +84,12 @@
   "ingredients": "Ingredientes",
   "viewRecipe": "Libro de recetas",
   "lang": "Idioma",
+  "a11y": {
+    "close": "Cerrar",
+    "carouselPrev": "Elementos anteriores",
+    "carouselNext": "Siguientes elementos",
+    "hearts": "{{count}} corazones"
+  },
   "footer": {
     "creator": "Creado por Axel-DaMage",
     "legal": "Legal y créditos"
