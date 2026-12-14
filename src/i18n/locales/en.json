@@ -98,7 +98,6 @@
     "title": "Where to find {{name}}",
     "region": "Region",
     "coords": "Coordinates",
-    "representative": "Representative locations — not every spawn point",
     "enemyDrop": "Obtained by defeating enemies — no fixed locations",
     "dragonPart": "Obtained from dragons flying across Hyrule — no fixed locations",
     "roamingCritter": "Appears dynamically in the wild — no fixed locations",

@@ -4,7 +4,10 @@
       "name": "Hyrule Castle",
       "x": -253.9,
       "z": -1061.9,
-      "expectedPx": [2155, 1852],
+      "expectedPx": [
+        2155,
+        1852
+      ],
       "tolerancePx": 45,
       "note": "Castle keep, gloom-covered. Verified visually on the map render."
     },
@@ -12,7 +15,10 @@
       "name": "Eventide Island",
       "x": 4586.2,
       "z": 3629.9,
-      "expectedPx": [3970, 3611],
+      "expectedPx": [
+        3970,
+        3611
+      ],
       "tolerancePx": 60,
       "note": "SE-corner island. Verified visually."
     },
@@ -20,7 +26,10 @@
       "name": "Gerudo Town",
       "x": -3859.0,
       "z": 2940.5,
-      "expectedPx": [803, 3353],
+      "expectedPx": [
+        803,
+        3353
+      ],
       "tolerancePx": 60,
       "note": "Walled desert town. Verified visually."
     },
@@ -28,7 +37,10 @@
       "name": "Goron City",
       "x": 1657.2,
       "z": -2440.0,
-      "expectedPx": [2871, 1335],
+      "expectedPx": [
+        2871,
+        1335
+      ],
       "tolerancePx": 60,
       "note": "City on Death Mountain flank. Verified visually."
     },
@@ -36,7 +48,10 @@
       "name": "Kakariko Village",
       "x": 1817.4,
       "z": 988.0,
-      "expectedPx": [2931, 2620],
+      "expectedPx": [
+        2931,
+        2620
+      ],
       "tolerancePx": 60,
       "note": "Village with Ring Ruins. Verified visually."
     },
@@ -45,7 +60,10 @@
       "layer": "sky",
       "x": -3488.5,
       "z": 317.0,
-      "expectedPx": [757, 1894],
+      "expectedPx": [
+        946,
+        2368
+      ],
       "tolerancePx": 60,
       "note": "Circular island in the North Gerudo Sky Archipelago. Centroid of the rendered island mass verified on sky-medium.png (expectedPx in the 3600px shipped image space)."
     },
@@ -54,7 +72,10 @@
       "layer": "sky",
       "x": -3607.2,
       "z": -1032.0,
-      "expectedPx": [712, 1494],
+      "expectedPx": [
+        890,
+        1868
+      ],
       "tolerancePx": 60,
       "note": "Island in the North Tabantha Sky Archipelago. Centroid verified on sky-medium.png."
     },
@@ -63,7 +84,10 @@
       "layer": "depths",
       "x": -177.855,
       "z": -1169.736,
-      "expectedPx": [1746, 1450],
+      "expectedPx": [
+        2182,
+        1812
+      ],
       "tolerancePx": 45,
       "note": "Lightroot glow dot verified on depths-medium.png; sits below the surface per lud99/totk-unexplored map_data.json."
     },
@@ -72,7 +96,10 @@
       "layer": "depths",
       "x": -73.916,
       "z": 1115.669,
-      "expectedPx": [1778, 2133],
+      "expectedPx": [
+        2222,
+        2666
+      ],
       "tolerancePx": 45,
       "note": "Directly below Teniten Shrine (x=-74.9, z=1115.7). Glow-dot centroid verified on depths-medium.png."
     }
@@ -82,7 +109,10 @@
       "name": "Hyrule Castle (Sanctum)",
       "x": -254.0,
       "z": -1063.1,
-      "expectedPx": [2298, 1575],
+      "expectedPx": [
+        2298,
+        1575
+      ],
       "tolerancePx": 45,
       "note": "Castle structure. Verified visually on the waypoint-map render."
     },
@@ -90,7 +120,10 @@
       "name": "Eventide Island",
       "x": 4605.0,
       "z": 3646.8,
-      "expectedPx": [4242, 3459],
+      "expectedPx": [
+        4242,
+        3459
+      ],
       "tolerancePx": 60,
       "note": "SE-corner island. Verified visually."
     },
@@ -98,7 +131,10 @@
       "name": "Gerudo Town",
       "x": -3835.0,
       "z": 2915.0,
-      "expectedPx": [866, 3166],
+      "expectedPx": [
+        866,
+        3166
+      ],
       "tolerancePx": 60,
       "note": "Walled desert town. Verified visually."
     },
@@ -106,7 +142,10 @@
       "name": "Akkala Ancient Tech Lab",
       "x": 4515.6,
       "z": -3164.5,
-      "expectedPx": [4206, 734],
+      "expectedPx": [
+        4206,
+        734
+      ],
       "tolerancePx": 60,
       "note": "Lab on hill near NE coast. Verified visually."
     },
@@ -114,7 +153,10 @@
       "name": "Korok Forest",
       "x": 428.0,
       "z": -2137.5,
-      "expectedPx": [2571, 1145],
+      "expectedPx": [
+        2571,
+        1145
+      ],
       "tolerancePx": 60,
       "note": "Dense Lost Woods forest blob. Verified visually."
     }

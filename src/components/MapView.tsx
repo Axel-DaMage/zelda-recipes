@@ -115,7 +115,7 @@ export default function MapView({
     const map = L.map(el, {
       crs: L.CRS.Simple,
       minZoom: -4,
-      maxZoom: 4,
+      maxZoom: 1,
       zoomSnap: 0.25,
       zoomDelta: 0.5,
       attributionControl: false,
