@@ -254,7 +254,10 @@ for (const [name, rows] of groups) {
   if (tag === 'CookInsect' || name === 'Fairy') ing.critter = true
   ingredients.push(ing)
 }
-ingredients.sort((a, b) => a.category.localeCompare(b.category) || a.id.localeCompare(b.id))
+// same category precedence as TotK's in-game order, then alphabetical —
+// alphabetical-category sorting made the inventory/picker look arbitrary
+const CATEGORY_ORDER = ["fruit", "mushroom", "vegetable", "meat", "seasoning", "dairy", "other", "fish", "critter", "ore", "monster"];
+ingredients.sort((a, b) => (CATEGORY_ORDER.indexOf(a.category) - CATEGORY_ORDER.indexOf(b.category)) || a.id.localeCompare(b.id))
 
 const byName = new Map(ingredients.map((i) => [i.name.en, i.id]))
 const byTag = new Map()
