@@ -108,7 +108,7 @@
     "loadError": "Map data failed to load — please try again",
     "explore": "Ingredient map",
     "search": "Search an ingredient…",
-    "selectPrompt": "Search for an ingredient above to see where it can be found."
+    "selectPrompt": "Select an ingredient on the left to see where it can be found."
   },
   "footer": {
     "creator": "Created by Axel-DaMage",

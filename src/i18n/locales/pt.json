@@ -123,7 +123,7 @@
     "loadError": "Falha ao carregar os dados do mapa — tente novamente",
     "explore": "Mapa de ingredientes",
     "search": "Buscar um ingrediente…",
-    "selectPrompt": "Busque um ingrediente acima para ver onde ele pode ser encontrado."
+    "selectPrompt": "Selecione um ingrediente à esquerda para ver onde ele pode ser encontrado."
   },
   "share": "Copiar link para compartilhar",
   "copied": "Copiado!"

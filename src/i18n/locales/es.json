@@ -108,7 +108,7 @@
     "loadError": "No se pudieron cargar los datos del mapa — inténtalo de nuevo",
     "explore": "Mapa de ingredientes",
     "search": "Buscar un ingrediente…",
-    "selectPrompt": "Busca un ingrediente arriba para ver dónde se puede encontrar."
+    "selectPrompt": "Selecciona un ingrediente a la izquierda para ver dónde se puede encontrar."
   },
   "footer": {
     "creator": "Creado por Axel-DaMage",
