@@ -1,0 +1,653 @@
+{
+  "Akkala Highlands": [
+    { "x": 3965.6, "y": 233.2, "z": -1611.2, "label": "Tarrey Town" },
+    { "x": 3009.3, "y": 331.2, "z": -1231.6, "label": "Akkala Span" },
+    {
+      "x": 3307.8,
+      "y": 217.5,
+      "z": -1235.5,
+      "label": "Akkala Parade Ground Ruins"
+    },
+    { "x": 3148.7, "y": 338.6, "z": -1691.5, "label": "South Akkala Stable" }
+  ],
+  "Any Bargainer Statues": [
+    {
+      "x": -251.3,
+      "y": 126.2,
+      "z": -155.2,
+      "label": "Lookout Landing bargainer statue"
+    },
+    {
+      "x": 458.3,
+      "y": -365.0,
+      "z": 796.5,
+      "label": "Plains Bargainer Statue (Depths)"
+    },
+    {
+      "x": -1032.7,
+      "y": -161.2,
+      "z": -2690.4,
+      "label": "Cliff Bargainer Statue (Depths)"
+    },
+    {
+      "x": 3702.2,
+      "y": -306.6,
+      "z": -2604.2,
+      "label": "East Bargainer Statue (Depths)"
+    }
+  ],
+  "Central Hyrule": [
+    {
+      "x": -254.4,
+      "y": -41.9,
+      "z": -375.6,
+      "label": "Hyrule Castle Town Ruins"
+    },
+    { "x": -254.2, "y": 130.8, "z": -416.7, "label": "Central Square" },
+    { "x": 80.5, "y": 117.2, "z": -411.0, "label": "Castle Town Watchtower" },
+    { "x": -253.9, "y": 485.5, "z": -1061.9, "label": "Hyrule Castle" }
+  ],
+  "Central Hyrule Depths": [
+    {
+      "x": -383.4,
+      "y": -410.2,
+      "z": 1544.1,
+      "label": "Grove of Time (Depths)"
+    },
+    {
+      "x": 1154.1,
+      "y": -417.2,
+      "z": -381.1,
+      "label": "Crenel Canyon Mine (Depths)"
+    },
+    {
+      "x": -1065.4,
+      "y": -376.4,
+      "z": 573.9,
+      "label": "Daphnes Canyon Mine (Depths)"
+    },
+    {
+      "x": 456.0,
+      "y": -351.1,
+      "z": 830.9,
+      "label": "Plains Bargainer Statue (Depths)"
+    }
+  ],
+  "Clues to the Sky": [
+    {
+      "x": 4077.1,
+      "y": 1001.0,
+      "z": -535.5,
+      "label": "Floating Scales Island (sky)"
+    },
+    {
+      "x": 3330.6,
+      "y": 242.7,
+      "z": -545.1,
+      "label": "Zora's Domain (quest start)"
+    }
+  ],
+  "Death Mountain": [
+    { "x": 1657.2, "y": 445.6, "z": -2440.0, "label": "Goron City" },
+    {
+      "x": 2169.0,
+      "y": 635.5,
+      "z": -2729.9,
+      "label": "Death Mountain West Site"
+    },
+    { "x": 2213.6, "y": 631.5, "z": -2356.3, "label": "Bridge of Eldin" },
+    { "x": 2534.5, "y": 590.0, "z": -2602.5, "label": "Death Mountain Chasm" }
+  ],
+  "Deep Akkala": [
+    { "x": 4230.5, "y": 275.3, "z": -2745.6, "label": "East Akkala Stable" },
+    { "x": 3756.1, "y": 101.2, "z": -2672.1, "label": "Spring of Power" },
+    { "x": 4296.1, "y": 254.6, "z": -3218.7, "label": "Malanya Spring" },
+    { "x": 4655.4, "y": 156.9, "z": -3527.4, "label": "Lomei Labyrinth Island" }
+  ],
+  "East Necluda": [
+    { "x": 3545.0, "y": 337.0, "z": 2089.9, "label": "Hateno Village" },
+    {
+      "x": 3777.7,
+      "y": 335.3,
+      "z": 2127.4,
+      "label": "Hateno Ancient Tech Lab"
+    },
+    { "x": 3462.3, "y": 3.8, "z": 3378.5, "label": "Palmorae Ruins" },
+    { "x": 3007.3, "y": 142.5, "z": 3473.6, "label": "Lurelin Village" }
+  ],
+  "Eldin Canyon": [
+    { "x": 2613.3, "y": 253.8, "z": -1143.5, "label": "Foothill Stable" },
+    { "x": 1062.3, "y": 172.0, "z": -1135.3, "label": "Woodland Stable" },
+    { "x": 1750.5, "y": 390.5, "z": -1549.0, "label": "Bedrock Bistro" },
+    { "x": 2390.9, "y": 146.1, "z": -1316.3, "label": "Maw of Death Mountain" }
+  ],
+  "Eldin Mountains": [
+    { "x": 2685.9, "y": 302.1, "z": -3471.2, "label": "Gut Check Rock" },
+    { "x": 2206.3, "y": 510.9, "z": -3075.3, "label": "Lizard's Burrow cave" },
+    {
+      "x": 1700.0,
+      "y": 550.0,
+      "z": -2900.0,
+      "label": "Eldin Mountains range (approx)"
+    }
+  ],
+  "Eventide Island": [
+    { "x": 4586.2, "y": 140.4, "z": 3629.9, "label": "Eventide Island" },
+    { "x": 4507.1, "y": 60.0, "z": 3459.3, "label": "Eventide Island Chasm" }
+  ],
+  "Faron": [
+    { "x": 889.9, "y": 74.1, "z": 2937.3, "label": "Zonai Ruins" },
+    { "x": 879.5, "y": 103.0, "z": 2371.8, "label": "Spring of Courage" },
+    { "x": 1025.2, "y": 125.0, "z": 3235.5, "label": "Sarjon Bridge" },
+    { "x": 1552.0, "y": 210.6, "z": 3537.8, "label": "Lakeside Stable" }
+  ],
+  "Faron Grasslands": [
+    { "x": 529.6, "y": 200.6, "z": 3450.9, "label": "Highland Stable" },
+    { "x": 597.0, "y": 162.7, "z": 3722.4, "label": "Horse God Bridge" },
+    { "x": 1004.2, "y": 14.4, "z": 3457.0, "label": "Guchini Plain Barrows" },
+    { "x": 486.9, "y": 113.2, "z": 3831.1, "label": "Komo Shoreline Cave" }
+  ],
+  "Gerudo Canyon": [
+    { "x": -2803.8, "y": 178.6, "z": 2225.8, "label": "Gerudo Canyon Stable" },
+    { "x": -3237.0, "y": 0.0, "z": 2556.0, "label": "Kara Kara Bazaar" },
+    { "x": -2995.2, "y": 105.0, "z": 2325.0, "label": "Sand-Seal Rental Shop" }
+  ],
+  "Gerudo Desert": [
+    { "x": -3859.0, "y": 138.3, "z": 2940.5, "label": "Gerudo Town" },
+    { "x": -3237.0, "y": 0.0, "z": 2556.0, "label": "Kara Kara Bazaar" },
+    { "x": -4157.4, "y": 133.4, "z": 3803.1, "label": "Arbiter's Grounds" },
+    { "x": -3763.0, "y": 150.0, "z": 2530.0, "label": "North Gerudo Ruins" }
+  ],
+  "Gerudo Desert Depths Hyrule Ridge Depths": [
+    {
+      "x": -3815.9,
+      "y": -277.1,
+      "z": 2889.5,
+      "label": "Abandoned Gerudo Mine (Depths)"
+    },
+    {
+      "x": -1801.6,
+      "y": -497.2,
+      "z": 2088.7,
+      "label": "Nabooru Canyon Mine (Depths)"
+    },
+    {
+      "x": -2687.2,
+      "y": -677.7,
+      "z": -785.1,
+      "label": "Rhoam Canyon Mine (Depths)"
+    }
+  ],
+  "Gerudo Highlands": [
+    { "x": -3611.6, "y": 436.3, "z": 1353.3, "label": "Yiga Clan Hideout" },
+    {
+      "x": -4362.7,
+      "y": 570.5,
+      "z": 502.0,
+      "label": "Statue of the Eighth Heroine"
+    },
+    { "x": -3685.6, "y": 350.0, "z": 1859.9, "label": "Birida Lookout" }
+  ],
+  "Gerudo Summit": [
+    { "x": -4203.4, "y": 500.0, "z": 637.7, "label": "Gerudo Summit Chasm" },
+    {
+      "x": -4469.0,
+      "y": 600.0,
+      "z": 671.5,
+      "label": "Gerudo Summit area (Otutsum Shrine)"
+    }
+  ],
+  "Gerudo Town": [
+    { "x": -3859.0, "y": 138.3, "z": 2940.5, "label": "Gerudo Town" }
+  ],
+  "Goron City": [
+    { "x": 1657.2, "y": 445.6, "z": -2440.0, "label": "Goron City" },
+    { "x": 1627.2, "y": 559.4, "z": -2478.0, "label": "Stolock Bridge" }
+  ],
+  "Great Hyrule Forest": [
+    { "x": 419.0, "y": 0.0, "z": -2140.0, "label": "Korok Forest" },
+    { "x": 855.0, "y": 196.5, "z": -1427.0, "label": "Military Training Camp" },
+    { "x": 675.8, "y": 145.6, "z": -1282.7, "label": "Rauru Settlement Ruins" }
+  ],
+  "Great Sky Island": [
+    { "x": 394.5, "y": 1937.5, "z": 1259.8, "label": "Great Sky Island (sky)" },
+    { "x": 453.5, "y": 1661.5, "z": 800.4, "label": "Temple of Time (sky)" },
+    { "x": 357.2, "y": 2411.0, "z": 1651.3, "label": "Crystal Refinery (sky)" }
+  ],
+  "Greater Hyrule": [
+    { "x": -254.1, "y": 123.5, "z": -101.6, "label": "Lookout Landing" },
+    { "x": 339.2, "y": 145.3, "z": 1095.3, "label": "Riverside Stable" },
+    { "x": -596.5, "y": 52.5, "z": 571.5, "label": "Hyrule Garrison Ruins" }
+  ],
+  "Hateno Village": [
+    { "x": 3545.0, "y": 337.0, "z": 2089.9, "label": "Hateno Village" },
+    { "x": 3777.7, "y": 335.3, "z": 2127.4, "label": "Hateno Ancient Tech Lab" }
+  ],
+  "Hebra Dark Skeleton": [
+    {
+      "x": -3850.5,
+      "y": -835.5,
+      "z": -3635.7,
+      "label": "Hebra Dark Skeleton (Depths)"
+    }
+  ],
+  "Hebra Mountains": [
+    { "x": -1654.9, "y": 382.0, "z": -2572.2, "label": "Snowfield Stable" },
+    { "x": -2952.0, "y": 656.2, "z": -3142.9, "label": "Selmie's Spot" },
+    {
+      "x": -3572.0,
+      "y": 227.8,
+      "z": -2258.1,
+      "label": "Hebra Trailhead Lodge"
+    },
+    {
+      "x": -3442.4,
+      "y": 0.0,
+      "z": -3545.5,
+      "label": "Goflam's Secret Hot Spring"
+    }
+  ],
+  "Hebra Mountains Depths Tabantha Frontier Depths": [
+    {
+      "x": -2766.6,
+      "y": -769.5,
+      "z": -2897.9,
+      "label": "Hebra Canyon Mine (Depths)"
+    },
+    {
+      "x": -3322.2,
+      "y": -670.3,
+      "z": -2359.3,
+      "label": "Corvash Canyon Mine (Depths)"
+    },
+    {
+      "x": -3810.9,
+      "y": -472.0,
+      "z": -1407.3,
+      "label": "Cuho Canyon Mine (Depths)"
+    }
+  ],
+  "Herba Mountains": [
+    { "x": -1654.9, "y": 382.0, "z": -2572.2, "label": "Snowfield Stable" },
+    { "x": -2952.0, "y": 656.2, "z": -3142.9, "label": "Selmie's Spot" },
+    { "x": -3572.0, "y": 227.8, "z": -2258.1, "label": "Hebra Trailhead Lodge" }
+  ],
+  "Hylia Canyon Mine Faloraa Canyon Mine Daphmes Canyon Mine": [
+    {
+      "x": -1293.4,
+      "y": -499.2,
+      "z": 2193.8,
+      "label": "Hylia Canyon Mine (Depths)"
+    },
+    {
+      "x": -1065.4,
+      "y": -376.4,
+      "z": 573.9,
+      "label": "Daphnes Canyon Mine (Depths)"
+    },
+    {
+      "x": -700.0,
+      "y": -450.0,
+      "z": 2900.0,
+      "label": "Faloraa Canyon Mine area (approx)"
+    }
+  ],
+  "Hyrule": [
+    { "x": -254.1, "y": 123.5, "z": -101.6, "label": "Lookout Landing" },
+    { "x": 339.2, "y": 145.3, "z": 1095.3, "label": "Riverside Stable" }
+  ],
+  "Hyrule Caves": [
+    { "x": 37.3, "y": 124.2, "z": 198.9, "label": "Ranch Ruins Cave" },
+    { "x": -72.1, "y": 122.9, "z": 1046.0, "label": "Whistling Hill Cave" },
+    { "x": 845.9, "y": 121.3, "z": -31.5, "label": "Rebonae Bridge Cave" },
+    { "x": 1328.4, "y": 240.0, "z": 1156.2, "label": "Sahasra Slope Cave" }
+  ],
+  "Hyrule Caves Eldin Canyon Deapths": [
+    {
+      "x": 2593.6,
+      "y": 256.5,
+      "z": -1330.4,
+      "label": "Cephla Lake Cave (Eldin)"
+    },
+    {
+      "x": 1649.1,
+      "y": -643.7,
+      "z": -2363.9,
+      "label": "Abandoned Eldin Mine (Depths)"
+    }
+  ],
+  "Hyrule Caves Eldin Canyon Depths": [
+    {
+      "x": 2593.6,
+      "y": 256.5,
+      "z": -1330.4,
+      "label": "Cephla Lake Cave (Eldin)"
+    },
+    {
+      "x": 1649.1,
+      "y": -643.7,
+      "z": -2363.9,
+      "label": "Abandoned Eldin Mine (Depths)"
+    }
+  ],
+  "Hyrule Caves Gerudo Desert Depths": [
+    { "x": -3763.3, "y": 120.4, "z": 2420.8, "label": "Gerudo Sanctuary cave" },
+    {
+      "x": -3815.9,
+      "y": -277.1,
+      "z": 2889.5,
+      "label": "Abandoned Gerudo Mine (Depths)"
+    }
+  ],
+  "Hyrule Caves Hyrule Sky Islands": [
+    { "x": 37.3, "y": 124.2, "z": 198.9, "label": "Ranch Ruins Cave" },
+    { "x": 394.5, "y": 1937.5, "z": 1259.8, "label": "Great Sky Island (sky)" }
+  ],
+  "Hyrule Caves The Depths": [
+    { "x": 37.3, "y": 124.2, "z": 198.9, "label": "Ranch Ruins Cave" },
+    {
+      "x": 456.0,
+      "y": -351.1,
+      "z": 830.9,
+      "label": "Plains Bargainer Statue (Depths)"
+    }
+  ],
+  "Hyrule Field": [
+    { "x": -254.1, "y": 123.5, "z": -101.6, "label": "Lookout Landing" },
+    { "x": 339.2, "y": 145.3, "z": 1095.3, "label": "Riverside Stable" },
+    { "x": -1449.5, "y": 181.4, "z": 1269.0, "label": "Outskirt Stable" },
+    { "x": -37.2, "y": 0.0, "z": 185.7, "label": "Mabe Village Ruins" }
+  ],
+  "Hyrule Field Skyview Tower": [
+    {
+      "x": -761.3,
+      "y": 60.0,
+      "z": 1019.2,
+      "label": "Hyrule Field Skyview Tower"
+    }
+  ],
+  "Hyrule Kingdom": [
+    {
+      "x": -254.4,
+      "y": -41.9,
+      "z": -375.6,
+      "label": "Hyrule Castle Town Ruins"
+    },
+    { "x": -254.1, "y": 123.5, "z": -101.6, "label": "Lookout Landing" }
+  ],
+  "Hyrule Mountians": [
+    {
+      "x": -938.1,
+      "y": 235.5,
+      "z": 1905.7,
+      "label": "Great Plateau (approx. mountain anchor)"
+    }
+  ],
+  "Hyrule Ridge": [
+    { "x": -1630.0, "y": 246.7, "z": 695.6, "label": "Sanidin Park Ruins" },
+    { "x": -2265.9, "y": 0.0, "z": -921.8, "label": "Thundra Plateau" },
+    { "x": -1689.9, "y": 190.0, "z": 130.8, "label": "Jeddo Bridge" },
+    {
+      "x": -1909.6,
+      "y": 290.0,
+      "z": -1245.3,
+      "label": "Lindor's Brow Skyview Tower"
+    }
+  ],
+  "Kakariko Village": [
+    { "x": 1817.4, "y": 224.5, "z": 988.0, "label": "Kakariko Village" },
+    { "x": 1810.4, "y": 290.7, "z": 906.7, "label": "Ring Ruins" },
+    { "x": 1785.0, "y": 98.4, "z": 1532.9, "label": "Kakariko Bridge" }
+  ],
+  "Korok Forest": [
+    { "x": 419.0, "y": 0.0, "z": -2140.0, "label": "Korok Forest" },
+    { "x": 723.0, "y": 243.5, "z": -1918.5, "label": "Lost Woods edge" }
+  ],
+  "Lake Floria": [
+    { "x": 1552.0, "y": 210.6, "z": 3537.8, "label": "Lakeside Stable" },
+    {
+      "x": 1750.0,
+      "y": 20.0,
+      "z": 3600.0,
+      "label": "Lake Floria center (approx)"
+    }
+  ],
+  "Lake Hylia": [
+    { "x": -37.4, "y": 131.8, "z": 2518.5, "label": "Bridge of Hylia" },
+    { "x": -332.0, "y": 40.0, "z": 2598.0, "label": "Lake Hylia Chasm" },
+    {
+      "x": -600.0,
+      "y": 0.0,
+      "z": 2900.0,
+      "label": "Lake Hylia center (approx)"
+    }
+  ],
+  "Lanayru": [
+    { "x": 3330.6, "y": 242.7, "z": -545.1, "label": "Zora's Domain" },
+    { "x": 3067.8, "y": 263.0, "z": -3.1, "label": "Luto's Crossing" },
+    { "x": 888.1, "y": 176.0, "z": 173.7, "label": "Wetland Stable" }
+  ],
+  "Lanayru Great Spring": [
+    { "x": 3330.6, "y": 242.7, "z": -545.1, "label": "Zora's Domain" },
+    { "x": 3837.9, "y": 596.1, "z": -566.5, "label": "Mipha Court" },
+    { "x": 2875.4, "y": 187.5, "z": 19.9, "label": "Oren Bridge" },
+    { "x": 2344.2, "y": 119.5, "z": -249.5, "label": "Inogo Bridge" }
+  ],
+  "Lanayru Sky Archipelago": [
+    {
+      "x": 3010.1,
+      "y": 2000.0,
+      "z": -83.2,
+      "label": "Lanayru Sky Archipelago (sky)"
+    },
+    {
+      "x": 3520.2,
+      "y": 2000.0,
+      "z": -535.5,
+      "label": "Wellspring Island (sky)"
+    }
+  ],
+  "Lanayru Wetlands": [
+    { "x": 888.1, "y": 176.0, "z": 173.7, "label": "Wetland Stable" },
+    { "x": 1619.9, "y": 109.8, "z": 281.9, "label": "Goponga Village Ruins" },
+    {
+      "x": 2299.2,
+      "y": 297.3,
+      "z": 713.9,
+      "label": "Lanayru Road - West Gate"
+    },
+    { "x": 1527.0, "y": 68.0, "z": -218.0, "label": "Moor Garrison Ruins" }
+  ],
+  "Mount Lanayru": [
+    { "x": 3926.4, "y": 556.0, "z": 1335.5, "label": "Spring of Wisdom" },
+    { "x": 3604.6, "y": 400.0, "z": 1344.0, "label": "Naydra Snowfield" },
+    {
+      "x": 3526.2,
+      "y": 380.0,
+      "z": 1482.3,
+      "label": "Mount Lanayru slope (Zakusu Shrine)"
+    }
+  ],
+  "Necluda": [
+    { "x": 1756.5, "y": 159.0, "z": 1924.4, "label": "Dueling Peaks Stable" },
+    { "x": 1817.4, "y": 224.5, "z": 988.0, "label": "Kakariko Village" },
+    { "x": 3545.0, "y": 337.0, "z": 2089.9, "label": "Hateno Village" }
+  ],
+  "North Gerudo Sky Archipelago": [
+    {
+      "x": -3573.2,
+      "y": 2000.0,
+      "z": 607.9,
+      "label": "North Gerudo Sky Archipelago (sky)"
+    },
+    { "x": -3488.5, "y": 2011.7, "z": 317.0, "label": "Starview Island (sky)" }
+  ],
+  "North Necluda Sky Archipelago": [
+    {
+      "x": 1795.1,
+      "y": 2000.0,
+      "z": 864.0,
+      "label": "North Necluda Sky Archipelago (sky)"
+    }
+  ],
+  "North Tabantha Sky Archipelago": [
+    {
+      "x": -3600.5,
+      "y": 2000.0,
+      "z": -1333.9,
+      "label": "North Tabantha Sky Archipelago (sky)"
+    },
+    {
+      "x": -3607.2,
+      "y": 2000.0,
+      "z": -1032.0,
+      "label": "Lightcast Island (sky)"
+    }
+  ],
+  "Pristine Sanctum": [
+    {
+      "x": 3708.0,
+      "y": 448.5,
+      "z": -608.7,
+      "label": "Pristine Sanctum (behind Mipha Court)"
+    }
+  ],
+  "Rising Island Chain": [
+    {
+      "x": -3156.0,
+      "y": 2000.0,
+      "z": -3215.0,
+      "label": "Guardian of the Rising Island Chain (sky)"
+    },
+    {
+      "x": -3300.0,
+      "y": 1200.0,
+      "z": -2700.0,
+      "label": "Rising Island Chain (approx, sky)"
+    }
+  ],
+  "Rito Village": [
+    { "x": -3620.8, "y": 208.7, "z": -1799.8, "label": "Rito Village" },
+    { "x": -3573.5, "y": 220.0, "z": -1802.0, "label": "Rito Village Chasm" },
+    { "x": -3255.8, "y": 256.6, "z": -1757.6, "label": "Lucky Clover Gazette" }
+  ],
+  "Rito village": [
+    { "x": -3620.8, "y": 208.7, "z": -1799.8, "label": "Rito Village" }
+  ],
+  "Sidon of the Zora": [
+    { "x": 3330.6, "y": 242.7, "z": -545.1, "label": "Zora's Domain" },
+    { "x": 3837.9, "y": 596.1, "z": -566.5, "label": "Mipha Court" }
+  ],
+  "South Lanayru Sky Archipelago": [
+    {
+      "x": 4368.4,
+      "y": 2000.0,
+      "z": 1254.6,
+      "label": "South Lanayru Sky Archipelago (sky)"
+    },
+    { "x": 4579.1, "y": 2724.0, "z": 919.5, "label": "Valor Island (sky)" }
+  ],
+  "Tabantha Frontier": [
+    { "x": -3620.8, "y": 208.7, "z": -1799.8, "label": "Rito Village" },
+    {
+      "x": -2324.0,
+      "y": 277.0,
+      "z": -1895.0,
+      "label": "Tabantha Village Ruins"
+    },
+    { "x": -3110.8, "y": 264.2, "z": -583.6, "label": "Tabantha Great Bridge" },
+    { "x": -3574.3, "y": 469.2, "z": -436.9, "label": "Ancient Columns" }
+  ],
+  "The Depths": [
+    {
+      "x": -383.4,
+      "y": -410.2,
+      "z": 1544.1,
+      "label": "Grove of Time (Depths)"
+    },
+    {
+      "x": 456.0,
+      "y": -351.1,
+      "z": 830.9,
+      "label": "Plains Bargainer Statue (Depths)"
+    },
+    {
+      "x": 1154.1,
+      "y": -417.2,
+      "z": -381.1,
+      "label": "Crenel Canyon Mine (Depths)"
+    }
+  ],
+  "Thunderhead Isles": [
+    {
+      "x": 911.7,
+      "y": 2000.0,
+      "z": 3064.7,
+      "label": "Thunderhead Isles (sky)"
+    },
+    {
+      "x": 1460.0,
+      "y": 2000.0,
+      "z": 3380.8,
+      "label": "Dragonhead Island (sky)"
+    }
+  ],
+  "Thyphlo Ruins": [
+    { "x": 327.0, "y": 0.0, "z": -3080.0, "label": "Thyphlo Ruins" },
+    {
+      "x": 343.7,
+      "y": 173.1,
+      "z": -3141.6,
+      "label": "Thyphlo Ruins Skyview Tower"
+    }
+  ],
+  "Water Temple": [
+    {
+      "x": 3520.2,
+      "y": 2000.0,
+      "z": -535.5,
+      "label": "Wellspring Island (sky, Water Temple chain)"
+    },
+    {
+      "x": 4077.1,
+      "y": 1001.0,
+      "z": -535.5,
+      "label": "Floating Scales Island (sky)"
+    },
+    {
+      "x": 3500.0,
+      "y": 1500.0,
+      "z": -620.0,
+      "label": "Water Temple (approx, sky)"
+    }
+  ],
+  "West Necluda": [
+    { "x": 1817.4, "y": 224.5, "z": 988.0, "label": "Kakariko Village" },
+    { "x": 1756.5, "y": 159.0, "z": 1924.4, "label": "Dueling Peaks Stable" },
+    { "x": 1673.1, "y": 84.0, "z": 2032.8, "label": "Big Twin Bridge" },
+    { "x": 354.5, "y": 115.0, "z": 1962.5, "label": "Deya Village Ruins" }
+  ],
+  "Zora's Domain": [
+    { "x": 3330.6, "y": 242.7, "z": -545.1, "label": "Zora's Domain" },
+    { "x": 3837.9, "y": 596.1, "z": -566.5, "label": "Mipha Court" },
+    { "x": 3067.8, "y": 263.0, "z": -3.1, "label": "Luto's Crossing" }
+  ],
+  "Blue-White Frox": [],
+  "Cutting tree logs": [],
+  "Defeating Flux Constructs Forged Constructs": [],
+  "Dropped by Luminous Stone Talus Glowing ore deposits": [],
+  "Dropped by large animals": [],
+  "Dropped by medium animals": [],
+  "Dropped by small animals": [],
+  "Dropped from large birds": [],
+  "Dropped from medium sized birds": [],
+  "Dropped from small birds": [],
+  "From Klinton": [],
+  "Frox": [],
+  "Obsidian Frox": [],
+  "Shrines": [],
+  "Will fall at random": [],
+  "Unknown": [],
+  "Location goes here": [],
+  "{{{location}}}": []
+}

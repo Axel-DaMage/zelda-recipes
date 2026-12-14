@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "verify:cooking": "node --experimental-strip-types scripts/verify-cooking-rules.mjs",
     "verify:share": "node --experimental-strip-types scripts/verify-share.mjs",
-    "verify:i18n": "node --experimental-strip-types scripts/verify-i18n.mjs && node --experimental-strip-types scripts/verify-lang-detect.mjs"
+    "verify:i18n": "node --experimental-strip-types scripts/verify-i18n.mjs && node --experimental-strip-types scripts/verify-lang-detect.mjs",
+    "verify:map": "node scripts/verify-map.mjs"
   },
   "dependencies": {
     "i18next": "^25.0.0",
