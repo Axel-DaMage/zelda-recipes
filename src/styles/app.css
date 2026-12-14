@@ -1302,10 +1302,10 @@ footer.foot svg {
   font-size: 0.8rem;
 }
 .map-pick-name {
-  font-size: 0.55rem;
-  line-height: 1.1;
+  font-size: 0.66rem;
+  line-height: 1.15;
   text-align: center;
-  opacity: 0.85;
+  opacity: 1;
   max-width: 100%;
   overflow: hidden;
   display: -webkit-box;
@@ -1345,4 +1345,33 @@ footer.foot svg {
     border-bottom: 1px solid var(--border);
     grid-template-columns: repeat(auto-fill, minmax(56px, 1fr));
   }
+}
+
+/* themed thin scrollbars for dense scroll areas */
+.map-picker::-webkit-scrollbar,
+.ingredient-grid::-webkit-scrollbar,
+.carousel::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.map-picker::-webkit-scrollbar-track,
+.ingredient-grid::-webkit-scrollbar-track,
+.carousel::-webkit-scrollbar-track {
+  background: transparent;
+}
+.map-picker::-webkit-scrollbar-thumb,
+.ingredient-grid::-webkit-scrollbar-thumb,
+.carousel::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--accent) 32%, transparent);
+  border-radius: 4px;
+}
+.map-picker::-webkit-scrollbar-thumb:hover,
+.ingredient-grid::-webkit-scrollbar-thumb:hover,
+.carousel::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.map-picker,
+.ingredient-grid {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent) 32%, transparent) transparent;
 }

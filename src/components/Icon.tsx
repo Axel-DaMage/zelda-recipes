@@ -4,10 +4,12 @@ export function ItemIcon({
   icon,
   game,
   alt,
+  thumb,
 }: {
   icon?: string;
   game: string;
   alt: string;
+  thumb?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
   if (!icon || failed) {
@@ -15,7 +17,7 @@ export function ItemIcon({
   }
   return (
     <img
-      src={`${import.meta.env.BASE_URL}icons/${game}/${icon}`}
+      src={`${import.meta.env.BASE_URL}icons/${game}/${thumb ? "thumbs/" : ""}${icon}`}
       alt={alt}
       loading="lazy"
       decoding="async"

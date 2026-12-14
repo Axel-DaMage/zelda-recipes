@@ -145,7 +145,7 @@ export default function MapModal({
                   onClick={() => pick(ing)}
                   onKeyDown={onGridKeyNav}
                 >
-                  <ItemIcon icon={ing.icon} game={game} alt="" />
+                  <ItemIcon icon={ing.icon} game={game} alt="" thumb />
                   <span className="map-pick-name">{nm}</span>
                 </button>
               );
